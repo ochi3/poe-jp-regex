@@ -58,7 +58,9 @@ function getAllProfiles() {
     const tabIdMap = { map: 'mapContent', vendor: 'vendorContent', tablet: 'tabletContent' };
     const tabId = tabIdMap[type] || `${type}Content`;
     Object.entries(profiles).forEach(([name, profile]) => {
-      allProfiles.push({ name, profile, type, tabId, timestamp: profile.timestamp || 0 });
+      const current = type === 'map' ? normalizePoe2ModProfile(profile, mapModList)
+        : type === 'tablet' ? normalizePoe2ModProfile(profile, tabletModList) : profile;
+      allProfiles.push({ name, profile: current, type, tabId, timestamp: profile.timestamp || 0 });
     });
   });
 
@@ -98,20 +100,7 @@ function generateMapRegexFromProfile(profile: SavedProfile) {
 
   try {
     checkedMods.clear();
-    if (profile.mods) {
-      if (Array.isArray(profile.mods)) {
-        profile.mods.forEach(mod => {
-          if (Array.isArray(mod)) {
-            const [id, state] = mod;
-            if (id) checkedMods.set(id, state || 'ng');
-          } else if (typeof mod === 'string') {
-            checkedMods.set(mod, 'ng');
-          }
-        });
-      } else if (typeof profile.mods === 'object') {
-        Object.entries(profile.mods).forEach(([mod, state]) => checkedMods.set(mod, state));
-      }
-    }
+    getPoe2MapProfileSelections(profile).forEach(([id, state]) => checkedMods.set(id, state));
 
     applyPoe2MapProfileSettings(profile.settings || {});
 
@@ -128,6 +117,7 @@ function generateMapRegexFromProfile(profile: SavedProfile) {
 }
 
 function calcMapModTotals(profile) {
+  profile = normalizePoe2ModProfile(profile, mapModList);
   // profile.modsからmapModListを参照して合計値を計算
   let totalQuantity = 0, totalPackSize = 0, totalRarity = 0, totalRareMonster = 0, totalMagicMonster = 0, totalWaystone = 0;
   
@@ -464,6 +454,8 @@ function createProfileSummary(profile, type) {
 }
 
 function createDetailedView(profile, type) {
+  if (type === 'map') profile = normalizePoe2ModProfile(profile, mapModList);
+  if (type === 'tablet') profile = normalizePoe2ModProfile(profile, tabletModList);
   const container = document.createElement('div');
   container.style.cssText = 'padding: 10px; background: #1e1e1e; border-radius: 4px;';
 

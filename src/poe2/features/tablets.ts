@@ -259,14 +259,15 @@ function loadTabletState() {
     if (saved) {
         const keys = readStoredJson('poe2_tablet_checked_v2');
         keys.forEach(k => {
-            if (tabletModList[k]) tabletCheckedMods.add(k);
+            const key = resolvePoe2ModKey(k, tabletModList);
+            if (tabletModList[key]) tabletCheckedMods.add(key);
         });
     }
 }
 
 function applyTabletMods(mods) {
     tabletCheckedMods.clear();
-    (mods || []).forEach(key => {
+    (mods || []).map(key => resolvePoe2ModKey(key, tabletModList)).forEach(key => {
         if (tabletModList[key]) tabletCheckedMods.add(key);
     });
     updateTabletModList();
@@ -372,7 +373,7 @@ function loadTabletProfileDirectly(profileName) {
 }
 
 function generateTabletRegexFromProfile(profile) {
-    const mods = profile?.mods || [];
+    const mods = [...new Set<string>((profile?.mods || []).map(key => resolvePoe2ModKey(key, tabletModList)))];
     const results = mods.map(key => {
         const modData = tabletModList[key];
         if (!modData) return null;

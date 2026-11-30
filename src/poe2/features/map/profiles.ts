@@ -52,18 +52,9 @@ function loadProfile() {
 
     // MODチェックボックス復元 - 存在するMODのみ
     checkedMods.clear();
-    if (Array.isArray(profile.mods)) {
-      profile.mods.forEach(modData => {
-        // 旧バージョンのSet形式プロファイルと現在のMap形式の互換性を維持
-        if (Array.isArray(modData)) {
-            const [id, state] = modData;
-            if (ModList[id]) checkedMods.set(id, state);
-        } else {
-            // 以前のプロパティ形式の互換性 (デフォルトで 'ng' として扱う)
-            if (ModList[modData]) checkedMods.set(modData, 'ng');
-        }
-      });
-    }
+    getPoe2MapProfileSelections(profile).forEach(([id, state]) => {
+      if (ModList[id]) checkedMods.set(id, state);
+    });
 
     // プロファイル名を入力欄に表示
     getElement('profileName').value = profileName;

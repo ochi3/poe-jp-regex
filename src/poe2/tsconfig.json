@@ -23,6 +23,7 @@
     "../../src/shared/features/saved-regex.ts",
     "../../src/shared/features/vendor.ts",
     "../../src/poe2/app/config.ts",
+    "../../src/poe2/features/mod-compatibility.ts",
     "../../src/poe2/features/trade/query.ts",
     "../../src/poe2/app/state.ts",
     "../../src/poe2/ui/language.ts",

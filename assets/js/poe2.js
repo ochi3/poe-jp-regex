@@ -907,6 +907,45 @@ function applyPoe2MapProfileSettings(settings = {}) {
 window.POE2_REGEX_CHAR_LIMIT = POE2_REGEX_CHAR_LIMIT;
 window.getPoe2MapProfileSettings = getPoe2MapProfileSettings;
 window.applyPoe2MapProfileSettings = applyPoe2MapProfileSettings;
+/** Historical saved keys resolve through game IDs, independently of display text. */
+const poe2LegacyModIds = {
+    'エリアはエンフィーブルで呪われている': 'MapPlayerEnfeeble1',
+    'エリアはテンポラルチェーンで呪われている': 'MapPlayerTemporalChains1',
+    'エリアはエレメンタルウィークネスで呪われている': 'MapPlayerElementalWeakness1',
+    'モンスターのエフェクティブが(##)%増加する': 'TowerMonsterEffectiveness1',
+    'マップでエクスペディションの爆発物の半径が(##)%増加する': 'TowerExpeditionExplosionRadius',
+    'マップのデリリウムのせん妄度は鏡から離れるほど(##)%速く増える': 'TowerDeliriumDifficultyIncrease',
+    'マップのデリリウムの霧でスポーンする鏡の破片が(##)%増加する': 'TowerDeliriumAdditionalShardsChance'
+};
+function resolvePoe2ModKey(key, table) {
+    if (Object.prototype.hasOwnProperty.call(table, key))
+        return key;
+    const id = Object.prototype.hasOwnProperty.call(poe2LegacyModIds, key) ? poe2LegacyModIds[key] : null;
+    return (id && Object.keys(table).find(current => table[current].sourceIds?.includes(id))) || key;
+}
+function normalizePoe2ModSelections(mods, table) {
+    if (!mods)
+        return mods;
+    if (Array.isArray(mods) && mods.every(item => typeof item === 'string')) {
+        return [...new Set(mods.map(key => resolvePoe2ModKey(key, table)))];
+    }
+    const entries = Array.isArray(mods) ? mods : Object.entries(mods);
+    // An explicitly saved current key wins if a backup also contains its alias.
+    const ordered = [...entries].sort(([a], [b]) => Number(resolvePoe2ModKey(a, table) === a) - Number(resolvePoe2ModKey(b, table) === b));
+    const normalized = new Map(ordered.map(([key, state]) => [resolvePoe2ModKey(key, table), state]));
+    return Array.isArray(mods) ? [...normalized] : Object.fromEntries(normalized);
+}
+function normalizePoe2ModProfile(profile, table) {
+    return profile.mods ? { ...profile, mods: normalizePoe2ModSelections(profile.mods, table) } : profile;
+}
+function getPoe2MapProfileSelections(profile) {
+    const mods = normalizePoe2ModSelections(profile.mods, mapModList);
+    if (!mods)
+        return [];
+    if (Array.isArray(mods))
+        return mods.map(item => typeof item === 'string' ? [item, 'ng'] : item);
+    return Object.entries(mods);
+}
 /**
  * 選択されたマップMod用のPoEトレードサイトリンクを生成
  */
@@ -1810,7 +1849,7 @@ function loadModCheckboxState() {
     if (saved) {
         try {
             const state = readStoredJson('poe2_modCheckboxState');
-            checkedMods = new Map(Object.entries(state));
+            checkedMods = new Map(Object.entries(normalizePoe2ModSelections(state, mapModList)));
         }
         catch (e) {
             console.error('Failed to load modCheckboxState', e);
@@ -1928,21 +1967,10 @@ function loadProfile() {
         applyPoe2MapProfileSettings(profile.settings);
         // MODチェックボックス復元 - 存在するMODのみ
         checkedMods.clear();
-        if (Array.isArray(profile.mods)) {
-            profile.mods.forEach(modData => {
-                // 旧バージョンのSet形式プロファイルと現在のMap形式の互換性を維持
-                if (Array.isArray(modData)) {
-                    const [id, state] = modData;
-                    if (ModList[id])
-                        checkedMods.set(id, state);
-                }
-                else {
-                    // 以前のプロパティ形式の互換性 (デフォルトで 'ng' として扱う)
-                    if (ModList[modData])
-                        checkedMods.set(modData, 'ng');
-                }
-            });
-        }
+        getPoe2MapProfileSelections(profile).forEach(([id, state]) => {
+            if (ModList[id])
+                checkedMods.set(id, state);
+        });
         // プロファイル名を入力欄に表示
         getElement('profileName').value = profileName;
         saveModCheckboxState();
@@ -2545,14 +2573,15 @@ function loadTabletState() {
     if (saved) {
         const keys = readStoredJson('poe2_tablet_checked_v2');
         keys.forEach(k => {
-            if (tabletModList[k])
-                tabletCheckedMods.add(k);
+            const key = resolvePoe2ModKey(k, tabletModList);
+            if (tabletModList[key])
+                tabletCheckedMods.add(key);
         });
     }
 }
 function applyTabletMods(mods) {
     tabletCheckedMods.clear();
-    (mods || []).forEach(key => {
+    (mods || []).map(key => resolvePoe2ModKey(key, tabletModList)).forEach(key => {
         if (tabletModList[key])
             tabletCheckedMods.add(key);
     });
@@ -2648,7 +2677,7 @@ function loadTabletProfileDirectly(profileName) {
     showNotification(`"${profileName}" を読み込みました`);
 }
 function generateTabletRegexFromProfile(profile) {
-    const mods = profile?.mods || [];
+    const mods = [...new Set((profile?.mods || []).map(key => resolvePoe2ModKey(key, tabletModList)))];
     const results = mods.map(key => {
         const modData = tabletModList[key];
         if (!modData)
@@ -3703,7 +3732,9 @@ function getAllProfiles() {
         const tabIdMap = { map: 'mapContent', vendor: 'vendorContent', tablet: 'tabletContent' };
         const tabId = tabIdMap[type] || `${type}Content`;
         Object.entries(profiles).forEach(([name, profile]) => {
-            allProfiles.push({ name, profile, type, tabId, timestamp: profile.timestamp || 0 });
+            const current = type === 'map' ? normalizePoe2ModProfile(profile, mapModList)
+                : type === 'tablet' ? normalizePoe2ModProfile(profile, tabletModList) : profile;
+            allProfiles.push({ name, profile: current, type, tabId, timestamp: profile.timestamp || 0 });
         });
     });
     return allProfiles;
@@ -3738,23 +3769,7 @@ function generateMapRegexFromProfile(profile) {
     const originalSettings = getPoe2MapProfileSettings();
     try {
         checkedMods.clear();
-        if (profile.mods) {
-            if (Array.isArray(profile.mods)) {
-                profile.mods.forEach(mod => {
-                    if (Array.isArray(mod)) {
-                        const [id, state] = mod;
-                        if (id)
-                            checkedMods.set(id, state || 'ng');
-                    }
-                    else if (typeof mod === 'string') {
-                        checkedMods.set(mod, 'ng');
-                    }
-                });
-            }
-            else if (typeof profile.mods === 'object') {
-                Object.entries(profile.mods).forEach(([mod, state]) => checkedMods.set(mod, state));
-            }
-        }
+        getPoe2MapProfileSelections(profile).forEach(([id, state]) => checkedMods.set(id, state));
         applyPoe2MapProfileSettings(profile.settings || {});
         updateCombinedRegex();
         const regex = getElement('combinedRegexOutput').textContent;
@@ -3768,6 +3783,7 @@ function generateMapRegexFromProfile(profile) {
     }
 }
 function calcMapModTotals(profile) {
+    profile = normalizePoe2ModProfile(profile, mapModList);
     // profile.modsからmapModListを参照して合計値を計算
     let totalQuantity = 0, totalPackSize = 0, totalRarity = 0, totalRareMonster = 0, totalMagicMonster = 0, totalWaystone = 0;
     if (!profile.mods)
@@ -4081,6 +4097,10 @@ function createProfileSummary(profile, type) {
     return parts.length > 0 ? parts.join(' | ') : '';
 }
 function createDetailedView(profile, type) {
+    if (type === 'map')
+        profile = normalizePoe2ModProfile(profile, mapModList);
+    if (type === 'tablet')
+        profile = normalizePoe2ModProfile(profile, tabletModList);
     const container = document.createElement('div');
     container.style.cssText = 'padding: 10px; background: #1e1e1e; border-radius: 4px;';
     const isEn = typeof currentLanguage !== 'undefined' && currentLanguage === 'en';

@@ -197,7 +197,7 @@ function loadModCheckboxState() {
     if (saved) {
         try {
             const state = readStoredJson('poe2_modCheckboxState');
-            checkedMods = new Map(Object.entries(state));
+            checkedMods = new Map(Object.entries(normalizePoe2ModSelections(state, mapModList)));
         } catch (e) {
             console.error('Failed to load modCheckboxState', e);
             checkedMods = new Map();
