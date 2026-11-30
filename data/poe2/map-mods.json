@@ -2,7 +2,7 @@
   "レアモンスターは追加のモッドを#個持つ": {
     "mod": "レアモンスターは追加のモッドを#個持つ",
     "engMod": "Rare Monsters have # additional Modifier",
-    "value": "1|10|25",
+    "value": "1",
     "type": "Suffix",
     "weight": 0,
     "tier": 0,
@@ -17,12 +17,15 @@
     "map_map_item_drop_chance_+%": 10,
     "map_number_of_rare_packs_+%": 25,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "MapRareMonstersAdditionalModifier1"
+    ]
   },
   "エリアにはアンデッドが追加で(##)パック出現する": {
     "mod": "エリアにはアンデッドが追加で(##)パック出現する",
     "engMod": "Area contains (##) additional packs of Undead",
-    "value": "12-13|10|10",
+    "value": "12-13",
     "type": "Unique",
     "weight": 1,
     "tier": 0,
@@ -37,17 +40,22 @@
     "map_map_item_drop_chance_+%": 10,
     "map_number_of_rare_packs_+%": 0,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "MapMonsterAdditionalPacksUndead1",
+      "MapMonsterAdditionalPacksUndead2",
+      "MapMonsterAdditionalPacksUndead3"
+    ]
   },
   "エリアには獣が追加で(##)パック出現する": {
     "mod": "エリアにはビーストが追加で(##)パック出現する",
     "engMod": "Area contains (##) additional packs of Beasts",
-    "value": "12-13|10|5",
+    "value": "12-13",
     "type": "Unique",
     "weight": 1,
     "tier": 0,
     "engRegex": "Bea",
-    "Regex": "は獣",
+    "Regex": "はビー",
     "tradeStatIds": [
       "explicit.stat_3757259819"
     ],
@@ -57,12 +65,17 @@
     "map_map_item_drop_chance_+%": 10,
     "map_number_of_rare_packs_+%": 0,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "MapMonsterAdditionalPacksBeasts1",
+      "MapMonsterAdditionalPacksBeasts2",
+      "MapMonsterAdditionalPacksBeasts3"
+    ]
   },
   "エリアにはエゾマイトモンスターが追加で(##)パック出現する": {
     "mod": "エリアにはエゾマイトモンスターが追加で(##)パック出現する",
     "engMod": "Area contains (##) additional packs of Ezomyte Monsters",
-    "value": "12-13|10|5",
+    "value": "12-13",
     "type": "Unique",
     "weight": 1,
     "tier": 0,
@@ -77,12 +90,17 @@
     "map_map_item_drop_chance_+%": 10,
     "map_number_of_rare_packs_+%": 0,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "MapMonsterAdditionalPacksEzomyte1",
+      "MapMonsterAdditionalPacksEzomyte2",
+      "MapMonsterAdditionalPacksEzomyte3"
+    ]
   },
   "エリアにはファリドゥンモンスターが追加で(##)パック出現する": {
     "mod": "エリアにはファリドゥンモンスターが追加で(##)パック出現する",
     "engMod": "Area contains (##) additional packs of Faridun Monsters",
-    "value": "12-13|10|10",
+    "value": "12-13",
     "type": "Unique",
     "weight": 1,
     "tier": 0,
@@ -97,12 +115,17 @@
     "map_map_item_drop_chance_+%": 10,
     "map_number_of_rare_packs_+%": 0,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "MapMonsterAdditionalPacksFaridun1",
+      "MapMonsterAdditionalPacksFaridun2",
+      "MapMonsterAdditionalPacksFaridun3"
+    ]
   },
   "エリアにはヴァールモンスターが追加で(##)パック出現する": {
     "mod": "エリアにはヴァールモンスターが追加で(##)パック出現する",
     "engMod": "Area contains (##) additional packs of Vaal Monsters",
-    "value": "12-13|10|18",
+    "value": "12-13",
     "type": "Unique",
     "weight": 1,
     "tier": 0,
@@ -117,12 +140,17 @@
     "map_map_item_drop_chance_+%": 10,
     "map_number_of_rare_packs_+%": 0,
     "map_number_of_magic_packs_+%": 18,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "MapMonsterAdditionalPacksVaal1",
+      "MapMonsterAdditionalPacksVaal2",
+      "MapMonsterAdditionalPacksVaal3"
+    ]
   },
   "エリアには鉄の護衛が追加で(##)パック出現する": {
     "mod": "エリアには鉄の護衛が追加で(##)パック出現する",
     "engMod": "Area contains (##) additional packs of Iron Guards",
-    "value": "12-13|10|13",
+    "value": "12-13",
     "type": "Unique",
     "weight": 1,
     "tier": 0,
@@ -137,12 +165,17 @@
     "map_map_item_drop_chance_+%": 10,
     "map_number_of_rare_packs_+%": 13,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "MapMonsterAdditionalPacksBaron1",
+      "MapMonsterAdditionalPacksBaron2",
+      "MapMonsterAdditionalPacksBaron3"
+    ]
   },
   "エリアには感染したモンスターが追加で(##)パック出現する": {
     "mod": "エリアには感染したモンスターが追加で(##)パック出現する",
     "engMod": "Area contains (##) additional packs of Plagued Monsters",
-    "value": "12-13|10|10",
+    "value": "12-13",
     "type": "Unique",
     "weight": 1,
     "tier": 0,
@@ -157,12 +190,17 @@
     "map_map_item_drop_chance_+%": 10,
     "map_number_of_rare_packs_+%": 0,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "MapMonsterAdditionalPacksPerennial1",
+      "MapMonsterAdditionalPacksPerennial2",
+      "MapMonsterAdditionalPacksPerennial3"
+    ]
   },
   "エリアには昇華したモンスターが追加で(##)パック出現する": {
     "mod": "エリアには昇華したモンスターが追加で(##)パック出現する",
     "engMod": "Area contains (##) additional packs of Transcended Monsters",
-    "value": "12-13|10|13",
+    "value": "12-13",
     "type": "Unique",
     "weight": 1,
     "tier": 0,
@@ -177,12 +215,17 @@
     "map_map_item_drop_chance_+%": 10,
     "map_number_of_rare_packs_+%": 13,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "MapMonsterAdditionalPacksDoryani1",
+      "MapMonsterAdditionalPacksDoryani2",
+      "MapMonsterAdditionalPacksDoryani3"
+    ]
   },
   "エリアには茨のモンスターが追加で(##)パック出現する": {
     "mod": "エリアには茨のモンスターが追加で(##)パック出現する",
     "engMod": "Area contains (##) additional packs of Bramble Monsters",
-    "value": "12-13|10|5",
+    "value": "12-13",
     "type": "Unique",
     "weight": 1,
     "tier": 0,
@@ -197,12 +240,17 @@
     "map_map_item_drop_chance_+%": 10,
     "map_number_of_rare_packs_+%": 0,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "MapMonsterAdditionalPackBramble1",
+      "MapMonsterAdditionalPackBramble2",
+      "MapMonsterAdditionalPackBramble3"
+    ]
   },
   "モンスターはダメージの(##)%を追加火ダメージとして与える": {
     "mod": "モンスターはダメージの(##)%を追加火ダメージとして与える",
     "engMod": "Monsters deal (##)% of Damage as Extra Fire",
-    "value": "20-24|15|16",
+    "value": "20-24",
     "type": "Prefix",
     "weight": 1,
     "tier": 200,
@@ -217,16 +265,22 @@
     "map_map_item_drop_chance_+%": 15,
     "map_number_of_rare_packs_+%": 0,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 16
+    "map_monster_potency_+%": 16,
+    "sourceIds": [
+      "MapMonsterDamageAsFire1",
+      "MapMonsterDamageAsFire2",
+      "MapMonsterDamageAsFire3",
+      "MapMonsterDamageAsFire4"
+    ]
   },
   "モンスターはダメージの(##)%を追加冷気ダメージとして与える": {
     "mod": "モンスターはダメージの(##)%を追加冷気ダメージとして与える",
     "engMod": "Monsters deal (##)% of Damage as Extra Cold",
-    "value": "20-24|15|14",
+    "value": "20-24",
     "type": "Prefix",
     "weight": 1,
     "tier": 200,
-    "engRegex": "ra Co",
+    "engRegex": "col",
     "Regex": "加冷",
     "tradeStatIds": [
       "explicit.stat_211727"
@@ -237,16 +291,22 @@
     "map_map_item_drop_chance_+%": 15,
     "map_number_of_rare_packs_+%": 0,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "MapMonsterDamageAsCold1",
+      "MapMonsterDamageAsCold2",
+      "MapMonsterDamageAsCold3",
+      "MapMonsterDamageAsCold4"
+    ]
   },
   "モンスターはダメージの(##)%を追加雷ダメージとして与える": {
     "mod": "モンスターはダメージの(##)%を追加雷ダメージとして与える",
     "engMod": "Monsters deal (##)% of Damage as Extra Lightning",
-    "value": "20-24|15|8",
+    "value": "20-24",
     "type": "Prefix",
     "weight": 1,
     "tier": 200,
-    "engRegex": "ra Li",
+    "engRegex": "tn",
     "Regex": "加雷",
     "tradeStatIds": [
       "explicit.stat_512071314"
@@ -257,16 +317,22 @@
     "map_map_item_drop_chance_+%": 15,
     "map_number_of_rare_packs_+%": 0,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "MapMonsterDamageAsLightning1",
+      "MapMonsterDamageAsLightning2",
+      "MapMonsterDamageAsLightning3",
+      "MapMonsterDamageAsLightning4"
+    ]
   },
   "モンスターのダメージが(##)%増加する": {
     "mod": "モンスターのダメージが(##)%増加する",
     "engMod": "(##)% increased Monster Damage",
-    "value": "20-24|20|25",
+    "value": "20-24",
     "type": "Prefix",
     "weight": 1,
     "tier": 200,
-    "engRegex": "d Monster D",
+    "engRegex": "mage$",
     "Regex": "のダメージが",
     "tradeStatIds": [
       "explicit.stat_1890519597"
@@ -277,16 +343,33 @@
     "map_map_item_drop_chance_+%": 20,
     "map_number_of_rare_packs_+%": 25,
     "map_number_of_magic_packs_+%": 25,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "CorruptedSideAreaDamage",
+      "MapMonsterDamage",
+      "MapMonsterDamageIncrease1",
+      "MapMonsterDamageIncrease2",
+      "MapMonsterDamageIncrease3",
+      "MapMonsterDamageIncrease4",
+      "MapMonsterDamageUniqueMap10",
+      "MapMonsterDamageUniqueMap15",
+      "MapMonsterDamageUniqueMap5",
+      "MapMonsterDamageUniqueMap9",
+      "MapMonsterDamageUnique__3",
+      "MapSimulacrumDamage1",
+      "MapSimulacrumDamage2",
+      "MapSimulacrumDamage3",
+      "StrMissionMonsterDamage"
+    ]
   },
   "モンスターのアタックスピード、キャストスピードおよび移動スピードが(##)%増加する": {
     "mod": "モンスターのアタックスピード、キャストスピードおよび移動スピードが(##)%増加する",
     "engMod": "Monsters have (##)% increased Attack, Cast and Movement Speed",
-    "value": "10-15|0|0|25|9",
+    "value": "10-15",
     "type": "Prefix",
     "weight": 1,
     "tier": 200,
-    "engRegex": "d At",
+    "engRegex": "k,",
     "Regex": "アタ",
     "tradeStatIds": [
       "explicit.stat_3909654181"
@@ -297,16 +380,22 @@
     "map_map_item_drop_chance_+%": 25,
     "map_number_of_rare_packs_+%": 0,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "MapMonsterSpeedIncrease1",
+      "MapMonsterSpeedIncrease2",
+      "MapMonsterSpeedIncrease3",
+      "MapMonsterSpeedIncrease4"
+    ]
   },
   "モンスターのクリティカルヒット率が(##)%増加する|モンスターのクリティカルダメージボーナス +(##)%": {
     "mod": "モンスターのクリティカルヒット率が(##)%増加する|モンスターのクリティカルダメージボーナス +(##)%",
     "engMod": "Monsters have (##)% increased Critical Hit Chance|Monsters have +(##)% Critical Damage Bonus",
-    "value": "260-300|26-30|15|9",
+    "value": "260-300|26-30",
     "type": "Prefix",
     "weight": 1,
     "tier": 0,
-    "engRegex": "d Cr",
+    "engRegex": "nu",
     "Regex": "ト率",
     "tradeStatIds": [
       "explicit.stat_2753083623",
@@ -318,16 +407,23 @@
     "map_map_item_drop_chance_+%": 15,
     "map_number_of_rare_packs_+%": 0,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "MapMonsterCritIncrease1",
+      "MapMonsterCritIncrease2",
+      "MapMonsterCritIncrease3",
+      "MapMonsterCritIncrease4",
+      "MapMonsterCriticalStrikesAndDamageUnique__1"
+    ]
   },
   "モンスターのライフが(##)%上昇する": {
     "mod": "モンスターのライフが(##)%上昇する",
     "engMod": "(##)% more Monster Life",
-    "value": "26-30|15|23",
+    "value": "26-30",
     "type": "Prefix",
     "weight": 1,
     "tier": 200,
-    "engRegex": "er Li",
+    "engRegex": "fe$",
     "Regex": "フが",
     "tradeStatIds": [
       "explicit.stat_95249895"
@@ -338,17 +434,33 @@
     "map_map_item_drop_chance_+%": 15,
     "map_number_of_rare_packs_+%": 23,
     "map_number_of_magic_packs_+%": 23,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "CorruptedSideAreaLife",
+      "MapMonsterLife",
+      "MapMonsterLifeIncrease1",
+      "MapMonsterLifeIncrease2",
+      "MapMonsterLifeIncrease3",
+      "MapMonsterLifeIncrease4",
+      "MapMonsterLifeUniqueMap5",
+      "MapMonsterLifeUniqueMap9",
+      "MapMonsterLifeUnique__3",
+      "MapSimulacrumLife1",
+      "MapSimulacrumLife2",
+      "MapSimulacrumLife3_",
+      "StrMissionMonsterLife",
+      "UberSimulacrumLife1__"
+    ]
   },
   "モンスターの元素耐性 +(##)%": {
     "mod": "モンスターの元素耐性 +(##)%",
     "engMod": "+(##)% Monster Elemental Resistances",
-    "value": "35-40|10|14",
+    "value": "35-40",
     "type": "Suffix",
     "weight": 1,
     "tier": 200,
-    "engRegex": "er El",
-    "Regex": "ーの元",
+    "engRegex": "r el",
+    "Regex": "ー.*性 +",
     "tradeStatIds": [
       "explicit.stat_1054098949"
     ],
@@ -358,16 +470,22 @@
     "map_map_item_drop_chance_+%": 10,
     "map_number_of_rare_packs_+%": 0,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "MapMonsterElementalResistances1",
+      "MapMonsterElementalResistances2",
+      "MapMonsterElementalResistances3",
+      "MapMonsterElementalResistances4"
+    ]
   },
   "モンスターはアーマーが高い": {
     "mod": "モンスターはアーマーが高い",
     "engMod": "Monsters are Armoured",
-    "value": "35-55|15|18",
+    "value": "",
     "type": "Suffix",
     "weight": 1,
     "tier": 200,
-    "engRegex": "re Ar",
+    "engRegex": "oure",
     "Regex": "ーはア",
     "tradeStatIds": [
       "explicit.stat_2539290279"
@@ -378,12 +496,15 @@
     "map_map_item_drop_chance_+%": 15,
     "map_number_of_rare_packs_+%": 18,
     "map_number_of_magic_packs_+%": 18,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "MapMonsterArmoured1"
+    ]
   },
   "モンスターは回避力が高い": {
     "mod": "モンスターは回避力が高い",
     "engMod": "Monsters are Evasive",
-    "value": "35-55|15|6",
+    "value": "",
     "type": "Suffix",
     "weight": 1,
     "tier": 200,
@@ -398,16 +519,19 @@
     "map_map_item_drop_chance_+%": 15,
     "map_number_of_rare_packs_+%": 0,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "MapMonsterEvasive1"
+    ]
   },
   "モンスターは最大ライフの#%を追加最大エナジーシールドとして獲得する": {
     "mod": "モンスターは最大ライフの(##)%を追加最大エナジーシールドとして獲得する",
     "engMod": "Monsters gain (##)% of maximum Life as Extra maximum Energy Shield",
-    "value": "12-25|15|13",
+    "value": "12-25",
     "type": "Suffix",
     "weight": 1,
     "tier": 200,
-    "engRegex": "of ma",
+    "engRegex": "f m",
     "Regex": "は最",
     "tradeStatIds": [
       "explicit.stat_2887760183"
@@ -418,12 +542,15 @@
     "map_map_item_drop_chance_+%": 15,
     "map_number_of_rare_packs_+%": 0,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "MapMonsterEnergyShield1"
+    ]
   },
   "モンスターはヒット時に(##)%の確率で毒を付与する": {
     "mod": "モンスターはヒット時に(##)%の確率で毒を付与する",
     "engMod": "Monsters have (##)% chance to Poison on Hit",
-    "value": "34-40|10|7",
+    "value": "34-40",
     "type": "Prefix",
     "weight": 1,
     "tier": 200,
@@ -438,12 +565,18 @@
     "map_map_item_drop_chance_+%": 10,
     "map_number_of_rare_packs_+%": 0,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "MapMonsterPoisoning1",
+      "MapMonsterPoisoning2",
+      "MapMonsterPoisoning3",
+      "MapMonsterPoisoning4"
+    ]
   },
   "モンスターはヒット時に(##)%の確率で出血を付与する": {
     "mod": "モンスターはヒット時に(##)%の確率で出血を付与する",
     "engMod": "Monsters have (##)% chance to inflict Bleeding on Hit",
-    "value": "20-25|10|13",
+    "value": "20-25",
     "type": "Prefix",
     "weight": 1,
     "tier": 200,
@@ -458,16 +591,22 @@
     "map_map_item_drop_chance_+%": 10,
     "map_number_of_rare_packs_+%": 0,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 13
+    "map_monster_potency_+%": 13,
+    "sourceIds": [
+      "MapMonsterBleeding1",
+      "MapMonsterBleeding2",
+      "MapMonsterBleeding3",
+      "MapMonsterBleeding4"
+    ]
   },
   "モンスターのスタン閾値が(##)%増加する|モンスターは状態異常閾値が(##)%増加する": {
     "mod": "モンスターのスタン閾値が(##)%増加する|モンスターは状態異常閾値が(##)%増加する",
     "engMod": "Monsters have (##)% increased Stun Threshold|Monsters have (##)% increased Ailment Threshold",
-    "value": "70-79|70-79|10|13",
+    "value": "70-79|70-79",
     "type": "Suffix",
     "weight": 1,
     "tier": 1,
-    "engRegex": "Thr",
+    "engRegex": "hr",
     "Regex": "閾値",
     "tradeStatIds": [
       "explicit.stat_4101943684",
@@ -479,16 +618,22 @@
     "map_map_item_drop_chance_+%": 10,
     "map_number_of_rare_packs_+%": 0,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 13
+    "map_monster_potency_+%": 13,
+    "sourceIds": [
+      "MapMonsterStunAilmentThreshold1",
+      "MapMonsterStunAilmentThreshold2",
+      "MapMonsterStunAilmentThreshold3",
+      "MapMonsterStunAilmentThreshold4"
+    ]
   },
   "モンスターは与えた物理ダメージの(##)%と同量のアーマーを破壊する": {
     "mod": "モンスターは与えた物理ダメージの(##)%と同量のアーマーを破壊する",
     "engMod": "Monsters Break Armour equal to (##)% of Physical Damage dealt",
-    "value": "30-45|10|19",
+    "value": "30-45",
     "type": "Prefix",
     "weight": 1,
     "tier": 1,
-    "engRegex": "e de",
+    "engRegex": "eq",
     "Regex": "は与",
     "tradeStatIds": [
       "explicit.stat_1879340377"
@@ -499,16 +644,22 @@
     "map_map_item_drop_chance_+%": 10,
     "map_number_of_rare_packs_+%": 19,
     "map_number_of_magic_packs_+%": 19,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "MapMonsterArmourBreak1",
+      "MapMonsterArmourBreak2",
+      "MapMonsterArmourBreak3",
+      "MapMonsterArmourBreak4"
+    ]
   },
   "モンスターの命中力が(##)%増加する": {
     "mod": "モンスターの命中力が(##)%増加する",
     "engMod": "Monsters have (##)% increased Accuracy Rating",
-    "value": "40-50|10|7",
+    "value": "40-50",
     "type": "Prefix",
     "weight": 1,
     "tier": 1,
-    "engRegex": "Acc",
+    "engRegex": "cc",
     "Regex": "の命",
     "tradeStatIds": [
       "explicit.stat_1588049749"
@@ -519,16 +670,22 @@
     "map_map_item_drop_chance_+%": 10,
     "map_number_of_rare_packs_+%": 0,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "MapMonsterAccuracy1",
+      "MapMonsterAccuracy2",
+      "MapMonsterAccuracy3",
+      "MapMonsterAccuracy4"
+    ]
   },
   "モンスターはダメージの(##)%を追加混沌ダメージとして与える": {
     "mod": "モンスターはダメージの(##)%を追加混沌ダメージとして与える",
     "engMod": "Monsters deal (##)% of Damage as Extra Chaos",
-    "value": "20-24|15|15",
+    "value": "20-24",
     "type": "Prefix",
     "weight": 1,
     "tier": 500,
-    "engRegex": "ra Ch",
+    "engRegex": "a ch",
     "Regex": "加混",
     "tradeStatIds": [
       "explicit.stat_2200661314"
@@ -539,12 +696,18 @@
     "map_map_item_drop_chance_+%": 15,
     "map_number_of_rare_packs_+%": 0,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "MapMonsterDamageAsChaos1",
+      "MapMonsterDamageAsChaos2",
+      "MapMonsterDamageAsChaos3",
+      "MapMonsterDamageAsChaos4"
+    ]
   },
   "モンスターのスタン蓄積が#%増加する": {
     "mod": "モンスターのスタン蓄積が(##)%増加する",
     "engMod": "Monsters have (##)% increased Stun Buildup",
-    "value": "100-110|15|13",
+    "value": "100-110",
     "type": "Prefix",
     "weight": 1,
     "tier": 1,
@@ -559,7 +722,13 @@
     "map_map_item_drop_chance_+%": 15,
     "map_number_of_rare_packs_+%": 0,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 13
+    "map_monster_potency_+%": 13,
+    "sourceIds": [
+      "MapMonsterStunBuildup1",
+      "MapMonsterStunBuildup2",
+      "MapMonsterStunBuildup3",
+      "MapMonsterStunBuildup4"
+    ]
   },
   "モンスターが付与する可燃性の強度が#%増加する|モンスターの凍結蓄積が#%増加する|モンスターの感電付与確率が#%増加する": {
     "mod": "モンスターが付与する可燃性の強度が#%増加する|モンスターの凍結蓄積が#%増加する|モンスターの感電付与確率が#%増加する",
@@ -585,7 +754,7 @@
   "モンスターは投射物を追加で#個放つ": {
     "mod": "モンスターは投射物を追加で#個放つ",
     "engMod": "Monsters fire # additional Projectiles",
-    "value": "3|25|9",
+    "value": "3",
     "type": "Prefix",
     "weight": 0,
     "tier": 200,
@@ -600,17 +769,33 @@
     "map_map_item_drop_chance_+%": 25,
     "map_number_of_rare_packs_+%": 0,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "CorruptedSideAreaMultipleProjectiles",
+      "CustomLeagueMultipleProjectiles1",
+      "CustomLeagueMultipleProjectiles2",
+      "CustomLeagueMultipleProjectiles3",
+      "MapMonsterAdditionalProjectiles1",
+      "MapMonsterAdditionalProjectiles2",
+      "MapMonsterAdditionalProjectiles3",
+      "MapMonsterMultipleProjectilesPathOfEndurance",
+      "MapMonsterMultipleProjectilesRaceEvent",
+      "MapMonsterMultipleProjectilesStrDexIntMission",
+      "MapSimulacrumProjectileAdditional1_",
+      "MapSimulacrumProjectileAdditional2",
+      "MayhemEventDifficultyAdditionalMonsterProjectiles",
+      "StrMissionMonsterMultipleProjectiles"
+    ]
   },
-  "エリアはエンフィーブルで呪われている": {
-    "mod": "エリアはエンフィーブルで呪われている",
+  "エリアはエンフィーブルで定期的に呪われる": {
+    "mod": "エリアはエンフィーブルで定期的に呪われる",
     "engMod": "Players are periodically Cursed with Enfeeble",
-    "value": "1|20|16",
+    "value": "",
     "type": "Suffix",
     "weight": 1,
     "tier": 200,
-    "engRegex": "Enf",
-    "Regex": "ンフ",
+    "engRegex": "h En",
+    "Regex": "ルで定",
     "tradeStatIds": [
       "explicit.stat_2029171424"
     ],
@@ -620,17 +805,20 @@
     "map_map_item_drop_chance_+%": 20,
     "map_number_of_rare_packs_+%": 0,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 16
+    "map_monster_potency_+%": 16,
+    "sourceIds": [
+      "MapPlayerEnfeeble1"
+    ]
   },
-  "エリアはテンポラルチェーンで呪われている": {
-    "mod": "エリアはテンポラルチェーンで呪われている",
+  "エリアはテンポラルチェーンで定期的に呪われる": {
+    "mod": "エリアはテンポラルチェーンで定期的に呪われる",
     "engMod": "Players are periodically Cursed with Temporal Chains",
-    "value": "1|20|8",
+    "value": "",
     "type": "Suffix",
     "weight": 1,
     "tier": 200,
-    "engRegex": "Tem",
-    "Regex": "はテ",
+    "engRegex": "emp",
+    "Regex": "ーンで定",
     "tradeStatIds": [
       "explicit.stat_1629357380"
     ],
@@ -640,17 +828,20 @@
     "map_map_item_drop_chance_+%": 20,
     "map_number_of_rare_packs_+%": 0,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "MapPlayerTemporalChains1"
+    ]
   },
-  "エリアはエレメンタルウィークネスで呪われている": {
-    "mod": "エリアはエレメンタルウィークネスで呪われている",
+  "エリアはエレメンタルウィークネスで定期的に呪われる": {
+    "mod": "エリアはエレメンタルウィークネスで定期的に呪われる",
     "engMod": "Players are periodically Cursed with Elemental Weakness",
-    "value": "1|20|13",
+    "value": "",
     "type": "Suffix",
     "weight": 1,
     "tier": 200,
-    "engRegex": "Wea",
-    "Regex": "エレ",
+    "engRegex": "kn",
+    "Regex": "ネスで定",
     "tradeStatIds": [
       "explicit.stat_554690751"
     ],
@@ -660,12 +851,15 @@
     "map_map_item_drop_chance_+%": 20,
     "map_number_of_rare_packs_+%": 0,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "MapPlayerElementalWeakness1"
+    ]
   },
   "エリアには発火領域がまだらに存在する": {
     "mod": "エリアには発火領域がまだらに存在する",
     "engMod": "Area has patches of Ignited Ground",
-    "value": "6000|7|20|15|15|1033",
+    "value": "",
     "type": "Suffix",
     "weight": 1,
     "tier": 200,
@@ -680,12 +874,21 @@
     "map_map_item_drop_chance_+%": 15,
     "map_number_of_rare_packs_+%": 0,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 15
+    "map_monster_potency_+%": 15,
+    "sourceIds": [
+      "MapBurningGround",
+      "MapBurningGroundDescent2",
+      "MapSpreadBurningGround1",
+      "MapSpreadBurningGround2",
+      "MapSpreadBurningGround3",
+      "MapSpreadBurningGround4",
+      "MapUniqueBurningGround"
+    ]
   },
   "エリアには冷却領域がまだらに存在する": {
     "mod": "エリアには冷却領域がまだらに存在する",
     "engMod": "Area has patches of Chilled Ground",
-    "value": "30|6|26|15|12|1014",
+    "value": "",
     "type": "Suffix",
     "weight": 1,
     "tier": 200,
@@ -700,16 +903,26 @@
     "map_map_item_drop_chance_+%": 15,
     "map_number_of_rare_packs_+%": 0,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "MapChilledGround",
+      "MapChilledGroundDescent2",
+      "MapChilledGroundProphecySignature",
+      "MapChilledGroundSuffix",
+      "MapSpreadChilledGround1",
+      "MapSpreadChilledGround2",
+      "MapSpreadChilledGround3",
+      "MapSpreadChilledGround4"
+    ]
   },
   "エリアには感電領域がまだらに存在する": {
     "mod": "エリアには感電領域がまだらに存在する",
     "engMod": "Area has patches of Shocked Ground",
-    "value": "1|8|17|15|7|1011",
+    "value": "",
     "type": "Suffix",
     "weight": 1,
     "tier": 200,
-    "engRegex": "of Sh",
+    "engRegex": "cke",
     "Regex": "電領",
     "tradeStatIds": [
       "explicit.stat_3477720557"
@@ -720,16 +933,24 @@
     "map_map_item_drop_chance_+%": 15,
     "map_number_of_rare_packs_+%": 0,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "MapShockedGround",
+      "MapShockedGroundDescent2",
+      "MapSpreadShockedGround1",
+      "MapSpreadShockedGround2",
+      "MapSpreadShockedGround3",
+      "MapSpreadShockedGround4"
+    ]
   },
   "モンスターのダメージは(##)%の元素耐性を貫通する": {
     "mod": "モンスターのダメージは(##)%の元素耐性を貫通する",
     "engMod": "Monster Damage Penetrates (##)% Elemental Resistances",
-    "value": "14-16|20|16",
+    "value": "14-16",
     "type": "Prefix",
     "weight": 1,
     "tier": 500,
-    "engRegex": "e Pen",
+    "engRegex": "tes",
     "Regex": "ジは",
     "tradeStatIds": [
       "explicit.stat_1898978455"
@@ -740,16 +961,22 @@
     "map_map_item_drop_chance_+%": 20,
     "map_number_of_rare_packs_+%": 0,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "MapMonstersElementalPenetration1",
+      "MapMonstersElementalPenetration2",
+      "MapMonstersElementalPenetration3",
+      "MapMonstersElementalPenetration4"
+    ]
   },
   "プレイヤーの耐性の最大値が-(##)%": {
     "mod": "プレイヤーの耐性の最大値が-(##)%",
     "engMod": "-(##)% maximum Player Resistances",
-    "value": "-10--8|25|10",
+    "value": "8-10",
     "type": "Suffix",
     "weight": 1,
     "tier": 1000,
-    "engRegex": "um Pl",
+    "engRegex": "% ma",
     "Regex": "の耐",
     "tradeStatIds": [
       "explicit.stat_3376488707"
@@ -760,16 +987,24 @@
     "map_map_item_drop_chance_+%": 25,
     "map_number_of_rare_packs_+%": 0,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "CorruptedSideAreaMaximumResists",
+      "MapPlayerMaxResists",
+      "MapPlayerMaximumResists1",
+      "MapPlayerMaximumResists2",
+      "MapPlayerMaximumResists3",
+      "MapPlayerMaximumResists4"
+    ]
   },
   "全てのプレイヤーの獲得フラスコチャージが(##)%減少する": {
     "mod": "全てのプレイヤーの獲得フラスコチャージが(##)%減少する",
     "engMod": "Players gain (##)% reduced Flask Charges",
-    "value": "30-35|15|7",
+    "value": "30-35",
     "type": "Suffix",
     "weight": 1,
     "tier": 200,
-    "engRegex": "Flas",
+    "engRegex": "sk",
     "Regex": "の獲",
     "tradeStatIds": [
       "explicit.stat_2549889921"
@@ -780,16 +1015,22 @@
     "map_map_item_drop_chance_+%": 15,
     "map_number_of_rare_packs_+%": 0,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "MapPlayerFlaskChargeGain1",
+      "MapPlayerFlaskChargeGain2",
+      "MapPlayerFlaskChargeGain3",
+      "MapPlayerFlaskChargeGain4"
+    ]
   },
   "全てのプレイヤーのライフとエナジーシールドの回復レートが(##)%低下する": {
     "mod": "全てのプレイヤーのライフとエナジーシールドの回復レートが(##)%低下する",
     "engMod": "Players have (##)% less Recovery Rate of Life and Energy Shield",
-    "value": "36-40|20|15",
+    "value": "36-40",
     "type": "Suffix",
     "weight": 1,
     "tier": 1000,
-    "engRegex": "ss Re",
+    "engRegex": "f l",
     "Regex": "フと",
     "tradeStatIds": [
       "explicit.stat_4181072906"
@@ -800,16 +1041,22 @@
     "map_map_item_drop_chance_+%": 20,
     "map_number_of_rare_packs_+%": 0,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "MapPlayerRecoveryRate1",
+      "MapPlayerRecoveryRate2",
+      "MapPlayerRecoveryRate3",
+      "MapPlayerRecoveryRate4"
+    ]
   },
   "全てのプレイヤーのクールダウン解消レートが(##)%低下する": {
     "mod": "全てのプレイヤーのクールダウン解消レートが(##)%低下する",
     "engMod": "Players have (##)% less Cooldown Recovery Rate",
-    "value": "25-30|15|12",
+    "value": "25-30",
     "type": "Suffix",
     "weight": 1,
     "tier": 200,
-    "engRegex": "Coo",
+    "engRegex": "wn",
     "Regex": "クー",
     "tradeStatIds": [
       "explicit.stat_941368244"
@@ -820,16 +1067,22 @@
     "map_map_item_drop_chance_+%": 15,
     "map_number_of_rare_packs_+%": 0,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "MapPlayerCooldownRecovery1",
+      "MapPlayerCooldownRecovery2",
+      "MapPlayerCooldownRecovery3",
+      "MapPlayerCooldownRecovery4"
+    ]
   },
   "モンスターがクリティカルヒットから受ける追加ダメージが(##)%減少する": {
     "mod": "モンスターがクリティカルヒットから受ける追加ダメージが(##)%減少する",
     "engMod": "Monsters take (##)% reduced Extra Damage from Critical Hits",
-    "value": "26-30|10|18",
+    "value": "26-30",
     "type": "Suffix",
     "weight": 1,
     "tier": 0,
-    "engRegex": "om Cr",
+    "engRegex": "tak",
     "Regex": "がク",
     "tradeStatIds": [
       "explicit.stat_337935900"
@@ -840,16 +1093,22 @@
     "map_map_item_drop_chance_+%": 10,
     "map_number_of_rare_packs_+%": 18,
     "map_number_of_magic_packs_+%": 18,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "MapMonstersBaseSelfCriticalMultiplier1",
+      "MapMonstersBaseSelfCriticalMultiplier2",
+      "MapMonstersBaseSelfCriticalMultiplier3",
+      "MapMonstersBaseSelfCriticalMultiplier4"
+    ]
   },
   "モンスターに対する呪いの効果が(##)%低下する": {
     "mod": "モンスターに対する呪いの効果が(##)%低下する",
     "engMod": "(##)% less effect of Curses on Monsters",
-    "value": "40-50|10|10",
+    "value": "40-50",
     "type": "Suffix",
     "weight": 1,
     "tier": 200,
-    "engRegex": "ss ef",
+    "engRegex": "ses",
     "Regex": "ーに",
     "tradeStatIds": [
       "explicit.stat_3796523155"
@@ -860,12 +1119,18 @@
     "map_map_item_drop_chance_+%": 10,
     "map_number_of_rare_packs_+%": 0,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "MapMonstersCurseEffectOnSelf1",
+      "MapMonstersCurseEffectOnSelf2",
+      "MapMonstersCurseEffectOnSelf3",
+      "MapMonstersCurseEffectOnSelf4"
+    ]
   },
   "モンスターはヒット時に(##)%の確率でパワーチャージ、フレンジーチャージおよびエンデュランスチャージのスタックを盗む": {
     "mod": "モンスターはヒット時に(##)%の確率でパワーチャージ、フレンジーチャージおよびエンデュランスチャージのスタックを盗む",
     "engMod": "Monsters have (##)% chance to steal Power, Frenzy and Endurance charges on Hit",
-    "value": "20-25|10|7",
+    "value": "20-25",
     "type": "Unique",
     "weight": 1,
     "tier": 200,
@@ -880,16 +1145,22 @@
     "map_map_item_drop_chance_+%": 10,
     "map_number_of_rare_packs_+%": 0,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "MapMonstersStealCharges1",
+      "MapMonstersStealCharges2",
+      "MapMonstersStealCharges3",
+      "MapMonstersStealCharges4"
+    ]
   },
   "モンスターの元素系状態異常付与率が(##)%増加する|エリアで見つかるウェイストーンの量が#%上昇する|エリアで見つかるアイテムのレアリティが#%上昇する": {
     "mod": "モンスターの元素系状態異常付与率が(##)%増加する",
     "engMod": "Monster have (##)% increased Elemental Ailment Application",
-    "value": "120-130|0|0|15|11",
+    "value": "120-130",
     "type": "Suffix",
     "weight": 1,
     "tier": 0,
-    "engRegex": "nt ap",
+    "engRegex": "pp",
     "Regex": "異常付",
     "tradeStatIds": [
       "explicit.stat_3877264671"
@@ -900,6 +1171,12 @@
     "map_map_item_drop_chance_+%": 15,
     "map_number_of_rare_packs_+%": 0,
     "map_number_of_magic_packs_+%": 0,
-    "map_monster_potency_+%": 0
+    "map_monster_potency_+%": 0,
+    "sourceIds": [
+      "MapMonsterElementAilmentChance1",
+      "MapMonsterElementAilmentChance2",
+      "MapMonsterElementAilmentChance3",
+      "MapMonsterElementAilmentChance4"
+    ]
   }
 }

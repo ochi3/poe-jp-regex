@@ -248,9 +248,9 @@
       "ItemFoundRarityIncreasePrefix": [
         {
           "key": "ItemFoundRarityIncreasePrefix1",
-          "text": "見つかるアイテムのレアリティが(8-12)%増加する",
+          "text": "アイテムレアリティ +(8-12)%",
           "name": "カササギの",
-          "engText": "(8-12)% increased Rarity of Items found",
+          "engText": "+(8-12)% to Item Rarity",
           "engName": "Magpie's",
           "tag": "boots",
           "generation_type": "prefix",
@@ -259,9 +259,9 @@
         },
         {
           "key": "ItemFoundRarityIncreasePrefix2",
-          "text": "見つかるアイテムのレアリティが(13-18)%増加する",
+          "text": "アイテムレアリティ +(13-18)%",
           "name": "海賊の",
-          "engText": "(13-18)% increased Rarity of Items found",
+          "engText": "+(13-18)% to Item Rarity",
           "engName": "Pirate's",
           "tag": "boots",
           "generation_type": "prefix",
@@ -1022,9 +1022,9 @@
       "ItemFoundRarityIncrease": [
         {
           "key": "ItemFoundRarityIncrease1",
-          "text": "見つかるアイテムのレアリティが(6-10)%増加する",
+          "text": "アイテムレアリティ +(6-10)%",
           "name": "掠奪の",
-          "engText": "(6-10)% increased Rarity of Items found",
+          "engText": "+(6-10)% to Item Rarity",
           "engName": "of Plunder",
           "tag": "boots",
           "generation_type": "suffix",
@@ -1033,9 +1033,9 @@
         },
         {
           "key": "ItemFoundRarityIncrease2",
-          "text": "見つかるアイテムのレアリティが(11-14)%増加する",
+          "text": "アイテムレアリティ +(11-14)%",
           "name": "強奪の",
-          "engText": "(11-14)% increased Rarity of Items found",
+          "engText": "+(11-14)% to Item Rarity",
           "engName": "of Raiding",
           "tag": "boots",
           "generation_type": "suffix",
@@ -1091,7 +1091,7 @@
         {
           "key": "LifeRegeneration5",
           "text": "毎秒(24.1-32)のライフを自動回復する",
-          "name": "ヒュドラの",
+          "name": "ヒドラの",
           "engText": "Regenerate (24.1-32) Life per second",
           "engName": "of the Hydra",
           "tag": "default",

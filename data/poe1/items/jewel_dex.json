@@ -573,7 +573,7 @@
           "key": "FasterAilmentDamageJewel",
           "text": "ダメージ性状態異常がダメージを与える速度が(4-6)%速くなる",
           "name": "老衰させる",
-          "engText": "Damaging Ailments deal damage (4-6)% faster",
+          "engText": "Damaging Ailments deal damage (4-6)% Faster",
           "engName": "Decrepifying",
           "tag": "default",
           "generation_type": "prefix",
@@ -1209,7 +1209,7 @@
       "StunDurationIncreasePercent": [
         {
           "key": "StunDurationJewel",
-          "text": "敵に対するスタンの持続時間が(10-14)%増加する",
+          "text": "敵に対するスタン持続時間が(10-14)%増加する",
           "name": "気絶の",
           "engText": "(10-14)% increased Stun Duration on Enemies",
           "engName": "of Stunning",
@@ -1361,7 +1361,7 @@
         },
         {
           "key": "ShockChanceAndDurationJewel",
-          "text": "(3-5)%の確率で敵を感電させる\n敵に対する感電の持続時間が(12-16)%増加する",
+          "text": "(3-5)%の確率で敵を感電させる\n敵に対する感電持続時間が(12-16)%増加する",
           "name": "感電の",
           "engText": "(3-5)% chance to Shock\n(12-16)% increased Shock Duration on Enemies",
           "engName": "of Shocking",
@@ -1373,7 +1373,7 @@
         },
         {
           "key": "IgniteChanceAndDurationJewel",
-          "text": "(3-5)%の確率で敵を発火させる\n敵に対する発火の持続時間が(6-8)%増加する",
+          "text": "(3-5)%の確率で敵を発火させる\n敵に対する発火持続時間が(6-8)%増加する",
           "name": "燃焼の",
           "engText": "(3-5)% chance to Ignite\n(6-8)% increased Ignite Duration on Enemies",
           "engName": "of Burning",
@@ -1385,7 +1385,7 @@
         },
         {
           "key": "PoisonChanceAndDurationForJewel",
-          "text": "ヒット時に(3-5)%の確率で敵に毒を付与する\n毒持続時間が(6-8)%増加する",
+          "text": "ヒット時に(3-5)%の確率で毒を付与する\n毒持続時間が(6-8)%増加する",
           "name": "毒殺の",
           "engText": "(3-5)% chance to Poison on Hit\n(6-8)% increased Poison Duration",
           "engName": "of Poisoning",
@@ -1439,7 +1439,7 @@
       "BleedingDamage": [
         {
           "key": "BleedDamageForJewel",
-          "text": "出血によるダメージが(16-20)%増加する",
+          "text": "出血ダメージが(16-20)%増加する",
           "name": "血友病の",
           "engText": "(16-20)% increased Damage with Bleeding",
           "engName": "of Haemophilia",

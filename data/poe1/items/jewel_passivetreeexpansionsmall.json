@@ -3739,7 +3739,7 @@
         {
           "key": "AfflictionJewelSmallPassivesGrantLifeRegenSmall5",
           "text": "追加されるスモールパッシブスキルはさらに付与: 毎秒ライフの0.3%を自動回復する",
-          "name": "ヒュドラの",
+          "name": "ヒドラの",
           "engText": "Added Small Passive Skills also grant: Regenerate 0.3% of Life per Second",
           "engName": "of the Hydra",
           "tag": "expansion_jewel_small",

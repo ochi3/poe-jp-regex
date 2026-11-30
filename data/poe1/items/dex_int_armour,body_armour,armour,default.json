@@ -1342,7 +1342,7 @@
         {
           "key": "LifeRegeneration5",
           "text": "毎秒(24.1-32)のライフを自動回復する",
-          "name": "ヒュドラの",
+          "name": "ヒドラの",
           "engText": "Regenerate (24.1-32) Life per second",
           "engName": "of the Hydra",
           "tag": "default",

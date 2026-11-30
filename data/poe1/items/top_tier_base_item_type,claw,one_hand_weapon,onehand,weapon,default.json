@@ -1640,9 +1640,9 @@
       "LocalLightRadiusAndAccuracyPercent": [
         {
           "key": "LocalLightRadiusAndAccuracyNew1_",
-          "text": "光半径が5%増加する\nグローバル命中力が(9-11)%増加する",
+          "text": "光半径が(16-20)%増加する\nグローバル命中力が(9-11)%増加する",
           "name": "輝きの",
-          "engText": "5% increased Light Radius\n(9-11)% increased Global Accuracy Rating",
+          "engText": "(16-20)% increased Light Radius\n(9-11)% increased Global Accuracy Rating",
           "engName": "of Shining",
           "tag": "weapon",
           "generation_type": "suffix",
@@ -1651,9 +1651,9 @@
         },
         {
           "key": "LocalLightRadiusAndAccuracyNew2",
-          "text": "光半径が10%増加する\nグローバル命中力が(12-15)%増加する",
+          "text": "光半径が(21-30)%増加する\nグローバル命中力が(12-15)%増加する",
           "name": "光の",
-          "engText": "10% increased Light Radius\n(12-15)% increased Global Accuracy Rating",
+          "engText": "(21-30)% increased Light Radius\n(12-15)% increased Global Accuracy Rating",
           "engName": "of Light",
           "tag": "weapon",
           "generation_type": "suffix",
@@ -1662,9 +1662,9 @@
         },
         {
           "key": "LocalLightRadiusAndAccuracy3",
-          "text": "光半径が15%増加する\nグローバル命中力が(16-20)%増加する",
+          "text": "光半径が(10-15)%増加する\nグローバル命中力が(16-20)%増加する",
           "name": "光輝の",
-          "engText": "15% increased Light Radius\n(16-20)% increased Global Accuracy Rating",
+          "engText": "(10-15)% increased Light Radius\n(16-20)% increased Global Accuracy Rating",
           "engName": "of Radiance",
           "tag": "weapon",
           "generation_type": "suffix",

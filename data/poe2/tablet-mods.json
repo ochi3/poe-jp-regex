@@ -1,25 +1,28 @@
 {
-  "モンスターのエフェクティブが(##)%増加する": {
-    "mod": "モンスターのエフェクティブが(##)%増加する",
+  "モンスターはエフェクティブが(##)%増加する": {
+    "mod": "モンスターはエフェクティブが(##)%増加する",
     "engMod": "Monsters have (##)% increased Effectiveness",
     "value": "10-15",
     "type": "Prefix",
     "engRegex": "eness$",
-    "Regex": "ーのエ",
+    "Regex": "ーはエ",
     "groups": [
       "MapMonsterEffectiveness"
     ],
     "subGroups": [
       "Map"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerMonsterEffectiveness1"
+    ]
   },
   "マップで見つかるアイテムのレアリティが(##)%増加する": {
     "mod": "マップで見つかるアイテムのレアリティが(##)%増加する",
     "engMod": "(##)% increased Rarity of Items found in Map",
     "value": "8-12",
     "type": "Prefix",
-    "engRegex": "Ra.*fou",
+    "engRegex": "ms f",
     "Regex": "かるアイテムのレ",
     "groups": [
       "MapDroppedItemRarityIncrease"
@@ -27,7 +30,10 @@
     "subGroups": [
       "Map"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerDroppedItemRarityIncrease1"
+    ]
   },
   "マップのパックサイズが(##)%増加する": {
     "mod": "マップのパックサイズが(##)%増加する",
@@ -42,14 +48,17 @@
     "subGroups": [
       "Map"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerPackSizeIncrease1"
+    ]
   },
   "マップのマジックモンスターが(##)%増加する": {
     "mod": "マップのマジックモンスターが(##)%増加する",
     "engMod": "Map has (##)% increased Magic Monsters",
     "value": "30-40",
     "type": "Prefix",
-    "engRegex": "c m",
+    "engRegex": "d mag",
     "Regex": "のマジ",
     "groups": [
       "MapMagicPackIncrease"
@@ -57,7 +66,10 @@
     "subGroups": [
       "Map"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerMagicPackIncrease1"
+    ]
   },
   "マップのレアモンスターの数が(##)%増加する": {
     "mod": "マップのレアモンスターの数が(##)%増加する",
@@ -72,7 +84,10 @@
     "subGroups": [
       "Map"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerRarePackIncrease1"
+    ]
   },
   "マップのモンスターレアリティが(##)%増加する": {
     "mod": "マップのモンスターレアリティが(##)%増加する",
@@ -80,14 +95,17 @@
     "value": "15-20",
     "type": "Prefix",
     "engRegex": "rity$",
-    "Regex": "ーレ",
+    "Regex": "プのモンスターレ",
     "groups": [
       "MapMonsterRarityIncrease"
     ],
     "subGroups": [
       "Map"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerMonsterRarityIncrease1"
+    ]
   },
   "マップで見つかるゴールドが(##)%増加する": {
     "mod": "マップで見つかるゴールドが(##)%増加する",
@@ -102,7 +120,10 @@
     "subGroups": [
       "Map"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerDroppedGoldIncrease1"
+    ]
   },
   "マップでの獲得経験値が(##)%増加する": {
     "mod": "マップでの獲得経験値が(##)%増加する",
@@ -117,7 +138,10 @@
     "subGroups": [
       "Map"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerExperienceGainIncrease1"
+    ]
   },
   "マップにレアのチェストが追加で(##)個出現する": {
     "mod": "マップにレアのチェストが追加で(##)個出現する",
@@ -132,7 +156,10 @@
     "subGroups": [
       "Map"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerRareChestCount1"
+    ]
   },
   "マップで見つかるウェイストーンの数量が(##)%増加する": {
     "mod": "マップで見つかるウェイストーンの数量が(##)%増加する",
@@ -147,22 +174,28 @@
     "subGroups": [
       "Map"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerMapDroppedMapsIncrease"
+    ]
   },
   "マップのレアモンスターは(##)%の超過可能確率でモッドを追加で#個持つ": {
     "mod": "マップのレアモンスターは(##)%の超過可能確率でモッドを追加で#個持つ",
     "engMod": "Rare Monsters in Map have a (##)% Surpassing chance to have an additional Modifier",
     "value": "50-80",
     "type": "Suffix",
-    "engRegex": "Sur",
-    "Regex": "の超",
+    "engRegex": "^rare",
+    "Regex": "ーは.*超",
     "groups": [
       "MapRareMonstersAdditionalModifier"
     ],
     "subGroups": [
       "Map"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerRareAdditionalModChance"
+    ]
   },
   "マップにシュラインが出現する確率が(##)%増加する": {
     "mod": "マップにシュラインが出現する確率が(##)%増加する",
@@ -170,21 +203,24 @@
     "value": "70-100",
     "type": "Suffix",
     "engRegex": "n sh",
-    "Regex": "ンが出",
+    "Regex": "ラインが出",
     "groups": [
       "MapAdditionalShrine"
     ],
     "subGroups": [
       "Map"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerAdditionalShrineChance"
+    ]
   },
   "マップにシュラインが追加で#個出現する": {
     "mod": "マップにシュラインが追加で#個出現する",
     "engMod": "Map contains an additional Shrine",
-    "value": "1|0|0",
+    "value": "1",
     "type": "Suffix",
-    "engRegex": "an.*al Sh",
+    "engRegex": "ne$",
     "Regex": "インが追",
     "groups": [
       "MapAdditionalShrine"
@@ -192,7 +228,10 @@
     "subGroups": [
       "Map"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerAdditionalShrine1"
+    ]
   },
   "マップにストロングボックスが出現する確率が(##)%増加する": {
     "mod": "マップにストロングボックスが出現する確率が(##)%増加する",
@@ -207,14 +246,17 @@
     "subGroups": [
       "Map"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerAdditionalStrongboxChance"
+    ]
   },
   "マップにストロングボックスが追加で#個出現する": {
     "mod": "マップにストロングボックスが追加で#個出現する",
     "engMod": "Map contains an additional Strongbox",
-    "value": "1|0|0",
+    "value": "1",
     "type": "Suffix",
-    "engRegex": "an.*al St",
+    "engRegex": "ox$",
     "Regex": "クスが追",
     "groups": [
       "MapAdditionalStrongbox"
@@ -222,7 +264,10 @@
     "subGroups": [
       "Map"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerAdditionalStrongbox1"
+    ]
   },
   "マップにエッセンスが出現する確率が(##)%増加する": {
     "mod": "マップにエッセンスが出現する確率が(##)%増加する",
@@ -237,12 +282,15 @@
     "subGroups": [
       "Map"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerAdditionalEssenceChance"
+    ]
   },
   "マップにエッセンスが追加で#個出現する": {
     "mod": "マップにエッセンスが追加で#個出現する",
     "engMod": "Map contains an additional Essence",
-    "value": "1|0|0",
+    "value": "1",
     "type": "Prefix",
     "engRegex": "an.*al Es",
     "Regex": "ンスが追",
@@ -252,7 +300,10 @@
     "subGroups": [
       "Map"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerAdditionalEssence1"
+    ]
   },
   "マップにアズメリの精霊が出現する確率が(##)%増加する": {
     "mod": "マップにアズメリの精霊が出現する確率が(##)%増加する",
@@ -267,22 +318,28 @@
     "subGroups": [
       "Map"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerAdditionalSpiritChance"
+    ]
   },
   "マップにアズメリの精霊が追加で#体出現する": {
     "mod": "マップにアズメリの精霊が追加で#体出現する",
     "engMod": "Map contains # additional Azmeri Spirit",
-    "value": "1|0|0",
+    "value": "1",
     "type": "Prefix",
-    "engRegex": "it$",
-    "Regex": "体出",
+    "engRegex": "irit$",
+    "Regex": "霊が追",
     "groups": [
       "MapAdditionalAzmeriWisp"
     ],
     "subGroups": [
       "Map"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerAdditionalAzmeriWisp1"
+    ]
   },
   "マップにローグエグザイルが出現する確率が(##)%増加する": {
     "mod": "マップにローグエグザイルが出現する確率が(##)%増加する",
@@ -297,12 +354,15 @@
     "subGroups": [
       "Map"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerAdditionalExileChance"
+    ]
   },
   "マップにローグエグザイルが追加で#体生息している": {
     "mod": "マップにローグエグザイルが追加で#体生息している",
     "engMod": "Map is inhabited by # additional Rogue Exile",
-    "value": "1|0|0",
+    "value": "1",
     "type": "Prefix",
     "engRegex": "nh",
     "Regex": "体生",
@@ -312,7 +372,10 @@
     "subGroups": [
       "Map"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerAdditionalExile1"
+    ]
   },
   "マップにサモ二ングサークルが追加で#個出現する": {
     "mod": "マップにサモ二ングサークルが追加で#個出現する",
@@ -327,7 +390,10 @@
     "subGroups": [
       "Map"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerAdditionalStoneCircle"
+    ]
   },
   "マップにサモニングサークルが出現する確率が(##)%増加する": {
     "mod": "マップにサモニングサークルが出現する確率が(##)%増加する",
@@ -342,7 +408,10 @@
     "subGroups": [
       "Map"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerStoneCircleChance"
+    ]
   },
   "マップはランダムなモッドを追加で(##)個持つ": {
     "mod": "マップはランダムなモッドを追加で(##)個持つ",
@@ -357,7 +426,10 @@
     "subGroups": [
       "Map"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerMapAdditionalModifier"
+    ]
   },
   "ユニークモンスターはレアモッドを追加で#個持つ": {
     "mod": "ユニークモンスターはレアモッドを追加で#個持つ",
@@ -365,21 +437,24 @@
     "value": "1",
     "type": "Suffix",
     "engRegex": "^uni",
-    "Regex": "ーはレ",
+    "Regex": "レアモッド",
     "groups": [
       "MapAdditionalUniqueMonsterModifier"
     ],
     "subGroups": [
       "Map"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerMapAdditionalUniqueMonsterModifier"
+    ]
   },
   "マップで見つかるハイヴブラッドの数量が(##)%増加する": {
     "mod": "マップで見つかるハイヴブラッドの数量が(##)%増加する",
     "engMod": "(##)% increased Quantity of Hiveblood found in Map",
     "value": "30-60",
     "type": "Suffix",
-    "engRegex": "f Hiv",
+    "engRegex": "eb",
     "Regex": "ドの数",
     "groups": [
       "BreachHivebloodQuantity"
@@ -387,7 +462,10 @@
     "subGroups": [
       "Breach"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerBreachHivebloodQuantity"
+    ]
   },
   "マップで見つかる母胎ギフトの数量が(##)%増加する": {
     "mod": "マップで見つかる母胎ギフトの数量が(##)%増加する",
@@ -402,14 +480,17 @@
     "subGroups": [
       "Breach"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerBreachWombgiftQuantity"
+    ]
   },
   "マップの母胎ギフトは(##)%の確率で1レベル高いものがドロップする": {
     "mod": "マップの母胎ギフトは(##)%の確率で1レベル高いものがドロップする",
     "engMod": "Wombgifts have (##)% chance to drop one Level higher in Map",
     "value": "10-30",
     "type": "Suffix",
-    "engRegex": "^wo",
+    "engRegex": "^w",
     "Regex": "プの母",
     "groups": [
       "BreachWombgiftLevelChance"
@@ -417,14 +498,17 @@
     "subGroups": [
       "Breach"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerBreachWombgiftLevelChance"
+    ]
   },
   "マップの不安定なブリーチにゼシュトの元帥、ヴルーンが出現する確率が(##)%増加する": {
     "mod": "マップの不安定なブリーチにゼシュトの元帥、ヴルーンが出現する確率が(##)%増加する",
     "engMod": "Unstable Breaches in Map have (##)% increased chance to contain Vruun, Marshal of Xesht",
     "value": "20-50",
     "type": "Suffix",
-    "engRegex": "vru",
+    "engRegex": "vr",
     "Regex": "チにゼ",
     "groups": [
       "BreachBossChance"
@@ -432,14 +516,17 @@
     "subGroups": [
       "Breach"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerBreachBossChance"
+    ]
   },
   "マップの不安定なブリーチは安定化した後レアモンスターが追加で(##)体スポーンする": {
     "mod": "マップの不安定なブリーチは安定化した後レアモンスターが追加で(##)体スポーンする",
     "engMod": "Unstable Breaches in Map spawn (##) additional Rare Monsters when Stabilised",
-    "value": "1-3",
+    "value": "1-2",
     "type": "Suffix",
-    "engRegex": "en S",
+    "engRegex": "wh",
     "Regex": "チは安",
     "groups": [
       "BreachAdditionalRares"
@@ -447,7 +534,10 @@
     "subGroups": [
       "Breach"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerBreachAdditionalRares"
+    ]
   },
   "マップに出現するレアブリーチモンスターのエフェクティブが(##)%増加する": {
     "mod": "マップに出現するレアブリーチモンスターのエフェクティブが(##)%増加する",
@@ -462,7 +552,10 @@
     "subGroups": [
       "Breach"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerBreachRareMonsterPotency"
+    ]
   },
   "マップのブリーチのパックサイズが(##)%増加する": {
     "mod": "マップのブリーチのパックサイズが(##)%増加する",
@@ -477,29 +570,35 @@
     "subGroups": [
       "Breach"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerBreachMonsterQuantity"
+    ]
   },
-  "マップでモンスターがドロップするエクスペディションアーティファクトの数量が(##)%増加する": {
-    "mod": "マップでモンスターがドロップするエクスペディションアーティファクトの数量が(##)%増加する",
-    "engMod": "(##)% increased quantity of Expedition Artifacts dropped by Monsters in Map",
-    "value": "15-30",
+  "マップのエクスペディションの爆発物の効果範囲が(##)%増加する": {
+    "mod": "マップのエクスペディションの爆発物の効果範囲が(##)%増加する",
+    "engMod": "(##)% increased Expedition Explosive Area of Effect in Map",
+    "value": "5-10",
     "type": "Suffix",
-    "engRegex": "rti",
-    "Regex": "ンア",
+    "engRegex": "ve Are",
+    "Regex": "物の効",
     "groups": [
-      "ExpeditionArtifactIncrease"
+      "ExpeditionExplosionRadius"
     ],
     "subGroups": [
       "Expedition"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerExpeditionExplosionRadius"
+    ]
   },
   "マップでエクスペディションの爆発物の設置範囲が(##)%増加する": {
     "mod": "マップでエクスペディションの爆発物の設置範囲が(##)%増加する",
     "engMod": "(##)% increased Expedition Explosive Placement Range in Map",
-    "value": "15-30",
+    "value": "10-20",
     "type": "Suffix",
-    "engRegex": "pla",
+    "engRegex": "plac",
     "Regex": "の設",
     "groups": [
       "ExpeditionExplosionPlacement"
@@ -507,57 +606,33 @@
     "subGroups": [
       "Expedition"
     ],
-    "domain": "tablet"
-  },
-  "マップのエクスペディションのレムナントが+(##)個される": {
-    "mod": "マップのエクスペディションのレムナントが+(##)個される",
-    "engMod": "Expeditions in Map have +(##) Remnants",
-    "value": "1-2",
-    "type": "Suffix",
-    "engRegex": "tions",
-    "Regex": "個さ",
-    "groups": [
-      "ExpeditionRelicIncrease"
-    ],
-    "subGroups": [
-      "Expedition"
-    ],
-    "domain": "tablet"
-  },
-  "マップでエクスペディションの爆発物の半径が(##)%増加する": {
-    "mod": "マップでエクスペディションの爆発物の半径が(##)%増加する",
-    "engMod": "(##)% increased Expedition Explosive Radius in Map",
-    "value": "15-30",
-    "type": "Suffix",
-    "engRegex": "diu",
-    "Regex": "半径",
-    "groups": [
-      "ExpeditionExplosionRadius"
-    ],
-    "subGroups": [
-      "Expedition"
-    ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerExpeditionExplosionPlacement"
+    ]
   },
   "マップでルーニックモンスターがドロップするエクスペディションログブックの数量が(##)%増加する": {
     "mod": "マップでルーニックモンスターがドロップするエクスペディションログブックの数量が(##)%増加する",
     "engMod": "(##)% increased Quantity of Expedition Logbooks dropped by Runic Monsters in Map",
-    "value": "15-30",
+    "value": "15-25",
     "type": "Suffix",
-    "engRegex": "Log",
-    "Regex": "でル",
+    "engRegex": "ok",
+    "Regex": "ログブック",
     "groups": [
       "ExpeditionLogbookIncrease"
     ],
     "subGroups": [
       "Expedition"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerExpeditionLogbookIncrease"
+    ]
   },
   "マップのレア エクスペディションモンスターの数が(##)%増加する": {
     "mod": "マップのレア エクスペディションモンスターの数が(##)%増加する",
     "engMod": "(##)% increased number of Rare Expedition Monsters in Map",
-    "value": "25-40",
+    "value": "25-35",
     "type": "Suffix",
     "engRegex": "re e",
     "Regex": "レア エク",
@@ -567,37 +642,208 @@
     "subGroups": [
       "Expedition"
     ],
-    "domain": "tablet"
-  },
-  "マップのエクスペディションのレムナントの効果が(##)%増加する": {
-    "mod": "マップのエクスペディションのレムナントの効果が(##)%増加する",
-    "engMod": "(##)% increased Effect of Expedition Remnants in Map",
-    "value": "12-18",
-    "type": "Suffix",
-    "engRegex": "t o",
-    "Regex": "の効",
-    "groups": [
-      "ExpeditionRelicModEffect"
-    ],
-    "subGroups": [
-      "Expedition"
-    ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerExpeditionRareMonsters"
+    ]
   },
   "マップに出現するルーニックモンスターマーカーの数が(##)%増加する": {
     "mod": "マップに出現するルーニックモンスターマーカーの数が(##)%増加する",
     "engMod": "Map contains (##)% increased number of Runic Monster Markers",
-    "value": "15-30",
+    "value": "15-25",
     "type": "Suffix",
-    "engRegex": "Mark",
-    "Regex": "に出",
+    "engRegex": "rke",
+    "Regex": "マーカー",
     "groups": [
       "ExpeditionRunicMonsters"
     ],
     "subGroups": [
       "Expedition"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerExpeditionRunicMonsters"
+    ]
+  },
+  "ヴェリシウムレムナントのモンスターがドロップするヴェリシウムが(##)%増加する": {
+    "mod": "ヴェリシウムレムナントのモンスターがドロップするヴェリシウムが(##)%増加する",
+    "engMod": "Monsters from Verisium Remnants drop (##)% increased Verisium",
+    "value": "15-25",
+    "type": "Suffix",
+    "engRegex": "m Ve",
+    "Regex": "トのモ",
+    "groups": [
+      "ExpeditionIncreasedVerisium"
+    ],
+    "subGroups": [
+      "Expedition"
+    ],
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerExpeditionIncreasedVerisium"
+    ]
+  },
+  "マップで最初に発掘される(##)体のルーニックモンスターはレアモンスターになる": {
+    "mod": "マップで最初に発掘される(##)体のルーニックモンスターはレアモンスターになる",
+    "engMod": "The first (##) unearthed Runic Monsters will be Rare Monsters in Map",
+    "value": "1-2",
+    "type": "Suffix",
+    "engRegex": "^th",
+    "Regex": "初に発",
+    "groups": [
+      "ExpeditionUnearthedRares"
+    ],
+    "subGroups": [
+      "Expedition"
+    ],
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerExpeditionUnearthedRares"
+    ]
+  },
+  "マップのエクスペディションにヴェリシウムセントリーが追加で(##)体出現する": {
+    "mod": "マップのエクスペディションにヴェリシウムセントリーが追加で(##)体出現する",
+    "engMod": "Expeditions contain (##) Additional Verisium Sentries in Map",
+    "value": "1-2",
+    "type": "Suffix",
+    "engRegex": "ntr",
+    "Regex": "リーが",
+    "groups": [
+      "ExpeditionAdditionalSentinels"
+    ],
+    "subGroups": [
+      "Expedition"
+    ],
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerExpeditionAdditionalSentinels"
+    ]
+  },
+  "マップでエクスペディションのモンスターレアリティが(##)%増加する": {
+    "mod": "マップでエクスペディションのモンスターレアリティが(##)%増加する",
+    "engMod": "(##)% increased Expedition Monster Rarity in Map",
+    "value": "15-25",
+    "type": "Suffix",
+    "engRegex": "y in M",
+    "Regex": "ョンのモ",
+    "groups": [
+      "ExpeditionIncreasedMonsterRarity"
+    ],
+    "subGroups": [
+      "Expedition"
+    ],
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerExpeditionIncreasedMonsterRarity"
+    ]
+  },
+  "マップのエクスペディションに氷に包まれたボスが追加で(##)体出現する": {
+    "mod": "マップのエクスペディションに氷に包まれたボスが追加で(##)体出現する",
+    "engMod": "Expeditions contain (##) Additional Bosses encased in ice in Map",
+    "value": "1-2",
+    "type": "Suffix",
+    "engRegex": "nca",
+    "Regex": "ンに氷",
+    "groups": [
+      "ExpeditionFrozenBosses"
+    ],
+    "subGroups": [
+      "Expedition"
+    ],
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerExpeditionFrozenBosses"
+    ]
+  },
+  "マップのエクスペディションに埋められたストロングボックスが(##)個出現する": {
+    "mod": "マップのエクスペディションに埋められたストロングボックスが(##)個出現する",
+    "engMod": "Expeditions contain (##) buried Strongboxes in Map",
+    "value": "1-2",
+    "type": "Suffix",
+    "engRegex": "bur",
+    "Regex": "ンに埋",
+    "groups": [
+      "ExpeditionBuriedStrongboxes"
+    ],
+    "subGroups": [
+      "Expedition"
+    ],
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerExpeditionBuriedStrongboxes"
+    ]
+  },
+  "マップのエクスペディションにヴァールレリックが追加で(##)個出現する": {
+    "mod": "マップのエクスペディションにヴァールレリックが追加で(##)個出現する",
+    "engMod": "Expeditions contain (##) Vaal Relics in Map",
+    "value": "1-2",
+    "type": "Suffix",
+    "engRegex": "cs",
+    "Regex": "ールレ",
+    "groups": [
+      "ExpeditionVaalRemnants"
+    ],
+    "subGroups": [
+      "Expedition"
+    ],
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerExpeditionVaalRemnants"
+    ]
+  },
+  "エクスペディションに+(##)%の超過可能確率でヴェリシウムレムナントが追加で#個出現する": {
+    "mod": "エクスペディションに+(##)%の超過可能確率でヴェリシウムレムナントが追加で#個出現する",
+    "engMod": "Expeditions have +(##)% Surpassing chance to contain an additional Verisium Remnant",
+    "value": "30-40",
+    "type": "Suffix",
+    "engRegex": "ant$",
+    "Regex": "能確率でヴ",
+    "groups": [
+      "ExpeditionChanceForVerisiumRemnant"
+    ],
+    "subGroups": [
+      "Expedition"
+    ],
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerExpeditionChanceForVerisiumRemnant"
+    ]
+  },
+  "マップのエクスペディションは+(##)%の超過可能確率でルーニックモンスターを複製する": {
+    "mod": "マップのエクスペディションは+(##)%の超過可能確率でルーニックモンスターを複製する",
+    "engMod": "Expeditions have +(##)% Surpassing chance to Duplicate Runic Monsters in Map",
+    "value": "30-40",
+    "type": "Suffix",
+    "engRegex": "dup",
+    "Regex": "能確率でル",
+    "groups": [
+      "ExpeditionChanceForTwinnedElites"
+    ],
+    "subGroups": [
+      "Expedition"
+    ],
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerExpeditionChanceForTwinnedElites"
+    ]
+  },
+  "マップのヴェリシウムレムナントは+(##)%の確率でルーンモッドを追加で#個持つ": {
+    "mod": "マップのヴェリシウムレムナントは+(##)%の確率でルーンモッドを追加で#個持つ",
+    "engMod": "Verisium Remnants have +(##)% chance to add an additional Runic Modifier in Map",
+    "value": "25-35",
+    "type": "Suffix",
+    "engRegex": "^ve",
+    "Regex": "率でルーン",
+    "groups": [
+      "Expedition2RunicModPassoverChance"
+    ],
+    "subGroups": [
+      "Expedition"
+    ],
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerExpedition2RunicModPassoverChance"
+    ]
   },
   "マップで見つかるシミュラクラムスプリンターのスタックサイズが(##)%増加する": {
     "mod": "マップで見つかるシミュラクラムスプリンターのスタックサイズが(##)%増加する",
@@ -612,7 +858,10 @@
     "subGroups": [
       "Delirium"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerDeliriumMonsterSplinterIncrease"
+    ]
   },
   "マップでデリリウムの霧は消失する前に追加で(##)秒持続する": {
     "mod": "マップでデリリウムの霧は消失する前に追加で(##)秒持続する",
@@ -627,12 +876,15 @@
     "subGroups": [
       "Delirium"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerDeliriumFogDissipationDelayNew"
+    ]
   },
   "マップでデリリウムの霧は(##)%遅く消失する": {
     "mod": "マップでデリリウムの霧は(##)%遅く消失する",
     "engMod": "Delirium Fog in Map dissipates (##)% slower",
-    "value": "-30--20",
+    "value": "20-30",
     "type": "Suffix",
     "engRegex": "slo",
     "Regex": "%遅",
@@ -642,29 +894,35 @@
     "subGroups": [
       "Delirium"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerDeliriumFogPersistence"
+    ]
   },
-  "マップのデリリウムのせん妄度は鏡から離れるほど(##)%速く増える": {
-    "mod": "マップのデリリウムのせん妄度は鏡から離れるほど(##)%速く増える",
-    "engMod": "Delirium in Map increases (##)% faster with distance from the mirror",
+  "マップのデリリウムの霧はプレイヤーにせん妄度(##)%増加を適用する": {
+    "mod": "マップのデリリウムの霧はプレイヤーにせん妄度(##)%増加を適用する",
+    "engMod": "Delirium Fog in Map applies (##)% increased Deliriousness to Players",
     "value": "15-30",
     "type": "Suffix",
-    "engRegex": "h di",
-    "Regex": "度は鏡",
+    "engRegex": "sn",
+    "Regex": "霧はプ",
     "groups": [
       "DeliriumDifficultyIncrease"
     ],
     "subGroups": [
       "Delirium"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerDeliriumDifficultyIncrease"
+    ]
   },
   "マップのデリリウムモンスターはパックサイズが(##)%増加する": {
     "mod": "マップのデリリウムモンスターはパックサイズが(##)%増加する",
     "engMod": "Delirium Monsters in Map have (##)% increased Pack Size",
     "value": "15-30",
     "type": "Suffix",
-    "engRegex": "ze$",
+    "engRegex": "um mo",
     "Regex": "ムモ",
     "groups": [
       "DeliriumPackSizeIncrease"
@@ -672,22 +930,28 @@
     "subGroups": [
       "Delirium"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerDeliriumPackSizeIncrease"
+    ]
   },
   "マップのデリリウムの霧がスポーンさせる割れた鏡の数が(##)%増加する": {
     "mod": "マップのデリリウムの霧がスポーンさせる割れた鏡の数が(##)%増加する",
     "engMod": "Delirium Fog in Map spawns (##)% increased Fracturing Mirrors",
     "value": "15-30",
     "type": "Suffix",
-    "engRegex": "ng Mi",
-    "Regex": "た鏡の",
+    "engRegex": "fra",
+    "Regex": "鏡の数",
     "groups": [
       "DeliriumDoodadsIncrease"
     ],
     "subGroups": [
       "Delirium"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerDeliriumDoodadsIncrease"
+    ]
   },
   "マップでレアモンスターを倒すとデリリウムの鏡のタイマーが(##)秒停止する": {
     "mod": "マップでレアモンスターを倒すとデリリウムの鏡のタイマーが(##)秒停止する",
@@ -702,7 +966,10 @@
     "subGroups": [
       "Delirium"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerDeliriumRareMonsterPause"
+    ]
   },
   "マップのデリリウムエンカウンターでユニークボスがスポーンする確率が(##)%高くなる": {
     "mod": "マップのデリリウムエンカウンターでユニークボスがスポーンする確率が(##)%高くなる",
@@ -717,22 +984,28 @@
     "subGroups": [
       "Delirium"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerDeliriumBossChance"
+    ]
   },
-  "マップのデリリウムの霧でスポーンする鏡の破片が(##)%増加する": {
-    "mod": "マップのデリリウムの霧でスポーンする鏡の破片が(##)%増加する",
-    "engMod": "Delirium Fog in Map spawns (##)% increased MirrorShards",
+  "マップのデリリウムの霧がスポーンさせる割れた鏡の破片の数が(##)%増加する": {
+    "mod": "マップのデリリウムの霧がスポーンさせる割れた鏡の破片の数が(##)%増加する",
+    "engMod": "Delirium Fog in Map spawns (##)% increased Mirror Shards",
     "value": "12-26",
     "type": "Suffix",
     "engRegex": "har",
-    "Regex": "霧で",
+    "Regex": "鏡の破",
     "groups": [
       "DeliriumAdditionalShardsChance"
     ],
     "subGroups": [
       "Delirium"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerDeliriumAdditionalShardsChance"
+    ]
   },
   "マップのリチュアルの祭壇で捧げられたモンスターが付与するトリビュートが(##)%増加する": {
     "mod": "マップのリチュアルの祭壇で捧げられたモンスターが付与するトリビュートが(##)%増加する",
@@ -747,14 +1020,17 @@
     "subGroups": [
       "Ritual"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerRitualTributeIncrease"
+    ]
   },
   "マップのリチュアルの祭壇で恩寵のリロールでコストとして消費するトリビュートが(##)%減少する": {
     "mod": "マップのリチュアルの祭壇で恩寵のリロールでコストとして消費するトリビュートが(##)%減少する",
     "engMod": "Rerolling Favours at Ritual Altars in Map costs (##)% reduced Tribute",
-    "value": "-30--20",
+    "value": "20-30",
     "type": "Suffix",
-    "engRegex": "ro.*ts",
+    "engRegex": "^rer",
     "Regex": "でコ",
     "groups": [
       "RitualRerollCostIncrease"
@@ -762,12 +1038,15 @@
     "subGroups": [
       "Ritual"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerRitualRerollCostIncrease"
+    ]
   },
   "マップのリチュアルの祭壇での恩寵の繰り越しにコストとしてかかるトリビュートが(##)%減少する": {
     "mod": "マップのリチュアルの祭壇での恩寵の繰り越しにコストとしてかかるトリビュートが(##)%減少する",
     "engMod": "Deferring Favours at Ritual Altars in Map costs (##)% reduced Tribute",
-    "value": "-30--20",
+    "value": "20-30",
     "type": "Suffix",
     "engRegex": "rri",
     "Regex": "の繰",
@@ -777,7 +1056,10 @@
     "subGroups": [
       "Ritual"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerRitualDeferCostIncrease"
+    ]
   },
   "マップのリチュアルの祭壇で繰り越しした恩寵は(##)%速く再出現する": {
     "mod": "マップのリチュアルの祭壇で繰り越しした恩寵は(##)%速く再出現する",
@@ -792,7 +1074,10 @@
     "subGroups": [
       "Ritual"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerRitualDeferSpeed"
+    ]
   },
   "マップのリチュアルの祭壇は恩寵を追加で(##)回リロールできる": {
     "mod": "マップのリチュアルの祭壇は恩寵を追加で(##)回リロールできる",
@@ -807,12 +1092,15 @@
     "subGroups": [
       "Ritual"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerRitualAdditionalReroll"
+    ]
   },
   "マップのリチュアルの祭壇で恩寵のリロールは(##)%の確率でトリビュートをコストとして消費しない": {
     "mod": "マップのリチュアルの祭壇で恩寵のリロールは(##)%の確率でトリビュートをコストとして消費しない",
     "engMod": "Favours Rerolled at Ritual Altars in Map have (##)% chance to cost no Tribute",
-    "value": "300-600",
+    "value": "3-6",
     "type": "Suffix",
     "engRegex": "lled",
     "Regex": "ルは",
@@ -822,7 +1110,10 @@
     "subGroups": [
       "Ritual"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerRitualChanceForNoCost"
+    ]
   },
   "マップのリチュアルの祭壇で復活するモンスターがマジックになる確率が(##)%増加する": {
     "mod": "マップのリチュアルの祭壇で復活するモンスターがマジックになる確率が(##)%増加する",
@@ -837,7 +1128,10 @@
     "subGroups": [
       "Ritual"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerRitualRareMonsters"
+    ]
   },
   "マップのリチュアルの祭壇で復活するモンスターがレアになる確率が(##)%増加する": {
     "mod": "マップのリチュアルの祭壇で復活するモンスターがレアになる確率が(##)%増加する",
@@ -852,7 +1146,10 @@
     "subGroups": [
       "Ritual"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerRitualMagicMonsters"
+    ]
   },
   "マップのリチュアルの恩寵がお告げとなる確率が(##)%増加する": {
     "mod": "マップのリチュアルの恩寵がお告げとなる確率が(##)%増加する",
@@ -867,14 +1164,17 @@
     "subGroups": [
       "Ritual"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerRitualOmenChance"
+    ]
   },
   "マップにストロングボックスが追加で(##)個出現する": {
     "mod": "マップにストロングボックスが追加で(##)個出現する",
     "engMod": "Map contains (##) additional Strongboxes",
     "value": "1-2",
     "type": "Suffix",
-    "engRegex": "l st",
+    "engRegex": "l strongboxe",
     "Regex": "クスが追",
     "groups": [
       "MapBossAdditionalStrongbox"
@@ -882,14 +1182,17 @@
     "subGroups": [
       "Map"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerMapBossAdditionalStrongbox"
+    ]
   },
   "マップにシュラインが追加で(##)個出現する": {
     "mod": "マップにシュラインが追加で(##)個出現する",
     "engMod": "Map contains (##) additional Shrines",
     "value": "1-2",
     "type": "Suffix",
-    "engRegex": "l sh",
+    "engRegex": "l shrines",
     "Regex": "インが追",
     "groups": [
       "MapBossAdditionalShrine"
@@ -897,14 +1200,17 @@
     "subGroups": [
       "Map"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerMapBossAdditionalShrine"
+    ]
   },
   "マップにエッセンスが追加で(##)個出現する": {
     "mod": "マップにエッセンスが追加で(##)個出現する",
     "engMod": "Map contains (##) additional Essences",
     "value": "1-2",
     "type": "Suffix",
-    "engRegex": "l e",
+    "engRegex": "l essences",
     "Regex": "ンスが追",
     "groups": [
       "MapBossAdditionalEssence"
@@ -912,7 +1218,10 @@
     "subGroups": [
       "Map"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerMapBossAdditionalEssence"
+    ]
   },
   "マップにアズメリの精霊が追加で(##)体出現する": {
     "mod": "マップにアズメリの精霊が追加で(##)体出現する",
@@ -920,14 +1229,17 @@
     "value": "1-2",
     "type": "Suffix",
     "engRegex": "ns.*its",
-    "Regex": "体出",
+    "Regex": "霊が追",
     "groups": [
       "MapBossAdditionalSpirit"
     ],
     "subGroups": [
       "Map"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerMapBossAdditionalSpirit"
+    ]
   },
   "マップボスがドロップするウェイストーンの数量が(##)%増加する": {
     "mod": "マップボスがドロップするウェイストーンの数量が(##)%増加する",
@@ -942,7 +1254,10 @@
     "subGroups": [
       "Map"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerMapBossWaystoneChance"
+    ]
   },
   "マップボスが付与する経験値が(##)%上昇する": {
     "mod": "マップボスが付与する経験値が(##)%上昇する",
@@ -957,7 +1272,10 @@
     "subGroups": [
       "Map"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerMapBossExperience"
+    ]
   },
   "マップボスのドロップするアイテムのレアリティが(##)%増加する": {
     "mod": "マップボスのドロップするアイテムのレアリティが(##)%増加する",
@@ -972,14 +1290,17 @@
     "subGroups": [
       "Map"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerMapBossRarity"
+    ]
   },
   "マップボスのドロップするアイテムの数量が(##)%増加する": {
     "mod": "マップボスのドロップするアイテムの数量が(##)%増加する",
     "engMod": "(##)% increased Quantity of Items dropped by Map Bosses",
     "value": "13-20",
     "type": "Suffix",
-    "engRegex": "y of i",
+    "engRegex": "tity of i",
     "Regex": "するアイテムの数",
     "groups": [
       "MapBossQuantity"
@@ -987,7 +1308,10 @@
     "subGroups": [
       "Map"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerMapBossQuantity"
+    ]
   },
   "マップのアビスがスポーンするモンスターの数が(##)%増加する": {
     "mod": "マップのアビスがスポーンするモンスターの数が(##)%増加する",
@@ -1002,12 +1326,15 @@
     "subGroups": [
       "Abyss"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerAbyssMonsterIncrease"
+    ]
   },
   "マップのアビスの穴からレアモンスターが追加で(##)体スポーンする": {
     "mod": "マップのアビスの穴からレアモンスターが追加で(##)体スポーンする",
     "engMod": "(##) additional Rare Monsters are spawned from Abysses in Map",
-    "value": "1-2",
+    "value": "2-3",
     "type": "Suffix",
     "engRegex": "wne",
     "Regex": "穴か",
@@ -1017,12 +1344,15 @@
     "subGroups": [
       "Abyss"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerAbyssRareMonsterIncrease"
+    ]
   },
   "マップのアビサルモンスターの難易度および報酬が閉じた穴の数ごとに増加する": {
     "mod": "マップのアビサルモンスターの難易度および報酬が閉じた穴の数ごとに増加する",
     "engMod": "Abyssal Monsters in Map have increased Difficulty and Reward for each closed Pit",
-    "value": "1",
+    "value": "",
     "type": "Suffix",
     "engRegex": "Diff",
     "Regex": "の難",
@@ -1032,7 +1362,10 @@
     "subGroups": [
       "Abyss"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerAbyssEnhancedMonstersPerChasm"
+    ]
   },
   "アビサルモンスターは閉じた穴の数ごとにエフェクティブが(##)%増加する、最大#%": {
     "mod": "アビサルモンスターは閉じた穴の数ごとにエフェクティブが(##)%増加する、最大#%",
@@ -1047,7 +1380,10 @@
     "subGroups": [
       "Abyss"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerAbyssEffectivenessPerChasm"
+    ]
   },
   "マップのアビスがアビスの深淵に繋がる確率が(##)%増加する": {
     "mod": "マップのアビスがアビスの深淵に繋がる確率が(##)%増加する",
@@ -1062,7 +1398,10 @@
     "subGroups": [
       "Abyss"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerAbyssDepthsChance"
+    ]
   },
   "マップにアビスが追加で#個出現する": {
     "mod": "マップにアビスが追加で#個出現する",
@@ -1077,12 +1416,15 @@
     "subGroups": [
       "Abyss"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerAbyssAdditionalChance"
+    ]
   },
   "マップのアビスの穴が報酬を持つ確率が#倍になる": {
     "mod": "マップのアビスの穴が報酬を持つ確率が#倍になる",
     "engMod": "Abyss Pits in Map are twice as likely to have Rewards",
-    "value": "-50",
+    "value": "2",
     "type": "Suffix",
     "engRegex": "tw",
     "Regex": "穴が",
@@ -1092,7 +1434,10 @@
     "subGroups": [
       "Abyss"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerAbyssIncreasedRewards"
+    ]
   },
   "マップに(##)%の確率でアビスが追加で#個出現する": {
     "mod": "マップに(##)%の確率でアビスが追加で#個出現する",
@@ -1107,7 +1452,10 @@
     "subGroups": [
       "Abyss"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerAbyss4AdditionalChance"
+    ]
   },
   "マップのアビサルモンスターがアビサルモッドを持つ確率が(##)%増加する": {
     "mod": "マップのアビサルモンスターがアビサルモッドを持つ確率が(##)%増加する",
@@ -1122,7 +1470,10 @@
     "subGroups": [
       "Abyss"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerAbyssExtraModifiers"
+    ]
   },
   "マップのアビスから冒涜カレンシーを獲得する確率が(##)%増加する": {
     "mod": "マップのアビスから冒涜カレンシーを獲得する確率が(##)%増加する",
@@ -1137,7 +1488,10 @@
     "subGroups": [
       "Abyss"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerAbyssExtraTickets"
+    ]
   },
   "マップのヴァールビーコンの周りのモンスターのパックサイズが(##)%増加する": {
     "mod": "マップのヴァールビーコンの周りのモンスターのパックサイズが(##)%増加する",
@@ -1152,7 +1506,10 @@
     "subGroups": [
       "Incursion"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerIncursionPackSize"
+    ]
   },
   "マップのヴァールビーコンの周りに追加で#パックのモンスターが出現する": {
     "mod": "マップのヴァールビーコンの周りに追加で#パックのモンスターが出現する",
@@ -1167,7 +1524,10 @@
     "subGroups": [
       "Incursion"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerIncursionExtraPacks"
+    ]
   },
   "(##)%の確率でマップのヴァールビーコンの周りに追加で#パックのモンスターが出現する": {
     "mod": "(##)%の確率でマップのヴァールビーコンの周りに追加で#パックのモンスターが出現する",
@@ -1182,7 +1542,10 @@
     "subGroups": [
       "Incursion"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerIncursionExtraPacksChance"
+    ]
   },
   "マップでヴァールビーコンが追加のモンスターを召喚する確率が(##)%増加する": {
     "mod": "マップでヴァールビーコンが追加のモンスターを召喚する確率が(##)%増加する",
@@ -1197,7 +1560,10 @@
     "subGroups": [
       "Incursion"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerIncursionSecondaryEncounters"
+    ]
   },
   "(##)%の確率でマップのヴァールビーコンからクリスタルを追加で#個獲得する": {
     "mod": "(##)%の確率でマップのヴァールビーコンからクリスタルを追加で#個獲得する",
@@ -1212,7 +1578,10 @@
     "subGroups": [
       "Incursion"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerIncursionTokenChance"
+    ]
   },
   "(##)%の確率でヴァールビーコンユニークモンスターをマップに追加する": {
     "mod": "(##)%の確率でヴァールビーコンユニークモンスターをマップに追加する",
@@ -1227,7 +1596,10 @@
     "subGroups": [
       "Incursion"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerIncursionBossChance"
+    ]
   },
   "マップのヴァールビーコンチェストがレアになる確率が(##)%増加する": {
     "mod": "マップのヴァールビーコンチェストがレアになる確率が(##)%増加する",
@@ -1242,6 +1614,9 @@
     "subGroups": [
       "Incursion"
     ],
-    "domain": "tablet"
+    "domain": "tablet",
+    "sourceIds": [
+      "TowerIncursionRareChestChance"
+    ]
   }
 }

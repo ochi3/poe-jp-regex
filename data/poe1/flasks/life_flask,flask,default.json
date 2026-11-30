@@ -1099,9 +1099,9 @@
       "LocalLifeFlaskHinderNearbyEnemies": [
         {
           "key": "LocalLifeFlaskHinderNearbyEnemies1_",
-          "text": "フルライフでない時に使用すると近くの敵に阻害を与えその移動スピードを(17-22)%減少させる",
+          "text": "フルライフ状態でない時に使用すると3m以内の敵に阻害を付与し移動スピードを(17-22)%減少させる",
           "name": "邪魔の",
-          "engText": "Hinders nearby Enemies with (17-22)% reduced Movement Speed if used while not on Full Life",
+          "engText": "Hinders Enemies within 3 metres with (17-22)% reduced Movement Speed if used while not on Full Life",
           "engName": "of Interference",
           "tag": "default",
           "generation_type": "suffix",
@@ -1110,9 +1110,9 @@
         },
         {
           "key": "LocalLifeFlaskHinderNearbyEnemies2_",
-          "text": "フルライフでない時に使用すると近くの敵に阻害を与えその移動スピードを(23-28)%減少させる",
+          "text": "フルライフ状態でない時に使用すると3m以内の敵に阻害を付与し移動スピードを(23-28)%減少させる",
           "name": "妨害の",
-          "engText": "Hinders nearby Enemies with (23-28)% reduced Movement Speed if used while not on Full Life",
+          "engText": "Hinders Enemies within 3 metres with (23-28)% reduced Movement Speed if used while not on Full Life",
           "engName": "of Obstruction",
           "tag": "default",
           "generation_type": "suffix",
@@ -1121,9 +1121,9 @@
         },
         {
           "key": "LocalLifeFlaskHinderNearbyEnemies3_",
-          "text": "フルライフでない時に使用すると近くの敵に阻害を与えその移動スピードを(29-34)%減少させる",
+          "text": "フルライフ状態でない時に使用すると3m以内の敵に阻害を付与し移動スピードを(29-34)%減少させる",
           "name": "閉鎖の",
-          "engText": "Hinders nearby Enemies with (29-34)% reduced Movement Speed if used while not on Full Life",
+          "engText": "Hinders Enemies within 3 metres with (29-34)% reduced Movement Speed if used while not on Full Life",
           "engName": "of Occlusion",
           "tag": "default",
           "generation_type": "suffix",
@@ -1132,9 +1132,9 @@
         },
         {
           "key": "LocalLifeFlaskHinderNearbyEnemies4",
-          "text": "フルライフでない時に使用すると近くの敵に阻害を与えその移動スピードを(35-40)%減少させる",
+          "text": "フルライフ状態でない時に使用すると3m以内の敵に阻害を付与し移動スピードを(35-40)%減少させる",
           "name": "拘束の",
-          "engText": "Hinders nearby Enemies with (35-40)% reduced Movement Speed if used while not on Full Life",
+          "engText": "Hinders Enemies within 3 metres with (35-40)% reduced Movement Speed if used while not on Full Life",
           "engName": "of Restraint",
           "tag": "default",
           "generation_type": "suffix",
