@@ -61,7 +61,8 @@
       "en": []
     },
     "detailsSource": "PoE-DB/export/game/mod_details.json",
-    "map_drop_scaling_+%": 13
+    "map_drop_scaling_+%": 13,
+    "map_number_of_rare_packs_+%": 30
   },
   "マジックモンスターの数が(##)%増加する": {
     "mod": "マジックモンスターの数が(##)%増加する",
@@ -93,7 +94,8 @@
       "en": []
     },
     "detailsSource": "PoE-DB/export/game/mod_details.json",
-    "map_drop_scaling_+%": 10
+    "map_drop_scaling_+%": 10,
+    "map_number_of_magic_packs_+%": 30
   },
   "エリアにはスケルトンが生息している": {
     "mod": "エリアにはスケルトンが生息している",
@@ -4182,7 +4184,8 @@
       "en": []
     },
     "detailsSource": "PoE-DB/export/game/mod_details.json",
-    "map_drop_scaling_+%": 13
+    "map_drop_scaling_+%": 13,
+    "map_number_of_rare_packs_+%": 45
   },
   "(T17) ユニークモンスターはランダムなシュラインバフを#個持つ": {
     "mod": "(T17) ユニークモンスターはランダムなシュラインバフを#個持つ",

@@ -63,7 +63,7 @@ function validProfileForStorage(key, value) {
         return false;
     if (/poeProfiles$/.test(key))
         return 'mods' in value && storageSelections(value.mods);
-    if (/(?:flask|item|tablet)Profiles$/.test(key))
+    if (/(?:flask|item|relic|tablet)Profiles$/.test(key))
         return storageStrings(value.mods);
     if (/vendorProfiles$/.test(key))
         return validStoredSettings(value.settings);
@@ -524,6 +524,274 @@ function showNotification(message, isError = false) {
             }
         }, 300);
     }, 3000);
+}
+/**
+ * data-lang-support 付き見出しに JA/EN バッジを挿入する
+ */
+function initLangSupportBadges() {
+    document.querySelectorAll('[data-lang-support]').forEach(el => {
+        if (el.querySelector('.lang-support'))
+            return;
+        const langs = el.getAttribute('data-lang-support').trim().split(/\s+/).filter(Boolean);
+        if (!langs.length)
+            return;
+        const wrap = document.createElement('span');
+        wrap.className = 'lang-support';
+        const hasJa = langs.includes('ja');
+        const hasEn = langs.includes('en');
+        if (hasJa && hasEn) {
+            wrap.title = 'クリックで言語切替（明るい方が現在の言語）';
+        }
+        else if (hasJa) {
+            wrap.title = '日本語のみ対応';
+        }
+        else if (hasEn) {
+            wrap.title = '英語のみ対応';
+        }
+        langs.forEach(lang => {
+            const badge = document.createElement('span');
+            badge.className = 'lang-badge';
+            badge.dataset.lang = lang;
+            badge.textContent = lang.toUpperCase();
+            if (langs.length === 1) {
+                badge.classList.add('is-disabled', 'is-active');
+                badge.title = lang === 'ja' ? '日本語のみ対応' : '英語のみ対応';
+            }
+            else {
+                badge.title = lang === 'ja' ? '日本語に切替' : 'Switch to English';
+            }
+            wrap.appendChild(badge);
+        });
+        el.appendChild(wrap);
+    });
+}
+/**
+ * バッジクリックで言語切替（右上・見出しの両方）
+ */
+function bindLangBadgeClicks() {
+    document.querySelectorAll('.lang-badge[data-lang]').forEach(badge => {
+        if (badge.dataset.langClickBound === '1')
+            return;
+        badge.dataset.langClickBound = '1';
+        badge.addEventListener('click', (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            if (badge.classList.contains('is-disabled'))
+                return;
+            const lang = badge.dataset.lang;
+            if (lang === 'ja' || lang === 'en') {
+                setLanguage(lang);
+            }
+        });
+    });
+}
+/**
+ * 言語切り替えボタンと対応バッジのアクティブ表示を更新
+ */
+function updateLanguageUI() {
+    document.querySelectorAll('.lang-badge[data-lang]').forEach(badge => {
+        const toggle = badge.closest('#globalLangToggle');
+        const support = badge.closest('.lang-support');
+        if (!toggle && !support)
+            return;
+        // 右上トグル: 現在言語のみアクティブ
+        if (toggle) {
+            badge.classList.toggle('is-active', badge.dataset.lang === currentLanguage);
+            return;
+        }
+        // 見出しバッジ: 単一言語対応なら常に明るく（対応言語が分かるように）
+        const siblings = support.querySelectorAll('.lang-badge[data-lang]');
+        if (siblings.length === 1) {
+            badge.classList.add('is-active');
+            return;
+        }
+        badge.classList.toggle('is-active', badge.dataset.lang === currentLanguage);
+    });
+}
+/** Search inside the option popup; retain the select for existing profiles/loaders. */
+class SelectSearch {
+    constructor(select, label) {
+        this.select = select;
+        this.options = [];
+        this.active = -1;
+        const id = 'selectSearch' + (++SelectSearch.nextId);
+        this.wrapper = document.createElement('div');
+        this.wrapper.className = 'select-search';
+        select.before(this.wrapper);
+        this.trigger = document.createElement('button');
+        this.trigger.type = 'button';
+        this.trigger.className = 'select-search-trigger';
+        this.trigger.setAttribute('role', 'combobox');
+        this.trigger.setAttribute('aria-label', label.replace('を検索', 'を選択'));
+        this.trigger.setAttribute('aria-haspopup', 'listbox');
+        this.trigger.setAttribute('aria-expanded', 'false');
+        this.trigger.setAttribute('aria-controls', id);
+        this.panel = document.createElement('div');
+        this.panel.className = 'select-search-panel';
+        this.panel.hidden = true;
+        this.input = document.createElement('input');
+        this.input.type = 'search';
+        this.input.className = 'select-search-input';
+        this.input.placeholder = label;
+        this.input.setAttribute('aria-label', label);
+        this.input.setAttribute('aria-controls', id);
+        this.input.autocomplete = 'off';
+        this.list = document.createElement('div');
+        this.list.className = 'select-search-options';
+        this.list.id = id;
+        this.list.setAttribute('role', 'listbox');
+        this.list.setAttribute('aria-label', label.replace('を検索', 'の候補'));
+        this.count = document.createElement('span');
+        this.count.className = 'select-search-count';
+        this.count.setAttribute('role', 'status');
+        this.panel.append(this.input, this.count, this.list);
+        this.wrapper.append(select, this.trigger, this.panel);
+        select.classList.add('select-search-native');
+        select.tabIndex = -1;
+        select.setAttribute('aria-hidden', 'true');
+        select.addEventListener('change', () => this.refresh());
+        this.trigger.addEventListener('click', () => this.panel.hidden ? this.open() : this.close());
+        this.trigger.addEventListener('keydown', event => { if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+            event.preventDefault();
+            this.open();
+        } });
+        this.input.addEventListener('input', () => this.refresh());
+        this.input.addEventListener('keydown', event => {
+            if (event.isComposing)
+                return;
+            if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+                event.preventDefault();
+                if (this.options.length)
+                    this.setActive((this.active + (event.key === 'ArrowDown' ? 1 : -1) + this.options.length) % this.options.length, true);
+            }
+            else if (event.key === 'Enter') {
+                event.preventDefault();
+                if (this.options[this.active])
+                    this.choose(this.options[this.active]);
+            }
+            else if (event.key === 'Escape') {
+                event.preventDefault();
+                event.stopPropagation();
+                this.close();
+            }
+        });
+        document.addEventListener('pointerdown', event => { if (!this.wrapper.contains(event.target))
+            this.close(false); });
+        this.wrapper.addEventListener('focusout', () => queueMicrotask(() => { if (!this.wrapper.contains(document.activeElement))
+            this.close(false); }));
+        window.addEventListener('resize', () => this.position());
+        this.refresh();
+    }
+    open() {
+        if (this.trigger.disabled)
+            return;
+        this.input.value = '';
+        this.refresh();
+        this.panel.hidden = false;
+        this.trigger.setAttribute('aria-expanded', 'true');
+        this.position();
+        this.input.focus({ preventScroll: true });
+        this.setActive(this.active, true);
+    }
+    close(focus = true) {
+        if (this.panel.hidden)
+            return;
+        this.panel.hidden = true;
+        this.trigger.setAttribute('aria-expanded', 'false');
+        if (focus)
+            this.trigger.focus({ preventScroll: true });
+    }
+    position() {
+        if (this.panel.hidden)
+            return;
+        const rect = this.trigger.getBoundingClientRect(), below = innerHeight - rect.bottom, above = rect.top;
+        const width = this.panel.getBoundingClientRect().width;
+        this.panel.style.left = (Math.max(12, Math.min(rect.left, innerWidth - width - 12)) - rect.left) + 'px';
+        const desired = this.list.scrollHeight + this.input.offsetHeight + this.count.offsetHeight + 40;
+        const flip = below < desired + 12 && above > below;
+        this.panel.style.top = flip ? 'auto' : 'calc(100% + 6px)';
+        this.panel.style.bottom = flip ? 'calc(100% + 6px)' : 'auto';
+        this.panel.style.maxHeight = Math.max(100, (flip ? above : below) - 12) + 'px';
+    }
+    choose(option) {
+        this.select.value = option.value;
+        this.close();
+        this.refresh();
+        this.select.dispatchEvent(new Event('change', { bubbles: true }));
+    }
+    setActive(index, scroll = false) {
+        this.active = index;
+        const rows = [...this.list.querySelectorAll('[role="option"]')];
+        rows.forEach((node, i) => node.classList.toggle('is-active', i === index));
+        const item = rows[index];
+        if (item) {
+            this.input.setAttribute('aria-activedescendant', item.id);
+            if (scroll)
+                item.scrollIntoView({ block: 'nearest' });
+        }
+        else
+            this.input.removeAttribute('aria-activedescendant');
+    }
+    refresh(reset = false) {
+        if (reset) {
+            this.input.value = '';
+            this.close(false);
+        }
+        this.trigger.textContent = this.select.selectedOptions[0]?.text || '-- 選択 --';
+        this.trigger.title = this.trigger.textContent;
+        this.trigger.disabled = this.select.disabled || ![...this.select.options].some(o => o.value && !o.disabled);
+        const normalize = (value) => value.normalize('NFKC').toLowerCase();
+        const words = normalize(this.input.value).trim().split(/\s+/).filter(Boolean);
+        this.options = [...this.select.options].filter(option => {
+            const text = normalize([option.text, option.value, option.dataset.searchText || ''].join(' '));
+            return option.value && !option.disabled && words.every(word => text.includes(word));
+        });
+        this.list.replaceChildren();
+        let lastGroup = null, host = this.list;
+        this.options.forEach((option, i) => {
+            const parent = option.parentElement;
+            if (parent !== lastGroup) {
+                lastGroup = parent;
+                host = this.list;
+                if (parent.tagName === 'OPTGROUP') {
+                    host = document.createElement('div');
+                    host.setAttribute('role', 'group');
+                    host.setAttribute('aria-label', parent.label);
+                    const heading = document.createElement('div');
+                    heading.className = 'select-search-group-title';
+                    heading.textContent = parent.label;
+                    host.append(heading);
+                    this.list.append(host);
+                }
+            }
+            const row = document.createElement('div');
+            row.className = 'select-search-option';
+            row.id = this.list.id + 'Option' + i;
+            row.setAttribute('role', 'option');
+            row.setAttribute('aria-selected', String(option.value === this.select.value));
+            row.textContent = option.text;
+            row.addEventListener('pointerdown', event => event.preventDefault());
+            row.addEventListener('pointermove', () => this.setActive(i));
+            row.addEventListener('click', () => this.choose(option));
+            host.append(row);
+        });
+        this.count.textContent = this.options.length ? `${this.options.length}件` : '該当なし';
+        this.setActive(words.length ? 0 : Math.max(0, this.options.findIndex(o => o.value === this.select.value)));
+    }
+}
+SelectSearch.nextId = 0;
+const equipmentArmourAttributes = ['str', 'dex', 'int', 'str_dex', 'str_int', 'dex_int', 'str_dex_int'];
+function equipmentAttributeLabel(attributes, language) {
+    return attributes.toUpperCase().split('_').join(' + ') + (language === 'en' ? ' Base' : 'ベース');
+}
+function equipmentAttributeSearch(attributes) {
+    return [attributes, attributes.replace(/_/g, '+'), attributes.replace(/_/g, ' ')].join(' ');
+}
+function equipmentAttributesFromType(type) {
+    return equipmentArmourAttributes.slice().reverse().find(attributes => type.endsWith('_' + attributes)) || '';
+}
+function equipmentAttributesFromTags(tags) {
+    return equipmentArmourAttributes.find(attributes => tags.includes(attributes + '_armour')) || '';
 }
 function openFeedbackModal() {
     const modal = getElement('feedbackModal');
@@ -1337,6 +1605,8 @@ function setLanguage(lang) {
     currentLanguage = lang;
     writeStoredText('poeLanguage', String(currentLanguage));
     updateLanguageUI();
+    if (typeof refreshItemBaseOptions === 'function')
+        refreshItemBaseOptions();
     updateModList();
     updateCombinedRegex();
     renderscarablist();
@@ -1376,89 +1646,6 @@ function loadLanguageState() {
     initLangSupportBadges();
     bindLangBadgeClicks();
     updateLanguageUI();
-}
-/**
- * data-lang-support 付き見出しに JA/EN バッジを挿入する
- */
-function initLangSupportBadges() {
-    document.querySelectorAll('[data-lang-support]').forEach(el => {
-        if (el.querySelector('.lang-support'))
-            return;
-        const langs = el.getAttribute('data-lang-support').trim().split(/\s+/).filter(Boolean);
-        if (!langs.length)
-            return;
-        const wrap = document.createElement('span');
-        wrap.className = 'lang-support';
-        const hasJa = langs.includes('ja');
-        const hasEn = langs.includes('en');
-        if (hasJa && hasEn) {
-            wrap.title = 'クリックで言語切替（明るい方が現在の言語）';
-        }
-        else if (hasJa) {
-            wrap.title = '日本語のみ対応';
-        }
-        else if (hasEn) {
-            wrap.title = '英語のみ対応';
-        }
-        langs.forEach(lang => {
-            const badge = document.createElement('span');
-            badge.className = 'lang-badge';
-            badge.dataset.lang = lang;
-            badge.textContent = lang.toUpperCase();
-            if (langs.length === 1) {
-                badge.classList.add('is-disabled', 'is-active');
-                badge.title = lang === 'ja' ? '日本語のみ対応' : '英語のみ対応';
-            }
-            else {
-                badge.title = lang === 'ja' ? '日本語に切替' : 'Switch to English';
-            }
-            wrap.appendChild(badge);
-        });
-        el.appendChild(wrap);
-    });
-}
-/**
- * バッジクリックで言語切替（右上・見出しの両方）
- */
-function bindLangBadgeClicks() {
-    document.querySelectorAll('.lang-badge[data-lang]').forEach(badge => {
-        if (badge.dataset.langClickBound === '1')
-            return;
-        badge.dataset.langClickBound = '1';
-        badge.addEventListener('click', (e) => {
-            e.preventDefault();
-            e.stopPropagation();
-            if (badge.classList.contains('is-disabled'))
-                return;
-            const lang = badge.dataset.lang;
-            if (lang === 'ja' || lang === 'en') {
-                setLanguage(lang);
-            }
-        });
-    });
-}
-/**
- * 言語切り替えボタンと対応バッジのアクティブ表示を更新
- */
-function updateLanguageUI() {
-    document.querySelectorAll('.lang-badge[data-lang]').forEach(badge => {
-        const toggle = badge.closest('#globalLangToggle');
-        const support = badge.closest('.lang-support');
-        if (!toggle && !support)
-            return;
-        // 右上トグル: 現在言語のみアクティブ
-        if (toggle) {
-            badge.classList.toggle('is-active', badge.dataset.lang === currentLanguage);
-            return;
-        }
-        // 見出しバッジ: 単一言語対応なら常に明るく（対応言語が分かるように）
-        const siblings = support.querySelectorAll('.lang-badge[data-lang]');
-        if (siblings.length === 1) {
-            badge.classList.add('is-active');
-            return;
-        }
-        badge.classList.toggle('is-active', badge.dataset.lang === currentLanguage);
-    });
 }
 // Mod名の#プレースホルダーを実際の値で置換して表示
 function formatModText(text, value) {
@@ -4566,11 +4753,7 @@ function addFlaskGroupToColumn(group, container) {
     groupCount.textContent = `${selectedCount}/${group.mods.length}`;
     groupHeader.appendChild(groupTitle);
     groupHeader.appendChild(groupCount);
-    const groupDesc = document.createElement('div');
-    groupDesc.className = 'mod-group-desc';
-    groupDesc.textContent = group.baseKey;
     groupItem.appendChild(groupHeader);
-    groupItem.appendChild(groupDesc);
     groupItem.addEventListener('click', () => {
         openFlaskGroupModal(group);
     });
@@ -4749,11 +4932,9 @@ function filterFlaskMods() {
     const applyFilter = (group) => {
         const searchText = (group.dataset.searchText || '').toLowerCase();
         const groupTitle = group.querySelector('.mod-group-header span:first-child').textContent.toLowerCase();
-        const groupDesc = group.querySelector('.mod-group-desc').textContent.toLowerCase();
         const isVisible = !currentFlaskSearchTerm
             || searchText.includes(currentFlaskSearchTerm)
-            || groupTitle.includes(currentFlaskSearchTerm)
-            || groupDesc.includes(currentFlaskSearchTerm);
+            || groupTitle.includes(currentFlaskSearchTerm);
         group.style.display = isVisible ? 'block' : 'none';
         if (isVisible)
             anyVisible = true;
@@ -4946,6 +5127,8 @@ document.addEventListener('DOMContentLoaded', function () {
 let rawItemMods = [];
 let itemCheckedMods = new Set();
 let itemProfiles = {};
+let itemTypeSearch;
+let itemCategorySearch;
 let currentItemModalGroup = null;
 let itemModalSelectedMods = new Set();
 window.rawItemMods = [];
@@ -5166,18 +5349,65 @@ const itemFileMapping = {
     'shield_str_int': 'data/poe1/items/str_int_armour,str_int_shield,shield,armour,default.json',
     'shield_dex_int': 'data/poe1/items/dex_int_armour,dex_int_shield,shield,armour,default.json'
 };
+function getItemBaseOption(value) {
+    if (value?.startsWith('group:'))
+        return Object.values(itemBaseList).find(base => base.itemType === value.slice(6));
+    return itemBaseList[value] || Object.values(itemBaseList).find(base => base.value === value);
+}
+function itemBaseCategory(base) {
+    if (['oneHanded', 'twoHanded', 'accessory'].includes(base.category))
+        return base.itemType;
+    if (base.category === 'offhand')
+        return base.itemType === 'quiver' ? 'quiver' : 'shield';
+    return base.category;
+}
+function resolveItemCategory(category, value) {
+    if ([...getElement('categorySelect').options].some(option => option.value === category))
+        return category;
+    const base = getItemBaseOption(value) || Object.values(itemBaseList).find(b => b.itemType === value && b.category === category)
+        || Object.values(itemBaseList).find(b => b.category === category);
+    return base ? itemBaseCategory(base) : '';
+}
+function getItemBaseDisplayName(value) {
+    if (value?.startsWith('group:')) {
+        const attributes = equipmentAttributesFromType(value);
+        if (attributes)
+            return equipmentAttributeLabel(attributes, currentLanguage);
+    }
+    const base = getItemBaseOption(value);
+    if (base)
+        return currentLanguage === 'en' ? base.engName : base.name;
+    return Object.values(itemData).flat().find(type => type.value === value)?.text || value;
+}
+function resolveItemTypeValue(value) {
+    const select = getElement('itemTypeSelect');
+    if ([...select.options].some(option => option.value === value))
+        return value;
+    return Object.values(itemBaseList).find(base => base.itemType === value && itemBaseCategory(base) === getElement('categorySelect').value)?.value || '';
+}
+function refreshItemBaseOptions() {
+    const category = getElement('categorySelect').value, selected = getElement('itemTypeSelect').value;
+    updateTypeOptions(category, false);
+    getElement('itemTypeSelect').value = resolveItemTypeValue(selected);
+    itemTypeSearch?.refresh();
+}
 // アイテムMod読み込み
 async function loadItemMods() {
+    itemTypeSearch?.refresh();
     const itemTypeSelect = getElement('itemTypeSelect');
     const statusElement = getElement('itemModLoadingStatus');
     if (!itemTypeSelect || !statusElement) {
         console.error('アイテムModの要素が見つかりません');
         return;
     }
-    const itemType = itemTypeSelect.value;
-    const fileName = itemFileMapping[itemType] || `${itemType}_item_mods.json`;
+    const selected = itemTypeSelect.value;
+    if (!selected)
+        return;
+    const base = getItemBaseOption(selected), itemType = base?.itemType || selected;
+    const displayName = getItemBaseDisplayName(selected);
+    const fileName = base?.file || itemFileMapping[itemType] || `${itemType}_item_mods.json`;
     try {
-        statusElement.textContent = `${itemType} アイテムModデータを読み込み中...`;
+        statusElement.textContent = `${displayName} アイテムModデータを読み込み中...`;
         statusElement.style.color = "#FFA500";
         const response = await fetch(fileName);
         if (!response.ok)
@@ -5195,7 +5425,7 @@ async function loadItemMods() {
             });
         }
         rawItemMods = [...processedData.prefix, ...processedData.suffix];
-        statusElement.textContent = `${itemType} アイテムModデータ (${rawItemMods.length}件) 読み込み完了`;
+        statusElement.textContent = `${displayName} アイテムModデータ (${rawItemMods.length}件) 読み込み完了`;
         if (rawData.scopeNote)
             statusElement.textContent += ' ' + rawData.scopeNote;
         statusElement.style.color = "#4CAF50";
@@ -5217,8 +5447,9 @@ async function loadItemMods() {
 }
 function restoreItemTypeState(itemType) {
     const savedStates = readStoredJson('itemTypeStates');
-    if (savedStates[itemType]) {
-        itemCheckedMods = new Set(savedStates[itemType]);
+    const state = savedStates[itemType] || savedStates[getItemBaseOption(itemType)?.itemType];
+    if (state) {
+        itemCheckedMods = new Set(state);
         updateSeparatedItemModLists();
         updateCombinedItemRegex();
     }
@@ -5306,11 +5537,7 @@ function addGroupToColumn(group, container, type) {
     groupCount.textContent = `${selectedCount}/${group.mods.length}`;
     groupHeader.appendChild(groupTitle);
     groupHeader.appendChild(groupCount);
-    const groupDesc = document.createElement('div');
-    groupDesc.className = 'mod-group-desc';
-    groupDesc.textContent = group.baseKey;
     groupItem.appendChild(groupHeader);
-    groupItem.appendChild(groupDesc);
     groupItem.addEventListener('click', () => {
         type === 'flask' ? openFlaskGroupModal(group) : openItemGroupModal(group);
     });
@@ -5462,11 +5689,9 @@ function filterItemMods() {
         groups.forEach(group => {
             const searchText = (group.dataset.searchText || '').toLowerCase();
             const groupTitle = group.querySelector('.mod-group-header span:first-child').textContent.toLowerCase();
-            const groupDesc = group.querySelector('.mod-group-desc').textContent.toLowerCase();
             const isVisible = !currentItemSearchTerm
                 || searchText.includes(currentItemSearchTerm)
-                || groupTitle.includes(currentItemSearchTerm)
-                || groupDesc.includes(currentItemSearchTerm);
+                || groupTitle.includes(currentItemSearchTerm);
             group.style.display = isVisible ? 'block' : 'none';
             if (isVisible)
                 anyVisible = true;
@@ -5560,10 +5785,11 @@ function loadItemProfile() {
     }
     const profile = itemProfiles[profileName];
     const categorySelect = getElement('categorySelect');
-    categorySelect.value = profile.category;
-    updateTypeOptions(profile.category);
+    const category = resolveItemCategory(profile.category, profile.itemType);
+    categorySelect.value = category;
+    updateTypeOptions(category);
     const itemTypeSelect = getElement('itemTypeSelect');
-    itemTypeSelect.value = profile.itemType;
+    itemTypeSelect.value = resolveItemTypeValue(profile.itemType);
     getElement('itemProfileName').value = profileName;
     loadItemMods().then(() => {
         itemCheckedMods.clear();
@@ -5604,8 +5830,8 @@ function initializeItemMods() {
         updateItemProfileList();
     }
     loadItemModCheckboxState();
-    const savedCategory = readStoredText('itemSelectedCategory');
     const savedType = readStoredText('itemSelectedType');
+    const savedCategory = resolveItemCategory(readStoredText('itemSelectedCategory'), savedType);
     const categorySelect = getElement('categorySelect');
     const itemTypeSelect = getElement('itemTypeSelect');
     if (savedCategory && categorySelect) {
@@ -5613,43 +5839,69 @@ function initializeItemMods() {
         updateTypeOptions(savedCategory);
         if (savedType && itemTypeSelect) {
             setTimeout(() => {
-                if (Array.from(itemTypeSelect.options).some(opt => opt.value === savedType)) {
-                    itemTypeSelect.value = savedType;
+                const value = resolveItemTypeValue(savedType);
+                if (value) {
+                    itemTypeSelect.value = value;
                     loadItemMods().then(() => {
-                        restoreItemTypeState(savedType);
+                        restoreItemTypeState(value);
                     });
                 }
             }, 100);
         }
     }
 }
-function updateTypeOptions(category) {
+function updateTypeOptions(category, resetSearch = true) {
     const itemTypeSelect = getElement('itemTypeSelect');
-    const types = itemData[category] || [];
-    itemTypeSelect.innerHTML = '<option value="">-- タイプを選択 --</option>';
+    const types = Object.values(itemBaseList).filter(base => itemBaseCategory(base) === category)
+        .sort((a, b) => getItemBaseDisplayName(a.value).localeCompare(getItemBaseDisplayName(b.value), currentLanguage));
+    itemTypeSelect.innerHTML = '<option value="">-- 装備名を選択 --</option>';
+    if (['gloves', 'boots', 'body', 'helmet', 'shield'].includes(category)) {
+        const group = document.createElement('optgroup');
+        group.label = currentLanguage === 'en' ? 'Base categories' : 'ベースカテゴリー';
+        const groupTypes = [...new Set(types.map(base => base.itemType))].sort((a, b) => equipmentArmourAttributes.indexOf(equipmentAttributesFromType(a)) - equipmentArmourAttributes.indexOf(equipmentAttributesFromType(b)));
+        for (const type of groupTypes) {
+            const attributes = equipmentAttributesFromType(type);
+            if (!attributes)
+                continue;
+            const option = new Option(equipmentAttributeLabel(attributes, currentLanguage), 'group:' + type);
+            option.dataset.searchText = equipmentAttributeSearch(attributes);
+            group.append(option);
+        }
+        if (group.children.length)
+            itemTypeSelect.append(group);
+    }
+    const named = document.createElement('optgroup');
+    named.label = currentLanguage === 'en' ? 'Equipment names' : '装備名';
     types.forEach(type => {
         const option = document.createElement("option");
         option.value = type.value;
-        option.textContent = type.text;
-        itemTypeSelect.appendChild(option);
+        option.textContent = getItemBaseDisplayName(type.value);
+        option.dataset.searchText = type.name + ' ' + type.engName;
+        named.appendChild(option);
     });
+    itemTypeSelect.append(named);
+    itemCategorySearch?.refresh();
+    itemTypeSearch?.refresh(resetSearch);
 }
 document.addEventListener('DOMContentLoaded', () => {
     const categorySelect = getElement("categorySelect");
     const itemTypeSelect = getElement("itemTypeSelect");
     if (!categorySelect || !itemTypeSelect)
         return;
-    const savedCategory = readStoredText('itemSelectedCategory');
+    itemCategorySearch = new SelectSearch(categorySelect, 'カテゴリーを検索');
+    itemTypeSearch = new SelectSearch(itemTypeSelect, '装備名を検索');
     const savedType = readStoredText('itemSelectedType');
-    if (savedCategory && itemData[savedCategory]) {
+    const savedCategory = resolveItemCategory(readStoredText('itemSelectedCategory'), savedType);
+    if (savedCategory) {
         categorySelect.value = savedCategory;
         updateTypeOptions(savedCategory);
         if (savedType) {
             setTimeout(() => {
-                if (Array.from(itemTypeSelect.options).some(opt => opt.value === savedType)) {
-                    itemTypeSelect.value = savedType;
+                const value = resolveItemTypeValue(savedType);
+                if (value) {
+                    itemTypeSelect.value = value;
                     loadItemMods().then(() => {
-                        restoreItemTypeState(savedType);
+                        restoreItemTypeState(value);
                     });
                 }
             }, 100);
@@ -5666,6 +5918,8 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         updateTypeOptions(selectedCategory);
         itemCheckedMods.clear();
+        rawItemMods = [];
+        window.rawItemMods = [];
         updateSeparatedItemModLists();
         updateCombinedItemRegex();
     });
@@ -6247,7 +6501,7 @@ function createProfileSummary(profile, type) {
         if (modCount > 0)
             parts.push(`${modCount}個のMod`);
         if (profile.itemType)
-            parts.push(profile.itemType);
+            parts.push(getItemBaseDisplayName(profile.itemType));
     }
     else if (type === 'vendor') {
         const settings = profile.settings || {};
@@ -6435,7 +6689,7 @@ function createDetailedView(profile, type) {
     }
     else if (type === 'flask' || type === 'item') {
         if (profile.flaskType || profile.itemType) {
-            const typeRow = createDetailRow(isEn ? 'Type' : 'タイプ', profile.flaskType || profile.itemType);
+            const typeRow = createDetailRow(isEn ? 'Type' : 'タイプ', type === 'item' ? getItemBaseDisplayName(profile.itemType) : profile.flaskType);
             container.appendChild(typeRow);
             const spacer = document.createElement('div');
             spacer.style.cssText = 'height: 8px;';
@@ -9354,7 +9608,7 @@ function getItemTranslationEngine() {
         initItemTranslatorTab();
     }
 })();
-const PROFILE_BACKUP_KEYS = ['poeProfiles', 'flaskProfiles', 'itemProfiles', 'vendorProfiles', 'beastProfiles', 'scarabProfiles', 'essenceProfiles', 'tattooProfiles', 'runegraftProfiles', 'poe2_poeProfiles', 'poe2_vendorProfiles', 'poe2_tabletProfiles'];
+const PROFILE_BACKUP_KEYS = ['poeProfiles', 'flaskProfiles', 'itemProfiles', 'vendorProfiles', 'beastProfiles', 'scarabProfiles', 'essenceProfiles', 'tattooProfiles', 'runegraftProfiles', 'poe2_poeProfiles', 'poe2_vendorProfiles', 'poe2_tabletProfiles', 'poe2_itemProfiles', 'poe2_relicProfiles'];
 const PROFILE_RECOVERY_KEY = 'profileBackupBeforeRestore';
 function checkBackupKeys(value) {
     if (!value || typeof value !== 'object')
@@ -9671,4 +9925,3 @@ if (document.readyState === 'loading')
     document.addEventListener('DOMContentLoaded', initSiteTools);
 else
     initSiteTools();
-//# sourceMappingURL=poe1.js.map

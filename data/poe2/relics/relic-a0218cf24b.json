@@ -1,0 +1,1086 @@
+{
+  "bases": [
+    "Metadata/Items/Relics/SanctumRelic1x3",
+    "Metadata/Items/Relics/SanctumRelic3x1"
+  ],
+  "mods": {
+    "prefix": {
+      "SanctumMaximumHonour": [
+        {
+          "key": "SanctumMaximumHonourMedium1",
+          "name": "名誉ある",
+          "text": "名誉の最大値が(17-20)%増加する",
+          "engName": "Honourable",
+          "engText": "(17-20)% increased maximum Honour",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMaximumHonour",
+          "stats": [
+            {
+              "id": "sanctum_max_honour_+%",
+              "min": 17,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "SanctumMaximumHonour"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumMaximumHonourMedium2",
+          "name": "道徳的な",
+          "text": "名誉の最大値が(21-24)%増加する",
+          "engName": "Moral",
+          "engText": "(21-24)% increased maximum Honour",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 40,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMaximumHonour",
+          "stats": [
+            {
+              "id": "sanctum_max_honour_+%",
+              "min": 21,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "SanctumMaximumHonour"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumMaximumHonourMedium3",
+          "name": "高潔な",
+          "text": "名誉の最大値が(25-30)%増加する",
+          "engName": "Principled",
+          "engText": "(25-30)% increased maximum Honour",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 55,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMaximumHonour",
+          "stats": [
+            {
+              "id": "sanctum_max_honour_+%",
+              "min": 25,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "SanctumMaximumHonour"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumMaximumHonourMedium4",
+          "name": "尊敬される",
+          "text": "名誉の最大値が(31-35)%増加する",
+          "engName": "Respected",
+          "engText": "(31-35)% increased maximum Honour",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 67,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMaximumHonour",
+          "stats": [
+            {
+              "id": "sanctum_max_honour_+%",
+              "min": 31,
+              "max": 35
+            }
+          ],
+          "groups": [
+            "SanctumMaximumHonour"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumMaximumHonourMedium5",
+          "name": "尊敬に足る",
+          "text": "名誉の最大値が(36-45)%増加する",
+          "engName": "Venerable",
+          "engText": "(36-45)% increased maximum Honour",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 76,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMaximumHonour",
+          "stats": [
+            {
+              "id": "sanctum_max_honour_+%",
+              "min": 36,
+              "max": 45
+            }
+          ],
+          "groups": [
+            "SanctumMaximumHonour"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SanctumResolveRecovery": [
+        {
+          "key": "SanctumResolveRecovery1",
+          "name": "活力を与える",
+          "text": "名誉の回復量が(16-20)%増加する",
+          "engName": "Revitalising",
+          "engText": "(16-20)% increased Honour restored",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumResolveRecovery",
+          "stats": [
+            {
+              "id": "sanctum_honour_restored_+%",
+              "min": 16,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "SanctumResolveRecovery"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumResolveRecovery2",
+          "name": "激励する",
+          "text": "名誉の回復量が(21-24)%増加する",
+          "engName": "Galvanising",
+          "engText": "(21-24)% increased Honour restored",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 50,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumResolveRecovery",
+          "stats": [
+            {
+              "id": "sanctum_honour_restored_+%",
+              "min": 21,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "SanctumResolveRecovery"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumResolveRecovery3",
+          "name": "英気を与える",
+          "text": "名誉の回復量が(25-29)%増加する",
+          "engName": "Enlivening",
+          "engText": "(25-29)% increased Honour restored",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 70,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumResolveRecovery",
+          "stats": [
+            {
+              "id": "sanctum_honour_restored_+%",
+              "min": 25,
+              "max": 29
+            }
+          ],
+          "groups": [
+            "SanctumResolveRecovery"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumResolveRecovery4",
+          "name": "大胆な",
+          "text": "名誉の回復量が(30-34)%増加する",
+          "engName": "Emboldening",
+          "engText": "(30-34)% increased Honour restored",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumResolveRecovery",
+          "stats": [
+            {
+              "id": "sanctum_honour_restored_+%",
+              "min": 30,
+              "max": 34
+            }
+          ],
+          "groups": [
+            "SanctumResolveRecovery"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumResolveRecovery5",
+          "name": "輝ける",
+          "text": "名誉の回復量が(35-45)%増加する",
+          "engName": "Brightening",
+          "engText": "(35-45)% increased Honour restored",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 80,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumResolveRecovery",
+          "stats": [
+            {
+              "id": "sanctum_honour_restored_+%",
+              "min": 35,
+              "max": 45
+            }
+          ],
+          "groups": [
+            "SanctumResolveRecovery"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SanctumGuardsIncreasedDamageTaken": [
+        {
+          "key": "SanctumGuardsIncreasedDamageTaken1",
+          "name": "違反者の",
+          "text": "レアモンスターが受けるダメージが(11-15)%増加する",
+          "engName": "Transgressor's",
+          "engText": "Rare Monsters take (11-15)% increased Damage",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumGuardsIncreasedDamageTaken",
+          "stats": [
+            {
+              "id": "map_sanctum_guard_damage_taken_+%",
+              "min": 11,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "SanctumGuardsIncreasedDamageTaken"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumGuardsIncreasedDamageTaken2",
+          "name": "侵入者の",
+          "text": "レアモンスターが受けるダメージが(16-20)%増加する",
+          "engName": "Violator's",
+          "engText": "Rare Monsters take (16-20)% increased Damage",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumGuardsIncreasedDamageTaken",
+          "stats": [
+            {
+              "id": "map_sanctum_guard_damage_taken_+%",
+              "min": 16,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "SanctumGuardsIncreasedDamageTaken"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumGuardsIncreasedDamageTaken3",
+          "name": "面汚しの",
+          "text": "レアモンスターが受けるダメージが(21-30)%増加する",
+          "engName": "Disgrace's",
+          "engText": "Rare Monsters take (21-30)% increased Damage",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 78,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumGuardsIncreasedDamageTaken",
+          "stats": [
+            {
+              "id": "map_sanctum_guard_damage_taken_+%",
+              "min": 21,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "SanctumGuardsIncreasedDamageTaken"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SanctumBossIncreasedDamageTaken": [
+        {
+          "key": "SanctumBossIncreasedDamageTaken1",
+          "name": "挑戦者の",
+          "text": "ボスが受けるダメージが(11-15)%増加する",
+          "engName": "Challenger's",
+          "engText": "Bosses take (11-15)% increased Damage",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumBossIncreasedDamageTaken",
+          "stats": [
+            {
+              "id": "map_sanctum_boss_damage_taken_+%",
+              "min": 11,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "SanctumBossIncreasedDamageTaken"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumBossIncreasedDamageTaken2",
+          "name": "簒奪者の",
+          "text": "ボスが受けるダメージが(16-20)%増加する",
+          "engName": "Usurper's",
+          "engText": "Bosses take (16-20)% increased Damage",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumBossIncreasedDamageTaken",
+          "stats": [
+            {
+              "id": "map_sanctum_boss_damage_taken_+%",
+              "min": 16,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "SanctumBossIncreasedDamageTaken"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumBossIncreasedDamageTaken3",
+          "name": "国王殺しの",
+          "text": "ボスが受けるダメージが(21-30)%増加する",
+          "engName": "Regicidal",
+          "engText": "Bosses take (21-30)% increased Damage",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 78,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumBossIncreasedDamageTaken",
+          "stats": [
+            {
+              "id": "map_sanctum_boss_damage_taken_+%",
+              "min": 21,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "SanctumBossIncreasedDamageTaken"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SanctumMerchantExtraOptions": [
+        {
+          "key": "SanctumMerchantExtraOptions1",
+          "name": "多量の",
+          "text": "商人は追加で1個の選択肢を提示する",
+          "engName": "Plentiful",
+          "engText": "The Merchant has an additional Choice",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMerchantExtraOptions",
+          "stats": [
+            {
+              "id": "sanctum_merchant_additional_options",
+              "min": 1,
+              "max": 1
+            }
+          ],
+          "groups": [
+            "SanctumMerchantExtraOptions"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SanctumGuardsReducedDamage": [
+        {
+          "key": "SanctumGuardsReducedDamage1",
+          "name": "防塁の",
+          "text": "レアモンスターのダメージが5%減少する",
+          "engName": "Bulwark",
+          "engText": "Rare Monsters deal 5% reduced Damage",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumGuardsReducedDamage",
+          "stats": [
+            {
+              "id": "map_sanctum_guard_sanctum_damage_+%",
+              "min": -5,
+              "max": -5
+            }
+          ],
+          "groups": [
+            "SanctumGuardsReducedDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumGuardsReducedDamage2",
+          "name": "稜堡の",
+          "text": "レアモンスターのダメージが(7-6)%減少する",
+          "engName": "Bastion",
+          "engText": "Rare Monsters deal (7-6)% reduced Damage",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumGuardsReducedDamage",
+          "stats": [
+            {
+              "id": "map_sanctum_guard_sanctum_damage_+%",
+              "min": -7,
+              "max": -6
+            }
+          ],
+          "groups": [
+            "SanctumGuardsReducedDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumGuardsReducedDamage3",
+          "name": "城塞の",
+          "text": "レアモンスターのダメージが(10-8)%減少する",
+          "engName": "Citadel",
+          "engText": "Rare Monsters deal (10-8)% reduced Damage",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 78,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumGuardsReducedDamage",
+          "stats": [
+            {
+              "id": "map_sanctum_guard_sanctum_damage_+%",
+              "min": -10,
+              "max": -8
+            }
+          ],
+          "groups": [
+            "SanctumGuardsReducedDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SanctumBossReducedDamage": [
+        {
+          "key": "SanctumBossReducedDamage1",
+          "name": "神盾の",
+          "text": "ボスのダメージが5%減少する",
+          "engName": "Aegis",
+          "engText": "Bosses deal 5% reduced Damage",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumBossReducedDamage",
+          "stats": [
+            {
+              "id": "map_sanctum_boss_sanctum_damage_+%",
+              "min": -5,
+              "max": -5
+            }
+          ],
+          "groups": [
+            "SanctumBossReducedDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumBossReducedDamage2",
+          "name": "先鋒の",
+          "text": "ボスのダメージが(7-6)%減少する",
+          "engName": "Vanguard",
+          "engText": "Bosses deal (7-6)% reduced Damage",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumBossReducedDamage",
+          "stats": [
+            {
+              "id": "map_sanctum_boss_sanctum_damage_+%",
+              "min": -7,
+              "max": -6
+            }
+          ],
+          "groups": [
+            "SanctumBossReducedDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumBossReducedDamage3",
+          "name": "ファランクスの",
+          "text": "ボスのダメージが(10-8)%減少する",
+          "engName": "Phalanx",
+          "engText": "Bosses deal (10-8)% reduced Damage",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 78,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumBossReducedDamage",
+          "stats": [
+            {
+              "id": "map_sanctum_boss_sanctum_damage_+%",
+              "min": -10,
+              "max": -8
+            }
+          ],
+          "groups": [
+            "SanctumBossReducedDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ]
+    },
+    "suffix": {
+      "SanctumMerchantReducedCosts": [
+        {
+          "key": "SanctumMerchantReducedCosts1",
+          "name": "慈善の",
+          "text": "商人の価格が(7-6)%減少する",
+          "engName": "of Charity",
+          "engText": "(7-6)% reduced Merchant Prices",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMerchantReducedCosts",
+          "stats": [
+            {
+              "id": "sanctum_merchant_gold_cost_+%",
+              "min": -7,
+              "max": -6
+            }
+          ],
+          "groups": [
+            "SanctumMerchantReducedCosts"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumMerchantReducedCosts2",
+          "name": "外交の",
+          "text": "商人の価格が(10-8)%減少する",
+          "engName": "of Diplomacy",
+          "engText": "(10-8)% reduced Merchant Prices",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 74,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMerchantReducedCosts",
+          "stats": [
+            {
+              "id": "sanctum_merchant_gold_cost_+%",
+              "min": -10,
+              "max": -8
+            }
+          ],
+          "groups": [
+            "SanctumMerchantReducedCosts"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SanctumMaximumResolveOnBossKill": [
+        {
+          "key": "SanctumRestoreHonourOnBossKill1",
+          "name": "与力の",
+          "text": "ボスキル時に(40-59)の名誉を回復する",
+          "engName": "of Empowerment",
+          "engText": "Restore (40-59) Honour on killing a Boss",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMaximumResolveOnBossKill",
+          "stats": [
+            {
+              "id": "sanctum_restore_honour_on_boss_kill",
+              "min": 40,
+              "max": 59
+            }
+          ],
+          "groups": [
+            "SanctumMaximumResolveOnBossKill"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumRestoreHonourOnBossKill2",
+          "name": "優勝者の",
+          "text": "ボスキル時に(60-79)の名誉を回復する",
+          "engName": "of Championship",
+          "engText": "Restore (60-79) Honour on killing a Boss",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 45,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMaximumResolveOnBossKill",
+          "stats": [
+            {
+              "id": "sanctum_restore_honour_on_boss_kill",
+              "min": 60,
+              "max": 79
+            }
+          ],
+          "groups": [
+            "SanctumMaximumResolveOnBossKill"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumRestoreHonourOnBossKill3",
+          "name": "戦勝の",
+          "text": "ボスキル時に(80-99)の名誉を回復する",
+          "engName": "of Victory",
+          "engText": "Restore (80-99) Honour on killing a Boss",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMaximumResolveOnBossKill",
+          "stats": [
+            {
+              "id": "sanctum_restore_honour_on_boss_kill",
+              "min": 80,
+              "max": 99
+            }
+          ],
+          "groups": [
+            "SanctumMaximumResolveOnBossKill"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumRestoreHonourOnBossKill4",
+          "name": "征伐の",
+          "text": "ボスキル時に(100-119)の名誉を回復する",
+          "engName": "of Conquest",
+          "engText": "Restore (100-119) Honour on killing a Boss",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 72,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMaximumResolveOnBossKill",
+          "stats": [
+            {
+              "id": "sanctum_restore_honour_on_boss_kill",
+              "min": 100,
+              "max": 119
+            }
+          ],
+          "groups": [
+            "SanctumMaximumResolveOnBossKill"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumRestoreHonourOnBossKill5",
+          "name": "勝利の",
+          "text": "ボスキル時に(120-150)の名誉を回復する",
+          "engName": "of Triumph",
+          "engText": "Restore (120-150) Honour on killing a Boss",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 78,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMaximumResolveOnBossKill",
+          "stats": [
+            {
+              "id": "sanctum_restore_honour_on_boss_kill",
+              "min": 120,
+              "max": 150
+            }
+          ],
+          "groups": [
+            "SanctumMaximumResolveOnBossKill"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SanctumMaximumResolveOnFountainUse": [
+        {
+          "key": "SanctumRestoreHonourOnFountainUse1",
+          "name": "爽快の",
+          "text": "マラケスの社を拝んだ時に(25-35)の名誉を回復する",
+          "engName": "of Refreshment",
+          "engText": "Restore (25-35) Honour on venerating a Maraketh Shrine",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMaximumResolveOnFountainUse",
+          "stats": [
+            {
+              "id": "sanctum_restore_honour_on_fountain_use",
+              "min": 25,
+              "max": 35
+            }
+          ],
+          "groups": [
+            "SanctumMaximumResolveOnFountainUse"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumRestoreHonourOnFountainUse2",
+          "name": "再起の",
+          "text": "マラケスの社を拝んだ時に(30-39)の名誉を回復する",
+          "engName": "of Convalescence",
+          "engText": "Restore (30-39) Honour on venerating a Maraketh Shrine",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 45,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMaximumResolveOnFountainUse",
+          "stats": [
+            {
+              "id": "sanctum_restore_honour_on_fountain_use",
+              "min": 30,
+              "max": 39
+            }
+          ],
+          "groups": [
+            "SanctumMaximumResolveOnFountainUse"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumRestoreHonourOnFountainUse3",
+          "name": "若さの",
+          "text": "マラケスの社を拝んだ時に(40-49)の名誉を回復する",
+          "engName": "of Youth",
+          "engText": "Restore (40-49) Honour on venerating a Maraketh Shrine",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMaximumResolveOnFountainUse",
+          "stats": [
+            {
+              "id": "sanctum_restore_honour_on_fountain_use",
+              "min": 40,
+              "max": 49
+            }
+          ],
+          "groups": [
+            "SanctumMaximumResolveOnFountainUse"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumRestoreHonourOnFountainUse4",
+          "name": "新鮮さの",
+          "text": "マラケスの社を拝んだ時に(50-59)の名誉を回復する",
+          "engName": "of Freshness",
+          "engText": "Restore (50-59) Honour on venerating a Maraketh Shrine",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 72,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMaximumResolveOnFountainUse",
+          "stats": [
+            {
+              "id": "sanctum_restore_honour_on_fountain_use",
+              "min": 50,
+              "max": 59
+            }
+          ],
+          "groups": [
+            "SanctumMaximumResolveOnFountainUse"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumRestoreHonourOnFountainUse5",
+          "name": "開花の",
+          "text": "マラケスの社を拝んだ時に(60-75)の名誉を回復する",
+          "engName": "of Bloom",
+          "engText": "Restore (60-75) Honour on venerating a Maraketh Shrine",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 78,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMaximumResolveOnFountainUse",
+          "stats": [
+            {
+              "id": "sanctum_restore_honour_on_fountain_use",
+              "min": 60,
+              "max": 75
+            }
+          ],
+          "groups": [
+            "SanctumMaximumResolveOnFountainUse"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SanctumRevealExtraRoomEachFloor": [
+        {
+          "key": "SanctumRevealExtraRoomEachFloor1",
+          "name": "照明の",
+          "text": "試練のマップで部屋が追加で1部屋公開される",
+          "engName": "of Illumination",
+          "engText": "An additional Room is revealed on the Trial Map",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumRevealExtraRoomEachFloor",
+          "stats": [
+            {
+              "id": "sanctum_map_reveal_extra_room_each_floor",
+              "min": 1,
+              "max": 1
+            }
+          ],
+          "groups": [
+            "SanctumRevealExtraRoomEachFloor"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumRevealExtraRoomEachFloor2",
+          "name": "透視の",
+          "text": "試練のマップで部屋が追加で2部屋公開される",
+          "engName": "of Clairvoyance",
+          "engText": "2 additional Rooms are revealed on the Trial Map",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 76,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumRevealExtraRoomEachFloor",
+          "stats": [
+            {
+              "id": "sanctum_map_reveal_extra_room_each_floor",
+              "min": 2,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "SanctumRevealExtraRoomEachFloor"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SanctumHonourResistance": [
+        {
+          "key": "SanctumHonourResistanceMedium1",
+          "name": "価値の",
+          "text": "名誉耐性 +(15-20)%",
+          "engName": "of Worth",
+          "engText": "+(15-20)% to Honour Resistance",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumHonourResistance",
+          "stats": [
+            {
+              "id": "sanctum_honour_resistance_%",
+              "min": 15,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "SanctumHonourResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumHonourResistanceMedium2",
+          "name": "相応しい",
+          "text": "名誉耐性 +(21-25)%",
+          "engName": "of Deserving",
+          "engText": "+(21-25)% to Honour Resistance",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 40,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumHonourResistance",
+          "stats": [
+            {
+              "id": "sanctum_honour_resistance_%",
+              "min": 21,
+              "max": 25
+            }
+          ],
+          "groups": [
+            "SanctumHonourResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumHonourResistanceMedium3",
+          "name": "正当化の",
+          "text": "名誉耐性 +(26-30)%",
+          "engName": "of Justification",
+          "engText": "+(26-30)% to Honour Resistance",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 55,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumHonourResistance",
+          "stats": [
+            {
+              "id": "sanctum_honour_resistance_%",
+              "min": 26,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "SanctumHonourResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumHonourResistanceMedium4",
+          "name": "権利の",
+          "text": "名誉耐性 +(31-35)%",
+          "engName": "of Entitlement",
+          "engText": "+(31-35)% to Honour Resistance",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 67,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumHonourResistance",
+          "stats": [
+            {
+              "id": "sanctum_honour_resistance_%",
+              "min": 31,
+              "max": 35
+            }
+          ],
+          "groups": [
+            "SanctumHonourResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumHonourResistanceMedium5",
+          "name": "長所の",
+          "text": "名誉耐性 +(36-40)%",
+          "engName": "of Merit",
+          "engText": "+(36-40)% to Honour Resistance",
+          "tag": "medium_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 76,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumHonourResistance",
+          "stats": [
+            {
+              "id": "sanctum_honour_resistance_%",
+              "min": 36,
+              "max": 40
+            }
+          ],
+          "groups": [
+            "SanctumHonourResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ]
+    }
+  }
+}

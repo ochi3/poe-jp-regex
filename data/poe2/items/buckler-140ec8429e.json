@@ -1,0 +1,3523 @@
+{
+  "bases": [
+    "Metadata/Items/Armours/Shields/FourShieldDex1",
+    "Metadata/Items/Armours/Shields/FourShieldDex10",
+    "Metadata/Items/Armours/Shields/FourShieldDex10Verisium",
+    "Metadata/Items/Armours/Shields/FourShieldDex11",
+    "Metadata/Items/Armours/Shields/FourShieldDex11Verisium",
+    "Metadata/Items/Armours/Shields/FourShieldDex11VerisiumUnique1",
+    "Metadata/Items/Armours/Shields/FourShieldDex12",
+    "Metadata/Items/Armours/Shields/FourShieldDex12Verisium",
+    "Metadata/Items/Armours/Shields/FourShieldDex12VerisiumUnique1",
+    "Metadata/Items/Armours/Shields/FourShieldDex13",
+    "Metadata/Items/Armours/Shields/FourShieldDex13Verisium",
+    "Metadata/Items/Armours/Shields/FourShieldDex1Verisium",
+    "Metadata/Items/Armours/Shields/FourShieldDex1VerisiumUnique1",
+    "Metadata/Items/Armours/Shields/FourShieldDex2",
+    "Metadata/Items/Armours/Shields/FourShieldDex2Cruel",
+    "Metadata/Items/Armours/Shields/FourShieldDex2Verisium",
+    "Metadata/Items/Armours/Shields/FourShieldDex2VerisiumUnique1",
+    "Metadata/Items/Armours/Shields/FourShieldDex3",
+    "Metadata/Items/Armours/Shields/FourShieldDex3Cruel",
+    "Metadata/Items/Armours/Shields/FourShieldDex3Endgame",
+    "Metadata/Items/Armours/Shields/FourShieldDex3EndgameVerisium",
+    "Metadata/Items/Armours/Shields/FourShieldDex3Verisium",
+    "Metadata/Items/Armours/Shields/FourShieldDex3VerisiumUnique1",
+    "Metadata/Items/Armours/Shields/FourShieldDex4",
+    "Metadata/Items/Armours/Shields/FourShieldDex4Verisium",
+    "Metadata/Items/Armours/Shields/FourShieldDex4VerisiumUnique1",
+    "Metadata/Items/Armours/Shields/FourShieldDex5",
+    "Metadata/Items/Armours/Shields/FourShieldDex5Cruel",
+    "Metadata/Items/Armours/Shields/FourShieldDex5Verisium",
+    "Metadata/Items/Armours/Shields/FourShieldDex5VerisiumUnique1",
+    "Metadata/Items/Armours/Shields/FourShieldDex6",
+    "Metadata/Items/Armours/Shields/FourShieldDex6Cruel",
+    "Metadata/Items/Armours/Shields/FourShieldDex6CruelVerisium",
+    "Metadata/Items/Armours/Shields/FourShieldDex6Endgame",
+    "Metadata/Items/Armours/Shields/FourShieldDex6EndgameVerisium",
+    "Metadata/Items/Armours/Shields/FourShieldDex6Verisium",
+    "Metadata/Items/Armours/Shields/FourShieldDex6VerisiumUnique1",
+    "Metadata/Items/Armours/Shields/FourShieldDex7",
+    "Metadata/Items/Armours/Shields/FourShieldDex7Cruel",
+    "Metadata/Items/Armours/Shields/FourShieldDex7CruelVerisium",
+    "Metadata/Items/Armours/Shields/FourShieldDex7Verisium",
+    "Metadata/Items/Armours/Shields/FourShieldDex8",
+    "Metadata/Items/Armours/Shields/FourShieldDex8Cruel",
+    "Metadata/Items/Armours/Shields/FourShieldDex8CruelVerisium",
+    "Metadata/Items/Armours/Shields/FourShieldDex8Endgame",
+    "Metadata/Items/Armours/Shields/FourShieldDex8EndgameVerisium",
+    "Metadata/Items/Armours/Shields/FourShieldDex8Verisium",
+    "Metadata/Items/Armours/Shields/FourShieldDex9",
+    "Metadata/Items/Armours/Shields/FourShieldDex9Endgame",
+    "Metadata/Items/Armours/Shields/FourShieldDex9EndgameVerisium",
+    "Metadata/Items/Armours/Shields/FourShieldDex9Verisium"
+  ],
+  "mods": {
+    "prefix": {
+      "IncreasedLife": [
+        {
+          "key": "IncreasedLife1",
+          "name": "強健な",
+          "text": "最大ライフ +(10-19)",
+          "engName": "Hale",
+          "engText": "+(10-19) to maximum Life",
+          "tag": "shield",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedLife",
+          "stats": [
+            {
+              "id": "base_maximum_life",
+              "min": 10,
+              "max": 19
+            }
+          ],
+          "groups": [
+            "IncreasedLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "IncreasedLife2",
+          "name": "健康な",
+          "text": "最大ライフ +(20-29)",
+          "engName": "Healthy",
+          "engText": "+(20-29) to maximum Life",
+          "tag": "shield",
+          "generation_type": "prefix",
+          "required_level": 6,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedLife",
+          "stats": [
+            {
+              "id": "base_maximum_life",
+              "min": 20,
+              "max": 29
+            }
+          ],
+          "groups": [
+            "IncreasedLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "IncreasedLife3",
+          "name": "血色良い",
+          "text": "最大ライフ +(30-39)",
+          "engName": "Sanguine",
+          "engText": "+(30-39) to maximum Life",
+          "tag": "shield",
+          "generation_type": "prefix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedLife",
+          "stats": [
+            {
+              "id": "base_maximum_life",
+              "min": 30,
+              "max": 39
+            }
+          ],
+          "groups": [
+            "IncreasedLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "IncreasedLife4",
+          "name": "屈強な",
+          "text": "最大ライフ +(40-59)",
+          "engName": "Stalwart",
+          "engText": "+(40-59) to maximum Life",
+          "tag": "shield",
+          "generation_type": "prefix",
+          "required_level": 24,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedLife",
+          "stats": [
+            {
+              "id": "base_maximum_life",
+              "min": 40,
+              "max": 59
+            }
+          ],
+          "groups": [
+            "IncreasedLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "IncreasedLife5",
+          "name": "頑強な",
+          "text": "最大ライフ +(60-69)",
+          "engName": "Stout",
+          "engText": "+(60-69) to maximum Life",
+          "tag": "shield",
+          "generation_type": "prefix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedLife",
+          "stats": [
+            {
+              "id": "base_maximum_life",
+              "min": 60,
+              "max": 69
+            }
+          ],
+          "groups": [
+            "IncreasedLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "IncreasedLife6",
+          "name": "頑健な",
+          "text": "最大ライフ +(70-84)",
+          "engName": "Robust",
+          "engText": "+(70-84) to maximum Life",
+          "tag": "shield",
+          "generation_type": "prefix",
+          "required_level": 38,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedLife",
+          "stats": [
+            {
+              "id": "base_maximum_life",
+              "min": 70,
+              "max": 84
+            }
+          ],
+          "groups": [
+            "IncreasedLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "IncreasedLife7",
+          "name": "丸々とした",
+          "text": "最大ライフ +(85-99)",
+          "engName": "Rotund",
+          "engText": "+(85-99) to maximum Life",
+          "tag": "shield",
+          "generation_type": "prefix",
+          "required_level": 46,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedLife",
+          "stats": [
+            {
+              "id": "base_maximum_life",
+              "min": 85,
+              "max": 99
+            }
+          ],
+          "groups": [
+            "IncreasedLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "IncreasedLife8",
+          "name": "雄健な",
+          "text": "最大ライフ +(100-119)",
+          "engName": "Virile",
+          "engText": "+(100-119) to maximum Life",
+          "tag": "shield",
+          "generation_type": "prefix",
+          "required_level": 54,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedLife",
+          "stats": [
+            {
+              "id": "base_maximum_life",
+              "min": 100,
+              "max": 119
+            }
+          ],
+          "groups": [
+            "IncreasedLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "IncreasedLife9",
+          "name": "競技者の",
+          "text": "最大ライフ +(120-149)",
+          "engName": "Athlete's",
+          "engText": "+(120-149) to maximum Life",
+          "tag": "shield",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedLife",
+          "stats": [
+            {
+              "id": "base_maximum_life",
+              "min": 120,
+              "max": 149
+            }
+          ],
+          "groups": [
+            "IncreasedLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "IncreasedLife10",
+          "name": "豊かな",
+          "text": "最大ライフ +(150-174)",
+          "engName": "Fecund",
+          "engText": "+(150-174) to maximum Life",
+          "tag": "shield",
+          "generation_type": "prefix",
+          "required_level": 65,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedLife",
+          "stats": [
+            {
+              "id": "base_maximum_life",
+              "min": 150,
+              "max": 174
+            }
+          ],
+          "groups": [
+            "IncreasedLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "IncreasedLife11",
+          "name": "活発な",
+          "text": "最大ライフ +(175-189)",
+          "engName": "Vigorous",
+          "engText": "+(175-189) to maximum Life",
+          "tag": "shield",
+          "generation_type": "prefix",
+          "required_level": 70,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedLife",
+          "stats": [
+            {
+              "id": "base_maximum_life",
+              "min": 175,
+              "max": 189
+            }
+          ],
+          "groups": [
+            "IncreasedLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        }
+      ],
+      "BaseLocalDefences": [
+        {
+          "key": "LocalIncreasedEvasionRating1",
+          "name": "機敏な",
+          "text": "回避力 +(11-18)",
+          "engName": "Agile",
+          "engText": "+(11-18) to Evasion Rating",
+          "tag": "dex_armour",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "BaseLocalDefences",
+          "stats": [
+            {
+              "id": "local_base_evasion_rating",
+              "min": 11,
+              "max": 18
+            }
+          ],
+          "groups": [
+            "BaseLocalDefences"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "evasion"
+          ]
+        },
+        {
+          "key": "LocalIncreasedEvasionRating2",
+          "name": "踊り子の",
+          "text": "回避力 +(19-46)",
+          "engName": "Dancer's",
+          "engText": "+(19-46) to Evasion Rating",
+          "tag": "dex_armour",
+          "generation_type": "prefix",
+          "required_level": 8,
+          "max_level": 100,
+          "weight": 1,
+          "family": "BaseLocalDefences",
+          "stats": [
+            {
+              "id": "local_base_evasion_rating",
+              "min": 19,
+              "max": 46
+            }
+          ],
+          "groups": [
+            "BaseLocalDefences"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "evasion"
+          ]
+        },
+        {
+          "key": "LocalIncreasedEvasionRating3",
+          "name": "軽業師の",
+          "text": "回避力 +(47-66)",
+          "engName": "Acrobat's",
+          "engText": "+(47-66) to Evasion Rating",
+          "tag": "dex_armour",
+          "generation_type": "prefix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "BaseLocalDefences",
+          "stats": [
+            {
+              "id": "local_base_evasion_rating",
+              "min": 47,
+              "max": 66
+            }
+          ],
+          "groups": [
+            "BaseLocalDefences"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "evasion"
+          ]
+        },
+        {
+          "key": "LocalIncreasedEvasionRating4",
+          "name": "素早い",
+          "text": "回避力 +(67-87)",
+          "engName": "Fleet",
+          "engText": "+(67-87) to Evasion Rating",
+          "tag": "dex_armour",
+          "generation_type": "prefix",
+          "required_level": 25,
+          "max_level": 100,
+          "weight": 1,
+          "family": "BaseLocalDefences",
+          "stats": [
+            {
+              "id": "local_base_evasion_rating",
+              "min": 67,
+              "max": 87
+            }
+          ],
+          "groups": [
+            "BaseLocalDefences"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "evasion"
+          ]
+        },
+        {
+          "key": "LocalIncreasedEvasionRating5",
+          "name": "霞んだ",
+          "text": "回避力 +(88-116)",
+          "engName": "Blurred",
+          "engText": "+(88-116) to Evasion Rating",
+          "tag": "dex_armour",
+          "generation_type": "prefix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "BaseLocalDefences",
+          "stats": [
+            {
+              "id": "local_base_evasion_rating",
+              "min": 88,
+              "max": 116
+            }
+          ],
+          "groups": [
+            "BaseLocalDefences"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "evasion"
+          ]
+        },
+        {
+          "key": "LocalIncreasedEvasionRating6",
+          "name": "異相の",
+          "text": "回避力 +(117-146)",
+          "engName": "Phased",
+          "engText": "+(117-146) to Evasion Rating",
+          "tag": "dex_armour",
+          "generation_type": "prefix",
+          "required_level": 46,
+          "max_level": 100,
+          "weight": 1,
+          "family": "BaseLocalDefences",
+          "stats": [
+            {
+              "id": "local_base_evasion_rating",
+              "min": 117,
+              "max": 146
+            }
+          ],
+          "groups": [
+            "BaseLocalDefences"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "evasion"
+          ]
+        },
+        {
+          "key": "LocalIncreasedEvasionRating7_",
+          "name": "霧状の",
+          "text": "回避力 +(147-176)",
+          "engName": "Vaporous",
+          "engText": "+(147-176) to Evasion Rating",
+          "tag": "dex_armour",
+          "generation_type": "prefix",
+          "required_level": 54,
+          "max_level": 100,
+          "weight": 1,
+          "family": "BaseLocalDefences",
+          "stats": [
+            {
+              "id": "local_base_evasion_rating",
+              "min": 147,
+              "max": 176
+            }
+          ],
+          "groups": [
+            "BaseLocalDefences"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "evasion"
+          ]
+        },
+        {
+          "key": "LocalIncreasedEvasionRating8",
+          "name": "捕らえがたい",
+          "text": "回避力 +(177-207)",
+          "engName": "Elusory",
+          "engText": "+(177-207) to Evasion Rating",
+          "tag": "dex_armour",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "BaseLocalDefences",
+          "stats": [
+            {
+              "id": "local_base_evasion_rating",
+              "min": 177,
+              "max": 207
+            }
+          ],
+          "groups": [
+            "BaseLocalDefences"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "evasion"
+          ]
+        },
+        {
+          "key": "LocalIncreasedEvasionRating9___",
+          "name": "巧妙な",
+          "text": "回避力 +(208-234)",
+          "engName": "Adroit",
+          "engText": "+(208-234) to Evasion Rating",
+          "tag": "dex_armour",
+          "generation_type": "prefix",
+          "required_level": 65,
+          "max_level": 100,
+          "weight": 1,
+          "family": "BaseLocalDefences",
+          "stats": [
+            {
+              "id": "local_base_evasion_rating",
+              "min": 208,
+              "max": 234
+            }
+          ],
+          "groups": [
+            "BaseLocalDefences"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "evasion"
+          ]
+        },
+        {
+          "key": "LocalIncreasedEvasionRating10",
+          "name": "俊敏な",
+          "text": "回避力 +(235-261)",
+          "engName": "Lissome",
+          "engText": "+(235-261) to Evasion Rating",
+          "tag": "dex_armour",
+          "generation_type": "prefix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "BaseLocalDefences",
+          "stats": [
+            {
+              "id": "local_base_evasion_rating",
+              "min": 235,
+              "max": 261
+            }
+          ],
+          "groups": [
+            "BaseLocalDefences"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "evasion"
+          ]
+        }
+      ],
+      "DefencesPercent": [
+        {
+          "key": "LocalIncreasedEvasionRatingPercent1",
+          "name": "陰の",
+          "text": "回避力が(15-26)%増加する",
+          "engName": "Shade's",
+          "engText": "(15-26)% increased Evasion Rating",
+          "tag": "dex_armour",
+          "generation_type": "prefix",
+          "required_level": 2,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DefencesPercent",
+          "stats": [
+            {
+              "id": "local_evasion_rating_+%",
+              "min": 15,
+              "max": 26
+            }
+          ],
+          "groups": [
+            "DefencesPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "evasion"
+          ]
+        },
+        {
+          "key": "LocalIncreasedEvasionRatingPercent2",
+          "name": "幽霊の",
+          "text": "回避力が(27-42)%増加する",
+          "engName": "Ghost's",
+          "engText": "(27-42)% increased Evasion Rating",
+          "tag": "dex_armour",
+          "generation_type": "prefix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DefencesPercent",
+          "stats": [
+            {
+              "id": "local_evasion_rating_+%",
+              "min": 27,
+              "max": 42
+            }
+          ],
+          "groups": [
+            "DefencesPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "evasion"
+          ]
+        },
+        {
+          "key": "LocalIncreasedEvasionRatingPercent3",
+          "name": "幽鬼の",
+          "text": "回避力が(43-55)%増加する",
+          "engName": "Spectre's",
+          "engText": "(43-55)% increased Evasion Rating",
+          "tag": "dex_armour",
+          "generation_type": "prefix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DefencesPercent",
+          "stats": [
+            {
+              "id": "local_evasion_rating_+%",
+              "min": 43,
+              "max": 55
+            }
+          ],
+          "groups": [
+            "DefencesPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "evasion"
+          ]
+        },
+        {
+          "key": "LocalIncreasedEvasionRatingPercent4",
+          "name": "悪霊の",
+          "text": "回避力が(56-67)%増加する",
+          "engName": "Wraith's",
+          "engText": "(56-67)% increased Evasion Rating",
+          "tag": "dex_armour",
+          "generation_type": "prefix",
+          "required_level": 46,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DefencesPercent",
+          "stats": [
+            {
+              "id": "local_evasion_rating_+%",
+              "min": 56,
+              "max": 67
+            }
+          ],
+          "groups": [
+            "DefencesPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "evasion"
+          ]
+        },
+        {
+          "key": "LocalIncreasedEvasionRatingPercent5",
+          "name": "幻想の",
+          "text": "回避力が(68-79)%増加する",
+          "engName": "Phantasm's",
+          "engText": "(68-79)% increased Evasion Rating",
+          "tag": "dex_armour",
+          "generation_type": "prefix",
+          "required_level": 54,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DefencesPercent",
+          "stats": [
+            {
+              "id": "local_evasion_rating_+%",
+              "min": 68,
+              "max": 79
+            }
+          ],
+          "groups": [
+            "DefencesPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "evasion"
+          ]
+        },
+        {
+          "key": "LocalIncreasedEvasionRatingPercent6",
+          "name": "悪夢の",
+          "text": "回避力が(80-91)%増加する",
+          "engName": "Nightmare's",
+          "engText": "(80-91)% increased Evasion Rating",
+          "tag": "dex_armour",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DefencesPercent",
+          "stats": [
+            {
+              "id": "local_evasion_rating_+%",
+              "min": 80,
+              "max": 91
+            }
+          ],
+          "groups": [
+            "DefencesPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "evasion"
+          ]
+        },
+        {
+          "key": "LocalIncreasedEvasionRatingPercent7",
+          "name": "蜃気楼の",
+          "text": "回避力が(92-100)%増加する",
+          "engName": "Mirage's",
+          "engText": "(92-100)% increased Evasion Rating",
+          "tag": "dex_armour",
+          "generation_type": "prefix",
+          "required_level": 65,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DefencesPercent",
+          "stats": [
+            {
+              "id": "local_evasion_rating_+%",
+              "min": 92,
+              "max": 100
+            }
+          ],
+          "groups": [
+            "DefencesPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "evasion"
+          ]
+        },
+        {
+          "key": "LocalIncreasedEvasionRatingPercent8",
+          "name": "幻術の",
+          "text": "回避力が(101-110)%増加する",
+          "engName": "Illusion's",
+          "engText": "(101-110)% increased Evasion Rating",
+          "tag": "shield",
+          "generation_type": "prefix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DefencesPercent",
+          "stats": [
+            {
+              "id": "local_evasion_rating_+%",
+              "min": 101,
+              "max": 110
+            }
+          ],
+          "groups": [
+            "DefencesPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "evasion"
+          ]
+        }
+      ],
+      "DefencesPercentAndStunThreshold": [
+        {
+          "key": "LocalEvasionAndStunThreshold1",
+          "name": "蚊の",
+          "text": "回避力が(6-13)%増加する\nスタン閾値 +(8-13)",
+          "engName": "Mosquito's",
+          "engText": "(6-13)% increased Evasion Rating\n+(8-13) to Stun Threshold",
+          "tag": "dex_armour",
+          "generation_type": "prefix",
+          "required_level": 10,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DefencesPercentAndStunThreshold",
+          "stats": [
+            {
+              "id": "local_evasion_rating_+%",
+              "min": 6,
+              "max": 13
+            },
+            {
+              "id": "stun_threshold_+",
+              "min": 8,
+              "max": 13
+            }
+          ],
+          "groups": [
+            "DefencesPercentAndStunThreshold"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "LocalEvasionAndStunThreshold2",
+          "name": "蛾の",
+          "text": "回避力が(14-20)%増加する\nスタン閾値 +(14-24)",
+          "engName": "Moth's",
+          "engText": "(14-20)% increased Evasion Rating\n+(14-24) to Stun Threshold",
+          "tag": "dex_armour",
+          "generation_type": "prefix",
+          "required_level": 19,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DefencesPercentAndStunThreshold",
+          "stats": [
+            {
+              "id": "local_evasion_rating_+%",
+              "min": 14,
+              "max": 20
+            },
+            {
+              "id": "stun_threshold_+",
+              "min": 14,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "DefencesPercentAndStunThreshold"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "LocalEvasionAndStunThreshold3",
+          "name": "蝶の",
+          "text": "回避力が(21-26)%増加する\nスタン閾値 +(25-40)",
+          "engName": "Butterfly's",
+          "engText": "(21-26)% increased Evasion Rating\n+(25-40) to Stun Threshold",
+          "tag": "dex_armour",
+          "generation_type": "prefix",
+          "required_level": 38,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DefencesPercentAndStunThreshold",
+          "stats": [
+            {
+              "id": "local_evasion_rating_+%",
+              "min": 21,
+              "max": 26
+            },
+            {
+              "id": "stun_threshold_+",
+              "min": 25,
+              "max": 40
+            }
+          ],
+          "groups": [
+            "DefencesPercentAndStunThreshold"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "LocalEvasionAndStunThreshold4",
+          "name": "スズメバチの",
+          "text": "回避力が(27-32)%増加する\nスタン閾値 +(41-63)",
+          "engName": "Wasp's",
+          "engText": "(27-32)% increased Evasion Rating\n+(41-63) to Stun Threshold",
+          "tag": "dex_armour",
+          "generation_type": "prefix",
+          "required_level": 48,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DefencesPercentAndStunThreshold",
+          "stats": [
+            {
+              "id": "local_evasion_rating_+%",
+              "min": 27,
+              "max": 32
+            },
+            {
+              "id": "stun_threshold_+",
+              "min": 41,
+              "max": 63
+            }
+          ],
+          "groups": [
+            "DefencesPercentAndStunThreshold"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "LocalEvasionAndStunThreshold5",
+          "name": "蜻蛉の",
+          "text": "回避力が(33-38)%増加する\nスタン閾値 +(64-94)",
+          "engName": "Dragonfly's",
+          "engText": "(33-38)% increased Evasion Rating\n+(64-94) to Stun Threshold",
+          "tag": "dex_armour",
+          "generation_type": "prefix",
+          "required_level": 63,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DefencesPercentAndStunThreshold",
+          "stats": [
+            {
+              "id": "local_evasion_rating_+%",
+              "min": 33,
+              "max": 38
+            },
+            {
+              "id": "stun_threshold_+",
+              "min": 64,
+              "max": 94
+            }
+          ],
+          "groups": [
+            "DefencesPercentAndStunThreshold"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "LocalEvasionAndStunThreshold6",
+          "name": "ハチドリの",
+          "text": "回避力が(39-42)%増加する\nスタン閾値 +(95-136)",
+          "engName": "Hummingbird's",
+          "engText": "(39-42)% increased Evasion Rating\n+(95-136) to Stun Threshold",
+          "tag": "dex_armour",
+          "generation_type": "prefix",
+          "required_level": 74,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DefencesPercentAndStunThreshold",
+          "stats": [
+            {
+              "id": "local_evasion_rating_+%",
+              "min": 39,
+              "max": 42
+            },
+            {
+              "id": "stun_threshold_+",
+              "min": 95,
+              "max": 136
+            }
+          ],
+          "groups": [
+            "DefencesPercentAndStunThreshold"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "Thorns": [
+        {
+          "key": "AttackerTakesDamage1",
+          "name": "有棘の",
+          "text": "(1-2)から(3-4)の物理棘ダメージ",
+          "engName": "Thorny",
+          "engText": "(1-2) to (3-4) Physical Thorns damage",
+          "tag": "shield",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Thorns",
+          "stats": [
+            {
+              "id": "thorns_minimum_base_physical_damage",
+              "min": 1,
+              "max": 2
+            },
+            {
+              "id": "thorns_maximum_base_physical_damage",
+              "min": 3,
+              "max": 4
+            }
+          ],
+          "groups": [
+            "Thorns"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "physical_damage",
+            "damage",
+            "physical"
+          ]
+        },
+        {
+          "key": "AttackerTakesDamage2",
+          "name": "棘のある",
+          "text": "(5-7)から(7-10)の物理棘ダメージ",
+          "engName": "Spiny",
+          "engText": "(5-7) to (7-10) Physical Thorns damage",
+          "tag": "shield",
+          "generation_type": "prefix",
+          "required_level": 10,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Thorns",
+          "stats": [
+            {
+              "id": "thorns_minimum_base_physical_damage",
+              "min": 5,
+              "max": 7
+            },
+            {
+              "id": "thorns_maximum_base_physical_damage",
+              "min": 7,
+              "max": 10
+            }
+          ],
+          "groups": [
+            "Thorns"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "physical_damage",
+            "damage",
+            "physical"
+          ]
+        },
+        {
+          "key": "AttackerTakesDamage3",
+          "name": "有刺の",
+          "text": "(11-16)から(17-23)の物理棘ダメージ",
+          "engName": "Barbed",
+          "engText": "(11-16) to (17-23) Physical Thorns damage",
+          "tag": "shield",
+          "generation_type": "prefix",
+          "required_level": 19,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Thorns",
+          "stats": [
+            {
+              "id": "thorns_minimum_base_physical_damage",
+              "min": 11,
+              "max": 16
+            },
+            {
+              "id": "thorns_maximum_base_physical_damage",
+              "min": 17,
+              "max": 23
+            }
+          ],
+          "groups": [
+            "Thorns"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "physical_damage",
+            "damage",
+            "physical"
+          ]
+        },
+        {
+          "key": "AttackerTakesDamage4",
+          "name": "尖った",
+          "text": "(24-35)から(36-53)の物理棘ダメージ",
+          "engName": "Pointed",
+          "engText": "(24-35) to (36-53) Physical Thorns damage",
+          "tag": "shield",
+          "generation_type": "prefix",
+          "required_level": 38,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Thorns",
+          "stats": [
+            {
+              "id": "thorns_minimum_base_physical_damage",
+              "min": 24,
+              "max": 35
+            },
+            {
+              "id": "thorns_maximum_base_physical_damage",
+              "min": 36,
+              "max": 53
+            }
+          ],
+          "groups": [
+            "Thorns"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "physical_damage",
+            "damage",
+            "physical"
+          ]
+        },
+        {
+          "key": "AttackerTakesDamage5",
+          "name": "有棘の",
+          "text": "(40-60)から(61-92)の物理棘ダメージ",
+          "engName": "Spiked",
+          "engText": "(40-60) to (61-92) Physical Thorns damage",
+          "tag": "shield",
+          "generation_type": "prefix",
+          "required_level": 48,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Thorns",
+          "stats": [
+            {
+              "id": "thorns_minimum_base_physical_damage",
+              "min": 40,
+              "max": 60
+            },
+            {
+              "id": "thorns_maximum_base_physical_damage",
+              "min": 61,
+              "max": 92
+            }
+          ],
+          "groups": [
+            "Thorns"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "physical_damage",
+            "damage",
+            "physical"
+          ]
+        },
+        {
+          "key": "AttackerTakesDamage6",
+          "name": "刃の",
+          "text": "(64-97)から(98-145)の物理棘ダメージ",
+          "engName": "Edged",
+          "engText": "(64-97) to (98-145) Physical Thorns damage",
+          "tag": "shield",
+          "generation_type": "prefix",
+          "required_level": 63,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Thorns",
+          "stats": [
+            {
+              "id": "thorns_minimum_base_physical_damage",
+              "min": 64,
+              "max": 97
+            },
+            {
+              "id": "thorns_maximum_base_physical_damage",
+              "min": 98,
+              "max": 145
+            }
+          ],
+          "groups": [
+            "Thorns"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "physical_damage",
+            "damage",
+            "physical"
+          ]
+        },
+        {
+          "key": "AttackerTakesDamage7",
+          "name": "鋸状の",
+          "text": "(101-151)から(152-220)の物理棘ダメージ",
+          "engName": "Jagged",
+          "engText": "(101-151) to (152-220) Physical Thorns damage",
+          "tag": "shield",
+          "generation_type": "prefix",
+          "required_level": 74,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Thorns",
+          "stats": [
+            {
+              "id": "thorns_minimum_base_physical_damage",
+              "min": 101,
+              "max": 151
+            },
+            {
+              "id": "thorns_maximum_base_physical_damage",
+              "min": 152,
+              "max": 220
+            }
+          ],
+          "groups": [
+            "Thorns"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "physical_damage",
+            "damage",
+            "physical"
+          ]
+        }
+      ],
+      "IncreasedShieldBlockPercentage": [
+        {
+          "key": "LocalBlockChance1",
+          "name": "不動の",
+          "text": "ブロック率が(15-19)%増加する",
+          "engName": "Steadfast",
+          "engText": "(15-19)% increased Block chance",
+          "tag": "shield",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedShieldBlockPercentage",
+          "stats": [
+            {
+              "id": "local_block_chance_+%",
+              "min": 15,
+              "max": 19
+            }
+          ],
+          "groups": [
+            "IncreasedShieldBlockPercentage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "block"
+          ]
+        },
+        {
+          "key": "LocalBlockChance2",
+          "name": "不休の",
+          "text": "ブロック率が(20-24)%増加する",
+          "engName": "Unrelenting",
+          "engText": "(20-24)% increased Block chance",
+          "tag": "shield",
+          "generation_type": "prefix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedShieldBlockPercentage",
+          "stats": [
+            {
+              "id": "local_block_chance_+%",
+              "min": 20,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "IncreasedShieldBlockPercentage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "block"
+          ]
+        },
+        {
+          "key": "LocalBlockChance3",
+          "name": "断固たる",
+          "text": "ブロック率が(25-30)%増加する",
+          "engName": "Adamant",
+          "engText": "(25-30)% increased Block chance",
+          "tag": "shield",
+          "generation_type": "prefix",
+          "required_level": 65,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedShieldBlockPercentage",
+          "stats": [
+            {
+              "id": "local_block_chance_+%",
+              "min": 25,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "IncreasedShieldBlockPercentage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "block"
+          ]
+        }
+      ]
+    },
+    "suffix": {
+      "Dexterity": [
+        {
+          "key": "Dexterity1",
+          "name": "マングースの",
+          "text": "器用さ +(5-8)",
+          "engName": "of the Mongoose",
+          "engText": "+(5-8) to Dexterity",
+          "tag": "dex_armour",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Dexterity",
+          "stats": [
+            {
+              "id": "additional_dexterity",
+              "min": 5,
+              "max": 8
+            }
+          ],
+          "groups": [
+            "Dexterity"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Dexterity2",
+          "name": "リンクスの",
+          "text": "器用さ +(9-12)",
+          "engName": "of the Lynx",
+          "engText": "+(9-12) to Dexterity",
+          "tag": "dex_armour",
+          "generation_type": "suffix",
+          "required_level": 11,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Dexterity",
+          "stats": [
+            {
+              "id": "additional_dexterity",
+              "min": 9,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "Dexterity"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Dexterity3",
+          "name": "狐の",
+          "text": "器用さ +(13-16)",
+          "engName": "of the Fox",
+          "engText": "+(13-16) to Dexterity",
+          "tag": "dex_armour",
+          "generation_type": "suffix",
+          "required_level": 22,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Dexterity",
+          "stats": [
+            {
+              "id": "additional_dexterity",
+              "min": 13,
+              "max": 16
+            }
+          ],
+          "groups": [
+            "Dexterity"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Dexterity4",
+          "name": "隼の",
+          "text": "器用さ +(17-20)",
+          "engName": "of the Falcon",
+          "engText": "+(17-20) to Dexterity",
+          "tag": "dex_armour",
+          "generation_type": "suffix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Dexterity",
+          "stats": [
+            {
+              "id": "additional_dexterity",
+              "min": 17,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "Dexterity"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Dexterity5",
+          "name": "パンサーの",
+          "text": "器用さ +(21-24)",
+          "engName": "of the Panther",
+          "engText": "+(21-24) to Dexterity",
+          "tag": "dex_armour",
+          "generation_type": "suffix",
+          "required_level": 44,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Dexterity",
+          "stats": [
+            {
+              "id": "additional_dexterity",
+              "min": 21,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "Dexterity"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Dexterity6",
+          "name": "豹の",
+          "text": "器用さ +(25-27)",
+          "engName": "of the Leopard",
+          "engText": "+(25-27) to Dexterity",
+          "tag": "dex_armour",
+          "generation_type": "suffix",
+          "required_level": 55,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Dexterity",
+          "stats": [
+            {
+              "id": "additional_dexterity",
+              "min": 25,
+              "max": 27
+            }
+          ],
+          "groups": [
+            "Dexterity"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Dexterity7",
+          "name": "ジャガーの",
+          "text": "器用さ +(28-30)",
+          "engName": "of the Jaguar",
+          "engText": "+(28-30) to Dexterity",
+          "tag": "dex_armour",
+          "generation_type": "suffix",
+          "required_level": 66,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Dexterity",
+          "stats": [
+            {
+              "id": "additional_dexterity",
+              "min": 28,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "Dexterity"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Dexterity8",
+          "name": "幻像の",
+          "text": "器用さ +(31-33)",
+          "engName": "of the Phantom",
+          "engText": "+(31-33) to Dexterity",
+          "tag": "dex_armour",
+          "generation_type": "suffix",
+          "required_level": 74,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Dexterity",
+          "stats": [
+            {
+              "id": "additional_dexterity",
+              "min": 31,
+              "max": 33
+            }
+          ],
+          "groups": [
+            "Dexterity"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        }
+      ],
+      "FireResistance": [
+        {
+          "key": "FireResist1",
+          "name": "仔竜の",
+          "text": "火耐性 +(6-10)%",
+          "engName": "of the Whelpling",
+          "engText": "+(6-10)% to Fire Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireResistance",
+          "stats": [
+            {
+              "id": "base_fire_damage_resistance_%",
+              "min": 6,
+              "max": 10
+            }
+          ],
+          "groups": [
+            "FireResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "fire_resistance",
+            "elemental",
+            "fire",
+            "resistance"
+          ]
+        },
+        {
+          "key": "FireResist2",
+          "name": "サラマンダーの",
+          "text": "火耐性 +(11-15)%",
+          "engName": "of the Salamander",
+          "engText": "+(11-15)% to Fire Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 12,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireResistance",
+          "stats": [
+            {
+              "id": "base_fire_damage_resistance_%",
+              "min": 11,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "FireResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "fire_resistance",
+            "elemental",
+            "fire",
+            "resistance"
+          ]
+        },
+        {
+          "key": "FireResist3",
+          "name": "ドレイクの",
+          "text": "火耐性 +(16-20)%",
+          "engName": "of the Drake",
+          "engText": "+(16-20)% to Fire Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 24,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireResistance",
+          "stats": [
+            {
+              "id": "base_fire_damage_resistance_%",
+              "min": 16,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "FireResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "fire_resistance",
+            "elemental",
+            "fire",
+            "resistance"
+          ]
+        },
+        {
+          "key": "FireResist4",
+          "name": "窯の",
+          "text": "火耐性 +(21-25)%",
+          "engName": "of the Kiln",
+          "engText": "+(21-25)% to Fire Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 36,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireResistance",
+          "stats": [
+            {
+              "id": "base_fire_damage_resistance_%",
+              "min": 21,
+              "max": 25
+            }
+          ],
+          "groups": [
+            "FireResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "fire_resistance",
+            "elemental",
+            "fire",
+            "resistance"
+          ]
+        },
+        {
+          "key": "FireResist5",
+          "name": "炉の",
+          "text": "火耐性 +(26-30)%",
+          "engName": "of the Furnace",
+          "engText": "+(26-30)% to Fire Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 48,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireResistance",
+          "stats": [
+            {
+              "id": "base_fire_damage_resistance_%",
+              "min": 26,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "FireResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "fire_resistance",
+            "elemental",
+            "fire",
+            "resistance"
+          ]
+        },
+        {
+          "key": "FireResist6",
+          "name": "火山の",
+          "text": "火耐性 +(31-35)%",
+          "engName": "of the Volcano",
+          "engText": "+(31-35)% to Fire Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireResistance",
+          "stats": [
+            {
+              "id": "base_fire_damage_resistance_%",
+              "min": 31,
+              "max": 35
+            }
+          ],
+          "groups": [
+            "FireResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "fire_resistance",
+            "elemental",
+            "fire",
+            "resistance"
+          ]
+        },
+        {
+          "key": "FireResist7",
+          "name": "マグマの",
+          "text": "火耐性 +(36-40)%",
+          "engName": "of Magma",
+          "engText": "+(36-40)% to Fire Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 71,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireResistance",
+          "stats": [
+            {
+              "id": "base_fire_damage_resistance_%",
+              "min": 36,
+              "max": 40
+            }
+          ],
+          "groups": [
+            "FireResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "fire_resistance",
+            "elemental",
+            "fire",
+            "resistance"
+          ]
+        },
+        {
+          "key": "FireResist8",
+          "name": "ツティオシュの",
+          "text": "火耐性 +(41-45)%",
+          "engName": "of Tzteosh",
+          "engText": "+(41-45)% to Fire Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 82,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireResistance",
+          "stats": [
+            {
+              "id": "base_fire_damage_resistance_%",
+              "min": 41,
+              "max": 45
+            }
+          ],
+          "groups": [
+            "FireResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "fire_resistance",
+            "elemental",
+            "fire",
+            "resistance"
+          ]
+        }
+      ],
+      "ColdResistance": [
+        {
+          "key": "ColdResist1",
+          "name": "アシカの",
+          "text": "冷気耐性 +(6-10)%",
+          "engName": "of the Seal",
+          "engText": "+(6-10)% to Cold Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdResistance",
+          "stats": [
+            {
+              "id": "base_cold_damage_resistance_%",
+              "min": 6,
+              "max": 10
+            }
+          ],
+          "groups": [
+            "ColdResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "elemental",
+            "cold",
+            "resistance"
+          ]
+        },
+        {
+          "key": "ColdResist2",
+          "name": "ペンギンの",
+          "text": "冷気耐性 +(11-15)%",
+          "engName": "of the Penguin",
+          "engText": "+(11-15)% to Cold Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 14,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdResistance",
+          "stats": [
+            {
+              "id": "base_cold_damage_resistance_%",
+              "min": 11,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "ColdResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "elemental",
+            "cold",
+            "resistance"
+          ]
+        },
+        {
+          "key": "ColdResist3",
+          "name": "イッカクの",
+          "text": "冷気耐性 +(16-20)%",
+          "engName": "of the Narwhal",
+          "engText": "+(16-20)% to Cold Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 26,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdResistance",
+          "stats": [
+            {
+              "id": "base_cold_damage_resistance_%",
+              "min": 16,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "ColdResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "elemental",
+            "cold",
+            "resistance"
+          ]
+        },
+        {
+          "key": "ColdResist4",
+          "name": "イエティの",
+          "text": "冷気耐性 +(21-25)%",
+          "engName": "of the Yeti",
+          "engText": "+(21-25)% to Cold Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 38,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdResistance",
+          "stats": [
+            {
+              "id": "base_cold_damage_resistance_%",
+              "min": 21,
+              "max": 25
+            }
+          ],
+          "groups": [
+            "ColdResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "elemental",
+            "cold",
+            "resistance"
+          ]
+        },
+        {
+          "key": "ColdResist5",
+          "name": "セイウチの",
+          "text": "冷気耐性 +(26-30)%",
+          "engName": "of the Walrus",
+          "engText": "+(26-30)% to Cold Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 50,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdResistance",
+          "stats": [
+            {
+              "id": "base_cold_damage_resistance_%",
+              "min": 26,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "ColdResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "elemental",
+            "cold",
+            "resistance"
+          ]
+        },
+        {
+          "key": "ColdResist6",
+          "name": "ホッキョクグマの",
+          "text": "冷気耐性 +(31-35)%",
+          "engName": "of the Polar Bear",
+          "engText": "+(31-35)% to Cold Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdResistance",
+          "stats": [
+            {
+              "id": "base_cold_damage_resistance_%",
+              "min": 31,
+              "max": 35
+            }
+          ],
+          "groups": [
+            "ColdResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "elemental",
+            "cold",
+            "resistance"
+          ]
+        },
+        {
+          "key": "ColdResist7",
+          "name": "氷の",
+          "text": "冷気耐性 +(36-40)%",
+          "engName": "of the Ice",
+          "engText": "+(36-40)% to Cold Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 71,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdResistance",
+          "stats": [
+            {
+              "id": "base_cold_damage_resistance_%",
+              "min": 36,
+              "max": 40
+            }
+          ],
+          "groups": [
+            "ColdResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "elemental",
+            "cold",
+            "resistance"
+          ]
+        },
+        {
+          "key": "ColdResist8",
+          "name": "ハーストの",
+          "text": "冷気耐性 +(41-45)%",
+          "engName": "of Haast",
+          "engText": "+(41-45)% to Cold Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 82,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdResistance",
+          "stats": [
+            {
+              "id": "base_cold_damage_resistance_%",
+              "min": 41,
+              "max": 45
+            }
+          ],
+          "groups": [
+            "ColdResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "elemental",
+            "cold",
+            "resistance"
+          ]
+        }
+      ],
+      "LightningResistance": [
+        {
+          "key": "LightningResist1",
+          "name": "雲の",
+          "text": "雷耐性 +(6-10)%",
+          "engName": "of the Cloud",
+          "engText": "+(6-10)% to Lightning Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningResistance",
+          "stats": [
+            {
+              "id": "base_lightning_damage_resistance_%",
+              "min": 6,
+              "max": 10
+            }
+          ],
+          "groups": [
+            "LightningResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "lightning_resistance",
+            "elemental",
+            "lightning",
+            "resistance"
+          ]
+        },
+        {
+          "key": "LightningResist2",
+          "name": "スコールの",
+          "text": "雷耐性 +(11-15)%",
+          "engName": "of the Squall",
+          "engText": "+(11-15)% to Lightning Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 13,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningResistance",
+          "stats": [
+            {
+              "id": "base_lightning_damage_resistance_%",
+              "min": 11,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "LightningResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "lightning_resistance",
+            "elemental",
+            "lightning",
+            "resistance"
+          ]
+        },
+        {
+          "key": "LightningResist3",
+          "name": "嵐の",
+          "text": "雷耐性 +(16-20)%",
+          "engName": "of the Storm",
+          "engText": "+(16-20)% to Lightning Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 25,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningResistance",
+          "stats": [
+            {
+              "id": "base_lightning_damage_resistance_%",
+              "min": 16,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "LightningResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "lightning_resistance",
+            "elemental",
+            "lightning",
+            "resistance"
+          ]
+        },
+        {
+          "key": "LightningResist4",
+          "name": "雷雲の",
+          "text": "雷耐性 +(21-25)%",
+          "engName": "of the Thunderhead",
+          "engText": "+(21-25)% to Lightning Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 37,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningResistance",
+          "stats": [
+            {
+              "id": "base_lightning_damage_resistance_%",
+              "min": 21,
+              "max": 25
+            }
+          ],
+          "groups": [
+            "LightningResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "lightning_resistance",
+            "elemental",
+            "lightning",
+            "resistance"
+          ]
+        },
+        {
+          "key": "LightningResist5",
+          "name": "雷雨の",
+          "text": "雷耐性 +(26-30)%",
+          "engName": "of the Tempest",
+          "engText": "+(26-30)% to Lightning Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 49,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningResistance",
+          "stats": [
+            {
+              "id": "base_lightning_damage_resistance_%",
+              "min": 26,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "LightningResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "lightning_resistance",
+            "elemental",
+            "lightning",
+            "resistance"
+          ]
+        },
+        {
+          "key": "LightningResist6",
+          "name": "大渦の",
+          "text": "雷耐性 +(31-35)%",
+          "engName": "of the Maelstrom",
+          "engText": "+(31-35)% to Lightning Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningResistance",
+          "stats": [
+            {
+              "id": "base_lightning_damage_resistance_%",
+              "min": 31,
+              "max": 35
+            }
+          ],
+          "groups": [
+            "LightningResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "lightning_resistance",
+            "elemental",
+            "lightning",
+            "resistance"
+          ]
+        },
+        {
+          "key": "LightningResist7",
+          "name": "雷の",
+          "text": "雷耐性 +(36-40)%",
+          "engName": "of the Lightning",
+          "engText": "+(36-40)% to Lightning Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 71,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningResistance",
+          "stats": [
+            {
+              "id": "base_lightning_damage_resistance_%",
+              "min": 36,
+              "max": 40
+            }
+          ],
+          "groups": [
+            "LightningResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "lightning_resistance",
+            "elemental",
+            "lightning",
+            "resistance"
+          ]
+        },
+        {
+          "key": "LightningResist8",
+          "name": "エフィジの",
+          "text": "雷耐性 +(41-45)%",
+          "engName": "of Ephij",
+          "engText": "+(41-45)% to Lightning Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 82,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningResistance",
+          "stats": [
+            {
+              "id": "base_lightning_damage_resistance_%",
+              "min": 41,
+              "max": 45
+            }
+          ],
+          "groups": [
+            "LightningResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "lightning_resistance",
+            "elemental",
+            "lightning",
+            "resistance"
+          ]
+        }
+      ],
+      "ChaosResistance": [
+        {
+          "key": "ChaosResist1",
+          "name": "迷い子の",
+          "text": "混沌耐性 +(4-7)%",
+          "engName": "of the Lost",
+          "engText": "+(4-7)% to Chaos Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ChaosResistance",
+          "stats": [
+            {
+              "id": "base_chaos_damage_resistance_%",
+              "min": 4,
+              "max": 7
+            }
+          ],
+          "groups": [
+            "ChaosResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "chaos_resistance",
+            "chaos",
+            "resistance"
+          ]
+        },
+        {
+          "key": "ChaosResist2",
+          "name": "流刑の",
+          "text": "混沌耐性 +(8-11)%",
+          "engName": "of Banishment",
+          "engText": "+(8-11)% to Chaos Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 30,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ChaosResistance",
+          "stats": [
+            {
+              "id": "base_chaos_damage_resistance_%",
+              "min": 8,
+              "max": 11
+            }
+          ],
+          "groups": [
+            "ChaosResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "chaos_resistance",
+            "chaos",
+            "resistance"
+          ]
+        },
+        {
+          "key": "ChaosResist3",
+          "name": "排出の",
+          "text": "混沌耐性 +(12-15)%",
+          "engName": "of Eviction",
+          "engText": "+(12-15)% to Chaos Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 44,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ChaosResistance",
+          "stats": [
+            {
+              "id": "base_chaos_damage_resistance_%",
+              "min": 12,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "ChaosResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "chaos_resistance",
+            "chaos",
+            "resistance"
+          ]
+        },
+        {
+          "key": "ChaosResist4",
+          "name": "排除の",
+          "text": "混沌耐性 +(16-19)%",
+          "engName": "of Expulsion",
+          "engText": "+(16-19)% to Chaos Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 56,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ChaosResistance",
+          "stats": [
+            {
+              "id": "base_chaos_damage_resistance_%",
+              "min": 16,
+              "max": 19
+            }
+          ],
+          "groups": [
+            "ChaosResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "chaos_resistance",
+            "chaos",
+            "resistance"
+          ]
+        },
+        {
+          "key": "ChaosResist5",
+          "name": "追放の",
+          "text": "混沌耐性 +(20-23)%",
+          "engName": "of Exile",
+          "engText": "+(20-23)% to Chaos Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 68,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ChaosResistance",
+          "stats": [
+            {
+              "id": "base_chaos_damage_resistance_%",
+              "min": 20,
+              "max": 23
+            }
+          ],
+          "groups": [
+            "ChaosResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "chaos_resistance",
+            "chaos",
+            "resistance"
+          ]
+        },
+        {
+          "key": "ChaosResist6",
+          "name": "バメスの",
+          "text": "混沌耐性 +(24-27)%",
+          "engName": "of Bameth",
+          "engText": "+(24-27)% to Chaos Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 81,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ChaosResistance",
+          "stats": [
+            {
+              "id": "base_chaos_damage_resistance_%",
+              "min": 24,
+              "max": 27
+            }
+          ],
+          "groups": [
+            "ChaosResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "chaos_resistance",
+            "chaos",
+            "resistance"
+          ]
+        }
+      ],
+      "LocalAttributeRequirements": [
+        {
+          "key": "ReducedLocalAttributeRequirements1",
+          "name": "相応しき者の",
+          "text": "要求能力値が15%減少する",
+          "engName": "of the Worthy",
+          "engText": "15% reduced Attribute Requirements",
+          "tag": "shield",
+          "generation_type": "suffix",
+          "required_level": 24,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LocalAttributeRequirements",
+          "stats": [
+            {
+              "id": "local_attribute_requirements_+%",
+              "min": -15,
+              "max": -15
+            }
+          ],
+          "groups": [
+            "LocalAttributeRequirements"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "ReducedLocalAttributeRequirements2",
+          "name": "秀才の",
+          "text": "要求能力値が20%減少する",
+          "engName": "of the Apt",
+          "engText": "20% reduced Attribute Requirements",
+          "tag": "shield",
+          "generation_type": "suffix",
+          "required_level": 32,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LocalAttributeRequirements",
+          "stats": [
+            {
+              "id": "local_attribute_requirements_+%",
+              "min": -20,
+              "max": -20
+            }
+          ],
+          "groups": [
+            "LocalAttributeRequirements"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "ReducedLocalAttributeRequirements3",
+          "name": "奇才の",
+          "text": "要求能力値が25%減少する",
+          "engName": "of the Talented",
+          "engText": "25% reduced Attribute Requirements",
+          "tag": "shield",
+          "generation_type": "suffix",
+          "required_level": 40,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LocalAttributeRequirements",
+          "stats": [
+            {
+              "id": "local_attribute_requirements_+%",
+              "min": -25,
+              "max": -25
+            }
+          ],
+          "groups": [
+            "LocalAttributeRequirements"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "ReducedLocalAttributeRequirements4",
+          "name": "熟練者の",
+          "text": "要求能力値が30%減少する",
+          "engName": "of the Skilled",
+          "engText": "30% reduced Attribute Requirements",
+          "tag": "shield",
+          "generation_type": "suffix",
+          "required_level": 52,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LocalAttributeRequirements",
+          "stats": [
+            {
+              "id": "local_attribute_requirements_+%",
+              "min": -30,
+              "max": -30
+            }
+          ],
+          "groups": [
+            "LocalAttributeRequirements"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "ReducedLocalAttributeRequirements5",
+          "name": "熟達者の",
+          "text": "要求能力値が35%減少する",
+          "engName": "of the Proficient",
+          "engText": "35% reduced Attribute Requirements",
+          "tag": "shield",
+          "generation_type": "suffix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LocalAttributeRequirements",
+          "stats": [
+            {
+              "id": "local_attribute_requirements_+%",
+              "min": -35,
+              "max": -35
+            }
+          ],
+          "groups": [
+            "LocalAttributeRequirements"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "StunThreshold": [
+        {
+          "key": "StunThreshold1",
+          "name": "厚い肌の",
+          "text": "スタン閾値 +(6-11)",
+          "engName": "of Thick Skin",
+          "engText": "+(6-11) to Stun Threshold",
+          "tag": "shield",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "StunThreshold",
+          "stats": [
+            {
+              "id": "stun_threshold_+",
+              "min": 6,
+              "max": 11
+            }
+          ],
+          "groups": [
+            "StunThreshold"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "StunThreshold2",
+          "name": "補強された肌の",
+          "text": "スタン閾値 +(12-29)",
+          "engName": "of Reinforced Skin",
+          "engText": "+(12-29) to Stun Threshold",
+          "tag": "shield",
+          "generation_type": "suffix",
+          "required_level": 8,
+          "max_level": 100,
+          "weight": 1,
+          "family": "StunThreshold",
+          "stats": [
+            {
+              "id": "stun_threshold_+",
+              "min": 12,
+              "max": 29
+            }
+          ],
+          "groups": [
+            "StunThreshold"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "StunThreshold3",
+          "name": "石の肌の",
+          "text": "スタン閾値 +(30-49)",
+          "engName": "of Stone Skin",
+          "engText": "+(30-49) to Stun Threshold",
+          "tag": "shield",
+          "generation_type": "suffix",
+          "required_level": 15,
+          "max_level": 100,
+          "weight": 1,
+          "family": "StunThreshold",
+          "stats": [
+            {
+              "id": "stun_threshold_+",
+              "min": 30,
+              "max": 49
+            }
+          ],
+          "groups": [
+            "StunThreshold"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "StunThreshold4",
+          "name": "鉄の肌の",
+          "text": "スタン閾値 +(50-72)",
+          "engName": "of Iron Skin",
+          "engText": "+(50-72) to Stun Threshold",
+          "tag": "shield",
+          "generation_type": "suffix",
+          "required_level": 22,
+          "max_level": 100,
+          "weight": 1,
+          "family": "StunThreshold",
+          "stats": [
+            {
+              "id": "stun_threshold_+",
+              "min": 50,
+              "max": 72
+            }
+          ],
+          "groups": [
+            "StunThreshold"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "StunThreshold5",
+          "name": "鋼鉄の肌の",
+          "text": "スタン閾値 +(73-97)",
+          "engName": "of Steel Skin",
+          "engText": "+(73-97) to Stun Threshold",
+          "tag": "shield",
+          "generation_type": "suffix",
+          "required_level": 29,
+          "max_level": 100,
+          "weight": 1,
+          "family": "StunThreshold",
+          "stats": [
+            {
+              "id": "stun_threshold_+",
+              "min": 73,
+              "max": 97
+            }
+          ],
+          "groups": [
+            "StunThreshold"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "StunThreshold6",
+          "name": "花崗岩の肌の",
+          "text": "スタン閾値 +(98-124)",
+          "engName": "of Granite Skin",
+          "engText": "+(98-124) to Stun Threshold",
+          "tag": "shield",
+          "generation_type": "suffix",
+          "required_level": 36,
+          "max_level": 100,
+          "weight": 1,
+          "family": "StunThreshold",
+          "stats": [
+            {
+              "id": "stun_threshold_+",
+              "min": 98,
+              "max": 124
+            }
+          ],
+          "groups": [
+            "StunThreshold"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "StunThreshold7",
+          "name": "プラチナの肌の",
+          "text": "スタン閾値 +(125-163)",
+          "engName": "of Platinum Skin",
+          "engText": "+(125-163) to Stun Threshold",
+          "tag": "shield",
+          "generation_type": "suffix",
+          "required_level": 45,
+          "max_level": 100,
+          "weight": 1,
+          "family": "StunThreshold",
+          "stats": [
+            {
+              "id": "stun_threshold_+",
+              "min": 125,
+              "max": 163
+            }
+          ],
+          "groups": [
+            "StunThreshold"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "StunThreshold8",
+          "name": "アダマンタイトの肌の",
+          "text": "スタン閾値 +(164-206)",
+          "engName": "of Adamantite Skin",
+          "engText": "+(164-206) to Stun Threshold",
+          "tag": "shield",
+          "generation_type": "suffix",
+          "required_level": 54,
+          "max_level": 100,
+          "weight": 1,
+          "family": "StunThreshold",
+          "stats": [
+            {
+              "id": "stun_threshold_+",
+              "min": 164,
+              "max": 206
+            }
+          ],
+          "groups": [
+            "StunThreshold"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "StunThreshold9",
+          "name": "コランダムの肌の",
+          "text": "スタン閾値 +(207-253)",
+          "engName": "of Corundum Skin",
+          "engText": "+(207-253) to Stun Threshold",
+          "tag": "shield",
+          "generation_type": "suffix",
+          "required_level": 63,
+          "max_level": 100,
+          "weight": 1,
+          "family": "StunThreshold",
+          "stats": [
+            {
+              "id": "stun_threshold_+",
+              "min": 207,
+              "max": 253
+            }
+          ],
+          "groups": [
+            "StunThreshold"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "StunThreshold10",
+          "name": "黒曜石の肌の",
+          "text": "スタン閾値 +(254-304)",
+          "engName": "of Obsidian Skin",
+          "engText": "+(254-304) to Stun Threshold",
+          "tag": "shield",
+          "generation_type": "suffix",
+          "required_level": 72,
+          "max_level": 100,
+          "weight": 1,
+          "family": "StunThreshold",
+          "stats": [
+            {
+              "id": "stun_threshold_+",
+              "min": 254,
+              "max": 304
+            }
+          ],
+          "groups": [
+            "StunThreshold"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "MaximumFireResist": [
+        {
+          "key": "MaximumFireResist1",
+          "name": "叢林火の",
+          "text": "火耐性の最大値 +1%",
+          "engName": "of the Bushfire",
+          "engText": "+1% to Maximum Fire Resistance",
+          "tag": "shield",
+          "generation_type": "suffix",
+          "required_level": 68,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MaximumFireResist",
+          "stats": [
+            {
+              "id": "base_maximum_fire_damage_resistance_%",
+              "min": 1,
+              "max": 1
+            }
+          ],
+          "groups": [
+            "MaximumFireResist"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "fire_resistance",
+            "elemental",
+            "fire",
+            "resistance"
+          ]
+        },
+        {
+          "key": "MaximumFireResist2_",
+          "name": "溶融核の",
+          "text": "火耐性の最大値 +2%",
+          "engName": "of the Molten Core",
+          "engText": "+2% to Maximum Fire Resistance",
+          "tag": "shield",
+          "generation_type": "suffix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MaximumFireResist",
+          "stats": [
+            {
+              "id": "base_maximum_fire_damage_resistance_%",
+              "min": 2,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "MaximumFireResist"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "fire_resistance",
+            "elemental",
+            "fire",
+            "resistance"
+          ]
+        },
+        {
+          "key": "MaximumFireResist3",
+          "name": "太陽嵐の",
+          "text": "火耐性の最大値 +3%",
+          "engName": "of the Solar Storm",
+          "engText": "+3% to Maximum Fire Resistance",
+          "tag": "shield",
+          "generation_type": "suffix",
+          "required_level": 81,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MaximumFireResist",
+          "stats": [
+            {
+              "id": "base_maximum_fire_damage_resistance_%",
+              "min": 3,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "MaximumFireResist"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "fire_resistance",
+            "elemental",
+            "fire",
+            "resistance"
+          ]
+        }
+      ],
+      "MaximumColdResist": [
+        {
+          "key": "MaximumColdResist1",
+          "name": "毛皮の",
+          "text": "冷気耐性の最大値 +1%",
+          "engName": "of Furs",
+          "engText": "+1% to Maximum Cold Resistance",
+          "tag": "shield",
+          "generation_type": "suffix",
+          "required_level": 68,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MaximumColdResist",
+          "stats": [
+            {
+              "id": "base_maximum_cold_damage_resistance_%",
+              "min": 1,
+              "max": 1
+            }
+          ],
+          "groups": [
+            "MaximumColdResist"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "elemental",
+            "cold",
+            "resistance"
+          ]
+        },
+        {
+          "key": "MaximumColdResist2",
+          "name": "ツンドラの",
+          "text": "冷気耐性の最大値 +2%",
+          "engName": "of the Tundra",
+          "engText": "+2% to Maximum Cold Resistance",
+          "tag": "shield",
+          "generation_type": "suffix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MaximumColdResist",
+          "stats": [
+            {
+              "id": "base_maximum_cold_damage_resistance_%",
+              "min": 2,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "MaximumColdResist"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "elemental",
+            "cold",
+            "resistance"
+          ]
+        },
+        {
+          "key": "MaximumColdResist3",
+          "name": "マンモスの",
+          "text": "冷気耐性の最大値 +3%",
+          "engName": "of the Mammoth",
+          "engText": "+3% to Maximum Cold Resistance",
+          "tag": "shield",
+          "generation_type": "suffix",
+          "required_level": 81,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MaximumColdResist",
+          "stats": [
+            {
+              "id": "base_maximum_cold_damage_resistance_%",
+              "min": 3,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "MaximumColdResist"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "elemental",
+            "cold",
+            "resistance"
+          ]
+        }
+      ],
+      "MaximumLightningResistance": [
+        {
+          "key": "MaximumLightningResist1",
+          "name": "妨げの",
+          "text": "雷耐性の最大値 +1%",
+          "engName": "of Impedance",
+          "engText": "+1% to Maximum Lightning Resistance",
+          "tag": "shield",
+          "generation_type": "suffix",
+          "required_level": 68,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MaximumLightningResistance",
+          "stats": [
+            {
+              "id": "base_maximum_lightning_damage_resistance_%",
+              "min": 1,
+              "max": 1
+            }
+          ],
+          "groups": [
+            "MaximumLightningResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "lightning_resistance",
+            "elemental",
+            "lightning",
+            "resistance"
+          ]
+        },
+        {
+          "key": "MaximumLightningResist2___",
+          "name": "耐電の",
+          "text": "雷耐性の最大値 +2%",
+          "engName": "of Shockproofing",
+          "engText": "+2% to Maximum Lightning Resistance",
+          "tag": "shield",
+          "generation_type": "suffix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MaximumLightningResistance",
+          "stats": [
+            {
+              "id": "base_maximum_lightning_damage_resistance_%",
+              "min": 2,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "MaximumLightningResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "lightning_resistance",
+            "elemental",
+            "lightning",
+            "resistance"
+          ]
+        },
+        {
+          "key": "MaximumLightningResist3",
+          "name": "避雷針の",
+          "text": "雷耐性の最大値 +3%",
+          "engName": "of the Lightning Rod",
+          "engText": "+3% to Maximum Lightning Resistance",
+          "tag": "shield",
+          "generation_type": "suffix",
+          "required_level": 81,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MaximumLightningResistance",
+          "stats": [
+            {
+              "id": "base_maximum_lightning_damage_resistance_%",
+              "min": 3,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "MaximumLightningResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "lightning_resistance",
+            "elemental",
+            "lightning",
+            "resistance"
+          ]
+        }
+      ],
+      "MaximumChaosResistance": [
+        {
+          "key": "MaximumChaosResist1",
+          "name": "規則性の",
+          "text": "混沌耐性の最大値 +1%",
+          "engName": "of Regularity",
+          "engText": "+1% to Maximum Chaos Resistance",
+          "tag": "shield",
+          "generation_type": "suffix",
+          "required_level": 68,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MaximumChaosResistance",
+          "stats": [
+            {
+              "id": "base_maximum_chaos_damage_resistance_%",
+              "min": 1,
+              "max": 1
+            }
+          ],
+          "groups": [
+            "MaximumChaosResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "chaos_resistance",
+            "chaos",
+            "resistance"
+          ]
+        },
+        {
+          "key": "MaximumChaosResist2_",
+          "name": "一致の",
+          "text": "混沌耐性の最大値 +2%",
+          "engName": "of Concord",
+          "engText": "+2% to Maximum Chaos Resistance",
+          "tag": "shield",
+          "generation_type": "suffix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MaximumChaosResistance",
+          "stats": [
+            {
+              "id": "base_maximum_chaos_damage_resistance_%",
+              "min": 2,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "MaximumChaosResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "chaos_resistance",
+            "chaos",
+            "resistance"
+          ]
+        },
+        {
+          "key": "MaximumChaosResist3",
+          "name": "調和の",
+          "text": "混沌耐性の最大値 +3%",
+          "engName": "of Harmony",
+          "engText": "+3% to Maximum Chaos Resistance",
+          "tag": "shield",
+          "generation_type": "suffix",
+          "required_level": 81,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MaximumChaosResistance",
+          "stats": [
+            {
+              "id": "base_maximum_chaos_damage_resistance_%",
+              "min": 3,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "MaximumChaosResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "chaos_resistance",
+            "chaos",
+            "resistance"
+          ]
+        }
+      ],
+      "MaximumResistances": [
+        {
+          "key": "MaximumElementalResistance1",
+          "name": "死なずの",
+          "text": "全ての元素耐性の最大値 +1%",
+          "engName": "of the Deathless",
+          "engText": "+1% to all Maximum Elemental Resistances",
+          "tag": "shield",
+          "generation_type": "suffix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MaximumResistances",
+          "stats": [
+            {
+              "id": "additional_maximum_all_elemental_resistances_%",
+              "min": 1,
+              "max": 1
+            }
+          ],
+          "groups": [
+            "MaximumResistances"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "fire_resistance",
+            "lightning_resistance",
+            "elemental",
+            "fire",
+            "cold",
+            "lightning",
+            "resistance"
+          ]
+        },
+        {
+          "key": "MaximumElementalResistance2",
+          "name": "悠久の",
+          "text": "全ての元素耐性の最大値 +2%",
+          "engName": "of the Everlasting",
+          "engText": "+2% to all Maximum Elemental Resistances",
+          "tag": "shield",
+          "generation_type": "suffix",
+          "required_level": 81,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MaximumResistances",
+          "stats": [
+            {
+              "id": "additional_maximum_all_elemental_resistances_%",
+              "min": 2,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "MaximumResistances"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "fire_resistance",
+            "lightning_resistance",
+            "elemental",
+            "fire",
+            "cold",
+            "lightning",
+            "resistance"
+          ]
+        }
+      ],
+      "EvasionAppliesToDeflection": [
+        {
+          "key": "EvasionGrantsDeflection1",
+          "name": "受け流しの",
+          "text": "回避力の(8-11)%と同量の受け流し力を獲得する",
+          "engName": "of Deflecting",
+          "engText": "Gain Deflection Rating equal to (8-11)% of Evasion Rating",
+          "tag": "dex_armour",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "EvasionAppliesToDeflection",
+          "stats": [
+            {
+              "id": "base_deflection_rating_%_of_evasion_rating",
+              "min": 8,
+              "max": 11
+            }
+          ],
+          "groups": [
+            "EvasionAppliesToDeflection"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "evasion"
+          ]
+        },
+        {
+          "key": "EvasionGrantsDeflection2",
+          "name": "屈曲の",
+          "text": "回避力の(12-14)%と同量の受け流し力を獲得する",
+          "engName": "of Bending",
+          "engText": "Gain Deflection Rating equal to (12-14)% of Evasion Rating",
+          "tag": "dex_armour",
+          "generation_type": "suffix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "EvasionAppliesToDeflection",
+          "stats": [
+            {
+              "id": "base_deflection_rating_%_of_evasion_rating",
+              "min": 12,
+              "max": 14
+            }
+          ],
+          "groups": [
+            "EvasionAppliesToDeflection"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "evasion"
+          ]
+        },
+        {
+          "key": "EvasionGrantsDeflection3",
+          "name": "湾曲の",
+          "text": "回避力の(15-17)%と同量の受け流し力を獲得する",
+          "engName": "of Curvation",
+          "engText": "Gain Deflection Rating equal to (15-17)% of Evasion Rating",
+          "tag": "dex_armour",
+          "generation_type": "suffix",
+          "required_level": 36,
+          "max_level": 100,
+          "weight": 1,
+          "family": "EvasionAppliesToDeflection",
+          "stats": [
+            {
+              "id": "base_deflection_rating_%_of_evasion_rating",
+              "min": 15,
+              "max": 17
+            }
+          ],
+          "groups": [
+            "EvasionAppliesToDeflection"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "evasion"
+          ]
+        },
+        {
+          "key": "EvasionGrantsDeflection4",
+          "name": "逸らしの",
+          "text": "回避力の(18-20)%と同量の受け流し力を獲得する",
+          "engName": "of Diversion",
+          "engText": "Gain Deflection Rating equal to (18-20)% of Evasion Rating",
+          "tag": "dex_armour",
+          "generation_type": "suffix",
+          "required_level": 48,
+          "max_level": 100,
+          "weight": 1,
+          "family": "EvasionAppliesToDeflection",
+          "stats": [
+            {
+              "id": "base_deflection_rating_%_of_evasion_rating",
+              "min": 18,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "EvasionAppliesToDeflection"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "evasion"
+          ]
+        },
+        {
+          "key": "EvasionGrantsDeflection5",
+          "name": "たわみの",
+          "text": "回避力の(21-23)%と同量の受け流し力を獲得する",
+          "engName": "of Flexure",
+          "engText": "Gain Deflection Rating equal to (21-23)% of Evasion Rating",
+          "tag": "dex_armour",
+          "generation_type": "suffix",
+          "required_level": 66,
+          "max_level": 100,
+          "weight": 1,
+          "family": "EvasionAppliesToDeflection",
+          "stats": [
+            {
+              "id": "base_deflection_rating_%_of_evasion_rating",
+              "min": 21,
+              "max": 23
+            }
+          ],
+          "groups": [
+            "EvasionAppliesToDeflection"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "evasion"
+          ]
+        },
+        {
+          "key": "EvasionGrantsDeflection6",
+          "name": "歪曲の",
+          "text": "回避力の(24-26)%と同量の受け流し力を獲得する",
+          "engName": "of Warping",
+          "engText": "Gain Deflection Rating equal to (24-26)% of Evasion Rating",
+          "tag": "dex_armour",
+          "generation_type": "suffix",
+          "required_level": 81,
+          "max_level": 100,
+          "weight": 1,
+          "family": "EvasionAppliesToDeflection",
+          "stats": [
+            {
+              "id": "base_deflection_rating_%_of_evasion_rating",
+              "min": 24,
+              "max": 26
+            }
+          ],
+          "groups": [
+            "EvasionAppliesToDeflection"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "evasion"
+          ]
+        }
+      ]
+    }
+  }
+}

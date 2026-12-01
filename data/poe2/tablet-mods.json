@@ -23,7 +23,7 @@
     "value": "8-12",
     "type": "Prefix",
     "engRegex": "ms f",
-    "Regex": "かるアイテムのレ",
+    "Regex": "かるア",
     "groups": [
       "MapDroppedItemRarityIncrease"
     ],

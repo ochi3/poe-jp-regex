@@ -415,15 +415,41 @@
                 <div class="input-group">
                     <select id="categorySelect">
                         <option value="">-- カテゴリを選択 --</option>
-                        <option value="oneHanded">片手武器</option>
-                        <option value="twoHanded">両手武器</option>
-                        <option value="accessory">宝飾品</option>
-                        <option value="jewel">ジュエル</option>
-                        <option value="gloves">手袋</option>
-                        <option value="boots">靴</option>
-                        <option value="body">鎧</option>
-                        <option value="helmet">兜</option>
-                        <option value="offhand">オフハンド</option>
+                        <optgroup label="防具">
+                            <option value="helmet">兜</option>
+                            <option value="body">鎧</option>
+                            <option value="gloves">手袋</option>
+                            <option value="boots">靴</option>
+                            <option value="shield">盾</option>
+                        </optgroup>
+                        <optgroup label="アクセサリー">
+                            <option value="amulet">アミュレット</option>
+                            <option value="ring">指輪</option>
+                            <option value="belt">ベルト</option>
+                        </optgroup>
+                        <optgroup label="武器">
+                        <option value="claw">鉤爪</option>
+                        <option value="dagger">短剣</option>
+                        <option value="runic_dagger">ルーンの短剣</option>
+                        <option value="wand">ワンド</option>
+                        <option value="minionwand">ミニオンワンド</option>
+                        <option value="one_hand_sword">片手剣</option>
+                        <option value="thrusting_sword">刺突剣</option>
+                        <option value="one_hand_axe">片手斧</option>
+                        <option value="one_hand_mace">片手メイス</option>
+                        <option value="sceptre">セプター</option>
+                        <option value="bow">弓</option>
+                        <option value="staff">スタッフ</option>
+                        <option value="warstaff">ウォースタッフ</option>
+                        <option value="two_hand_sword">両手剣</option>
+                        <option value="two_hand_axe">両手斧</option>
+                        <option value="two_hand_mace">両手メイス</option>
+                        <option value="fishing_rod">釣り竿</option>
+                        <option value="quiver">矢筒</option>
+                        </optgroup>
+                        <optgroup label="ジュエル">
+                            <option value="jewel">ジュエル</option>
+                        </optgroup>
                     </select>
                     <select id="itemTypeSelect" onchange="loadItemMods()">
                         <option value="">-- まずカテゴリを選んでください --</option>

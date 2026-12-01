@@ -5,18 +5,18 @@
       "gameVersion": "3.30",
       "versionNote": "",
       "mods": {
-        "fingerprint": "c12037ba943341bf89c066a4dba240384aba92f90488047f0f952edc2244797b",
-        "updatedAt": "2026-11-30T08:51:26.153Z"
+        "fingerprint": "f14dc5adaf447da8a487453542384dbfcaa750e195726922a26ac727effc0444",
+        "updatedAt": "2026-12-01T03:44:17.433Z"
       },
       "prices": {
-        "fingerprint": "cf4e7e5375bd6f99f02f98a073b61222e281190b312ddb6eb33a058fdb03e09e",
-        "updatedAt": "2026-11-30T05:35:49.220Z"
+        "fingerprint": "eca694669daddee1bcd6b774fa268052399810478b44d299c30f2dea84dfbc93",
+        "updatedAt": "2026-11-30T10:12:13.219Z"
       },
       "categories": {
         "map": {
           "mods": {
-            "fingerprint": "3e5334ee4c157d4266324e3b13b05ed5cd18150513d434df6ce52ade999064cf",
-            "updatedAt": "2026-11-30T08:50:14.563Z"
+            "fingerprint": "30a99ca3e0bcb415dc06631c5489f08c93d5c7473e9c568bc0c183888f2f4a73",
+            "updatedAt": "2026-12-01T04:24:03.240Z"
           },
           "prices": null
         },
@@ -29,8 +29,8 @@
         },
         "item": {
           "mods": {
-            "fingerprint": "fe600a4aa6d2f61ac91aa9ea7ded827d5a75ea185d3f44bec90bd899ddf6badb",
-            "updatedAt": "2026-11-30T08:51:26.153Z"
+            "fingerprint": "7c5215d11613ce41a27658a1e769e361bceeef53222bb23a35ff83ebe048ab1f",
+            "updatedAt": "2026-12-01T03:45:37.951Z"
           },
           "prices": null
         },
@@ -47,8 +47,8 @@
             "updatedAt": "2026-10-30T00:36:25.893Z"
           },
           "prices": {
-            "fingerprint": "7c5325540a43327e3f133210a67801699d23873b29a868913538130f7e2f3495",
-            "updatedAt": "2026-11-30T05:35:49.220Z"
+            "fingerprint": "0006aa9a2c4c0d2de55f0b215f8c0c3b7cc3ae9a3bac33901fc410283745b5bb",
+            "updatedAt": "2026-11-30T10:12:13.219Z"
           }
         },
         "scarab": {
@@ -67,8 +67,8 @@
             "updatedAt": "2026-10-30T00:36:25.893Z"
           },
           "prices": {
-            "fingerprint": "612cc28c21b5bf9136726292721df054ab47c0e0f48854689928400ed614489c",
-            "updatedAt": "2026-11-30T05:35:49.220Z"
+            "fingerprint": "9d0ebf2a0958f8cc1866cdd5286b2baa4e53f0b769d5052552a8a45b7f563884",
+            "updatedAt": "2026-11-30T10:12:13.219Z"
           }
         },
         "tattoo": {
@@ -77,8 +77,8 @@
             "updatedAt": "2026-10-30T00:36:25.893Z"
           },
           "prices": {
-            "fingerprint": "8f72fb1ef8c591c85dd123990f4cc8424f49ba038845881c882cfc2785a69b9f",
-            "updatedAt": "2026-11-30T05:35:49.220Z"
+            "fingerprint": "33d36a885407fbaebb43eb8119d92e52562772bcf72e6d4ad10ed8f7edb00ede",
+            "updatedAt": "2026-11-30T10:12:13.219Z"
           }
         },
         "runegraft": {
@@ -87,14 +87,14 @@
             "updatedAt": "2026-10-30T00:36:25.893Z"
           },
           "prices": {
-            "fingerprint": "7466e57819e1d9b1fd05b6532da1f5e0771cdb04f698df5ead2df9279b0df02a",
-            "updatedAt": "2026-11-30T05:35:49.220Z"
+            "fingerprint": "c583aef9286e6a8a263673155a39c58f72d1240bab1998517f1f83337f3a6275",
+            "updatedAt": "2026-11-30T10:12:13.219Z"
           }
         },
         "vendor": {
           "mods": {
-            "fingerprint": "dd5658c73813ecec2666e2cd552125d97fbcfeb2d6db69682fe3c18dc9c4b447",
-            "updatedAt": "2026-11-30T08:50:14.563Z"
+            "fingerprint": "faf50d574922199ff7b647748383bb24bb0921d84a516c9836ac8d40e625770e",
+            "updatedAt": "2026-12-01T04:24:03.240Z"
           },
           "prices": null
         },
@@ -107,8 +107,8 @@
         },
         "trans": {
           "mods": {
-            "fingerprint": "ee05eafcd32cc1e067f0766f8a7a553e5420a045289ccf2723dea82e3a7409e0",
-            "updatedAt": "2026-11-30T08:50:14.563Z"
+            "fingerprint": "30a99ca3e0bcb415dc06631c5489f08c93d5c7473e9c568bc0c183888f2f4a73",
+            "updatedAt": "2026-12-01T04:24:03.240Z"
           },
           "prices": null
         }
@@ -118,29 +118,43 @@
       "gameVersion": null,
       "versionNote": "",
       "mods": {
-        "fingerprint": "e9a00419cb2ed3f10d9e98f842adba5f91a6cc82fb7358f8a871367890219154",
-        "updatedAt": "2026-11-30T09:27:37.049Z"
+        "fingerprint": "ac7c187dc817121fb47e9ef95034f82296a54bc42243e4d366e7f7f4f6f2d9ed",
+        "updatedAt": "2026-12-01T04:10:50.209Z"
       },
       "prices": null,
       "categories": {
         "map": {
           "mods": {
-            "fingerprint": "e83fd87aa3c0c35ec19d40bc827f46f0e5c3f1233791fd95fb65c9ac051cf0c3",
-            "updatedAt": "2026-11-30T09:27:37.049Z"
+            "fingerprint": "c1e127e542f0361896c0d9f9399eb7d4f0bc2ff08e926c437d6b9983e7e13527",
+            "updatedAt": "2026-12-01T04:24:03.240Z"
           },
           "prices": null
         },
         "tablet": {
           "mods": {
-            "fingerprint": "8577287ac5c4baa2ac689ef4eddeb7a4745ae01a2f4fc7b353e0cc52aebdd522",
-            "updatedAt": "2026-11-30T09:27:37.049Z"
+            "fingerprint": "4d666ee4059389b80b4e9f9952834eced3d02b65c46379610155c6e17f40d097",
+            "updatedAt": "2026-11-30T09:36:28.924Z"
           },
           "prices": null
         },
-        "vendor": {
+        "item": {
           "mods": {
-            "fingerprint": "5ed8736be0f65f9bcf0b4fd7080ceeafb37d5fb8651b4825457beaf13444d39b",
-            "updatedAt": "2026-11-30T08:50:14.563Z"
+            "fingerprint": "2bc4b958738a9066e2e035c8b44f2d1377cf9ce96b0bff5ed211f0d2ccca30d0",
+            "updatedAt": "2026-12-01T04:10:50.209Z"
+          },
+          "prices": null
+        },
+        "flask": {
+          "mods": {
+            "fingerprint": "12149ea4aaab293cf485029bff05d9e2bb8ae4e8d4934e5fe8943c451e8f3b4b",
+            "updatedAt": "2026-11-30T16:29:48.648Z"
+          },
+          "prices": null
+        },
+        "relic": {
+          "mods": {
+            "fingerprint": "91047b07b0d22b02424b37c8486e82f596d4fe5130d2fc5f87a4291741ef6c2f",
+            "updatedAt": "2026-12-01T03:03:00.200Z"
           },
           "prices": null
         },
@@ -153,8 +167,8 @@
         },
         "trans": {
           "mods": {
-            "fingerprint": "6b871f925a0a4a1b681a0a0c54443b517ddefb65061d234878857222e3b4fcd8",
-            "updatedAt": "2026-11-30T09:27:37.049Z"
+            "fingerprint": "c1e127e542f0361896c0d9f9399eb7d4f0bc2ff08e926c437d6b9983e7e13527",
+            "updatedAt": "2026-12-01T04:24:03.240Z"
           },
           "prices": null
         }

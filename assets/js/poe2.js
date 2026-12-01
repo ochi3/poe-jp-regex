@@ -63,7 +63,7 @@ function validProfileForStorage(key, value) {
         return false;
     if (/poeProfiles$/.test(key))
         return 'mods' in value && storageSelections(value.mods);
-    if (/(?:flask|item|tablet)Profiles$/.test(key))
+    if (/(?:flask|item|relic|tablet)Profiles$/.test(key))
         return storageStrings(value.mods);
     if (/vendorProfiles$/.test(key))
         return validStoredSettings(value.settings);
@@ -525,6 +525,274 @@ function showNotification(message, isError = false) {
         }, 300);
     }, 3000);
 }
+/**
+ * data-lang-support 付き見出しに JA/EN バッジを挿入する
+ */
+function initLangSupportBadges() {
+    document.querySelectorAll('[data-lang-support]').forEach(el => {
+        if (el.querySelector('.lang-support'))
+            return;
+        const langs = el.getAttribute('data-lang-support').trim().split(/\s+/).filter(Boolean);
+        if (!langs.length)
+            return;
+        const wrap = document.createElement('span');
+        wrap.className = 'lang-support';
+        const hasJa = langs.includes('ja');
+        const hasEn = langs.includes('en');
+        if (hasJa && hasEn) {
+            wrap.title = 'クリックで言語切替（明るい方が現在の言語）';
+        }
+        else if (hasJa) {
+            wrap.title = '日本語のみ対応';
+        }
+        else if (hasEn) {
+            wrap.title = '英語のみ対応';
+        }
+        langs.forEach(lang => {
+            const badge = document.createElement('span');
+            badge.className = 'lang-badge';
+            badge.dataset.lang = lang;
+            badge.textContent = lang.toUpperCase();
+            if (langs.length === 1) {
+                badge.classList.add('is-disabled', 'is-active');
+                badge.title = lang === 'ja' ? '日本語のみ対応' : '英語のみ対応';
+            }
+            else {
+                badge.title = lang === 'ja' ? '日本語に切替' : 'Switch to English';
+            }
+            wrap.appendChild(badge);
+        });
+        el.appendChild(wrap);
+    });
+}
+/**
+ * バッジクリックで言語切替（右上・見出しの両方）
+ */
+function bindLangBadgeClicks() {
+    document.querySelectorAll('.lang-badge[data-lang]').forEach(badge => {
+        if (badge.dataset.langClickBound === '1')
+            return;
+        badge.dataset.langClickBound = '1';
+        badge.addEventListener('click', (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            if (badge.classList.contains('is-disabled'))
+                return;
+            const lang = badge.dataset.lang;
+            if (lang === 'ja' || lang === 'en') {
+                setLanguage(lang);
+            }
+        });
+    });
+}
+/**
+ * 言語切り替えボタンと対応バッジのアクティブ表示を更新
+ */
+function updateLanguageUI() {
+    document.querySelectorAll('.lang-badge[data-lang]').forEach(badge => {
+        const toggle = badge.closest('#globalLangToggle');
+        const support = badge.closest('.lang-support');
+        if (!toggle && !support)
+            return;
+        // 右上トグル: 現在言語のみアクティブ
+        if (toggle) {
+            badge.classList.toggle('is-active', badge.dataset.lang === currentLanguage);
+            return;
+        }
+        // 見出しバッジ: 単一言語対応なら常に明るく（対応言語が分かるように）
+        const siblings = support.querySelectorAll('.lang-badge[data-lang]');
+        if (siblings.length === 1) {
+            badge.classList.add('is-active');
+            return;
+        }
+        badge.classList.toggle('is-active', badge.dataset.lang === currentLanguage);
+    });
+}
+/** Search inside the option popup; retain the select for existing profiles/loaders. */
+class SelectSearch {
+    constructor(select, label) {
+        this.select = select;
+        this.options = [];
+        this.active = -1;
+        const id = 'selectSearch' + (++SelectSearch.nextId);
+        this.wrapper = document.createElement('div');
+        this.wrapper.className = 'select-search';
+        select.before(this.wrapper);
+        this.trigger = document.createElement('button');
+        this.trigger.type = 'button';
+        this.trigger.className = 'select-search-trigger';
+        this.trigger.setAttribute('role', 'combobox');
+        this.trigger.setAttribute('aria-label', label.replace('を検索', 'を選択'));
+        this.trigger.setAttribute('aria-haspopup', 'listbox');
+        this.trigger.setAttribute('aria-expanded', 'false');
+        this.trigger.setAttribute('aria-controls', id);
+        this.panel = document.createElement('div');
+        this.panel.className = 'select-search-panel';
+        this.panel.hidden = true;
+        this.input = document.createElement('input');
+        this.input.type = 'search';
+        this.input.className = 'select-search-input';
+        this.input.placeholder = label;
+        this.input.setAttribute('aria-label', label);
+        this.input.setAttribute('aria-controls', id);
+        this.input.autocomplete = 'off';
+        this.list = document.createElement('div');
+        this.list.className = 'select-search-options';
+        this.list.id = id;
+        this.list.setAttribute('role', 'listbox');
+        this.list.setAttribute('aria-label', label.replace('を検索', 'の候補'));
+        this.count = document.createElement('span');
+        this.count.className = 'select-search-count';
+        this.count.setAttribute('role', 'status');
+        this.panel.append(this.input, this.count, this.list);
+        this.wrapper.append(select, this.trigger, this.panel);
+        select.classList.add('select-search-native');
+        select.tabIndex = -1;
+        select.setAttribute('aria-hidden', 'true');
+        select.addEventListener('change', () => this.refresh());
+        this.trigger.addEventListener('click', () => this.panel.hidden ? this.open() : this.close());
+        this.trigger.addEventListener('keydown', event => { if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+            event.preventDefault();
+            this.open();
+        } });
+        this.input.addEventListener('input', () => this.refresh());
+        this.input.addEventListener('keydown', event => {
+            if (event.isComposing)
+                return;
+            if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+                event.preventDefault();
+                if (this.options.length)
+                    this.setActive((this.active + (event.key === 'ArrowDown' ? 1 : -1) + this.options.length) % this.options.length, true);
+            }
+            else if (event.key === 'Enter') {
+                event.preventDefault();
+                if (this.options[this.active])
+                    this.choose(this.options[this.active]);
+            }
+            else if (event.key === 'Escape') {
+                event.preventDefault();
+                event.stopPropagation();
+                this.close();
+            }
+        });
+        document.addEventListener('pointerdown', event => { if (!this.wrapper.contains(event.target))
+            this.close(false); });
+        this.wrapper.addEventListener('focusout', () => queueMicrotask(() => { if (!this.wrapper.contains(document.activeElement))
+            this.close(false); }));
+        window.addEventListener('resize', () => this.position());
+        this.refresh();
+    }
+    open() {
+        if (this.trigger.disabled)
+            return;
+        this.input.value = '';
+        this.refresh();
+        this.panel.hidden = false;
+        this.trigger.setAttribute('aria-expanded', 'true');
+        this.position();
+        this.input.focus({ preventScroll: true });
+        this.setActive(this.active, true);
+    }
+    close(focus = true) {
+        if (this.panel.hidden)
+            return;
+        this.panel.hidden = true;
+        this.trigger.setAttribute('aria-expanded', 'false');
+        if (focus)
+            this.trigger.focus({ preventScroll: true });
+    }
+    position() {
+        if (this.panel.hidden)
+            return;
+        const rect = this.trigger.getBoundingClientRect(), below = innerHeight - rect.bottom, above = rect.top;
+        const width = this.panel.getBoundingClientRect().width;
+        this.panel.style.left = (Math.max(12, Math.min(rect.left, innerWidth - width - 12)) - rect.left) + 'px';
+        const desired = this.list.scrollHeight + this.input.offsetHeight + this.count.offsetHeight + 40;
+        const flip = below < desired + 12 && above > below;
+        this.panel.style.top = flip ? 'auto' : 'calc(100% + 6px)';
+        this.panel.style.bottom = flip ? 'calc(100% + 6px)' : 'auto';
+        this.panel.style.maxHeight = Math.max(100, (flip ? above : below) - 12) + 'px';
+    }
+    choose(option) {
+        this.select.value = option.value;
+        this.close();
+        this.refresh();
+        this.select.dispatchEvent(new Event('change', { bubbles: true }));
+    }
+    setActive(index, scroll = false) {
+        this.active = index;
+        const rows = [...this.list.querySelectorAll('[role="option"]')];
+        rows.forEach((node, i) => node.classList.toggle('is-active', i === index));
+        const item = rows[index];
+        if (item) {
+            this.input.setAttribute('aria-activedescendant', item.id);
+            if (scroll)
+                item.scrollIntoView({ block: 'nearest' });
+        }
+        else
+            this.input.removeAttribute('aria-activedescendant');
+    }
+    refresh(reset = false) {
+        if (reset) {
+            this.input.value = '';
+            this.close(false);
+        }
+        this.trigger.textContent = this.select.selectedOptions[0]?.text || '-- 選択 --';
+        this.trigger.title = this.trigger.textContent;
+        this.trigger.disabled = this.select.disabled || ![...this.select.options].some(o => o.value && !o.disabled);
+        const normalize = (value) => value.normalize('NFKC').toLowerCase();
+        const words = normalize(this.input.value).trim().split(/\s+/).filter(Boolean);
+        this.options = [...this.select.options].filter(option => {
+            const text = normalize([option.text, option.value, option.dataset.searchText || ''].join(' '));
+            return option.value && !option.disabled && words.every(word => text.includes(word));
+        });
+        this.list.replaceChildren();
+        let lastGroup = null, host = this.list;
+        this.options.forEach((option, i) => {
+            const parent = option.parentElement;
+            if (parent !== lastGroup) {
+                lastGroup = parent;
+                host = this.list;
+                if (parent.tagName === 'OPTGROUP') {
+                    host = document.createElement('div');
+                    host.setAttribute('role', 'group');
+                    host.setAttribute('aria-label', parent.label);
+                    const heading = document.createElement('div');
+                    heading.className = 'select-search-group-title';
+                    heading.textContent = parent.label;
+                    host.append(heading);
+                    this.list.append(host);
+                }
+            }
+            const row = document.createElement('div');
+            row.className = 'select-search-option';
+            row.id = this.list.id + 'Option' + i;
+            row.setAttribute('role', 'option');
+            row.setAttribute('aria-selected', String(option.value === this.select.value));
+            row.textContent = option.text;
+            row.addEventListener('pointerdown', event => event.preventDefault());
+            row.addEventListener('pointermove', () => this.setActive(i));
+            row.addEventListener('click', () => this.choose(option));
+            host.append(row);
+        });
+        this.count.textContent = this.options.length ? `${this.options.length}件` : '該当なし';
+        this.setActive(words.length ? 0 : Math.max(0, this.options.findIndex(o => o.value === this.select.value)));
+    }
+}
+SelectSearch.nextId = 0;
+const equipmentArmourAttributes = ['str', 'dex', 'int', 'str_dex', 'str_int', 'dex_int', 'str_dex_int'];
+function equipmentAttributeLabel(attributes, language) {
+    return attributes.toUpperCase().split('_').join(' + ') + (language === 'en' ? ' Base' : 'ベース');
+}
+function equipmentAttributeSearch(attributes) {
+    return [attributes, attributes.replace(/_/g, '+'), attributes.replace(/_/g, ' ')].join(' ');
+}
+function equipmentAttributesFromType(type) {
+    return equipmentArmourAttributes.slice().reverse().find(attributes => type.endsWith('_' + attributes)) || '';
+}
+function equipmentAttributesFromTags(tags) {
+    return equipmentArmourAttributes.find(attributes => tags.includes(attributes + '_armour')) || '';
+}
 function openFeedbackModal() {
     const modal = getElement('feedbackModal');
     // 状態をリセット
@@ -921,7 +1189,8 @@ function resolvePoe2ModKey(key, table) {
     if (Object.prototype.hasOwnProperty.call(table, key))
         return key;
     const id = Object.prototype.hasOwnProperty.call(poe2LegacyModIds, key) ? poe2LegacyModIds[key] : null;
-    return (id && Object.keys(table).find(current => table[current].sourceIds?.includes(id))) || key;
+    return (id && Object.keys(table).find(current => table[current].sourceIds?.includes(id)))
+        || Object.keys(table).find(current => table[current].legacyKeys?.includes(key)) || key;
 }
 function normalizePoe2ModSelections(mods, table) {
     if (!mods)
@@ -1161,7 +1430,14 @@ const CHANGELOG_VERSION = 'poe2-2026-10-13';
 const CHANGELOG_STORAGE_KEY = 'poe2ChangelogSeenVersion';
 let checkedMods = new Map(); // キー -> 'ng' または 'wanted'
 function toggleLanguage() {
-    currentLanguage = currentLanguage === 'ja' ? 'en' : 'ja';
+    setLanguage(currentLanguage === 'ja' ? 'en' : 'ja');
+}
+function setLanguage(lang) {
+    if (lang !== 'ja' && lang !== 'en')
+        return;
+    if (currentLanguage === lang)
+        return;
+    currentLanguage = lang;
     writeStoredText('poe2_poeLanguage', String(currentLanguage));
     updateLanguageUI();
     updateModList();
@@ -1170,6 +1446,8 @@ function toggleLanguage() {
         updateTabletModList();
     if (typeof updateTabletCombinedRegex === 'function')
         updateTabletCombinedRegex();
+    if (typeof refreshPoe2AffixLanguage === 'function')
+        refreshPoe2AffixLanguage();
     // 保存済み一覧が表示中なら再描画
     const savedContent = getElement('savedContent');
     if (savedContent && savedContent.style.display !== 'none') {
@@ -1185,16 +1463,9 @@ function loadLanguageState() {
     if (savedLanguage === 'ja' || savedLanguage === 'en') {
         currentLanguage = savedLanguage;
     }
+    initLangSupportBadges();
+    bindLangBadgeClicks();
     updateLanguageUI();
-}
-/**
- * 言語切り替えボタンのテキストを現在の言語に合わせて更新
- */
-function updateLanguageUI() {
-    const btn = getElement('globalLangToggle');
-    if (btn) {
-        btn.textContent = `Language: ${currentLanguage.toUpperCase()}`;
-    }
 }
 // Mod名の#プレースホルダーを実際の値で置換して表示
 function formatModText(text, value) {
@@ -2682,7 +2953,9 @@ function generateTabletRegexFromProfile(profile) {
         const modData = tabletModList[key];
         if (!modData)
             return null;
-        return modData.Regex || modData.mod.split('|')[0].substring(0, 8);
+        return currentLanguage === 'en'
+            ? (modData.engRegex || modData.Regex || (modData.engMod || modData.mod).split('|')[0].substring(0, 8))
+            : (modData.Regex || modData.mod.split('|')[0].substring(0, 8));
     }).filter(Boolean);
     return results.length > 0 ? `"${results.join('|')}"` : '(空のRegex)';
 }
@@ -2730,6 +3003,420 @@ window.addEventListener('DOMContentLoaded', () => {
         updateTabletModList();
         updateTabletCombinedRegex();
     }
+});
+const poe2AffixPages = new Map();
+let poe2AffixIndexRequest;
+function getPoe2AffixIndex() {
+    if (!poe2AffixIndexRequest)
+        poe2AffixIndexRequest = fetch('data/poe2/affix-profiles.json').then(r => {
+            if (!r.ok)
+                throw Error('データ索引を取得できませんでした。');
+            return r.json();
+        }).catch(error => { poe2AffixIndexRequest = undefined; throw error; });
+    return poe2AffixIndexRequest;
+}
+function poe2AffixRegex(mods, language) {
+    const patterns = [...new Set(mods.map(mod => {
+            const custom = language === 'en' ? mod.enRegex : mod.regex;
+            if (custom)
+                return custom;
+            const name = language === 'en' ? mod.engName : mod.name;
+            return (name || '').replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        }).filter(Boolean))];
+    const regex = patterns.join('|');
+    return /\s/.test(regex) ? `"${regex}"` : regex;
+}
+class Poe2AffixPage {
+    constructor(type) {
+        this.type = type;
+        this.rows = [];
+        this.selected = new Set();
+        this.profileId = '';
+        this.base = '';
+        this.request = 0;
+        this.loaded = false;
+        this.modalRows = [];
+        this.modalSelected = new Set();
+        this.root = document.getElementById(type + 'AffixPage');
+        if (!this.root)
+            return;
+        this.state = readStoredJson('poe2_' + type + 'AffixState');
+        this.root.innerHTML = `
+      <div class="input-group affix-presets">
+        <input type="text" class="large-input affix-preset-name" placeholder="プロファイル名" aria-label="プロファイル名">
+        <button data-action="save">保存</button><button data-action="load">読み込み</button><button data-action="delete">削除</button>
+        <select class="affix-presets-list" aria-label="保存プロファイル"><option value="">-- プロファイル選択 --</option></select>
+      </div>
+      <div class="output-area affix-output" id="${type}AffixOutput" aria-live="polite"></div>
+      <div class="input-group"><button data-action="copy">コピー</button><button data-action="reset">リセット</button><span class="char-count affix-count"></span></div>
+      <p class="affix-hint">MODグループをクリックし、接辞を選んで「適用」を押してください。</p>
+      <div class="input-group affix-filters">
+        <select class="affix-class" aria-label="部位"><option value="">-- 部位を選択 --</option></select>
+        <select class="affix-base" aria-label="ベース"><option value="">-- ベースを選択 --</option></select>
+        <label>アイテムレベル <input type="number" class="affix-level" min="1" max="100" placeholder="指定なし" aria-label="アイテムレベル"></label>
+      </div>
+      <input type="search" class="affix-search large-input" placeholder="接辞名・効果を検索（日英対応）" aria-label="MOD検索">
+      <p class="affix-status" role="status"></p>
+      <div class="two-columns"><div class="column"><h3 class="prefix-header">Prefix</h3><div class="affix-prefix"></div></div>
+      <div class="column"><h3 class="suffix-header">Suffix</h3><div class="affix-suffix"></div></div></div>`;
+        if (type === 'relic')
+            this.el('.affix-class').hidden = true;
+        else
+            this.categorySearch = new SelectSearch(this.el('.affix-class'), 'カテゴリーを検索');
+        this.baseSearch = new SelectSearch(this.el('.affix-base'), type === 'item' ? '装備名を検索' : 'レリック名を検索');
+        this.el('.affix-class').addEventListener('change', () => { this.baseSearch.close(false); this.baseSearch.input.value = ''; this.populateBases(); void this.loadBase(); });
+        this.el('.affix-base').addEventListener('change', () => void this.loadBase());
+        this.el('.affix-search').addEventListener('input', () => this.render());
+        this.el('.affix-level').value = this.state.level || '';
+        this.el('.affix-level').addEventListener('input', () => { this.closeModal(); this.trimSelection(); this.render(); this.updateOutput(); });
+        this.root.addEventListener('click', event => {
+            const action = event.target.closest('[data-action]')?.dataset.action;
+            if (action === 'copy') {
+                const value = this.regex();
+                if (value)
+                    copyTextToClipboard(value);
+            }
+            if (action === 'reset') {
+                this.selected.clear();
+                this.render();
+                this.updateOutput();
+            }
+            if (action === 'save')
+                this.save();
+            if (action === 'load')
+                void this.loadNamed(this.el('.affix-presets-list').value);
+            if (action === 'delete')
+                this.delete();
+        });
+        this.createModal();
+        this.updatePresets();
+        this.updateOutput(false);
+    }
+    el(selector) { return this.root.querySelector(selector); }
+    label(ja, en) { return currentLanguage === 'en' ? en : ja; }
+    profiles() { return this.index.profiles.filter(p => this.type === 'relic' ? p.kind === 'relics' : p.kind !== 'relics'); }
+    profileForBase(value) { return this.profiles().find(p => value?.startsWith('group:') ? p.id === value.slice(6) : p.bases.includes(value)); }
+    async ensure() {
+        if (this.loaded)
+            return;
+        if (this.loading)
+            return this.loading;
+        this.loading = this.initialize().finally(() => { this.loading = undefined; });
+        return this.loading;
+    }
+    async initialize() {
+        this.el('.affix-status').textContent = 'データを読み込み中…';
+        try {
+            this.index = await getPoe2AffixIndex();
+            this.populateClasses();
+            const old = this.profileForBase(this.state.base);
+            if (old)
+                this.el('.affix-class').value = old.itemClass;
+            this.populateBases(this.state.base);
+            this.loaded = true;
+            await this.loadBase(this.state.mods);
+        }
+        catch (error) {
+            this.el('.affix-status').textContent = '読み込みに失敗しました。ページを再読み込みしてください。';
+        }
+    }
+    populateClasses() {
+        const select = this.el('.affix-class'), current = select.value;
+        const classes = new Map(this.profiles().map(p => [p.itemClass, this.label(p.name, p.engName)]));
+        select.replaceChildren();
+        const groups = [
+            { name: this.label('防具', 'Armour'), ids: ['Helmet', 'Body Armour', 'Gloves', 'Boots', 'Shield', 'Buckler', 'Focus'] },
+            { name: this.label('アクセサリー', 'Accessories'), ids: ['Amulet', 'Ring', 'Belt'] },
+            { name: this.label('武器', 'Weapons'), ids: ['Claw', 'Dagger', 'Wand', 'One Hand Sword', 'One Hand Axe', 'One Hand Mace', 'Sceptre', 'Flail', 'Bow', 'Crossbow', 'Spear', 'Staff', 'Warstaff', 'Two Hand Sword', 'Two Hand Axe', 'Two Hand Mace', 'Talisman', 'TrapTool', 'Quiver'] },
+            { name: this.label('ジュエル', 'Jewels'), ids: ['Jewel'] },
+            { name: this.label('フラスコ・チャーム', 'Flasks / Charms'), ids: ['LifeFlask', 'ManaFlask', 'UtilityFlask'] },
+        ];
+        const used = new Set();
+        for (const group of groups) {
+            const optionGroup = document.createElement('optgroup');
+            optionGroup.label = group.name;
+            for (const id of group.ids)
+                if (classes.has(id)) {
+                    optionGroup.append(new Option(classes.get(id), id));
+                    used.add(id);
+                }
+            if (optionGroup.children.length)
+                select.append(optionGroup);
+        }
+        for (const [id, name] of classes)
+            if (!used.has(id))
+                select.append(new Option(name, id));
+        if (classes.has(current))
+            select.value = current;
+        this.categorySearch?.refresh();
+    }
+    populateBases(selected) {
+        const profiles = this.profiles().filter(p => this.type === 'relic' || p.itemClass === this.el('.affix-class').value);
+        const ids = [...new Set(profiles.flatMap(p => p.bases))];
+        const options = ids.map(id => { const b = this.index.bases[id]; return { id, name: this.label(b.name, b.engName) + (this.type === 'relic' ? ` (${b.width}×${b.height})` : ''), search: [b.name, b.engName].join(' ') }; })
+            .sort((a, b) => a.name.localeCompare(b.name, currentLanguage));
+        const select = this.el('.affix-base');
+        select.replaceChildren();
+        const group = document.createElement('optgroup');
+        group.label = this.label('ベースカテゴリー', 'Base categories');
+        const groupedProfiles = profiles.map(profile => ({ profile, attributes: [...new Set((profile.variants || []).map(v => equipmentAttributesFromTags(v.tags)))] }))
+            .filter(item => item.attributes.length === 1 && item.attributes[0])
+            .sort((a, b) => equipmentArmourAttributes.indexOf(a.attributes[0]) - equipmentArmourAttributes.indexOf(b.attributes[0]));
+        if (this.type === 'item')
+            for (const { profile, attributes } of groupedProfiles) {
+                const option = new Option(equipmentAttributeLabel(attributes[0], currentLanguage), 'group:' + profile.id);
+                option.dataset.searchText = equipmentAttributeSearch(attributes[0]);
+                group.append(option);
+            }
+        if (group.children.length)
+            select.append(group);
+        const named = document.createElement('optgroup');
+        named.label = this.label(this.type === 'item' ? '装備名' : 'レリック名', this.type === 'item' ? 'Equipment names' : 'Relic names');
+        named.append(...options.map(b => { const option = new Option(b.name, b.id); option.dataset.searchText = b.search; return option; }));
+        select.append(named);
+        if ([...select.options].some(option => option.value === selected))
+            select.value = selected;
+        this.categorySearch?.refresh();
+        this.baseSearch.refresh();
+    }
+    async loadBase(restore) {
+        this.closeModal();
+        const base = this.el('.affix-base').value;
+        const profile = this.profileForBase(base);
+        if (!profile)
+            return;
+        this.base = base;
+        if (this.profileId === profile.id) {
+            this.updateOutput();
+            return;
+        }
+        const request = ++this.request;
+        this.rows = [];
+        this.selected.clear();
+        this.profileId = '';
+        this.render();
+        this.updateOutput(false);
+        this.el('.affix-status').textContent = 'MODを読み込み中…';
+        try {
+            const response = await fetch(profile.file);
+            if (!response.ok)
+                throw Error();
+            const data = await response.json();
+            if (request !== this.request)
+                return;
+            this.profileId = profile.id;
+            this.rows = ['prefix', 'suffix'].flatMap(kind => Object.entries(data.mods[kind] || {}).flatMap(([family, rows]) => rows.map(row => ({ ...row, family, generation_type: kind }))));
+            this.selected = new Set(Array.isArray(restore) ? restore.filter(key => this.rows.some(m => m.key === key)) : []);
+            this.trimSelection();
+            this.render();
+            this.updateOutput();
+        }
+        catch (error) {
+            if (request === this.request)
+                this.el('.affix-status').textContent = 'MODを取得できませんでした。別のベースを選ぶか再読み込みしてください。';
+        }
+    }
+    eligible() {
+        const level = Number(this.el('.affix-level').value);
+        return this.rows.filter(m => !level || (m.required_level <= level && (!m.max_level || level <= m.max_level)));
+    }
+    trimSelection() { const allowed = new Set(this.eligible().map(m => m.key)); this.selected = new Set([...this.selected].filter(key => allowed.has(key))); }
+    regex(language = currentLanguage) { return poe2AffixRegex(this.rows.filter(m => this.selected.has(m.key)), language); }
+    render() {
+        const search = this.el('.affix-search').value.toLowerCase();
+        const available = this.eligible();
+        this.el('.affix-status').textContent = this.rows.length ? `${available.length}件の接辞 / ${this.selected.size}件を選択` : '';
+        for (const kind of ['prefix', 'suffix']) {
+            const host = this.el('.affix-' + kind);
+            host.replaceChildren();
+            const groups = new Map();
+            for (const mod of available.filter(m => m.generation_type === kind)) {
+                const rows = groups.get(mod.family) || [];
+                rows.push(mod);
+                groups.set(mod.family, rows);
+            }
+            const ordered = [...groups].filter(([family, rows]) => !search || rows.some(mod => [mod.name, mod.engName, mod.text, mod.engText, family].join(' ').toLowerCase().includes(search)))
+                .sort((a, b) => Number(b[1].some(m => this.selected.has(m.key))) - Number(a[1].some(m => this.selected.has(m.key))));
+            for (const [family, rows] of ordered) {
+                rows.sort((a, b) => b.required_level - a.required_level || a.key.localeCompare(b.key));
+                const card = document.createElement('div');
+                card.className = 'mod-group-item ' + kind;
+                card.dataset.groupKey = family;
+                card.tabIndex = 0;
+                card.setAttribute('role', 'button');
+                card.setAttribute('aria-haspopup', 'dialog');
+                const header = document.createElement('div');
+                header.className = 'mod-group-header';
+                const title = document.createElement('span');
+                title.textContent = this.label(rows[0].text, rows[0].engText);
+                const count = document.createElement('span');
+                count.className = 'mod-group-count';
+                count.textContent = `${rows.filter(m => this.selected.has(m.key)).length}/${rows.length}`;
+                header.append(title, count);
+                card.append(header);
+                card.classList.toggle('selected', rows.some(m => this.selected.has(m.key)));
+                card.addEventListener('click', () => this.openModal(rows));
+                card.addEventListener('keydown', event => { if (event.key === 'Enter' || event.key === ' ') {
+                    event.preventDefault();
+                    this.openModal(rows);
+                } });
+                host.append(card);
+            }
+            if (!ordered.length) {
+                const empty = document.createElement('p');
+                empty.textContent = '一致するMODはありません';
+                host.append(empty);
+            }
+        }
+    }
+    createModal() {
+        this.modal = document.createElement('dialog');
+        this.modal.className = 'affix-group-dialog';
+        this.modal.id = this.type + 'AffixGroupModal';
+        this.modal.setAttribute('aria-labelledby', this.type + 'AffixModalTitle');
+        this.modal.innerHTML = `<div class="modal-content"><div class="modal-header"><h3 id="${this.type}AffixModalTitle"></h3><button type="button" class="modal-close" aria-label="閉じる">&times;</button></div>
+      <div class="modal-mod-list-container"></div><div class="modal-footer"><button type="button" data-modal-action="apply">適用</button><button type="button" data-modal-action="cancel" class="affix-modal-cancel">キャンセル</button></div></div>`;
+        this.modal.querySelector('.modal-close').addEventListener('click', () => this.closeModal());
+        this.modal.querySelector('[data-modal-action="cancel"]').addEventListener('click', () => this.closeModal());
+        this.modal.querySelector('[data-modal-action="apply"]').addEventListener('click', () => {
+            const family = this.modalRows[0]?.family;
+            this.modalRows.forEach(mod => this.selected.delete(mod.key));
+            this.modalSelected.forEach(key => this.selected.add(key));
+            this.closeModal();
+            this.render();
+            this.updateOutput();
+            [...this.root.querySelectorAll('.mod-group-item')].find(card => card.dataset.groupKey === family)?.focus();
+        });
+        this.modal.addEventListener('cancel', event => { event.preventDefault(); this.closeModal(); });
+        this.modal.addEventListener('click', event => { if (event.target === this.modal)
+            this.closeModal(); });
+        document.body.append(this.modal);
+    }
+    openModal(rows) {
+        this.modalRows = rows;
+        this.modalSelected = new Set(rows.filter(mod => this.selected.has(mod.key)).map(mod => mod.key));
+        this.renderModal();
+        if (!this.modal.open)
+            this.modal.showModal();
+    }
+    renderModal() {
+        if (!this.modalRows.length)
+            return;
+        const first = this.modalRows[0], heading = this.modal.querySelector('h3');
+        heading.textContent = this.label(first.text, first.engText) + ` (${first.generation_type === 'prefix' ? 'Prefix' : 'Suffix'})`;
+        heading.className = first.generation_type === 'prefix' ? 'modal-title-prefix' : 'modal-title-suffix';
+        const list = this.modal.querySelector('.modal-mod-list-container');
+        list.replaceChildren();
+        for (const mod of this.modalRows) {
+            const row = document.createElement('label');
+            row.className = 'modal-mod-item';
+            const checkbox = document.createElement('input');
+            checkbox.type = 'checkbox';
+            checkbox.checked = this.modalSelected.has(mod.key);
+            checkbox.dataset.modId = mod.key;
+            checkbox.addEventListener('change', () => { if (checkbox.checked)
+                this.modalSelected.add(mod.key);
+            else
+                this.modalSelected.delete(mod.key); });
+            const info = document.createElement('div');
+            info.className = 'modal-mod-info';
+            const copy = document.createElement('div');
+            copy.className = 'affix-modal-copy';
+            const name = document.createElement('div');
+            name.className = 'modal-mod-name';
+            name.textContent = this.label(mod.name, mod.engName);
+            const effect = document.createElement('div');
+            effect.className = 'modal-mod-desc';
+            effect.textContent = this.label(mod.text, mod.engText);
+            copy.append(name, effect);
+            info.append(copy);
+            const level = document.createElement('span');
+            level.className = 'modal-mod-tier';
+            level.textContent = `Lv${mod.required_level}`;
+            row.append(checkbox, info, level);
+            list.append(row);
+        }
+    }
+    closeModal() { if (this.modal?.open)
+        this.modal.close(); this.modalRows = []; this.modalSelected.clear(); }
+    updateOutput(persist = true) {
+        const regex = this.regex();
+        this.el('.affix-output').textContent = regex || this.label('接辞を選択してください', 'Select affixes');
+        this.el('.affix-count').textContent = `${regex.length} / 250 ${this.label('文字', 'characters')}`;
+        if (regex.length > 250)
+            this.el('.affix-count').textContent += this.label('（上限超過）', ' (over limit)');
+        this.el('.affix-count').classList.toggle('affix-over-limit', regex.length > 250);
+        if (this.rows.length)
+            this.el('.affix-status').textContent = `${this.eligible().length}件の接辞 / ${this.selected.size}件を選択`;
+        if (persist && this.profileId)
+            writeStoredJson('poe2_' + this.type + 'AffixState', { base: this.base, mods: [...this.selected], level: this.el('.affix-level').value });
+    }
+    refreshLanguage() { if (!this.index)
+        return; this.populateClasses(); this.populateBases(this.base); this.render(); if (this.modal.open)
+        this.renderModal(); this.updateOutput(false); }
+    updatePresets() {
+        const select = this.el('.affix-presets-list'), previous = select.value;
+        select.replaceChildren(new Option('-- プロファイル選択 --', ''), ...Object.keys(readStoredJson('poe2_' + this.type + 'Profiles')).sort().map(name => new Option(name, name)));
+        select.value = previous;
+    }
+    save() {
+        const name = this.el('.affix-preset-name').value.trim();
+        if (!name || !this.profileId || !this.selected.size) {
+            showNotification('名前と接辞を選択してください。', true);
+            return;
+        }
+        const key = 'poe2_' + this.type + 'Profiles', profiles = readStoredJson(key);
+        Object.defineProperty(profiles, name, { value: { mods: [...this.selected], settings: { base: this.base, level: this.el('.affix-level').value, regexJa: this.regex('ja'), regexEn: this.regex('en') }, timestamp: Date.now() }, enumerable: true, configurable: true, writable: true });
+        if (!writeStoredJson(key, profiles))
+            return;
+        this.updatePresets();
+        this.el('.affix-presets-list').value = name;
+        updateSavedRegexDisplay();
+        showNotification('保存しました。');
+    }
+    async loadNamed(name) {
+        const profile = readStoredJson('poe2_' + this.type + 'Profiles')[name];
+        if (!profile)
+            return;
+        await this.ensure();
+        if (!this.index)
+            return;
+        const base = profile.settings?.base, target = this.profileForBase(base);
+        if (!target) {
+            showNotification('保存したベースが見つかりません。', true);
+            return;
+        }
+        this.el('.affix-preset-name').value = name;
+        this.baseSearch.input.value = '';
+        this.el('.affix-class').value = target.itemClass;
+        this.populateBases(base);
+        this.el('.affix-level').value = profile.settings.level || '';
+        this.profileId = '';
+        await this.loadBase(profile.mods);
+    }
+    delete() {
+        const name = this.el('.affix-presets-list').value;
+        if (!name)
+            return;
+        const key = 'poe2_' + this.type + 'Profiles', profiles = readStoredJson(key);
+        delete profiles[name];
+        if (writeStoredJson(key, profiles)) {
+            this.updatePresets();
+            updateSavedRegexDisplay();
+        }
+    }
+}
+function refreshPoe2AffixLanguage() { for (const page of poe2AffixPages.values())
+    page.refreshLanguage(); }
+document.addEventListener('DOMContentLoaded', () => {
+    for (const type of ['item', 'relic'])
+        if (document.getElementById(type + 'AffixPage'))
+            poe2AffixPages.set(type, new Poe2AffixPage(type));
+    const open = () => { const type = location.hash.slice(1); if (poe2AffixPages.has(type))
+        void poe2AffixPages.get(type).ensure(); };
+    document.querySelectorAll('#sideMenu [data-tab="itemContent"],#sideMenu [data-tab="relicContent"]').forEach(link => link.addEventListener('click', () => { void poe2AffixPages.get(link.dataset.tab.replace('Content', '')).ensure(); }));
+    window.addEventListener('hashchange', open);
+    open();
 });
 /** 変換対象のMod一覧を取得（PoE2ではウェイストーン/石板を切替） */
 function getConvertModList() {
@@ -3688,6 +4375,8 @@ const POE2_PROFILE_STORAGE_KEYS = {
     map: 'poe2_poeProfiles',
     vendor: 'poe2_vendorProfiles',
     tablet: 'poe2_tabletProfiles',
+    item: 'poe2_itemProfiles',
+    relic: 'poe2_relicProfiles',
 };
 function getPoe2StorageKey(type) {
     return POE2_PROFILE_STORAGE_KEYS[type] || null;
@@ -3743,8 +4432,12 @@ const typeConfig = {
     map: { label: 'マップ', color: '#E74C3C', icon: '' },
     vendor: { label: 'ベンダー', color: '#F39C12', icon: '' },
     tablet: { label: '石板', color: '#3498DB', icon: '' },
+    item: { label: '装備', color: '#9b59b6', icon: '' },
+    relic: { label: 'レリック', color: '#d4ac62', icon: '' },
 };
 function generateRegexFromProfile(profile, type) {
+    if (type === 'item' || type === 'relic')
+        return profile.settings?.[currentLanguage === 'en' ? 'regexEn' : 'regexJa'] || '(空のRegex)';
     if (type === 'map') {
         return generateMapRegexFromProfile(profile);
     }
@@ -4292,6 +4985,10 @@ function createDetailedView(profile, type) {
 }
 function loadSavedProfile(name, type, tabId) {
     switchTab(tabId);
+    if (type === 'item' || type === 'relic') {
+        void poe2AffixPages.get(type)?.loadNamed(name);
+        return;
+    }
     window.scrollTo(0, 0);
     document.documentElement.scrollTop = 0;
     document.body.scrollTop = 0;
@@ -4385,6 +5082,8 @@ function deleteSavedProfile(name, type) {
         if (!writeStoredJson(storageKey, profiles))
             return false;
         removeProfileFromOrder(name, type);
+        if (type === 'item' || type === 'relic')
+            poe2AffixPages.get(type)?.updatePresets();
         if (type === 'map') {
             window.profiles = profiles;
             if (typeof updateProfileList === 'function')
@@ -4440,6 +5139,8 @@ function addFilterControls() {
     <option value="map">マップ</option>
     <option value="vendor">ベンダー</option>
     <option value="tablet">石板</option>
+    <option value="item">装備</option>
+    <option value="relic">レリック</option>
   `;
     typeFilter.style.cssText = `
     padding: 8px 12px;
@@ -4804,7 +5505,7 @@ function getItemTranslationEngine() {
         initItemTranslatorTab();
     }
 })();
-const PROFILE_BACKUP_KEYS = ['poeProfiles', 'flaskProfiles', 'itemProfiles', 'vendorProfiles', 'beastProfiles', 'scarabProfiles', 'essenceProfiles', 'tattooProfiles', 'runegraftProfiles', 'poe2_poeProfiles', 'poe2_vendorProfiles', 'poe2_tabletProfiles'];
+const PROFILE_BACKUP_KEYS = ['poeProfiles', 'flaskProfiles', 'itemProfiles', 'vendorProfiles', 'beastProfiles', 'scarabProfiles', 'essenceProfiles', 'tattooProfiles', 'runegraftProfiles', 'poe2_poeProfiles', 'poe2_vendorProfiles', 'poe2_tabletProfiles', 'poe2_itemProfiles', 'poe2_relicProfiles'];
 const PROFILE_RECOVERY_KEY = 'profileBackupBeforeRestore';
 function checkBackupKeys(value) {
     if (!value || typeof value !== 'object')
@@ -4887,6 +5588,12 @@ function downloadProfileBackup(backup, filename) {
 function siteGame() { return 'poe2'; }
 function selectionPanels() {
     return [
+        ...['item', 'relic'].map(type => ({ outputId: type + 'AffixOutput', choices: () => {
+                const page = poe2AffixPages.get(type);
+                if (!page)
+                    return [];
+                return page.rows.filter(m => page.selected.has(m.key)).map(mod => ({ kind: '選択', label: page.label(mod.name, mod.engName) + ' / ' + page.label(mod.text, mod.engText), remove: () => { page.selected.delete(mod.key); page.render(); page.updateOutput(); } }));
+            } })),
         { outputId: 'combinedRegexOutput', choices: () => [...checkedMods].map(([key, state]) => ({ kind: state === 'ng' ? 'NG' : '欲しい', label: formatModText(currentLanguage === 'ja' ? ModList[key]?.mod : ModList[key]?.engMod, ModList[key]?.value) || key, remove: () => { checkedMods.delete(key); saveModCheckboxState(); updateModList(); updateCombinedRegex(); } })) },
         { outputId: 'tabletRegexOutput', choices: () => [...tabletCheckedMods].map(key => ({ kind: '選択', label: formatTabletModText(currentLanguage === 'ja' ? tabletModList[key]?.mod : tabletModList[key]?.engMod, tabletModList[key]?.value) || key, remove: () => { tabletCheckedMods.delete(key); saveTabletState(); updateTabletModList(); updateTabletCombinedRegex(); } })) },
     ];
@@ -5113,4 +5820,3 @@ if (document.readyState === 'loading')
     document.addEventListener('DOMContentLoaded', initSiteTools);
 else
     initSiteTools();
-//# sourceMappingURL=poe2.js.map

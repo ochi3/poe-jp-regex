@@ -1,0 +1,6014 @@
+{
+  "bases": [
+    "Metadata/Items/Amulets/FourAmulet1",
+    "Metadata/Items/Amulets/FourAmulet10",
+    "Metadata/Items/Amulets/FourAmulet11",
+    "Metadata/Items/Amulets/FourAmulet2",
+    "Metadata/Items/Amulets/FourAmulet3",
+    "Metadata/Items/Amulets/FourAmulet4",
+    "Metadata/Items/Amulets/FourAmulet5",
+    "Metadata/Items/Amulets/FourAmulet6",
+    "Metadata/Items/Amulets/FourAmulet7",
+    "Metadata/Items/Amulets/FourAmulet8",
+    "Metadata/Items/Amulets/FourAmulet9",
+    "Metadata/Items/Amulets/FourAmuletB1a",
+    "Metadata/Items/Amulets/FourAmuletB1b",
+    "Metadata/Items/Amulets/FourAmuletB1c",
+    "Metadata/Items/Amulets/FourAmuletB2",
+    "Metadata/Items/Amulets/FourAmuletDelirium1",
+    "Metadata/Items/Amulets/FourAmuletDelirium2",
+    "Metadata/Items/Amulets/FourAmuletLake1",
+    "Metadata/Items/Amulets/FourAmuletLake2",
+    "Metadata/Items/Amulets/FourAmuletLake3",
+    "Metadata/Items/Amulets/FourAmuletLake4",
+    "Metadata/Items/Amulets/FourAmuletUnique1",
+    "Metadata/Items/Amulets/FourAmuletUnique1VerisiumUnique1",
+    "Metadata/Items/Amulets/FourAmuletUnique1VerisiumUnique2",
+    "Metadata/Items/Amulets/FourAmuletUnique1VerisiumUnique3"
+  ],
+  "mods": {
+    "prefix": {
+      "IncreasedLife": [
+        {
+          "key": "IncreasedLife1",
+          "name": "強健な",
+          "text": "最大ライフ +(10-19)",
+          "engName": "Hale",
+          "engText": "+(10-19) to maximum Life",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedLife",
+          "stats": [
+            {
+              "id": "base_maximum_life",
+              "min": 10,
+              "max": 19
+            }
+          ],
+          "groups": [
+            "IncreasedLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "IncreasedLife2",
+          "name": "健康な",
+          "text": "最大ライフ +(20-29)",
+          "engName": "Healthy",
+          "engText": "+(20-29) to maximum Life",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 6,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedLife",
+          "stats": [
+            {
+              "id": "base_maximum_life",
+              "min": 20,
+              "max": 29
+            }
+          ],
+          "groups": [
+            "IncreasedLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "IncreasedLife3",
+          "name": "血色良い",
+          "text": "最大ライフ +(30-39)",
+          "engName": "Sanguine",
+          "engText": "+(30-39) to maximum Life",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedLife",
+          "stats": [
+            {
+              "id": "base_maximum_life",
+              "min": 30,
+              "max": 39
+            }
+          ],
+          "groups": [
+            "IncreasedLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "IncreasedLife4",
+          "name": "屈強な",
+          "text": "最大ライフ +(40-59)",
+          "engName": "Stalwart",
+          "engText": "+(40-59) to maximum Life",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 24,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedLife",
+          "stats": [
+            {
+              "id": "base_maximum_life",
+              "min": 40,
+              "max": 59
+            }
+          ],
+          "groups": [
+            "IncreasedLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "IncreasedLife5",
+          "name": "頑強な",
+          "text": "最大ライフ +(60-69)",
+          "engName": "Stout",
+          "engText": "+(60-69) to maximum Life",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedLife",
+          "stats": [
+            {
+              "id": "base_maximum_life",
+              "min": 60,
+              "max": 69
+            }
+          ],
+          "groups": [
+            "IncreasedLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "IncreasedLife6",
+          "name": "頑健な",
+          "text": "最大ライフ +(70-84)",
+          "engName": "Robust",
+          "engText": "+(70-84) to maximum Life",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 38,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedLife",
+          "stats": [
+            {
+              "id": "base_maximum_life",
+              "min": 70,
+              "max": 84
+            }
+          ],
+          "groups": [
+            "IncreasedLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "IncreasedLife7",
+          "name": "丸々とした",
+          "text": "最大ライフ +(85-99)",
+          "engName": "Rotund",
+          "engText": "+(85-99) to maximum Life",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 46,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedLife",
+          "stats": [
+            {
+              "id": "base_maximum_life",
+              "min": 85,
+              "max": 99
+            }
+          ],
+          "groups": [
+            "IncreasedLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "IncreasedLife8",
+          "name": "雄健な",
+          "text": "最大ライフ +(100-119)",
+          "engName": "Virile",
+          "engText": "+(100-119) to maximum Life",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 54,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedLife",
+          "stats": [
+            {
+              "id": "base_maximum_life",
+              "min": 100,
+              "max": 119
+            }
+          ],
+          "groups": [
+            "IncreasedLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "IncreasedLife9",
+          "name": "競技者の",
+          "text": "最大ライフ +(120-149)",
+          "engName": "Athlete's",
+          "engText": "+(120-149) to maximum Life",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedLife",
+          "stats": [
+            {
+              "id": "base_maximum_life",
+              "min": 120,
+              "max": 149
+            }
+          ],
+          "groups": [
+            "IncreasedLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        }
+      ],
+      "MaximumLifeIncreasePercent": [
+        {
+          "key": "MaximumLifeIncrease1",
+          "name": "前向きな",
+          "text": "最大ライフが(3-4)%増加する",
+          "engName": "Hopeful",
+          "engText": "(3-4)% increased maximum Life",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MaximumLifeIncreasePercent",
+          "stats": [
+            {
+              "id": "maximum_life_+%",
+              "min": 3,
+              "max": 4
+            }
+          ],
+          "groups": [
+            "MaximumLifeIncreasePercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "MaximumLifeIncrease2",
+          "name": "楽観的な",
+          "text": "最大ライフが(5-6)%増加する",
+          "engName": "Optimistic",
+          "engText": "(5-6)% increased maximum Life",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MaximumLifeIncreasePercent",
+          "stats": [
+            {
+              "id": "maximum_life_+%",
+              "min": 5,
+              "max": 6
+            }
+          ],
+          "groups": [
+            "MaximumLifeIncreasePercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "MaximumLifeIncrease3",
+          "name": "自信に満ちた",
+          "text": "最大ライフが(7-8)%増加する",
+          "engName": "Confident",
+          "engText": "(7-8)% increased maximum Life",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MaximumLifeIncreasePercent",
+          "stats": [
+            {
+              "id": "maximum_life_+%",
+              "min": 7,
+              "max": 8
+            }
+          ],
+          "groups": [
+            "MaximumLifeIncreasePercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        }
+      ],
+      "IncreasedMana": [
+        {
+          "key": "IncreasedMana1",
+          "name": "ベリルの",
+          "text": "最大マナ +(10-14)",
+          "engName": "Beryl",
+          "engText": "+(10-14) to maximum Mana",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 10,
+              "max": 14
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana2",
+          "name": "コバルトの",
+          "text": "最大マナ +(15-24)",
+          "engName": "Cobalt",
+          "engText": "+(15-24) to maximum Mana",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 6,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 15,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana3",
+          "name": "淡青な",
+          "text": "最大マナ +(25-34)",
+          "engName": "Azure",
+          "engText": "+(25-34) to maximum Mana",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 25,
+              "max": 34
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana4",
+          "name": "鴨の羽色の",
+          "text": "最大マナ +(35-54)",
+          "engName": "Teal",
+          "engText": "+(35-54) to maximum Mana",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 25,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 35,
+              "max": 54
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana5",
+          "name": "空色の",
+          "text": "最大マナ +(55-64)",
+          "engName": "Cerulean",
+          "engText": "+(55-64) to maximum Mana",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 55,
+              "max": 64
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana6",
+          "name": "アクア",
+          "text": "最大マナ +(65-79)",
+          "engName": "Aqua",
+          "engText": "+(65-79) to maximum Mana",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 38,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 65,
+              "max": 79
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana7",
+          "name": "オパール色の",
+          "text": "最大マナ +(80-89)",
+          "engName": "Opalescent",
+          "engText": "+(80-89) to maximum Mana",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 46,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 80,
+              "max": 89
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana8",
+          "name": "リンドウの",
+          "text": "最大マナ +(90-104)",
+          "engName": "Gentian",
+          "engText": "+(90-104) to maximum Mana",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 54,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 90,
+              "max": 104
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana9",
+          "name": "青鋼の",
+          "text": "最大マナ +(105-124)",
+          "engName": "Chalybeous",
+          "engText": "+(105-124) to maximum Mana",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 105,
+              "max": 124
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana10",
+          "name": "紺色をした",
+          "text": "最大マナ +(125-149)",
+          "engName": "Mazarine",
+          "engText": "+(125-149) to maximum Mana",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 65,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 125,
+              "max": 149
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana11",
+          "name": "青い",
+          "text": "最大マナ +(150-164)",
+          "engName": "Blue",
+          "engText": "+(150-164) to maximum Mana",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 70,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 150,
+              "max": 164
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana12",
+          "name": "藍色をした",
+          "text": "最大マナ +(165-179)",
+          "engName": "Zaffre",
+          "engText": "+(165-179) to maximum Mana",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 165,
+              "max": 179
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana13",
+          "name": "群青色をした",
+          "text": "最大マナ +(180-189)",
+          "engName": "Ultramarine",
+          "engText": "+(180-189) to maximum Mana",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 82,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 180,
+              "max": 189
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        }
+      ],
+      "MaximumManaIncreasePercent": [
+        {
+          "key": "MaximumManaIncrease1",
+          "name": "認識する",
+          "text": "最大マナが(3-4)%増加する",
+          "engName": "Cognizant",
+          "engText": "(3-4)% increased maximum Mana",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MaximumManaIncreasePercent",
+          "stats": [
+            {
+              "id": "maximum_mana_+%",
+              "min": 3,
+              "max": 4
+            }
+          ],
+          "groups": [
+            "MaximumManaIncreasePercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "MaximumManaIncrease2",
+          "name": "近くする",
+          "text": "最大マナが(5-6)%増加する",
+          "engName": "Perceptive",
+          "engText": "(5-6)% increased maximum Mana",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MaximumManaIncreasePercent",
+          "stats": [
+            {
+              "id": "maximum_mana_+%",
+              "min": 5,
+              "max": 6
+            }
+          ],
+          "groups": [
+            "MaximumManaIncreasePercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "MaximumManaIncrease3",
+          "name": "記憶する",
+          "text": "最大マナが(7-8)%増加する",
+          "engName": "Mnemonic",
+          "engText": "(7-8)% increased maximum Mana",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MaximumManaIncreasePercent",
+          "stats": [
+            {
+              "id": "maximum_mana_+%",
+              "min": 7,
+              "max": 8
+            }
+          ],
+          "groups": [
+            "MaximumManaIncreasePercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        }
+      ],
+      "IncreasedEnergyShield": [
+        {
+          "key": "IncreasedEnergyShield1",
+          "name": "輝く",
+          "text": "最大エナジーシールド +(8-14)",
+          "engName": "Shining",
+          "engText": "+(8-14) to maximum Energy Shield",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedEnergyShield",
+          "stats": [
+            {
+              "id": "base_maximum_energy_shield",
+              "min": 8,
+              "max": 14
+            }
+          ],
+          "groups": [
+            "IncreasedEnergyShield"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "energy_shield"
+          ]
+        },
+        {
+          "key": "IncreasedEnergyShield2",
+          "name": "瞬く",
+          "text": "最大エナジーシールド +(15-20)",
+          "engName": "Glimmering",
+          "engText": "+(15-20) to maximum Energy Shield",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 11,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedEnergyShield",
+          "stats": [
+            {
+              "id": "base_maximum_energy_shield",
+              "min": 15,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "IncreasedEnergyShield"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "energy_shield"
+          ]
+        },
+        {
+          "key": "IncreasedEnergyShield3",
+          "name": "煌く",
+          "text": "最大エナジーシールド +(21-24)",
+          "engName": "Glittering",
+          "engText": "+(21-24) to maximum Energy Shield",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedEnergyShield",
+          "stats": [
+            {
+              "id": "base_maximum_energy_shield",
+              "min": 21,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "IncreasedEnergyShield"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "energy_shield"
+          ]
+        },
+        {
+          "key": "IncreasedEnergyShield4",
+          "name": "光る",
+          "text": "最大エナジーシールド +(25-33)",
+          "engName": "Glowing",
+          "engText": "+(25-33) to maximum Energy Shield",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 25,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedEnergyShield",
+          "stats": [
+            {
+              "id": "base_maximum_energy_shield",
+              "min": 25,
+              "max": 33
+            }
+          ],
+          "groups": [
+            "IncreasedEnergyShield"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "energy_shield"
+          ]
+        },
+        {
+          "key": "IncreasedEnergyShield5",
+          "name": "放射する",
+          "text": "最大エナジーシールド +(34-41)",
+          "engName": "Radiating",
+          "engText": "+(34-41) to maximum Energy Shield",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedEnergyShield",
+          "stats": [
+            {
+              "id": "base_maximum_energy_shield",
+              "min": 34,
+              "max": 41
+            }
+          ],
+          "groups": [
+            "IncreasedEnergyShield"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "energy_shield"
+          ]
+        },
+        {
+          "key": "IncreasedEnergyShield6",
+          "name": "脈動する",
+          "text": "最大エナジーシールド +(42-51)",
+          "engName": "Pulsing",
+          "engText": "+(42-51) to maximum Energy Shield",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 46,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedEnergyShield",
+          "stats": [
+            {
+              "id": "base_maximum_energy_shield",
+              "min": 42,
+              "max": 51
+            }
+          ],
+          "groups": [
+            "IncreasedEnergyShield"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "energy_shield"
+          ]
+        },
+        {
+          "key": "IncreasedEnergyShield7",
+          "name": "焼き付く",
+          "text": "最大エナジーシールド +(52-61)",
+          "engName": "Blazing",
+          "engText": "+(52-61) to maximum Energy Shield",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 54,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedEnergyShield",
+          "stats": [
+            {
+              "id": "base_maximum_energy_shield",
+              "min": 52,
+              "max": 61
+            }
+          ],
+          "groups": [
+            "IncreasedEnergyShield"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "energy_shield"
+          ]
+        },
+        {
+          "key": "IncreasedEnergyShield8",
+          "name": "眩い",
+          "text": "最大エナジーシールド +(62-70)",
+          "engName": "Dazzling",
+          "engText": "+(62-70) to maximum Energy Shield",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 65,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedEnergyShield",
+          "stats": [
+            {
+              "id": "base_maximum_energy_shield",
+              "min": 62,
+              "max": 70
+            }
+          ],
+          "groups": [
+            "IncreasedEnergyShield"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "energy_shield"
+          ]
+        },
+        {
+          "key": "IncreasedEnergyShield9",
+          "name": "耀う",
+          "text": "最大エナジーシールド +(71-79)",
+          "engName": "Scintillating",
+          "engText": "+(71-79) to maximum Energy Shield",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 70,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedEnergyShield",
+          "stats": [
+            {
+              "id": "base_maximum_energy_shield",
+              "min": 71,
+              "max": 79
+            }
+          ],
+          "groups": [
+            "IncreasedEnergyShield"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "energy_shield"
+          ]
+        },
+        {
+          "key": "IncreasedEnergyShield10",
+          "name": "光り輝く",
+          "text": "最大エナジーシールド +(80-89)",
+          "engName": "Incandescent",
+          "engText": "+(80-89) to maximum Energy Shield",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 80,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedEnergyShield",
+          "stats": [
+            {
+              "id": "base_maximum_energy_shield",
+              "min": 80,
+              "max": 89
+            }
+          ],
+          "groups": [
+            "IncreasedEnergyShield"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "energy_shield"
+          ]
+        }
+      ],
+      "IncreasedPhysicalDamageReductionRatingPercent": [
+        {
+          "key": "IncreasedPhysicalDamageReductionRatingPercent1",
+          "name": "補強された",
+          "text": "アーマーが(10-14)%増加する",
+          "engName": "Reinforced",
+          "engText": "(10-14)% increased Armour",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 2,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedPhysicalDamageReductionRatingPercent",
+          "stats": [
+            {
+              "id": "physical_damage_reduction_rating_+%",
+              "min": 10,
+              "max": 14
+            }
+          ],
+          "groups": [
+            "IncreasedPhysicalDamageReductionRatingPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "armour"
+          ]
+        },
+        {
+          "key": "IncreasedPhysicalDamageReductionRatingPercent2",
+          "name": "多層の",
+          "text": "アーマーが(15-20)%増加する",
+          "engName": "Layered",
+          "engText": "(15-20)% increased Armour",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedPhysicalDamageReductionRatingPercent",
+          "stats": [
+            {
+              "id": "physical_damage_reduction_rating_+%",
+              "min": 15,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "IncreasedPhysicalDamageReductionRatingPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "armour"
+          ]
+        },
+        {
+          "key": "IncreasedPhysicalDamageReductionRatingPercent3",
+          "name": "甲殻付き",
+          "text": "アーマーが(21-26)%増加する",
+          "engName": "Lobstered",
+          "engText": "(21-26)% increased Armour",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedPhysicalDamageReductionRatingPercent",
+          "stats": [
+            {
+              "id": "physical_damage_reduction_rating_+%",
+              "min": 21,
+              "max": 26
+            }
+          ],
+          "groups": [
+            "IncreasedPhysicalDamageReductionRatingPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "armour"
+          ]
+        },
+        {
+          "key": "IncreasedPhysicalDamageReductionRatingPercent4",
+          "name": "強固な",
+          "text": "アーマーが(27-32)%増加する",
+          "engName": "Buttressed",
+          "engText": "(27-32)% increased Armour",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 46,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedPhysicalDamageReductionRatingPercent",
+          "stats": [
+            {
+              "id": "physical_damage_reduction_rating_+%",
+              "min": 27,
+              "max": 32
+            }
+          ],
+          "groups": [
+            "IncreasedPhysicalDamageReductionRatingPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "armour"
+          ]
+        },
+        {
+          "key": "IncreasedPhysicalDamageReductionRatingPercent5",
+          "name": "分厚い",
+          "text": "アーマーが(33-38)%増加する",
+          "engName": "Thickened",
+          "engText": "(33-38)% increased Armour",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 54,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedPhysicalDamageReductionRatingPercent",
+          "stats": [
+            {
+              "id": "physical_damage_reduction_rating_+%",
+              "min": 33,
+              "max": 38
+            }
+          ],
+          "groups": [
+            "IncreasedPhysicalDamageReductionRatingPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "armour"
+          ]
+        },
+        {
+          "key": "IncreasedPhysicalDamageReductionRatingPercent6",
+          "name": "纏われた",
+          "text": "アーマーが(39-44)%増加する",
+          "engName": "Girded",
+          "engText": "(39-44)% increased Armour",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 65,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedPhysicalDamageReductionRatingPercent",
+          "stats": [
+            {
+              "id": "physical_damage_reduction_rating_+%",
+              "min": 39,
+              "max": 44
+            }
+          ],
+          "groups": [
+            "IncreasedPhysicalDamageReductionRatingPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "armour"
+          ]
+        },
+        {
+          "key": "IncreasedPhysicalDamageReductionRatingPercent7",
+          "name": "堅固な",
+          "text": "アーマーが(45-50)%増加する",
+          "engName": "Impregnable",
+          "engText": "(45-50)% increased Armour",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedPhysicalDamageReductionRatingPercent",
+          "stats": [
+            {
+              "id": "physical_damage_reduction_rating_+%",
+              "min": 45,
+              "max": 50
+            }
+          ],
+          "groups": [
+            "IncreasedPhysicalDamageReductionRatingPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "armour"
+          ]
+        }
+      ],
+      "EvasionRatingPercent": [
+        {
+          "key": "IncreasedEvasionRatingPercent1",
+          "name": "陰の",
+          "text": "回避力が(10-14)%増加する",
+          "engName": "Shade's",
+          "engText": "(10-14)% increased Evasion Rating",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 2,
+          "max_level": 100,
+          "weight": 1,
+          "family": "EvasionRatingPercent",
+          "stats": [
+            {
+              "id": "evasion_rating_+%",
+              "min": 10,
+              "max": 14
+            }
+          ],
+          "groups": [
+            "EvasionRatingPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "evasion"
+          ]
+        },
+        {
+          "key": "IncreasedEvasionRatingPercent2",
+          "name": "幽霊の",
+          "text": "回避力が(15-20)%増加する",
+          "engName": "Ghost's",
+          "engText": "(15-20)% increased Evasion Rating",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "EvasionRatingPercent",
+          "stats": [
+            {
+              "id": "evasion_rating_+%",
+              "min": 15,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "EvasionRatingPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "evasion"
+          ]
+        },
+        {
+          "key": "IncreasedEvasionRatingPercent3",
+          "name": "幽鬼の",
+          "text": "回避力が(21-26)%増加する",
+          "engName": "Spectre's",
+          "engText": "(21-26)% increased Evasion Rating",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "EvasionRatingPercent",
+          "stats": [
+            {
+              "id": "evasion_rating_+%",
+              "min": 21,
+              "max": 26
+            }
+          ],
+          "groups": [
+            "EvasionRatingPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "evasion"
+          ]
+        },
+        {
+          "key": "IncreasedEvasionRatingPercent4",
+          "name": "悪霊の",
+          "text": "回避力が(27-32)%増加する",
+          "engName": "Wraith's",
+          "engText": "(27-32)% increased Evasion Rating",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 46,
+          "max_level": 100,
+          "weight": 1,
+          "family": "EvasionRatingPercent",
+          "stats": [
+            {
+              "id": "evasion_rating_+%",
+              "min": 27,
+              "max": 32
+            }
+          ],
+          "groups": [
+            "EvasionRatingPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "evasion"
+          ]
+        },
+        {
+          "key": "IncreasedEvasionRatingPercent5",
+          "name": "幻想の",
+          "text": "回避力が(33-38)%増加する",
+          "engName": "Phantasm's",
+          "engText": "(33-38)% increased Evasion Rating",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 54,
+          "max_level": 100,
+          "weight": 1,
+          "family": "EvasionRatingPercent",
+          "stats": [
+            {
+              "id": "evasion_rating_+%",
+              "min": 33,
+              "max": 38
+            }
+          ],
+          "groups": [
+            "EvasionRatingPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "evasion"
+          ]
+        },
+        {
+          "key": "IncreasedEvasionRatingPercent6",
+          "name": "悪夢の",
+          "text": "回避力が(39-44)%増加する",
+          "engName": "Nightmare's",
+          "engText": "(39-44)% increased Evasion Rating",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 70,
+          "max_level": 100,
+          "weight": 1,
+          "family": "EvasionRatingPercent",
+          "stats": [
+            {
+              "id": "evasion_rating_+%",
+              "min": 39,
+              "max": 44
+            }
+          ],
+          "groups": [
+            "EvasionRatingPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "evasion"
+          ]
+        },
+        {
+          "key": "IncreasedEvasionRatingPercent7",
+          "name": "蜃気楼の",
+          "text": "回避力が(45-50)%増加する",
+          "engName": "Mirage's",
+          "engText": "(45-50)% increased Evasion Rating",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 77,
+          "max_level": 100,
+          "weight": 1,
+          "family": "EvasionRatingPercent",
+          "stats": [
+            {
+              "id": "evasion_rating_+%",
+              "min": 45,
+              "max": 50
+            }
+          ],
+          "groups": [
+            "EvasionRatingPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "evasion"
+          ]
+        }
+      ],
+      "EnergyShieldPercent": [
+        {
+          "key": "IncreasedEnergyShieldPercent1",
+          "name": "守る",
+          "text": "最大エナジーシールドが(10-14)%増加する",
+          "engName": "Protective",
+          "engText": "(10-14)% increased maximum Energy Shield",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 2,
+          "max_level": 100,
+          "weight": 1,
+          "family": "EnergyShieldPercent",
+          "stats": [
+            {
+              "id": "maximum_energy_shield_+%",
+              "min": 10,
+              "max": 14
+            }
+          ],
+          "groups": [
+            "EnergyShieldPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "energy_shield"
+          ]
+        },
+        {
+          "key": "IncreasedEnergyShieldPercent2",
+          "name": "強き意志の",
+          "text": "最大エナジーシールドが(15-20)%増加する",
+          "engName": "Strong-Willed",
+          "engText": "(15-20)% increased maximum Energy Shield",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "EnergyShieldPercent",
+          "stats": [
+            {
+              "id": "maximum_energy_shield_+%",
+              "min": 15,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "EnergyShieldPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "energy_shield"
+          ]
+        },
+        {
+          "key": "IncreasedEnergyShieldPercent3",
+          "name": "確固たる",
+          "text": "最大エナジーシールドが(21-26)%増加する",
+          "engName": "Resolute",
+          "engText": "(21-26)% increased maximum Energy Shield",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "EnergyShieldPercent",
+          "stats": [
+            {
+              "id": "maximum_energy_shield_+%",
+              "min": 21,
+              "max": 26
+            }
+          ],
+          "groups": [
+            "EnergyShieldPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "energy_shield"
+          ]
+        },
+        {
+          "key": "IncreasedEnergyShieldPercent4",
+          "name": "恐れ知らずな",
+          "text": "最大エナジーシールドが(27-32)%増加する",
+          "engName": "Fearless",
+          "engText": "(27-32)% increased maximum Energy Shield",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 46,
+          "max_level": 100,
+          "weight": 1,
+          "family": "EnergyShieldPercent",
+          "stats": [
+            {
+              "id": "maximum_energy_shield_+%",
+              "min": 27,
+              "max": 32
+            }
+          ],
+          "groups": [
+            "EnergyShieldPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "energy_shield"
+          ]
+        },
+        {
+          "key": "IncreasedEnergyShieldPercent5",
+          "name": "恐れ知らずな",
+          "text": "最大エナジーシールドが(33-38)%増加する",
+          "engName": "Dauntless",
+          "engText": "(33-38)% increased maximum Energy Shield",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 54,
+          "max_level": 100,
+          "weight": 1,
+          "family": "EnergyShieldPercent",
+          "stats": [
+            {
+              "id": "maximum_energy_shield_+%",
+              "min": 33,
+              "max": 38
+            }
+          ],
+          "groups": [
+            "EnergyShieldPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "energy_shield"
+          ]
+        },
+        {
+          "key": "IncreasedEnergyShieldPercent6",
+          "name": "不屈の",
+          "text": "最大エナジーシールドが(39-44)%増加する",
+          "engName": "Indomitable",
+          "engText": "(39-44)% increased maximum Energy Shield",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 65,
+          "max_level": 100,
+          "weight": 1,
+          "family": "EnergyShieldPercent",
+          "stats": [
+            {
+              "id": "maximum_energy_shield_+%",
+              "min": 39,
+              "max": 44
+            }
+          ],
+          "groups": [
+            "EnergyShieldPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "energy_shield"
+          ]
+        },
+        {
+          "key": "IncreasedEnergyShieldPercent7",
+          "name": "難攻不落の",
+          "text": "最大エナジーシールドが(45-50)%増加する",
+          "engName": "Unassailable",
+          "engText": "(45-50)% increased maximum Energy Shield",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "EnergyShieldPercent",
+          "stats": [
+            {
+              "id": "maximum_energy_shield_+%",
+              "min": 45,
+              "max": 50
+            }
+          ],
+          "groups": [
+            "EnergyShieldPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "energy_shield"
+          ]
+        }
+      ],
+      "IncreasedAccuracy": [
+        {
+          "key": "IncreasedAccuracy1",
+          "name": "精密な",
+          "text": "命中力 +(11-32)",
+          "engName": "Precise",
+          "engText": "+(11-32) to Accuracy Rating",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedAccuracy",
+          "stats": [
+            {
+              "id": "accuracy_rating",
+              "min": 11,
+              "max": 32
+            }
+          ],
+          "groups": [
+            "IncreasedAccuracy"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack"
+          ]
+        },
+        {
+          "key": "IncreasedAccuracy2",
+          "name": "堅実な",
+          "text": "命中力 +(33-60)",
+          "engName": "Reliable",
+          "engText": "+(33-60) to Accuracy Rating",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 11,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedAccuracy",
+          "stats": [
+            {
+              "id": "accuracy_rating",
+              "min": 33,
+              "max": 60
+            }
+          ],
+          "groups": [
+            "IncreasedAccuracy"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack"
+          ]
+        },
+        {
+          "key": "IncreasedAccuracy3",
+          "name": "集中する",
+          "text": "命中力 +(61-84)",
+          "engName": "Focused",
+          "engText": "+(61-84) to Accuracy Rating",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 18,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedAccuracy",
+          "stats": [
+            {
+              "id": "accuracy_rating",
+              "min": 61,
+              "max": 84
+            }
+          ],
+          "groups": [
+            "IncreasedAccuracy"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack"
+          ]
+        },
+        {
+          "key": "IncreasedAccuracy4",
+          "name": "慎重な",
+          "text": "命中力 +(85-123)",
+          "engName": "Deliberate",
+          "engText": "+(85-123) to Accuracy Rating",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 26,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedAccuracy",
+          "stats": [
+            {
+              "id": "accuracy_rating",
+              "min": 85,
+              "max": 123
+            }
+          ],
+          "groups": [
+            "IncreasedAccuracy"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack"
+          ]
+        },
+        {
+          "key": "IncreasedAccuracy5",
+          "name": "一貫した",
+          "text": "命中力 +(124-167)",
+          "engName": "Consistent",
+          "engText": "+(124-167) to Accuracy Rating",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 36,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedAccuracy",
+          "stats": [
+            {
+              "id": "accuracy_rating",
+              "min": 124,
+              "max": 167
+            }
+          ],
+          "groups": [
+            "IncreasedAccuracy"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack"
+          ]
+        },
+        {
+          "key": "IncreasedAccuracy6",
+          "name": "安定した",
+          "text": "命中力 +(168-236)",
+          "engName": "Steady",
+          "engText": "+(168-236) to Accuracy Rating",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 48,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedAccuracy",
+          "stats": [
+            {
+              "id": "accuracy_rating",
+              "min": 168,
+              "max": 236
+            }
+          ],
+          "groups": [
+            "IncreasedAccuracy"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack"
+          ]
+        },
+        {
+          "key": "IncreasedAccuracy7",
+          "name": "狩人の",
+          "text": "命中力 +(237-346)",
+          "engName": "Hunter's",
+          "engText": "+(237-346) to Accuracy Rating",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 58,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedAccuracy",
+          "stats": [
+            {
+              "id": "accuracy_rating",
+              "min": 237,
+              "max": 346
+            }
+          ],
+          "groups": [
+            "IncreasedAccuracy"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack"
+          ]
+        },
+        {
+          "key": "IncreasedAccuracy8",
+          "name": "レンジャーの",
+          "text": "命中力 +(347-450)",
+          "engName": "Ranger's",
+          "engText": "+(347-450) to Accuracy Rating",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 67,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedAccuracy",
+          "stats": [
+            {
+              "id": "accuracy_rating",
+              "min": 347,
+              "max": 450
+            }
+          ],
+          "groups": [
+            "IncreasedAccuracy"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack"
+          ]
+        }
+      ],
+      "ItemFoundRarityIncreasePrefix": [
+        {
+          "key": "ItemFoundRarityIncreasePrefix1",
+          "name": "カササギの",
+          "text": "見つかるアイテムのレアリティが(8-11)%増加する",
+          "engName": "Magpie's",
+          "engText": "(8-11)% increased Rarity of Items found",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 10,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ItemFoundRarityIncreasePrefix",
+          "stats": [
+            {
+              "id": "base_item_found_rarity_+%",
+              "min": 8,
+              "max": 11
+            }
+          ],
+          "groups": [
+            "ItemFoundRarityIncreasePrefix"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "drop"
+          ]
+        },
+        {
+          "key": "ItemFoundRarityIncreasePrefix2",
+          "name": "収集家の",
+          "text": "見つかるアイテムのレアリティが(12-15)%増加する",
+          "engName": "Collector's",
+          "engText": "(12-15)% increased Rarity of Items found",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 29,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ItemFoundRarityIncreasePrefix",
+          "stats": [
+            {
+              "id": "base_item_found_rarity_+%",
+              "min": 12,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "ItemFoundRarityIncreasePrefix"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "drop"
+          ]
+        },
+        {
+          "key": "ItemFoundRarityIncreasePrefix3",
+          "name": "貯蔵者の",
+          "text": "見つかるアイテムのレアリティが(16-19)%増加する",
+          "engName": "Hoarder's",
+          "engText": "(16-19)% increased Rarity of Items found",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 47,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ItemFoundRarityIncreasePrefix",
+          "stats": [
+            {
+              "id": "base_item_found_rarity_+%",
+              "min": 16,
+              "max": 19
+            }
+          ],
+          "groups": [
+            "ItemFoundRarityIncreasePrefix"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "drop"
+          ]
+        }
+      ],
+      "BaseSpirit": [
+        {
+          "key": "IncreasedSpirit1",
+          "name": "淑女の",
+          "text": "スピリット +(30-33)",
+          "engName": "Lady's",
+          "engText": "+(30-33) to Spirit",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "BaseSpirit",
+          "stats": [
+            {
+              "id": "base_spirit_from_equipment",
+              "min": 30,
+              "max": 33
+            }
+          ],
+          "groups": [
+            "BaseSpirit"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "IncreasedSpirit2",
+          "name": "男爵夫人の",
+          "text": "スピリット +(34-37)",
+          "engName": "Baronness'",
+          "engText": "+(34-37) to Spirit",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 25,
+          "max_level": 100,
+          "weight": 1,
+          "family": "BaseSpirit",
+          "stats": [
+            {
+              "id": "base_spirit_from_equipment",
+              "min": 34,
+              "max": 37
+            }
+          ],
+          "groups": [
+            "BaseSpirit"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "IncreasedSpirit3",
+          "name": "子爵夫人の",
+          "text": "スピリット +(38-42)",
+          "engName": "Viscountess'",
+          "engText": "+(38-42) to Spirit",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "BaseSpirit",
+          "stats": [
+            {
+              "id": "base_spirit_from_equipment",
+              "min": 38,
+              "max": 42
+            }
+          ],
+          "groups": [
+            "BaseSpirit"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "IncreasedSpirit4",
+          "name": "侯爵夫人の",
+          "text": "スピリット +(43-46)",
+          "engName": "Marchioness'",
+          "engText": "+(43-46) to Spirit",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 46,
+          "max_level": 100,
+          "weight": 1,
+          "family": "BaseSpirit",
+          "stats": [
+            {
+              "id": "base_spirit_from_equipment",
+              "min": 43,
+              "max": 46
+            }
+          ],
+          "groups": [
+            "BaseSpirit"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "IncreasedSpirit5",
+          "name": "伯爵夫人の",
+          "text": "スピリット +(47-50)",
+          "engName": "Countess'",
+          "engText": "+(47-50) to Spirit",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 54,
+          "max_level": 100,
+          "weight": 1,
+          "family": "BaseSpirit",
+          "stats": [
+            {
+              "id": "base_spirit_from_equipment",
+              "min": 47,
+              "max": 50
+            }
+          ],
+          "groups": [
+            "BaseSpirit"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SpellDamage": [
+        {
+          "key": "SpellDamage1",
+          "name": "弟子の",
+          "text": "スペルダメージが(3-7)%増加する",
+          "engName": "Apprentice's",
+          "engText": "(3-7)% increased Spell Damage",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SpellDamage",
+          "stats": [
+            {
+              "id": "spell_damage_+%",
+              "min": 3,
+              "max": 7
+            }
+          ],
+          "groups": [
+            "SpellDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_damage",
+            "damage",
+            "caster"
+          ]
+        },
+        {
+          "key": "SpellDamage2",
+          "name": "達人の",
+          "text": "スペルダメージが(8-12)%増加する",
+          "engName": "Adept's",
+          "engText": "(8-12)% increased Spell Damage",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SpellDamage",
+          "stats": [
+            {
+              "id": "spell_damage_+%",
+              "min": 8,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "SpellDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_damage",
+            "damage",
+            "caster"
+          ]
+        },
+        {
+          "key": "SpellDamage3",
+          "name": "学者の",
+          "text": "スペルダメージが(13-17)%増加する",
+          "engName": "Scholar's",
+          "engText": "(13-17)% increased Spell Damage",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SpellDamage",
+          "stats": [
+            {
+              "id": "spell_damage_+%",
+              "min": 13,
+              "max": 17
+            }
+          ],
+          "groups": [
+            "SpellDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_damage",
+            "damage",
+            "caster"
+          ]
+        },
+        {
+          "key": "SpellDamage4",
+          "name": "教授の",
+          "text": "スペルダメージが(18-22)%増加する",
+          "engName": "Professor's",
+          "engText": "(18-22)% increased Spell Damage",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 46,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SpellDamage",
+          "stats": [
+            {
+              "id": "spell_damage_+%",
+              "min": 18,
+              "max": 22
+            }
+          ],
+          "groups": [
+            "SpellDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_damage",
+            "damage",
+            "caster"
+          ]
+        },
+        {
+          "key": "SpellDamage5",
+          "name": "オカルティストの",
+          "text": "スペルダメージが(23-26)%増加する",
+          "engName": "Occultist's",
+          "engText": "(23-26)% increased Spell Damage",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SpellDamage",
+          "stats": [
+            {
+              "id": "spell_damage_+%",
+              "min": 23,
+              "max": 26
+            }
+          ],
+          "groups": [
+            "SpellDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_damage",
+            "damage",
+            "caster"
+          ]
+        },
+        {
+          "key": "SpellDamage6",
+          "name": "呪術師の",
+          "text": "スペルダメージが(27-30)%増加する",
+          "engName": "Incanter's",
+          "engText": "(27-30)% increased Spell Damage",
+          "tag": "amulet",
+          "generation_type": "prefix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SpellDamage",
+          "stats": [
+            {
+              "id": "spell_damage_+%",
+              "min": 27,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "SpellDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_damage",
+            "damage",
+            "caster"
+          ]
+        }
+      ]
+    },
+    "suffix": {
+      "Strength": [
+        {
+          "key": "Strength1",
+          "name": "蛮人の",
+          "text": "筋力 +(5-8)",
+          "engName": "of the Brute",
+          "engText": "+(5-8) to Strength",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Strength",
+          "stats": [
+            {
+              "id": "additional_strength",
+              "min": 5,
+              "max": 8
+            }
+          ],
+          "groups": [
+            "Strength"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Strength2",
+          "name": "レスラーの",
+          "text": "筋力 +(9-12)",
+          "engName": "of the Wrestler",
+          "engText": "+(9-12) to Strength",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 11,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Strength",
+          "stats": [
+            {
+              "id": "additional_strength",
+              "min": 9,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "Strength"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Strength3",
+          "name": "熊の",
+          "text": "筋力 +(13-16)",
+          "engName": "of the Bear",
+          "engText": "+(13-16) to Strength",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 22,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Strength",
+          "stats": [
+            {
+              "id": "additional_strength",
+              "min": 13,
+              "max": 16
+            }
+          ],
+          "groups": [
+            "Strength"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Strength4",
+          "name": "ライオンの",
+          "text": "筋力 +(17-20)",
+          "engName": "of the Lion",
+          "engText": "+(17-20) to Strength",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Strength",
+          "stats": [
+            {
+              "id": "additional_strength",
+              "min": 17,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "Strength"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Strength5",
+          "name": "ゴリラの",
+          "text": "筋力 +(21-24)",
+          "engName": "of the Gorilla",
+          "engText": "+(21-24) to Strength",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 44,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Strength",
+          "stats": [
+            {
+              "id": "additional_strength",
+              "min": 21,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "Strength"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Strength6",
+          "name": "巨躯の",
+          "text": "筋力 +(25-27)",
+          "engName": "of the Goliath",
+          "engText": "+(25-27) to Strength",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 55,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Strength",
+          "stats": [
+            {
+              "id": "additional_strength",
+              "min": 25,
+              "max": 27
+            }
+          ],
+          "groups": [
+            "Strength"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Strength7",
+          "name": "リヴァイアサンの",
+          "text": "筋力 +(28-30)",
+          "engName": "of the Leviathan",
+          "engText": "+(28-30) to Strength",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 66,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Strength",
+          "stats": [
+            {
+              "id": "additional_strength",
+              "min": 28,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "Strength"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Strength8",
+          "name": "タイタンの",
+          "text": "筋力 +(31-33)",
+          "engName": "of the Titan",
+          "engText": "+(31-33) to Strength",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 74,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Strength",
+          "stats": [
+            {
+              "id": "additional_strength",
+              "min": 31,
+              "max": 33
+            }
+          ],
+          "groups": [
+            "Strength"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        }
+      ],
+      "Dexterity": [
+        {
+          "key": "Dexterity1",
+          "name": "マングースの",
+          "text": "器用さ +(5-8)",
+          "engName": "of the Mongoose",
+          "engText": "+(5-8) to Dexterity",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Dexterity",
+          "stats": [
+            {
+              "id": "additional_dexterity",
+              "min": 5,
+              "max": 8
+            }
+          ],
+          "groups": [
+            "Dexterity"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Dexterity2",
+          "name": "リンクスの",
+          "text": "器用さ +(9-12)",
+          "engName": "of the Lynx",
+          "engText": "+(9-12) to Dexterity",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 11,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Dexterity",
+          "stats": [
+            {
+              "id": "additional_dexterity",
+              "min": 9,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "Dexterity"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Dexterity3",
+          "name": "狐の",
+          "text": "器用さ +(13-16)",
+          "engName": "of the Fox",
+          "engText": "+(13-16) to Dexterity",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 22,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Dexterity",
+          "stats": [
+            {
+              "id": "additional_dexterity",
+              "min": 13,
+              "max": 16
+            }
+          ],
+          "groups": [
+            "Dexterity"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Dexterity4",
+          "name": "隼の",
+          "text": "器用さ +(17-20)",
+          "engName": "of the Falcon",
+          "engText": "+(17-20) to Dexterity",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Dexterity",
+          "stats": [
+            {
+              "id": "additional_dexterity",
+              "min": 17,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "Dexterity"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Dexterity5",
+          "name": "パンサーの",
+          "text": "器用さ +(21-24)",
+          "engName": "of the Panther",
+          "engText": "+(21-24) to Dexterity",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 44,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Dexterity",
+          "stats": [
+            {
+              "id": "additional_dexterity",
+              "min": 21,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "Dexterity"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Dexterity6",
+          "name": "豹の",
+          "text": "器用さ +(25-27)",
+          "engName": "of the Leopard",
+          "engText": "+(25-27) to Dexterity",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 55,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Dexterity",
+          "stats": [
+            {
+              "id": "additional_dexterity",
+              "min": 25,
+              "max": 27
+            }
+          ],
+          "groups": [
+            "Dexterity"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Dexterity7",
+          "name": "ジャガーの",
+          "text": "器用さ +(28-30)",
+          "engName": "of the Jaguar",
+          "engText": "+(28-30) to Dexterity",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 66,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Dexterity",
+          "stats": [
+            {
+              "id": "additional_dexterity",
+              "min": 28,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "Dexterity"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Dexterity8",
+          "name": "幻像の",
+          "text": "器用さ +(31-33)",
+          "engName": "of the Phantom",
+          "engText": "+(31-33) to Dexterity",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 74,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Dexterity",
+          "stats": [
+            {
+              "id": "additional_dexterity",
+              "min": 31,
+              "max": 33
+            }
+          ],
+          "groups": [
+            "Dexterity"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        }
+      ],
+      "Intelligence": [
+        {
+          "key": "Intelligence1",
+          "name": "生徒の",
+          "text": "知性 +(5-8)",
+          "engName": "of the Pupil",
+          "engText": "+(5-8) to Intelligence",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Intelligence",
+          "stats": [
+            {
+              "id": "additional_intelligence",
+              "min": 5,
+              "max": 8
+            }
+          ],
+          "groups": [
+            "Intelligence"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Intelligence2",
+          "name": "学徒の",
+          "text": "知性 +(9-12)",
+          "engName": "of the Student",
+          "engText": "+(9-12) to Intelligence",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 11,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Intelligence",
+          "stats": [
+            {
+              "id": "additional_intelligence",
+              "min": 9,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "Intelligence"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Intelligence3",
+          "name": "神童の",
+          "text": "知性 +(13-16)",
+          "engName": "of the Prodigy",
+          "engText": "+(13-16) to Intelligence",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 22,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Intelligence",
+          "stats": [
+            {
+              "id": "additional_intelligence",
+              "min": 13,
+              "max": 16
+            }
+          ],
+          "groups": [
+            "Intelligence"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Intelligence4",
+          "name": "占師の",
+          "text": "知性 +(17-20)",
+          "engName": "of the Augur",
+          "engText": "+(17-20) to Intelligence",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Intelligence",
+          "stats": [
+            {
+              "id": "additional_intelligence",
+              "min": 17,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "Intelligence"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Intelligence5",
+          "name": "哲学者の",
+          "text": "知性 +(21-24)",
+          "engName": "of the Philosopher",
+          "engText": "+(21-24) to Intelligence",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 44,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Intelligence",
+          "stats": [
+            {
+              "id": "additional_intelligence",
+              "min": 21,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "Intelligence"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Intelligence6",
+          "name": "賢者の",
+          "text": "知性 +(25-27)",
+          "engName": "of the Sage",
+          "engText": "+(25-27) to Intelligence",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 55,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Intelligence",
+          "stats": [
+            {
+              "id": "additional_intelligence",
+              "min": 25,
+              "max": 27
+            }
+          ],
+          "groups": [
+            "Intelligence"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Intelligence7",
+          "name": "碩学の",
+          "text": "知性 +(28-30)",
+          "engName": "of the Savant",
+          "engText": "+(28-30) to Intelligence",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 66,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Intelligence",
+          "stats": [
+            {
+              "id": "additional_intelligence",
+              "min": 28,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "Intelligence"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Intelligence8",
+          "name": "巨匠の",
+          "text": "知性 +(31-33)",
+          "engName": "of the Virtuoso",
+          "engText": "+(31-33) to Intelligence",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 74,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Intelligence",
+          "stats": [
+            {
+              "id": "additional_intelligence",
+              "min": 31,
+              "max": 33
+            }
+          ],
+          "groups": [
+            "Intelligence"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        }
+      ],
+      "AllAttributes": [
+        {
+          "key": "AllAttributes1",
+          "name": "天雲の",
+          "text": "全ての能力値 +(2-4)",
+          "engName": "of the Clouds",
+          "engText": "+(2-4) to all Attributes",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AllAttributes",
+          "stats": [
+            {
+              "id": "additional_all_attributes",
+              "min": 2,
+              "max": 4
+            }
+          ],
+          "groups": [
+            "AllAttributes"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "AllAttributes2",
+          "name": "空の",
+          "text": "全ての能力値 +(5-7)",
+          "engName": "of the Sky",
+          "engText": "+(5-7) to all Attributes",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 11,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AllAttributes",
+          "stats": [
+            {
+              "id": "additional_all_attributes",
+              "min": 5,
+              "max": 7
+            }
+          ],
+          "groups": [
+            "AllAttributes"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "AllAttributes3",
+          "name": "隕石の",
+          "text": "全ての能力値 +(8-10)",
+          "engName": "of the Meteor",
+          "engText": "+(8-10) to all Attributes",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 22,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AllAttributes",
+          "stats": [
+            {
+              "id": "additional_all_attributes",
+              "min": 8,
+              "max": 10
+            }
+          ],
+          "groups": [
+            "AllAttributes"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "AllAttributes4",
+          "name": "彗星の",
+          "text": "全ての能力値 +(11-13)",
+          "engName": "of the Comet",
+          "engText": "+(11-13) to all Attributes",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AllAttributes",
+          "stats": [
+            {
+              "id": "additional_all_attributes",
+              "min": 11,
+              "max": 13
+            }
+          ],
+          "groups": [
+            "AllAttributes"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "AllAttributes5",
+          "name": "天の",
+          "text": "全ての能力値 +(14-16)",
+          "engName": "of the Heavens",
+          "engText": "+(14-16) to all Attributes",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 44,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AllAttributes",
+          "stats": [
+            {
+              "id": "additional_all_attributes",
+              "min": 14,
+              "max": 16
+            }
+          ],
+          "groups": [
+            "AllAttributes"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "AllAttributes6",
+          "name": "銀河の",
+          "text": "全ての能力値 +(17-18)",
+          "engName": "of the Galaxy",
+          "engText": "+(17-18) to all Attributes",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 55,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AllAttributes",
+          "stats": [
+            {
+              "id": "additional_all_attributes",
+              "min": 17,
+              "max": 18
+            }
+          ],
+          "groups": [
+            "AllAttributes"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "AllAttributes7",
+          "name": "宇宙の",
+          "text": "全ての能力値 +(19-20)",
+          "engName": "of the Universe",
+          "engText": "+(19-20) to all Attributes",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 66,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AllAttributes",
+          "stats": [
+            {
+              "id": "additional_all_attributes",
+              "min": 19,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "AllAttributes"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "AllAttributes8",
+          "name": "多元宇宙の",
+          "text": "全ての能力値 +(21-22)",
+          "engName": "of the Multiverse",
+          "engText": "+(21-22) to all Attributes",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AllAttributes",
+          "stats": [
+            {
+              "id": "additional_all_attributes",
+              "min": 21,
+              "max": 22
+            }
+          ],
+          "groups": [
+            "AllAttributes"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "AllAttributes9_",
+          "name": "無限の",
+          "text": "全ての能力値 +(23-24)",
+          "engName": "of the Infinite",
+          "engText": "+(23-24) to all Attributes",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 82,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AllAttributes",
+          "stats": [
+            {
+              "id": "additional_all_attributes",
+              "min": 23,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "AllAttributes"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        }
+      ],
+      "FireResistance": [
+        {
+          "key": "FireResist1",
+          "name": "仔竜の",
+          "text": "火耐性 +(6-10)%",
+          "engName": "of the Whelpling",
+          "engText": "+(6-10)% to Fire Resistance",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireResistance",
+          "stats": [
+            {
+              "id": "base_fire_damage_resistance_%",
+              "min": 6,
+              "max": 10
+            }
+          ],
+          "groups": [
+            "FireResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "fire_resistance",
+            "elemental",
+            "fire",
+            "resistance"
+          ]
+        },
+        {
+          "key": "FireResist2",
+          "name": "サラマンダーの",
+          "text": "火耐性 +(11-15)%",
+          "engName": "of the Salamander",
+          "engText": "+(11-15)% to Fire Resistance",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 12,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireResistance",
+          "stats": [
+            {
+              "id": "base_fire_damage_resistance_%",
+              "min": 11,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "FireResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "fire_resistance",
+            "elemental",
+            "fire",
+            "resistance"
+          ]
+        },
+        {
+          "key": "FireResist3",
+          "name": "ドレイクの",
+          "text": "火耐性 +(16-20)%",
+          "engName": "of the Drake",
+          "engText": "+(16-20)% to Fire Resistance",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 24,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireResistance",
+          "stats": [
+            {
+              "id": "base_fire_damage_resistance_%",
+              "min": 16,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "FireResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "fire_resistance",
+            "elemental",
+            "fire",
+            "resistance"
+          ]
+        },
+        {
+          "key": "FireResist4",
+          "name": "窯の",
+          "text": "火耐性 +(21-25)%",
+          "engName": "of the Kiln",
+          "engText": "+(21-25)% to Fire Resistance",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 36,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireResistance",
+          "stats": [
+            {
+              "id": "base_fire_damage_resistance_%",
+              "min": 21,
+              "max": 25
+            }
+          ],
+          "groups": [
+            "FireResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "fire_resistance",
+            "elemental",
+            "fire",
+            "resistance"
+          ]
+        },
+        {
+          "key": "FireResist5",
+          "name": "炉の",
+          "text": "火耐性 +(26-30)%",
+          "engName": "of the Furnace",
+          "engText": "+(26-30)% to Fire Resistance",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 48,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireResistance",
+          "stats": [
+            {
+              "id": "base_fire_damage_resistance_%",
+              "min": 26,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "FireResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "fire_resistance",
+            "elemental",
+            "fire",
+            "resistance"
+          ]
+        },
+        {
+          "key": "FireResist6",
+          "name": "火山の",
+          "text": "火耐性 +(31-35)%",
+          "engName": "of the Volcano",
+          "engText": "+(31-35)% to Fire Resistance",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireResistance",
+          "stats": [
+            {
+              "id": "base_fire_damage_resistance_%",
+              "min": 31,
+              "max": 35
+            }
+          ],
+          "groups": [
+            "FireResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "fire_resistance",
+            "elemental",
+            "fire",
+            "resistance"
+          ]
+        },
+        {
+          "key": "FireResist7",
+          "name": "マグマの",
+          "text": "火耐性 +(36-40)%",
+          "engName": "of Magma",
+          "engText": "+(36-40)% to Fire Resistance",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 71,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireResistance",
+          "stats": [
+            {
+              "id": "base_fire_damage_resistance_%",
+              "min": 36,
+              "max": 40
+            }
+          ],
+          "groups": [
+            "FireResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "fire_resistance",
+            "elemental",
+            "fire",
+            "resistance"
+          ]
+        },
+        {
+          "key": "FireResist8",
+          "name": "ツティオシュの",
+          "text": "火耐性 +(41-45)%",
+          "engName": "of Tzteosh",
+          "engText": "+(41-45)% to Fire Resistance",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 82,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireResistance",
+          "stats": [
+            {
+              "id": "base_fire_damage_resistance_%",
+              "min": 41,
+              "max": 45
+            }
+          ],
+          "groups": [
+            "FireResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "fire_resistance",
+            "elemental",
+            "fire",
+            "resistance"
+          ]
+        }
+      ],
+      "ColdResistance": [
+        {
+          "key": "ColdResist1",
+          "name": "アシカの",
+          "text": "冷気耐性 +(6-10)%",
+          "engName": "of the Seal",
+          "engText": "+(6-10)% to Cold Resistance",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdResistance",
+          "stats": [
+            {
+              "id": "base_cold_damage_resistance_%",
+              "min": 6,
+              "max": 10
+            }
+          ],
+          "groups": [
+            "ColdResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "elemental",
+            "cold",
+            "resistance"
+          ]
+        },
+        {
+          "key": "ColdResist2",
+          "name": "ペンギンの",
+          "text": "冷気耐性 +(11-15)%",
+          "engName": "of the Penguin",
+          "engText": "+(11-15)% to Cold Resistance",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 14,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdResistance",
+          "stats": [
+            {
+              "id": "base_cold_damage_resistance_%",
+              "min": 11,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "ColdResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "elemental",
+            "cold",
+            "resistance"
+          ]
+        },
+        {
+          "key": "ColdResist3",
+          "name": "イッカクの",
+          "text": "冷気耐性 +(16-20)%",
+          "engName": "of the Narwhal",
+          "engText": "+(16-20)% to Cold Resistance",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 26,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdResistance",
+          "stats": [
+            {
+              "id": "base_cold_damage_resistance_%",
+              "min": 16,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "ColdResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "elemental",
+            "cold",
+            "resistance"
+          ]
+        },
+        {
+          "key": "ColdResist4",
+          "name": "イエティの",
+          "text": "冷気耐性 +(21-25)%",
+          "engName": "of the Yeti",
+          "engText": "+(21-25)% to Cold Resistance",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 38,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdResistance",
+          "stats": [
+            {
+              "id": "base_cold_damage_resistance_%",
+              "min": 21,
+              "max": 25
+            }
+          ],
+          "groups": [
+            "ColdResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "elemental",
+            "cold",
+            "resistance"
+          ]
+        },
+        {
+          "key": "ColdResist5",
+          "name": "セイウチの",
+          "text": "冷気耐性 +(26-30)%",
+          "engName": "of the Walrus",
+          "engText": "+(26-30)% to Cold Resistance",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 50,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdResistance",
+          "stats": [
+            {
+              "id": "base_cold_damage_resistance_%",
+              "min": 26,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "ColdResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "elemental",
+            "cold",
+            "resistance"
+          ]
+        },
+        {
+          "key": "ColdResist6",
+          "name": "ホッキョクグマの",
+          "text": "冷気耐性 +(31-35)%",
+          "engName": "of the Polar Bear",
+          "engText": "+(31-35)% to Cold Resistance",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdResistance",
+          "stats": [
+            {
+              "id": "base_cold_damage_resistance_%",
+              "min": 31,
+              "max": 35
+            }
+          ],
+          "groups": [
+            "ColdResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "elemental",
+            "cold",
+            "resistance"
+          ]
+        },
+        {
+          "key": "ColdResist7",
+          "name": "氷の",
+          "text": "冷気耐性 +(36-40)%",
+          "engName": "of the Ice",
+          "engText": "+(36-40)% to Cold Resistance",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 71,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdResistance",
+          "stats": [
+            {
+              "id": "base_cold_damage_resistance_%",
+              "min": 36,
+              "max": 40
+            }
+          ],
+          "groups": [
+            "ColdResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "elemental",
+            "cold",
+            "resistance"
+          ]
+        },
+        {
+          "key": "ColdResist8",
+          "name": "ハーストの",
+          "text": "冷気耐性 +(41-45)%",
+          "engName": "of Haast",
+          "engText": "+(41-45)% to Cold Resistance",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 82,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdResistance",
+          "stats": [
+            {
+              "id": "base_cold_damage_resistance_%",
+              "min": 41,
+              "max": 45
+            }
+          ],
+          "groups": [
+            "ColdResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "elemental",
+            "cold",
+            "resistance"
+          ]
+        }
+      ],
+      "LightningResistance": [
+        {
+          "key": "LightningResist1",
+          "name": "雲の",
+          "text": "雷耐性 +(6-10)%",
+          "engName": "of the Cloud",
+          "engText": "+(6-10)% to Lightning Resistance",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningResistance",
+          "stats": [
+            {
+              "id": "base_lightning_damage_resistance_%",
+              "min": 6,
+              "max": 10
+            }
+          ],
+          "groups": [
+            "LightningResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "lightning_resistance",
+            "elemental",
+            "lightning",
+            "resistance"
+          ]
+        },
+        {
+          "key": "LightningResist2",
+          "name": "スコールの",
+          "text": "雷耐性 +(11-15)%",
+          "engName": "of the Squall",
+          "engText": "+(11-15)% to Lightning Resistance",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 13,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningResistance",
+          "stats": [
+            {
+              "id": "base_lightning_damage_resistance_%",
+              "min": 11,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "LightningResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "lightning_resistance",
+            "elemental",
+            "lightning",
+            "resistance"
+          ]
+        },
+        {
+          "key": "LightningResist3",
+          "name": "嵐の",
+          "text": "雷耐性 +(16-20)%",
+          "engName": "of the Storm",
+          "engText": "+(16-20)% to Lightning Resistance",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 25,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningResistance",
+          "stats": [
+            {
+              "id": "base_lightning_damage_resistance_%",
+              "min": 16,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "LightningResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "lightning_resistance",
+            "elemental",
+            "lightning",
+            "resistance"
+          ]
+        },
+        {
+          "key": "LightningResist4",
+          "name": "雷雲の",
+          "text": "雷耐性 +(21-25)%",
+          "engName": "of the Thunderhead",
+          "engText": "+(21-25)% to Lightning Resistance",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 37,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningResistance",
+          "stats": [
+            {
+              "id": "base_lightning_damage_resistance_%",
+              "min": 21,
+              "max": 25
+            }
+          ],
+          "groups": [
+            "LightningResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "lightning_resistance",
+            "elemental",
+            "lightning",
+            "resistance"
+          ]
+        },
+        {
+          "key": "LightningResist5",
+          "name": "雷雨の",
+          "text": "雷耐性 +(26-30)%",
+          "engName": "of the Tempest",
+          "engText": "+(26-30)% to Lightning Resistance",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 49,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningResistance",
+          "stats": [
+            {
+              "id": "base_lightning_damage_resistance_%",
+              "min": 26,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "LightningResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "lightning_resistance",
+            "elemental",
+            "lightning",
+            "resistance"
+          ]
+        },
+        {
+          "key": "LightningResist6",
+          "name": "大渦の",
+          "text": "雷耐性 +(31-35)%",
+          "engName": "of the Maelstrom",
+          "engText": "+(31-35)% to Lightning Resistance",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningResistance",
+          "stats": [
+            {
+              "id": "base_lightning_damage_resistance_%",
+              "min": 31,
+              "max": 35
+            }
+          ],
+          "groups": [
+            "LightningResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "lightning_resistance",
+            "elemental",
+            "lightning",
+            "resistance"
+          ]
+        },
+        {
+          "key": "LightningResist7",
+          "name": "雷の",
+          "text": "雷耐性 +(36-40)%",
+          "engName": "of the Lightning",
+          "engText": "+(36-40)% to Lightning Resistance",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 71,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningResistance",
+          "stats": [
+            {
+              "id": "base_lightning_damage_resistance_%",
+              "min": 36,
+              "max": 40
+            }
+          ],
+          "groups": [
+            "LightningResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "lightning_resistance",
+            "elemental",
+            "lightning",
+            "resistance"
+          ]
+        },
+        {
+          "key": "LightningResist8",
+          "name": "エフィジの",
+          "text": "雷耐性 +(41-45)%",
+          "engName": "of Ephij",
+          "engText": "+(41-45)% to Lightning Resistance",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 82,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningResistance",
+          "stats": [
+            {
+              "id": "base_lightning_damage_resistance_%",
+              "min": 41,
+              "max": 45
+            }
+          ],
+          "groups": [
+            "LightningResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "lightning_resistance",
+            "elemental",
+            "lightning",
+            "resistance"
+          ]
+        }
+      ],
+      "AllResistances": [
+        {
+          "key": "AllResistances1",
+          "name": "クリスタルの",
+          "text": "全ての元素耐性 +(3-5)%",
+          "engName": "of the Crystal",
+          "engText": "+(3-5)% to all Elemental Resistances",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 12,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AllResistances",
+          "stats": [
+            {
+              "id": "base_resist_all_elements_%",
+              "min": 3,
+              "max": 5
+            }
+          ],
+          "groups": [
+            "AllResistances"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "fire_resistance",
+            "lightning_resistance",
+            "elemental",
+            "fire",
+            "cold",
+            "lightning",
+            "resistance"
+          ]
+        },
+        {
+          "key": "AllResistances2",
+          "name": "プリズムの",
+          "text": "全ての元素耐性 +(6-8)%",
+          "engName": "of the Prism",
+          "engText": "+(6-8)% to all Elemental Resistances",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 26,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AllResistances",
+          "stats": [
+            {
+              "id": "base_resist_all_elements_%",
+              "min": 6,
+              "max": 8
+            }
+          ],
+          "groups": [
+            "AllResistances"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "fire_resistance",
+            "lightning_resistance",
+            "elemental",
+            "fire",
+            "cold",
+            "lightning",
+            "resistance"
+          ]
+        },
+        {
+          "key": "AllResistances3",
+          "name": "万華鏡の",
+          "text": "全ての元素耐性 +(9-11)%",
+          "engName": "of the Kaleidoscope",
+          "engText": "+(9-11)% to all Elemental Resistances",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 40,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AllResistances",
+          "stats": [
+            {
+              "id": "base_resist_all_elements_%",
+              "min": 9,
+              "max": 11
+            }
+          ],
+          "groups": [
+            "AllResistances"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "fire_resistance",
+            "lightning_resistance",
+            "elemental",
+            "fire",
+            "cold",
+            "lightning",
+            "resistance"
+          ]
+        },
+        {
+          "key": "AllResistances4",
+          "name": "斑入りの",
+          "text": "全ての元素耐性 +(12-14)%",
+          "engName": "of Variegation",
+          "engText": "+(12-14)% to all Elemental Resistances",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 54,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AllResistances",
+          "stats": [
+            {
+              "id": "base_resist_all_elements_%",
+              "min": 12,
+              "max": 14
+            }
+          ],
+          "groups": [
+            "AllResistances"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "fire_resistance",
+            "lightning_resistance",
+            "elemental",
+            "fire",
+            "cold",
+            "lightning",
+            "resistance"
+          ]
+        },
+        {
+          "key": "AllResistances5",
+          "name": "虹の",
+          "text": "全ての元素耐性 +(15-16)%",
+          "engName": "of the Rainbow",
+          "engText": "+(15-16)% to all Elemental Resistances",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 68,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AllResistances",
+          "stats": [
+            {
+              "id": "base_resist_all_elements_%",
+              "min": 15,
+              "max": 16
+            }
+          ],
+          "groups": [
+            "AllResistances"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "fire_resistance",
+            "lightning_resistance",
+            "elemental",
+            "fire",
+            "cold",
+            "lightning",
+            "resistance"
+          ]
+        },
+        {
+          "key": "AllResistances6",
+          "name": "波長の",
+          "text": "全ての元素耐性 +(17-18)%",
+          "engName": "of the Span",
+          "engText": "+(17-18)% to all Elemental Resistances",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 80,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AllResistances",
+          "stats": [
+            {
+              "id": "base_resist_all_elements_%",
+              "min": 17,
+              "max": 18
+            }
+          ],
+          "groups": [
+            "AllResistances"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "fire_resistance",
+            "lightning_resistance",
+            "elemental",
+            "fire",
+            "cold",
+            "lightning",
+            "resistance"
+          ]
+        }
+      ],
+      "ChaosResistance": [
+        {
+          "key": "ChaosResist1",
+          "name": "迷い子の",
+          "text": "混沌耐性 +(4-7)%",
+          "engName": "of the Lost",
+          "engText": "+(4-7)% to Chaos Resistance",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ChaosResistance",
+          "stats": [
+            {
+              "id": "base_chaos_damage_resistance_%",
+              "min": 4,
+              "max": 7
+            }
+          ],
+          "groups": [
+            "ChaosResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "chaos_resistance",
+            "chaos",
+            "resistance"
+          ]
+        },
+        {
+          "key": "ChaosResist2",
+          "name": "流刑の",
+          "text": "混沌耐性 +(8-11)%",
+          "engName": "of Banishment",
+          "engText": "+(8-11)% to Chaos Resistance",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 30,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ChaosResistance",
+          "stats": [
+            {
+              "id": "base_chaos_damage_resistance_%",
+              "min": 8,
+              "max": 11
+            }
+          ],
+          "groups": [
+            "ChaosResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "chaos_resistance",
+            "chaos",
+            "resistance"
+          ]
+        },
+        {
+          "key": "ChaosResist3",
+          "name": "排出の",
+          "text": "混沌耐性 +(12-15)%",
+          "engName": "of Eviction",
+          "engText": "+(12-15)% to Chaos Resistance",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 44,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ChaosResistance",
+          "stats": [
+            {
+              "id": "base_chaos_damage_resistance_%",
+              "min": 12,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "ChaosResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "chaos_resistance",
+            "chaos",
+            "resistance"
+          ]
+        },
+        {
+          "key": "ChaosResist4",
+          "name": "排除の",
+          "text": "混沌耐性 +(16-19)%",
+          "engName": "of Expulsion",
+          "engText": "+(16-19)% to Chaos Resistance",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 56,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ChaosResistance",
+          "stats": [
+            {
+              "id": "base_chaos_damage_resistance_%",
+              "min": 16,
+              "max": 19
+            }
+          ],
+          "groups": [
+            "ChaosResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "chaos_resistance",
+            "chaos",
+            "resistance"
+          ]
+        },
+        {
+          "key": "ChaosResist5",
+          "name": "追放の",
+          "text": "混沌耐性 +(20-23)%",
+          "engName": "of Exile",
+          "engText": "+(20-23)% to Chaos Resistance",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 68,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ChaosResistance",
+          "stats": [
+            {
+              "id": "base_chaos_damage_resistance_%",
+              "min": 20,
+              "max": 23
+            }
+          ],
+          "groups": [
+            "ChaosResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "chaos_resistance",
+            "chaos",
+            "resistance"
+          ]
+        },
+        {
+          "key": "ChaosResist6",
+          "name": "バメスの",
+          "text": "混沌耐性 +(24-27)%",
+          "engName": "of Bameth",
+          "engText": "+(24-27)% to Chaos Resistance",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 81,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ChaosResistance",
+          "stats": [
+            {
+              "id": "base_chaos_damage_resistance_%",
+              "min": 24,
+              "max": 27
+            }
+          ],
+          "groups": [
+            "ChaosResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "chaos_resistance",
+            "chaos",
+            "resistance"
+          ]
+        }
+      ],
+      "IncreaseSocketedGemLevel": [
+        {
+          "key": "GlobalMeleeSkillGemLevel1",
+          "name": "戦闘の",
+          "text": "全ての近接スキルのレベル +1",
+          "engName": "of Combat",
+          "engText": "+1 to Level of all Melee Skills",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 5,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreaseSocketedGemLevel",
+          "stats": [
+            {
+              "id": "melee_skill_gem_level_+",
+              "min": 1,
+              "max": 1
+            }
+          ],
+          "groups": [
+            "IncreaseSocketedGemLevel"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack"
+          ]
+        },
+        {
+          "key": "GlobalMinionSpellSkillGemLevel1",
+          "name": "監理者の",
+          "text": "全てのミニオンスキルのレベル +1",
+          "engName": "of the Taskmaster",
+          "engText": "+1 to Level of all Minion Skills",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 5,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreaseSocketedGemLevel",
+          "stats": [
+            {
+              "id": "minion_skill_gem_level_+",
+              "min": 1,
+              "max": 1
+            }
+          ],
+          "groups": [
+            "IncreaseSocketedGemLevel"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "minion",
+            "gem"
+          ]
+        },
+        {
+          "key": "GlobalProjectileSkillGemLevel1",
+          "name": "弓使いの",
+          "text": "全ての投射物スキルのレベル +1",
+          "engName": "of the Archer",
+          "engText": "+1 to Level of all Projectile Skills",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 5,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreaseSocketedGemLevel",
+          "stats": [
+            {
+              "id": "projectile_skill_gem_level_+",
+              "min": 1,
+              "max": 1
+            }
+          ],
+          "groups": [
+            "IncreaseSocketedGemLevel"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "GlobalSpellGemsLevel1",
+          "name": "魔道師の",
+          "text": "全てのスペルスキルのレベル +1",
+          "engName": "of the Mage",
+          "engText": "+1 to Level of all Spell Skills",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 10,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreaseSocketedGemLevel",
+          "stats": [
+            {
+              "id": "spell_skill_gem_level_+",
+              "min": 1,
+              "max": 1
+            }
+          ],
+          "groups": [
+            "IncreaseSocketedGemLevel"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster",
+            "gem"
+          ]
+        },
+        {
+          "key": "GlobalMeleeSkillGemLevel2",
+          "name": "決闘の",
+          "text": "全ての近接スキルのレベル +2",
+          "engName": "of Dueling",
+          "engText": "+2 to Level of all Melee Skills",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 41,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreaseSocketedGemLevel",
+          "stats": [
+            {
+              "id": "melee_skill_gem_level_+",
+              "min": 2,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "IncreaseSocketedGemLevel"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack"
+          ]
+        },
+        {
+          "key": "GlobalMinionSpellSkillGemLevel2",
+          "name": "暴君の",
+          "text": "全てのミニオンスキルのレベル +2",
+          "engName": "of the Despot",
+          "engText": "+2 to Level of all Minion Skills",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 41,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreaseSocketedGemLevel",
+          "stats": [
+            {
+              "id": "minion_skill_gem_level_+",
+              "min": 2,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "IncreaseSocketedGemLevel"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "minion",
+            "gem"
+          ]
+        },
+        {
+          "key": "GlobalProjectileSkillGemLevel2",
+          "name": "矢師の",
+          "text": "全ての投射物スキルのレベル +2",
+          "engName": "of the Fletcher",
+          "engText": "+2 to Level of all Projectile Skills",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 41,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreaseSocketedGemLevel",
+          "stats": [
+            {
+              "id": "projectile_skill_gem_level_+",
+              "min": 2,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "IncreaseSocketedGemLevel"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "GlobalSpellGemsLevel2",
+          "name": "術師の",
+          "text": "全てのスペルスキルのレベル +2",
+          "engName": "of the Enchanter",
+          "engText": "+2 to Level of all Spell Skills",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 41,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreaseSocketedGemLevel",
+          "stats": [
+            {
+              "id": "spell_skill_gem_level_+",
+              "min": 2,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "IncreaseSocketedGemLevel"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster",
+            "gem"
+          ]
+        },
+        {
+          "key": "GlobalMeleeSkillGemLevel3",
+          "name": "戦いの",
+          "text": "全ての近接スキルのレベル +3",
+          "engName": "of Battle",
+          "engText": "+3 to Level of all Melee Skills",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreaseSocketedGemLevel",
+          "stats": [
+            {
+              "id": "melee_skill_gem_level_+",
+              "min": 3,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "IncreaseSocketedGemLevel"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack"
+          ]
+        },
+        {
+          "key": "GlobalMinionSpellSkillGemLevel3",
+          "name": "監視者の",
+          "text": "全てのミニオンスキルのレベル +3",
+          "engName": "of the Overseer",
+          "engText": "+3 to Level of all Minion Skills",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreaseSocketedGemLevel",
+          "stats": [
+            {
+              "id": "minion_skill_gem_level_+",
+              "min": 3,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "IncreaseSocketedGemLevel"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "minion",
+            "gem"
+          ]
+        },
+        {
+          "key": "GlobalProjectileSkillGemLevel3",
+          "name": "狙撃兵の",
+          "text": "全ての投射物スキルのレベル +3",
+          "engName": "of the Sharpshooter",
+          "engText": "+3 to Level of all Projectile Skills",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreaseSocketedGemLevel",
+          "stats": [
+            {
+              "id": "projectile_skill_gem_level_+",
+              "min": 3,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "IncreaseSocketedGemLevel"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "GlobalSpellGemsLevel3",
+          "name": "妖術師の",
+          "text": "全てのスペルスキルのレベル +3",
+          "engName": "of the Sorcerer",
+          "engText": "+3 to Level of all Spell Skills",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreaseSocketedGemLevel",
+          "stats": [
+            {
+              "id": "spell_skill_gem_level_+",
+              "min": 3,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "IncreaseSocketedGemLevel"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster",
+            "gem"
+          ]
+        }
+      ],
+      "LifeRegeneration": [
+        {
+          "key": "LifeRegeneration1",
+          "name": "イモリの",
+          "text": "毎秒(1-2)のライフを自動回復する",
+          "engName": "of the Newt",
+          "engText": "(1-2) Life Regeneration per second",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeRegeneration",
+          "stats": [
+            {
+              "id": "base_life_regeneration_rate_per_minute",
+              "min": 60,
+              "max": 120
+            }
+          ],
+          "groups": [
+            "LifeRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flat_life_regen",
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "LifeRegeneration2",
+          "name": "蜥蜴の",
+          "text": "毎秒(2.1-3)のライフを自動回復する",
+          "engName": "of the Lizard",
+          "engText": "(2.1-3) Life Regeneration per second",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 5,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeRegeneration",
+          "stats": [
+            {
+              "id": "base_life_regeneration_rate_per_minute",
+              "min": 126,
+              "max": 180
+            }
+          ],
+          "groups": [
+            "LifeRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flat_life_regen",
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "LifeRegeneration3",
+          "name": "平虫の",
+          "text": "毎秒(3.1-4)のライフを自動回復する",
+          "engName": "of the Flatworm",
+          "engText": "(3.1-4) Life Regeneration per second",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 11,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeRegeneration",
+          "stats": [
+            {
+              "id": "base_life_regeneration_rate_per_minute",
+              "min": 186,
+              "max": 240
+            }
+          ],
+          "groups": [
+            "LifeRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flat_life_regen",
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "LifeRegeneration4",
+          "name": "ヒトデの",
+          "text": "毎秒(4.1-6)のライフを自動回復する",
+          "engName": "of the Starfish",
+          "engText": "(4.1-6) Life Regeneration per second",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 17,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeRegeneration",
+          "stats": [
+            {
+              "id": "base_life_regeneration_rate_per_minute",
+              "min": 246,
+              "max": 360
+            }
+          ],
+          "groups": [
+            "LifeRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flat_life_regen",
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "LifeRegeneration5",
+          "name": "ヒドラの",
+          "text": "毎秒(6.1-9)のライフを自動回復する",
+          "engName": "of the Hydra",
+          "engText": "(6.1-9) Life Regeneration per second",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 26,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeRegeneration",
+          "stats": [
+            {
+              "id": "base_life_regeneration_rate_per_minute",
+              "min": 366,
+              "max": 540
+            }
+          ],
+          "groups": [
+            "LifeRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flat_life_regen",
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "LifeRegeneration6",
+          "name": "トロルの",
+          "text": "毎秒(9.1-13)のライフを自動回復する",
+          "engName": "of the Troll",
+          "engText": "(9.1-13) Life Regeneration per second",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 35,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeRegeneration",
+          "stats": [
+            {
+              "id": "base_life_regeneration_rate_per_minute",
+              "min": 546,
+              "max": 780
+            }
+          ],
+          "groups": [
+            "LifeRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flat_life_regen",
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "LifeRegeneration7",
+          "name": "再起の",
+          "text": "毎秒(13.1-18)のライフを自動回復する",
+          "engName": "of Convalescence",
+          "engText": "(13.1-18) Life Regeneration per second",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 47,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeRegeneration",
+          "stats": [
+            {
+              "id": "base_life_regeneration_rate_per_minute",
+              "min": 786,
+              "max": 1080
+            }
+          ],
+          "groups": [
+            "LifeRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flat_life_regen",
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "LifeRegeneration8_",
+          "name": "回復の",
+          "text": "毎秒(18.1-23)のライフを自動回復する",
+          "engName": "of Recuperation",
+          "engText": "(18.1-23) Life Regeneration per second",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 58,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeRegeneration",
+          "stats": [
+            {
+              "id": "base_life_regeneration_rate_per_minute",
+              "min": 1086,
+              "max": 1380
+            }
+          ],
+          "groups": [
+            "LifeRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flat_life_regen",
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "LifeRegeneration9",
+          "name": "復活の",
+          "text": "毎秒(23.1-29)のライフを自動回復する",
+          "engName": "of Resurgence",
+          "engText": "(23.1-29) Life Regeneration per second",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 68,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeRegeneration",
+          "stats": [
+            {
+              "id": "base_life_regeneration_rate_per_minute",
+              "min": 1386,
+              "max": 1740
+            }
+          ],
+          "groups": [
+            "LifeRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flat_life_regen",
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "LifeRegeneration10__",
+          "name": "不死の",
+          "text": "毎秒(29.1-33)のライフを自動回復する",
+          "engName": "of Immortality",
+          "engText": "(29.1-33) Life Regeneration per second",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeRegeneration",
+          "stats": [
+            {
+              "id": "base_life_regeneration_rate_per_minute",
+              "min": 1746,
+              "max": 1980
+            }
+          ],
+          "groups": [
+            "LifeRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flat_life_regen",
+            "resource",
+            "life"
+          ]
+        }
+      ],
+      "ManaRegeneration": [
+        {
+          "key": "ManaRegeneration1",
+          "name": "興奮の",
+          "text": "マナ自動回復レートが(10-19)%増加する",
+          "engName": "of Excitement",
+          "engText": "(10-19)% increased Mana Regeneration Rate",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaRegeneration",
+          "stats": [
+            {
+              "id": "mana_regeneration_rate_+%",
+              "min": 10,
+              "max": 19
+            }
+          ],
+          "groups": [
+            "ManaRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "ManaRegeneration2",
+          "name": "歓喜の",
+          "text": "マナ自動回復レートが(20-29)%増加する",
+          "engName": "of Joy",
+          "engText": "(20-29)% increased Mana Regeneration Rate",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 18,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaRegeneration",
+          "stats": [
+            {
+              "id": "mana_regeneration_rate_+%",
+              "min": 20,
+              "max": 29
+            }
+          ],
+          "groups": [
+            "ManaRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "ManaRegeneration3",
+          "name": "高揚の",
+          "text": "マナ自動回復レートが(30-39)%増加する",
+          "engName": "of Elation",
+          "engText": "(30-39)% increased Mana Regeneration Rate",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 29,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaRegeneration",
+          "stats": [
+            {
+              "id": "mana_regeneration_rate_+%",
+              "min": 30,
+              "max": 39
+            }
+          ],
+          "groups": [
+            "ManaRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "ManaRegeneration4",
+          "name": "至福の",
+          "text": "マナ自動回復レートが(40-49)%増加する",
+          "engName": "of Bliss",
+          "engText": "(40-49)% increased Mana Regeneration Rate",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 42,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaRegeneration",
+          "stats": [
+            {
+              "id": "mana_regeneration_rate_+%",
+              "min": 40,
+              "max": 49
+            }
+          ],
+          "groups": [
+            "ManaRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "ManaRegeneration5",
+          "name": "陶酔の",
+          "text": "マナ自動回復レートが(50-59)%増加する",
+          "engName": "of Euphoria",
+          "engText": "(50-59)% increased Mana Regeneration Rate",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 55,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaRegeneration",
+          "stats": [
+            {
+              "id": "mana_regeneration_rate_+%",
+              "min": 50,
+              "max": 59
+            }
+          ],
+          "groups": [
+            "ManaRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "ManaRegeneration6",
+          "name": "涅槃の",
+          "text": "マナ自動回復レートが(60-69)%増加する",
+          "engName": "of Nirvana",
+          "engText": "(60-69)% increased Mana Regeneration Rate",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 79,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaRegeneration",
+          "stats": [
+            {
+              "id": "mana_regeneration_rate_+%",
+              "min": 60,
+              "max": 69
+            }
+          ],
+          "groups": [
+            "ManaRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        }
+      ],
+      "CriticalStrikeChanceIncrease": [
+        {
+          "key": "CriticalStrikeChance1",
+          "name": "脅威の",
+          "text": "クリティカルヒット率が(10-14)%増加する",
+          "engName": "of Menace",
+          "engText": "(10-14)% increased Critical Hit Chance",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 5,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeChanceIncrease",
+          "stats": [
+            {
+              "id": "critical_strike_chance_+%",
+              "min": 10,
+              "max": 14
+            }
+          ],
+          "groups": [
+            "CriticalStrikeChanceIncrease"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "critical"
+          ]
+        },
+        {
+          "key": "CriticalStrikeChance2",
+          "name": "大破壊の",
+          "text": "クリティカルヒット率が(15-19)%増加する",
+          "engName": "of Havoc",
+          "engText": "(15-19)% increased Critical Hit Chance",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 20,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeChanceIncrease",
+          "stats": [
+            {
+              "id": "critical_strike_chance_+%",
+              "min": 15,
+              "max": 19
+            }
+          ],
+          "groups": [
+            "CriticalStrikeChanceIncrease"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "critical"
+          ]
+        },
+        {
+          "key": "CriticalStrikeChance3",
+          "name": "災害の",
+          "text": "クリティカルヒット率が(20-24)%増加する",
+          "engName": "of Disaster",
+          "engText": "(20-24)% increased Critical Hit Chance",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 30,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeChanceIncrease",
+          "stats": [
+            {
+              "id": "critical_strike_chance_+%",
+              "min": 20,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "CriticalStrikeChanceIncrease"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "critical"
+          ]
+        },
+        {
+          "key": "CriticalStrikeChance4",
+          "name": "厄災の",
+          "text": "クリティカルヒット率が(25-29)%増加する",
+          "engName": "of Calamity",
+          "engText": "(25-29)% increased Critical Hit Chance",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 44,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeChanceIncrease",
+          "stats": [
+            {
+              "id": "critical_strike_chance_+%",
+              "min": 25,
+              "max": 29
+            }
+          ],
+          "groups": [
+            "CriticalStrikeChanceIncrease"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "critical"
+          ]
+        },
+        {
+          "key": "CriticalStrikeChance5",
+          "name": "滅びの",
+          "text": "クリティカルヒット率が(30-34)%増加する",
+          "engName": "of Ruin",
+          "engText": "(30-34)% increased Critical Hit Chance",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 58,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeChanceIncrease",
+          "stats": [
+            {
+              "id": "critical_strike_chance_+%",
+              "min": 30,
+              "max": 34
+            }
+          ],
+          "groups": [
+            "CriticalStrikeChanceIncrease"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "critical"
+          ]
+        },
+        {
+          "key": "CriticalStrikeChance6",
+          "name": "帰無の",
+          "text": "クリティカルヒット率が(35-38)%増加する",
+          "engName": "of Unmaking",
+          "engText": "(35-38)% increased Critical Hit Chance",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 72,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeChanceIncrease",
+          "stats": [
+            {
+              "id": "critical_strike_chance_+%",
+              "min": 35,
+              "max": 38
+            }
+          ],
+          "groups": [
+            "CriticalStrikeChanceIncrease"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "critical"
+          ]
+        }
+      ],
+      "CriticalStrikeMultiplier": [
+        {
+          "key": "CriticalMultiplier1",
+          "name": "痛憤の",
+          "text": "クリティカルダメージボーナスが(10-14)%増加する",
+          "engName": "of Ire",
+          "engText": "(10-14)% increased Critical Damage Bonus",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 8,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeMultiplier",
+          "stats": [
+            {
+              "id": "base_critical_strike_multiplier_+",
+              "min": 10,
+              "max": 14
+            }
+          ],
+          "groups": [
+            "CriticalStrikeMultiplier"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage",
+            "critical"
+          ]
+        },
+        {
+          "key": "CriticalMultiplier2",
+          "name": "怒りの",
+          "text": "クリティカルダメージボーナスが(15-19)%増加する",
+          "engName": "of Anger",
+          "engText": "(15-19)% increased Critical Damage Bonus",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 21,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeMultiplier",
+          "stats": [
+            {
+              "id": "base_critical_strike_multiplier_+",
+              "min": 15,
+              "max": 19
+            }
+          ],
+          "groups": [
+            "CriticalStrikeMultiplier"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage",
+            "critical"
+          ]
+        },
+        {
+          "key": "CriticalMultiplier3",
+          "name": "激怒の",
+          "text": "クリティカルダメージボーナスが(20-24)%増加する",
+          "engName": "of Rage",
+          "engText": "(20-24)% increased Critical Damage Bonus",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 31,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeMultiplier",
+          "stats": [
+            {
+              "id": "base_critical_strike_multiplier_+",
+              "min": 20,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "CriticalStrikeMultiplier"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage",
+            "critical"
+          ]
+        },
+        {
+          "key": "CriticalMultiplier4",
+          "name": "憤激の",
+          "text": "クリティカルダメージボーナスが(25-29)%増加する",
+          "engName": "of Fury",
+          "engText": "(25-29)% increased Critical Damage Bonus",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 45,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeMultiplier",
+          "stats": [
+            {
+              "id": "base_critical_strike_multiplier_+",
+              "min": 25,
+              "max": 29
+            }
+          ],
+          "groups": [
+            "CriticalStrikeMultiplier"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage",
+            "critical"
+          ]
+        },
+        {
+          "key": "CriticalMultiplier5",
+          "name": "凶暴性の",
+          "text": "クリティカルダメージボーナスが(30-34)%増加する",
+          "engName": "of Ferocity",
+          "engText": "(30-34)% increased Critical Damage Bonus",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 59,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeMultiplier",
+          "stats": [
+            {
+              "id": "base_critical_strike_multiplier_+",
+              "min": 30,
+              "max": 34
+            }
+          ],
+          "groups": [
+            "CriticalStrikeMultiplier"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage",
+            "critical"
+          ]
+        },
+        {
+          "key": "CriticalMultiplier6",
+          "name": "破壊の",
+          "text": "クリティカルダメージボーナスが(35-39)%増加する",
+          "engName": "of Destruction",
+          "engText": "(35-39)% increased Critical Damage Bonus",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 74,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeMultiplier",
+          "stats": [
+            {
+              "id": "base_critical_strike_multiplier_+",
+              "min": 35,
+              "max": 39
+            }
+          ],
+          "groups": [
+            "CriticalStrikeMultiplier"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage",
+            "critical"
+          ]
+        }
+      ],
+      "ItemFoundRarityIncrease": [
+        {
+          "key": "ItemFoundRarityIncrease1",
+          "name": "掠奪の",
+          "text": "見つかるアイテムのレアリティが(6-10)%増加する",
+          "engName": "of Plunder",
+          "engText": "(6-10)% increased Rarity of Items found",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 3,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ItemFoundRarityIncrease",
+          "stats": [
+            {
+              "id": "base_item_found_rarity_+%",
+              "min": 6,
+              "max": 10
+            }
+          ],
+          "groups": [
+            "ItemFoundRarityIncrease"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "drop"
+          ]
+        },
+        {
+          "key": "ItemFoundRarityIncrease2",
+          "name": "強奪の",
+          "text": "見つかるアイテムのレアリティが(11-14)%増加する",
+          "engName": "of Raiding",
+          "engText": "(11-14)% increased Rarity of Items found",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 24,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ItemFoundRarityIncrease",
+          "stats": [
+            {
+              "id": "base_item_found_rarity_+%",
+              "min": 11,
+              "max": 14
+            }
+          ],
+          "groups": [
+            "ItemFoundRarityIncrease"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "drop"
+          ]
+        },
+        {
+          "key": "ItemFoundRarityIncrease3",
+          "name": "考古学の",
+          "text": "見つかるアイテムのレアリティが(15-18)%増加する",
+          "engName": "of Archaeology",
+          "engText": "(15-18)% increased Rarity of Items found",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 40,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ItemFoundRarityIncrease",
+          "stats": [
+            {
+              "id": "base_item_found_rarity_+%",
+              "min": 15,
+              "max": 18
+            }
+          ],
+          "groups": [
+            "ItemFoundRarityIncrease"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "drop"
+          ]
+        }
+      ],
+      "DamageTakenGainedAsLife": [
+        {
+          "key": "DamageTakenGainedAsLife1___",
+          "name": "癒しの",
+          "text": "受けたダメージの(10-12)%をライフとして回収する",
+          "engName": "of Mending",
+          "engText": "(10-12)% of Damage taken Recouped as Life",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 30,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DamageTakenGainedAsLife",
+          "stats": [
+            {
+              "id": "damage_taken_goes_to_life_over_4_seconds_%",
+              "min": 10,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "DamageTakenGainedAsLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "DamageTakenGainedAsLife2",
+          "name": "包帯の",
+          "text": "受けたダメージの(13-15)%をライフとして回収する",
+          "engName": "of Bandaging",
+          "engText": "(13-15)% of Damage taken Recouped as Life",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 44,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DamageTakenGainedAsLife",
+          "stats": [
+            {
+              "id": "damage_taken_goes_to_life_over_4_seconds_%",
+              "min": 13,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "DamageTakenGainedAsLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "DamageTakenGainedAsLife3",
+          "name": "針縫いの",
+          "text": "受けたダメージの(16-18)%をライフとして回収する",
+          "engName": "of Stitching",
+          "engText": "(16-18)% of Damage taken Recouped as Life",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 56,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DamageTakenGainedAsLife",
+          "stats": [
+            {
+              "id": "damage_taken_goes_to_life_over_4_seconds_%",
+              "min": 16,
+              "max": 18
+            }
+          ],
+          "groups": [
+            "DamageTakenGainedAsLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "DamageTakenGainedAsLife4_",
+          "name": "縫合の",
+          "text": "受けたダメージの(19-21)%をライフとして回収する",
+          "engName": "of Suturing",
+          "engText": "(19-21)% of Damage taken Recouped as Life",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 68,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DamageTakenGainedAsLife",
+          "stats": [
+            {
+              "id": "damage_taken_goes_to_life_over_4_seconds_%",
+              "min": 19,
+              "max": 21
+            }
+          ],
+          "groups": [
+            "DamageTakenGainedAsLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "DamageTakenGainedAsLife5",
+          "name": "肉繋ぎの",
+          "text": "受けたダメージの(22-24)%をライフとして回収する",
+          "engName": "of Fleshbinding",
+          "engText": "(22-24)% of Damage taken Recouped as Life",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 79,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DamageTakenGainedAsLife",
+          "stats": [
+            {
+              "id": "damage_taken_goes_to_life_over_4_seconds_%",
+              "min": 22,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "DamageTakenGainedAsLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        }
+      ],
+      "PercentDamageGoesToMana": [
+        {
+          "key": "DamageTakenGainedAsMana1",
+          "name": "猶予の",
+          "text": "受けたダメージの(10-12)%をマナとして回収する",
+          "engName": "of Reprieve",
+          "engText": "(10-12)% of Damage taken Recouped as Mana",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 31,
+          "max_level": 100,
+          "weight": 1,
+          "family": "PercentDamageGoesToMana",
+          "stats": [
+            {
+              "id": "damage_taken_goes_to_mana_%",
+              "min": 10,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "PercentDamageGoesToMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life",
+            "mana"
+          ]
+        },
+        {
+          "key": "DamageTakenGainedAsMana2",
+          "name": "安堵の",
+          "text": "受けたダメージの(13-15)%をマナとして回収する",
+          "engName": "of Solace",
+          "engText": "(13-15)% of Damage taken Recouped as Mana",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 45,
+          "max_level": 100,
+          "weight": 1,
+          "family": "PercentDamageGoesToMana",
+          "stats": [
+            {
+              "id": "damage_taken_goes_to_mana_%",
+              "min": 13,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "PercentDamageGoesToMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life",
+            "mana"
+          ]
+        },
+        {
+          "key": "DamageTakenGainedAsMana3",
+          "name": "平穏の",
+          "text": "受けたダメージの(16-18)%をマナとして回収する",
+          "engName": "of Tranquility",
+          "engText": "(16-18)% of Damage taken Recouped as Mana",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 57,
+          "max_level": 100,
+          "weight": 1,
+          "family": "PercentDamageGoesToMana",
+          "stats": [
+            {
+              "id": "damage_taken_goes_to_mana_%",
+              "min": 16,
+              "max": 18
+            }
+          ],
+          "groups": [
+            "PercentDamageGoesToMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life",
+            "mana"
+          ]
+        },
+        {
+          "key": "DamageTakenGainedAsMana4",
+          "name": "静寂の",
+          "text": "受けたダメージの(19-21)%をマナとして回収する",
+          "engName": "of Serenity",
+          "engText": "(19-21)% of Damage taken Recouped as Mana",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 69,
+          "max_level": 100,
+          "weight": 1,
+          "family": "PercentDamageGoesToMana",
+          "stats": [
+            {
+              "id": "damage_taken_goes_to_mana_%",
+              "min": 19,
+              "max": 21
+            }
+          ],
+          "groups": [
+            "PercentDamageGoesToMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life",
+            "mana"
+          ]
+        },
+        {
+          "key": "DamageTakenGainedAsMana5",
+          "name": "禅の",
+          "text": "受けたダメージの(22-24)%をマナとして回収する",
+          "engName": "of Zen",
+          "engText": "(22-24)% of Damage taken Recouped as Mana",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 80,
+          "max_level": 100,
+          "weight": 1,
+          "family": "PercentDamageGoesToMana",
+          "stats": [
+            {
+              "id": "damage_taken_goes_to_mana_%",
+              "min": 22,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "PercentDamageGoesToMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life",
+            "mana"
+          ]
+        }
+      ],
+      "IncreasedCastSpeed": [
+        {
+          "key": "CastSpeedJewellery1",
+          "name": "才能の",
+          "text": "キャストスピードが(9-12)%増加する",
+          "engName": "of Talent",
+          "engText": "(9-12)% increased Cast Speed",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedCastSpeed",
+          "stats": [
+            {
+              "id": "base_cast_speed_+%",
+              "min": 9,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "IncreasedCastSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_speed",
+            "caster",
+            "speed"
+          ]
+        },
+        {
+          "key": "CastSpeedJewellery2",
+          "name": "素早さの",
+          "text": "キャストスピードが(13-15)%増加する",
+          "engName": "of Nimbleness",
+          "engText": "(13-15)% increased Cast Speed",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 18,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedCastSpeed",
+          "stats": [
+            {
+              "id": "base_cast_speed_+%",
+              "min": 13,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "IncreasedCastSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_speed",
+            "caster",
+            "speed"
+          ]
+        },
+        {
+          "key": "CastSpeedJewellery3",
+          "name": "技量の",
+          "text": "キャストスピードが(16-18)%増加する",
+          "engName": "of Expertise",
+          "engText": "(16-18)% increased Cast Speed",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 35,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedCastSpeed",
+          "stats": [
+            {
+              "id": "base_cast_speed_+%",
+              "min": 16,
+              "max": 18
+            }
+          ],
+          "groups": [
+            "IncreasedCastSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_speed",
+            "caster",
+            "speed"
+          ]
+        },
+        {
+          "key": "CastSpeedJewellery4",
+          "name": "魔法の",
+          "text": "キャストスピードが(19-21)%増加する",
+          "engName": "of Sortilege",
+          "engText": "(19-21)% increased Cast Speed",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 51,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedCastSpeed",
+          "stats": [
+            {
+              "id": "base_cast_speed_+%",
+              "min": 19,
+              "max": 21
+            }
+          ],
+          "groups": [
+            "IncreasedCastSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_speed",
+            "caster",
+            "speed"
+          ]
+        },
+        {
+          "key": "CastSpeedJewellery5",
+          "name": "手品の",
+          "text": "キャストスピードが(22-24)%増加する",
+          "engName": "of Legerdemain",
+          "engText": "(22-24)% increased Cast Speed",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedCastSpeed",
+          "stats": [
+            {
+              "id": "base_cast_speed_+%",
+              "min": 22,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "IncreasedCastSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_speed",
+            "caster",
+            "speed"
+          ]
+        },
+        {
+          "key": "CastSpeedJewellery6",
+          "name": "手捌きの",
+          "text": "キャストスピードが(25-28)%増加する",
+          "engName": "of Prestidigitation",
+          "engText": "(25-28)% increased Cast Speed",
+          "tag": "amulet",
+          "generation_type": "suffix",
+          "required_level": 66,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedCastSpeed",
+          "stats": [
+            {
+              "id": "base_cast_speed_+%",
+              "min": 25,
+              "max": 28
+            }
+          ],
+          "groups": [
+            "IncreasedCastSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_speed",
+            "caster",
+            "speed"
+          ]
+        }
+      ]
+    }
+  }
+}

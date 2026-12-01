@@ -1,0 +1,1438 @@
+{
+  "bases": [
+    "Metadata/Items/Flasks/FourCharm1",
+    "Metadata/Items/Flasks/FourCharm10",
+    "Metadata/Items/Flasks/FourCharm11",
+    "Metadata/Items/Flasks/FourCharm12",
+    "Metadata/Items/Flasks/FourCharm13",
+    "Metadata/Items/Flasks/FourCharm2",
+    "Metadata/Items/Flasks/FourCharm3",
+    "Metadata/Items/Flasks/FourCharm4",
+    "Metadata/Items/Flasks/FourCharm5",
+    "Metadata/Items/Flasks/FourCharm6",
+    "Metadata/Items/Flasks/FourCharm7",
+    "Metadata/Items/Flasks/FourCharm8",
+    "Metadata/Items/Flasks/FourCharm9"
+  ],
+  "mods": {
+    "prefix": {
+      "FlaskRecoverySpeed": [
+        {
+          "key": "CharmIncreasedDuration1",
+          "name": "調査者の",
+          "text": "持続時間が(16-20)%増加する",
+          "engName": "Investigator's",
+          "engText": "(16-20)% increased Duration",
+          "tag": "utility_flask",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoverySpeed",
+          "stats": [
+            {
+              "id": "local_charm_duration_+%",
+              "min": 16,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "FlaskRecoverySpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "charm"
+          ]
+        },
+        {
+          "key": "CharmIncreasedDuration2",
+          "name": "分析者の",
+          "text": "持続時間が(21-25)%増加する",
+          "engName": "Analyst's",
+          "engText": "(21-25)% increased Duration",
+          "tag": "utility_flask",
+          "generation_type": "prefix",
+          "required_level": 20,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoverySpeed",
+          "stats": [
+            {
+              "id": "local_charm_duration_+%",
+              "min": 21,
+              "max": 25
+            }
+          ],
+          "groups": [
+            "FlaskRecoverySpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "charm"
+          ]
+        },
+        {
+          "key": "CharmIncreasedDuration3",
+          "name": "検査者の",
+          "text": "持続時間が(26-30)%増加する",
+          "engName": "Examiner's",
+          "engText": "(26-30)% increased Duration",
+          "tag": "utility_flask",
+          "generation_type": "prefix",
+          "required_level": 42,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoverySpeed",
+          "stats": [
+            {
+              "id": "local_charm_duration_+%",
+              "min": 26,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "FlaskRecoverySpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "charm"
+          ]
+        },
+        {
+          "key": "CharmIncreasedDuration4",
+          "name": "臨床医の",
+          "text": "持続時間が(31-35)%増加する",
+          "engName": "Clinician's",
+          "engText": "(31-35)% increased Duration",
+          "tag": "utility_flask",
+          "generation_type": "prefix",
+          "required_level": 61,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoverySpeed",
+          "stats": [
+            {
+              "id": "local_charm_duration_+%",
+              "min": 31,
+              "max": 35
+            }
+          ],
+          "groups": [
+            "FlaskRecoverySpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "charm"
+          ]
+        },
+        {
+          "key": "CharmIncreasedDuration5",
+          "name": "実験者の",
+          "text": "持続時間が(36-40)%増加する",
+          "engName": "Experimenter's",
+          "engText": "(36-40)% increased Duration",
+          "tag": "utility_flask",
+          "generation_type": "prefix",
+          "required_level": 78,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoverySpeed",
+          "stats": [
+            {
+              "id": "local_charm_duration_+%",
+              "min": 36,
+              "max": 40
+            }
+          ],
+          "groups": [
+            "FlaskRecoverySpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "charm"
+          ]
+        }
+      ],
+      "FlaskRecoveryAmount": [
+        {
+          "key": "CharmGainLifeOnUse1",
+          "name": "薬草の",
+          "text": "使用した時に(8-12)のライフを回復する",
+          "engName": "Herbal",
+          "engText": "Recover (8-12) Life when Used",
+          "tag": "utility_flask",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "charm_recover_X_life_when_used",
+              "min": 8,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "charm",
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "CharmGainManaOnUse1",
+          "name": "霧雨降る",
+          "text": "使用した時に(16-24)のマナを回復する",
+          "engName": "Drizzling",
+          "engText": "Recover (16-24) Mana when Used",
+          "tag": "utility_flask",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "charm_recover_X_mana_when_used",
+              "min": 16,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "charm",
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "CharmGuardWhileActive1",
+          "name": "日当たりよい",
+          "text": "また(44-66)のガードを付与する",
+          "engName": "Sunny",
+          "engText": "Also grants (44-66) Guard",
+          "tag": "utility_flask",
+          "generation_type": "prefix",
+          "required_level": 10,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "charm_gain_X_guard_for_duration",
+              "min": 44,
+              "max": 66
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "charm"
+          ]
+        },
+        {
+          "key": "CharmGainLifeOnUse2",
+          "name": "花のような",
+          "text": "使用した時に(35-52)のライフを回復する",
+          "engName": "Floral",
+          "engText": "Recover (35-52) Life when Used",
+          "tag": "utility_flask",
+          "generation_type": "prefix",
+          "required_level": 14,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "charm_recover_X_life_when_used",
+              "min": 35,
+              "max": 52
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "charm",
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "CharmGainManaOnUse2",
+          "name": "ずぶ濡れの",
+          "text": "使用した時に(33-50)のマナを回復する",
+          "engName": "Soaked",
+          "engText": "Recover (33-50) Mana when Used",
+          "tag": "utility_flask",
+          "generation_type": "prefix",
+          "required_level": 14,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "charm_recover_X_mana_when_used",
+              "min": 33,
+              "max": 50
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "charm",
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "CharmGuardWhileActive2",
+          "name": "夜明けの光の",
+          "text": "また(85-128)のガードを付与する",
+          "engName": "Dawnlit",
+          "engText": "Also grants (85-128) Guard",
+          "tag": "utility_flask",
+          "generation_type": "prefix",
+          "required_level": 21,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "charm_gain_X_guard_for_duration",
+              "min": 85,
+              "max": 128
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "charm"
+          ]
+        },
+        {
+          "key": "CharmGainLifeOnUse3",
+          "name": "咲き誇る",
+          "text": "使用した時に(63-92)のライフを回復する",
+          "engName": "Blooming",
+          "engText": "Recover (63-92) Life when Used",
+          "tag": "utility_flask",
+          "generation_type": "prefix",
+          "required_level": 26,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "charm_recover_X_life_when_used",
+              "min": 63,
+              "max": 92
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "charm",
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "CharmGainManaOnUse3",
+          "name": "霧縛の",
+          "text": "使用した時に(55-75)のマナを回復する",
+          "engName": "Mistbound",
+          "engText": "Recover (55-75) Mana when Used",
+          "tag": "utility_flask",
+          "generation_type": "prefix",
+          "required_level": 26,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "charm_recover_X_mana_when_used",
+              "min": 55,
+              "max": 75
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "charm",
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "CharmGainLifeOnUse4",
+          "name": "芽吹く",
+          "text": "使用した時に(96-130)のライフを回復する",
+          "engName": "Sprouting",
+          "engText": "Recover (96-130) Life when Used",
+          "tag": "utility_flask",
+          "generation_type": "prefix",
+          "required_level": 36,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "charm_recover_X_life_when_used",
+              "min": 96,
+              "max": 130
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "charm",
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "CharmGainManaOnUse4",
+          "name": "潮縛の",
+          "text": "使用した時に(80-110)のマナを回復する",
+          "engName": "Tidebound",
+          "engText": "Recover (80-110) Mana when Used",
+          "tag": "utility_flask",
+          "generation_type": "prefix",
+          "required_level": 36,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "charm_recover_X_mana_when_used",
+              "min": 80,
+              "max": 110
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "charm",
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "CharmGuardWhileActive3",
+          "name": "晴朗な",
+          "text": "また(148-200)のガードを付与する",
+          "engName": "Bright",
+          "engText": "Also grants (148-200) Guard",
+          "tag": "utility_flask",
+          "generation_type": "prefix",
+          "required_level": 36,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "charm_gain_X_guard_for_duration",
+              "min": 148,
+              "max": 200
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "charm"
+          ]
+        },
+        {
+          "key": "CharmGainLifeOnUse5",
+          "name": "花弁のある",
+          "text": "使用した時に(134-180)のライフを回復する",
+          "engName": "Petaled",
+          "engText": "Recover (134-180) Life when Used",
+          "tag": "utility_flask",
+          "generation_type": "prefix",
+          "required_level": 47,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "charm_recover_X_life_when_used",
+              "min": 134,
+              "max": 180
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "charm",
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "CharmGainManaOnUse5",
+          "name": "水のような",
+          "text": "使用した時に(115-145)のマナを回復する",
+          "engName": "Aqueous",
+          "engText": "Recover (115-145) Mana when Used",
+          "tag": "utility_flask",
+          "generation_type": "prefix",
+          "required_level": 47,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "charm_recover_X_mana_when_used",
+              "min": 115,
+              "max": 145
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "charm",
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "CharmGuardWhileActive4",
+          "name": "煌めく",
+          "text": "また(205-260)のガードを付与する",
+          "engName": "Vibrant",
+          "engText": "Also grants (205-260) Guard",
+          "tag": "utility_flask",
+          "generation_type": "prefix",
+          "required_level": 48,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "charm_gain_X_guard_for_duration",
+              "min": 205,
+              "max": 260
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "charm"
+          ]
+        },
+        {
+          "key": "CharmGainLifeOnUse6",
+          "name": "植物の",
+          "text": "使用した時に(185-230)のライフを回復する",
+          "engName": "Botanic",
+          "engText": "Recover (185-230) Life when Used",
+          "tag": "utility_flask",
+          "generation_type": "prefix",
+          "required_level": 58,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "charm_recover_X_life_when_used",
+              "min": 185,
+              "max": 230
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "charm",
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "CharmGainManaOnUse6",
+          "name": "浸水した",
+          "text": "使用した時に(150-180)のマナを回復する",
+          "engName": "Flooded",
+          "engText": "Recover (150-180) Mana when Used",
+          "tag": "utility_flask",
+          "generation_type": "prefix",
+          "required_level": 58,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "charm_recover_X_mana_when_used",
+              "min": 150,
+              "max": 180
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "charm",
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "CharmGuardWhileActive5",
+          "name": "光沢ある",
+          "text": "また(265-350)のガードを付与する",
+          "engName": "Lustrous",
+          "engText": "Also grants (265-350) Guard",
+          "tag": "utility_flask",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "charm_gain_X_guard_for_duration",
+              "min": 265,
+              "max": 350
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "charm"
+          ]
+        },
+        {
+          "key": "CharmGainLifeOnUse7",
+          "name": "自然な",
+          "text": "使用した時に(235-280)のライフを回復する",
+          "engName": "Natural",
+          "engText": "Recover (235-280) Life when Used",
+          "tag": "utility_flask",
+          "generation_type": "prefix",
+          "required_level": 67,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "charm_recover_X_life_when_used",
+              "min": 235,
+              "max": 280
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "charm",
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "CharmGainManaOnUse7",
+          "name": "大洋の",
+          "text": "使用した時に(185-225)のマナを回復する",
+          "engName": "Oceanic",
+          "engText": "Recover (185-225) Mana when Used",
+          "tag": "utility_flask",
+          "generation_type": "prefix",
+          "required_level": 67,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "charm_recover_X_mana_when_used",
+              "min": 185,
+              "max": 225
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "charm",
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "CharmGuardWhileActive6",
+          "name": "日輪の",
+          "text": "また(355-500)のガードを付与する",
+          "engName": "Sunburst",
+          "engText": "Also grants (355-500) Guard",
+          "tag": "utility_flask",
+          "generation_type": "prefix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "charm_gain_X_guard_for_duration",
+              "min": 355,
+              "max": 500
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "charm"
+          ]
+        },
+        {
+          "key": "CharmGainLifeOnUse8",
+          "name": "常緑の",
+          "text": "使用した時に(285-350)のライフを回復する",
+          "engName": "Evergreen",
+          "engText": "Recover (285-350) Life when Used",
+          "tag": "utility_flask",
+          "generation_type": "prefix",
+          "required_level": 76,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "charm_recover_X_life_when_used",
+              "min": 285,
+              "max": 350
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "charm",
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "CharmGainManaOnUse8",
+          "name": "雨乞師の",
+          "text": "使用した時に(230-300)のマナを回復する",
+          "engName": "Raindancer's",
+          "engText": "Recover (230-300) Mana when Used",
+          "tag": "utility_flask",
+          "generation_type": "prefix",
+          "required_level": 76,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "charm_recover_X_mana_when_used",
+              "min": 230,
+              "max": 300
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "charm",
+            "resource",
+            "mana"
+          ]
+        }
+      ]
+    },
+    "suffix": {
+      "FlaskRechargeRate": [
+        {
+          "key": "FlaskChargesAddedIncreasePercent1",
+          "name": "絶え間なき",
+          "text": "獲得チャージが(23-30)%増加する",
+          "engName": "of the Constant",
+          "engText": "(23-30)% increased Charges gained",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRechargeRate",
+          "stats": [
+            {
+              "id": "local_charges_added_+%",
+              "min": 23,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "FlaskRechargeRate"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskChanceRechargeOnKill1",
+          "name": "医師の",
+          "text": "プレイヤーが敵を倒した時に(21-25)%の確率でチャージを1獲得する",
+          "engName": "of the Medic",
+          "engText": "(21-25)% Chance to gain a Charge when you kill an enemy",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 8,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRechargeRate",
+          "stats": [
+            {
+              "id": "local_%_chance_to_gain_flask_charge_on_kill",
+              "min": 21,
+              "max": 25
+            }
+          ],
+          "groups": [
+            "FlaskRechargeRate"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskChargesAddedIncreasePercent2_",
+          "name": "恒久の",
+          "text": "獲得チャージが(31-38)%増加する",
+          "engName": "of the Continuous",
+          "engText": "(31-38)% increased Charges gained",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 13,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRechargeRate",
+          "stats": [
+            {
+              "id": "local_charges_added_+%",
+              "min": 31,
+              "max": 38
+            }
+          ],
+          "groups": [
+            "FlaskRechargeRate"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskChanceRechargeOnKill2",
+          "name": "医者の",
+          "text": "プレイヤーが敵を倒した時に(26-30)%の確率でチャージを1獲得する",
+          "engName": "of the Doctor",
+          "engText": "(26-30)% Chance to gain a Charge when you kill an enemy",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 26,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRechargeRate",
+          "stats": [
+            {
+              "id": "local_%_chance_to_gain_flask_charge_on_kill",
+              "min": 26,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "FlaskRechargeRate"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskChargesAddedIncreasePercent3_",
+          "name": "終わりなき",
+          "text": "獲得チャージが(39-46)%増加する",
+          "engName": "of the Endless",
+          "engText": "(39-46)% increased Charges gained",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRechargeRate",
+          "stats": [
+            {
+              "id": "local_charges_added_+%",
+              "min": 39,
+              "max": 46
+            }
+          ],
+          "groups": [
+            "FlaskRechargeRate"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskChanceRechargeOnKill3",
+          "name": "外科医の",
+          "text": "プレイヤーが敵を倒した時に(31-35)%の確率でチャージを1獲得する",
+          "engName": "of the Surgeon",
+          "engText": "(31-35)% Chance to gain a Charge when you kill an enemy",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 45,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRechargeRate",
+          "stats": [
+            {
+              "id": "local_%_chance_to_gain_flask_charge_on_kill",
+              "min": 31,
+              "max": 35
+            }
+          ],
+          "groups": [
+            "FlaskRechargeRate"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskChargesAddedIncreasePercent4_",
+          "name": "底なしの",
+          "text": "獲得チャージが(47-54)%増加する",
+          "engName": "of the Bottomless",
+          "engText": "(47-54)% increased Charges gained",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 48,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRechargeRate",
+          "stats": [
+            {
+              "id": "local_charges_added_+%",
+              "min": 47,
+              "max": 54
+            }
+          ],
+          "groups": [
+            "FlaskRechargeRate"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskChargesAddedIncreasePercent5__",
+          "name": "不朽の",
+          "text": "獲得チャージが(55-62)%増加する",
+          "engName": "of the Perpetual",
+          "engText": "(55-62)% increased Charges gained",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 63,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRechargeRate",
+          "stats": [
+            {
+              "id": "local_charges_added_+%",
+              "min": 55,
+              "max": 62
+            }
+          ],
+          "groups": [
+            "FlaskRechargeRate"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskChargesAddedIncreasePercent6",
+          "name": "永遠の",
+          "text": "獲得チャージが(63-70)%増加する",
+          "engName": "of the Eternal",
+          "engText": "(63-70)% increased Charges gained",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 82,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRechargeRate",
+          "stats": [
+            {
+              "id": "local_charges_added_+%",
+              "min": 63,
+              "max": 70
+            }
+          ],
+          "groups": [
+            "FlaskRechargeRate"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        }
+      ],
+      "FlaskNumCharges": [
+        {
+          "key": "FlaskExtraCharges1",
+          "name": "広さの",
+          "text": "チャージが(23-30)%増加する",
+          "engName": "of the Wide",
+          "engText": "(23-30)% increased Charges",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskNumCharges",
+          "stats": [
+            {
+              "id": "local_max_charges_+%",
+              "min": 23,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "FlaskNumCharges"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskExtraCharges2__",
+          "name": "大量の",
+          "text": "チャージが(31-38)%増加する",
+          "engName": "of the Copious",
+          "engText": "(31-38)% increased Charges",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 12,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskNumCharges",
+          "stats": [
+            {
+              "id": "local_max_charges_+%",
+              "min": 31,
+              "max": 38
+            }
+          ],
+          "groups": [
+            "FlaskNumCharges"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskExtraCharges3_",
+          "name": "豊富さの",
+          "text": "チャージが(39-46)%増加する",
+          "engName": "of the Plentiful",
+          "engText": "(39-46)% increased Charges",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 32,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskNumCharges",
+          "stats": [
+            {
+              "id": "local_max_charges_+%",
+              "min": 39,
+              "max": 46
+            }
+          ],
+          "groups": [
+            "FlaskNumCharges"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskExtraCharges4__",
+          "name": "豊かさの",
+          "text": "チャージが(47-54)%増加する",
+          "engName": "of the Bountiful",
+          "engText": "(47-54)% increased Charges",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 47,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskNumCharges",
+          "stats": [
+            {
+              "id": "local_max_charges_+%",
+              "min": 47,
+              "max": 54
+            }
+          ],
+          "groups": [
+            "FlaskNumCharges"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskExtraCharges5",
+          "name": "余りある",
+          "text": "チャージが(55-62)%増加する",
+          "engName": "of the Abundant",
+          "engText": "(55-62)% increased Charges",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 62,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskNumCharges",
+          "stats": [
+            {
+              "id": "local_max_charges_+%",
+              "min": 55,
+              "max": 62
+            }
+          ],
+          "groups": [
+            "FlaskNumCharges"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskExtraCharges6",
+          "name": "たっぷりの",
+          "text": "チャージが(63-70)%増加する",
+          "engName": "of the Ample",
+          "engText": "(63-70)% increased Charges",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 81,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskNumCharges",
+          "stats": [
+            {
+              "id": "local_max_charges_+%",
+              "min": 63,
+              "max": 70
+            }
+          ],
+          "groups": [
+            "FlaskNumCharges"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        }
+      ],
+      "FlaskChargesUsed": [
+        {
+          "key": "FlaskChargesUsed1",
+          "name": "弟子の",
+          "text": "使用に必要なチャージ量が(17-15)%減少する",
+          "engName": "of the Apprentice",
+          "engText": "(17-15)% reduced Charges per use",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskChargesUsed",
+          "stats": [
+            {
+              "id": "local_charges_used_+%",
+              "min": -17,
+              "max": -15
+            }
+          ],
+          "groups": [
+            "FlaskChargesUsed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskChargesUsed2",
+          "name": "練習生の",
+          "text": "使用に必要なチャージ量が(20-18)%減少する",
+          "engName": "of the Practitioner",
+          "engText": "(20-18)% reduced Charges per use",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 14,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskChargesUsed",
+          "stats": [
+            {
+              "id": "local_charges_used_+%",
+              "min": -20,
+              "max": -18
+            }
+          ],
+          "groups": [
+            "FlaskChargesUsed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskChargesUsed3__",
+          "name": "混合学者の",
+          "text": "使用に必要なチャージ量が(23-21)%減少する",
+          "engName": "of the Mixologist",
+          "engText": "(23-21)% reduced Charges per use",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 34,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskChargesUsed",
+          "stats": [
+            {
+              "id": "local_charges_used_+%",
+              "min": -23,
+              "max": -21
+            }
+          ],
+          "groups": [
+            "FlaskChargesUsed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskChargesUsed4__",
+          "name": "蒸留者の",
+          "text": "使用に必要なチャージ量が(26-24)%減少する",
+          "engName": "of the Distiller",
+          "engText": "(26-24)% reduced Charges per use",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 49,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskChargesUsed",
+          "stats": [
+            {
+              "id": "local_charges_used_+%",
+              "min": -26,
+              "max": -24
+            }
+          ],
+          "groups": [
+            "FlaskChargesUsed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskChargesUsed5",
+          "name": "醸造者の",
+          "text": "使用に必要なチャージ量が(29-27)%減少する",
+          "engName": "of the Brewer",
+          "engText": "(29-27)% reduced Charges per use",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 64,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskChargesUsed",
+          "stats": [
+            {
+              "id": "local_charges_used_+%",
+              "min": -29,
+              "max": -27
+            }
+          ],
+          "groups": [
+            "FlaskChargesUsed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskChargesUsed6",
+          "name": "化学者の",
+          "text": "使用に必要なチャージ量が(32-30)%減少する",
+          "engName": "of the Chemist",
+          "engText": "(32-30)% reduced Charges per use",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 83,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskChargesUsed",
+          "stats": [
+            {
+              "id": "local_charges_used_+%",
+              "min": -32,
+              "max": -30
+            }
+          ],
+          "groups": [
+            "FlaskChargesUsed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        }
+      ],
+      "FlaskGainCharge": [
+        {
+          "key": "FlaskFillChargesPerMinute1",
+          "name": "枝葉の",
+          "text": "毎秒チャージを0.15獲得する",
+          "engName": "of the Foliage",
+          "engText": "Gains 0.15 Charges per Second",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 8,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskGainCharge",
+          "stats": [
+            {
+              "id": "local_flask_gain_X_charges_every_minute",
+              "min": 9,
+              "max": 9
+            }
+          ],
+          "groups": [
+            "FlaskGainCharge"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "FlaskFillChargesPerMinute2",
+          "name": "新緑の",
+          "text": "毎秒チャージを0.20獲得する",
+          "engName": "of the Verdant",
+          "engText": "Gains 0.20 Charges per Second",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 26,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskGainCharge",
+          "stats": [
+            {
+              "id": "local_flask_gain_X_charges_every_minute",
+              "min": 12,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "FlaskGainCharge"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "FlaskFillChargesPerMinute3",
+          "name": "森の",
+          "text": "毎秒チャージを0.25獲得する",
+          "engName": "of the Sylvan",
+          "engText": "Gains 0.25 Charges per Second",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 45,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskGainCharge",
+          "stats": [
+            {
+              "id": "local_flask_gain_X_charges_every_minute",
+              "min": 15,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "FlaskGainCharge"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ]
+    }
+  }
+}

@@ -472,8 +472,8 @@ button.btn-secondary-highlight:hover {
 }
 
 .mod-group-item {
-    padding: 12px;
-    margin: 8px 0;
+    padding: 10px 12px;
+    margin: 6px 0;
     background: var(--bg-tertiary);
     border: 1px solid var(--border-color);
     border-radius: 6px;
@@ -1879,4 +1879,51 @@ button.btn-secondary-highlight:hover {
   #sideMenu .nav-link { padding: 8px; font-size: 12px; }
   #contentArea { margin-left: 0; min-width: 0; width: 100%; }
   #contentArea .card { min-width: 0; padding: 16px; }
+}
+.affix-page .affix-filters { align-items: center; }
+#categorySelect, #itemAffixPage .affix-class { width: 180px; max-width: 100%; height: 38px; flex: 0 0 180px; }
+.select-search { position: relative; width: 180px; flex: 0 0 180px; min-width: 0; max-width: 100%; }
+.select-search .select-search-native { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; opacity: 0; pointer-events: none; }
+.select-search-trigger {
+  --select-search-arrow: url("data:image/svg+xml,%3Csvg viewBox='0 0 24 24' fill='%23e0e0e0'%3E%3Cpath d='M7 10l5 5 5-5z'/%3E%3C/svg%3E");
+  width: 100%; height: 38px; background: var(--bg-input) var(--select-search-arrow) no-repeat right 8px center / 20px;
+  color: var(--text-primary); border: 1px solid var(--border-color); padding: 10px 36px 10px 14px;
+  text-align: left; font: 14px Arial, sans-serif; font-weight: normal;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.select-search-trigger:hover { background: var(--bg-tertiary) var(--select-search-arrow) no-repeat right 8px center / 20px; transform: none; }
+.select-search-trigger:disabled { opacity: .6; cursor: default; }
+.select-search-panel { position: absolute; left: 0; width: 420px; max-width: calc(100vw - 24px); z-index: 2000; display: flex; flex-direction: column; gap: 8px; padding: 10px; background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: 6px; box-shadow: 0 8px 24px var(--shadow); font: 14px Arial, sans-serif; }
+.select-search-panel[hidden] { display: none; }
+.select-search input[type="search"], .affix-page .select-search input[type="search"] { width: 100%; max-width: none; min-width: 0; flex-shrink: 0; background: var(--bg-input); color: var(--text-primary); border: 1px solid var(--border-color); border-radius: 4px; padding: 6px 8px; font: inherit; }
+.select-search-count { color: var(--text-secondary); font-size: 12px; }
+.select-search-options { overflow-y: auto; min-height: 0; }
+.select-search-option { padding: 8px 10px; cursor: pointer; overflow-wrap: anywhere; border-radius: 4px; }
+.select-search-option.is-active { background: var(--bg-tertiary); }
+.select-search-option[aria-selected="true"] { color: var(--accent-primary); font-weight: bold; }
+.select-search-group-title { padding: 6px 10px; color: var(--text-secondary); font-size: 12px; border-bottom: 1px solid var(--border-color); }
+.affix-page input[type="search"] { width: 100%; max-width: none; box-sizing: border-box; background: var(--bg-input); border: 1px solid var(--border-color); color: var(--text-primary); padding: 10px 14px; border-radius: 6px; font: inherit; }
+.affix-page .affix-base { max-width: 420px; }
+.affix-page .affix-level { width: 85px; }
+.affix-page .affix-hint, .affix-page .affix-status { color: var(--text-secondary); }
+.affix-page .mod-group-header { gap: 12px; }
+.affix-page .mod-group-header > span:first-child { white-space: pre-line; }
+.affix-group-dialog { margin: auto; padding: 0; border: 0; background: transparent; color: var(--text-primary); width: min(90vw, 600px); max-width: 90vw; max-height: 85vh; }
+.affix-group-dialog::backdrop { background: rgba(0, 0, 0, 0.8); }
+.affix-group-dialog .modal-content { width: 100%; }
+.affix-group-dialog .modal-close { background: transparent; border: 0; padding: 0 4px; font-weight: normal; }
+.affix-group-dialog .modal-mod-item { cursor: pointer; }
+.affix-group-dialog .modal-mod-info { display: flex; align-items: center; min-width: 0; }
+.affix-group-dialog .affix-modal-copy { display: flex; align-items: center; gap: 8px; }
+.affix-group-dialog .modal-mod-name { min-width: 80px; }
+.affix-group-dialog .modal-mod-desc { white-space: pre-line; margin: 0; }
+.affix-group-dialog .modal-mod-tier { flex-shrink: 0; background: #8B4513; color: #FFF; margin-left: 10px; min-width: 40px; text-align: center; }
+.affix-group-dialog .affix-modal-cancel { background: #666; margin-left: 10px; }
+.affix-page .affix-output { overflow-wrap: anywhere; }
+.affix-page .affix-over-limit { color: #ff7979; font-weight: bold; }
+@media (max-width: 700px) {
+  .affix-page .two-columns { display: flex; flex-direction: column; }
+  .affix-page .column { min-width: 0; width: 100%; }
+  .affix-page .affix-base { max-width: 100%; }
+  .affix-group-dialog .affix-modal-copy { flex-direction: column; align-items: flex-start; }
 }

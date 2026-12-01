@@ -1,12 +1,13 @@
 # PoE JP Regex
 
-Path of Exile 1・2向けの、日本語・英語Regex（正規表現）生成ツールです。
-条件を選択して、ゲーム内の検索に使うRegexを作成できます。
+Path of Exile / Path of Exile 2 の日本語Regex作成ツールです。
 
-## 利用する
+- [サイトを開く](https://ochi3.github.io/poe-jp-regex/)
+- [PoE1](https://ochi3.github.io/poe-jp-regex/poe1.html)
+- [PoE2](https://ochi3.github.io/poe-jp-regex/poe2.html)
 
-- [PoE 1](https://ochi3.github.io/poe-jp-regex/poe1)
-- [PoE 2](https://ochi3.github.io/poe-jp-regex/poe2)
+このリポジトリには公開HTML・CSS・JavaScript・データ、および自動更新に必要な処理を置いています。
+価格はGitHub Actionsで4時間ごとに更新します。Actionsから手動実行もできます。
+公開データの検証は `node .github/scripts/check-site.mjs` で実行できます（Node.js 24）。
 
-マップ・ウェイストーンのMod検索、アイテム検索、日英の変換などに対応しています。
-不具合や要望は、サイト内の「要望・不具合を送信」からお知らせください。
+開発ソース、抽出ツール、テスト、開発資料はローカルの別フォルダで管理しています。

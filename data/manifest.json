@@ -1,5 +1,6 @@
 {
   "poe1": [
+    {"path": "data/poe1/item-bases.json", "variable": "itemBaseList"},
     {
       "path": "data/poe1/map-mods.json",
       "variable": "mapModList"

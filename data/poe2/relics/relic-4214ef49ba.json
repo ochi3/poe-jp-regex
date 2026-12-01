@@ -1,0 +1,962 @@
+{
+  "bases": [
+    "Metadata/Items/Relics/SanctumRelic1x4",
+    "Metadata/Items/Relics/SanctumRelic2x2",
+    "Metadata/Items/Relics/SanctumRelic4x1"
+  ],
+  "mods": {
+    "prefix": {
+      "SanctumMonstersIncreasedDamageTaken": [
+        {
+          "key": "SanctumMonstersIncreasedDamageTaken1",
+          "name": "潰滅する",
+          "text": "モンスターの受けるダメージが(11-15)%増加する",
+          "engName": "Crushing",
+          "engText": "Monsters take (11-15)% increased Damage",
+          "tag": "large_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMonstersIncreasedDamageTaken",
+          "stats": [
+            {
+              "id": "map_monster_damage_taken_+%",
+              "min": 11,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "SanctumMonstersIncreasedDamageTaken"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumMonstersIncreasedDamageTaken2",
+          "name": "処罰する",
+          "text": "モンスターの受けるダメージが(16-20)%増加する",
+          "engName": "Punishing",
+          "engText": "Monsters take (16-20)% increased Damage",
+          "tag": "large_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 56,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMonstersIncreasedDamageTaken",
+          "stats": [
+            {
+              "id": "map_monster_damage_taken_+%",
+              "min": 16,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "SanctumMonstersIncreasedDamageTaken"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumMonstersIncreasedDamageTaken3",
+          "name": "殲滅する",
+          "text": "モンスターの受けるダメージが(21-30)%増加する",
+          "engName": "Annihilating",
+          "engText": "Monsters take (21-30)% increased Damage",
+          "tag": "large_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 77,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMonstersIncreasedDamageTaken",
+          "stats": [
+            {
+              "id": "map_monster_damage_taken_+%",
+              "min": 21,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "SanctumMonstersIncreasedDamageTaken"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SanctumMonstersReducedDamage": [
+        {
+          "key": "SanctumMonstersReducedDamage1",
+          "name": "弾性の",
+          "text": "モンスターのダメージが6%減少する",
+          "engName": "Resilient",
+          "engText": "Monsters deal 6% reduced Damage",
+          "tag": "large_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMonstersReducedDamage",
+          "stats": [
+            {
+              "id": "map_monsters_damage_+%",
+              "min": -6,
+              "max": -6
+            }
+          ],
+          "groups": [
+            "SanctumMonstersReducedDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumMonstersReducedDamage2",
+          "name": "強靭な",
+          "text": "モンスターのダメージが(8-7)%減少する",
+          "engName": "Fortified",
+          "engText": "Monsters deal (8-7)% reduced Damage",
+          "tag": "large_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 56,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMonstersReducedDamage",
+          "stats": [
+            {
+              "id": "map_monsters_damage_+%",
+              "min": -8,
+              "max": -7
+            }
+          ],
+          "groups": [
+            "SanctumMonstersReducedDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumMonstersReducedDamage3",
+          "name": "堅牢な",
+          "text": "モンスターのダメージが(12-9)%減少する",
+          "engName": "Impenetrable",
+          "engText": "Monsters deal (12-9)% reduced Damage",
+          "tag": "large_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 77,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMonstersReducedDamage",
+          "stats": [
+            {
+              "id": "map_monsters_damage_+%",
+              "min": -12,
+              "max": -9
+            }
+          ],
+          "groups": [
+            "SanctumMonstersReducedDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SanctumAdditionalKeyChance": [
+        {
+          "key": "SanctumAdditionalKeyChance1",
+          "name": "コソ泥の",
+          "text": "鍵を獲得した時に(7-9)%の確率でもう一個鍵を獲得する",
+          "engName": "Pilferer's",
+          "engText": "When you gain a Key (7-9)% chance to gain another",
+          "tag": "large_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumAdditionalKeyChance",
+          "stats": [
+            {
+              "id": "sanctum_additional_key_chance_%",
+              "min": 7,
+              "max": 9
+            }
+          ],
+          "groups": [
+            "SanctumAdditionalKeyChance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumAdditionalKeyChance2",
+          "name": "鍵開け師の",
+          "text": "鍵を獲得した時に(10-12)%の確率でもう一個鍵を獲得する",
+          "engName": "Picklock's",
+          "engText": "When you gain a Key (10-12)% chance to gain another",
+          "tag": "large_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumAdditionalKeyChance",
+          "stats": [
+            {
+              "id": "sanctum_additional_key_chance_%",
+              "min": 10,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "SanctumAdditionalKeyChance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumAdditionalKeyChance3",
+          "name": "泥棒の",
+          "text": "鍵を獲得した時に(13-16)%の確率でもう一個鍵を獲得する",
+          "engName": "Thief's",
+          "engText": "When you gain a Key (13-16)% chance to gain another",
+          "tag": "large_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 78,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumAdditionalKeyChance",
+          "stats": [
+            {
+              "id": "sanctum_additional_key_chance_%",
+              "min": 13,
+              "max": 16
+            }
+          ],
+          "groups": [
+            "SanctumAdditionalKeyChance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SanctumMonsterSpeed": [
+        {
+          "key": "SanctumMonsterSpeed1",
+          "name": "時を渡る",
+          "text": "モンスターのアタックスピード、キャストスピードおよび移動スピードが4%減少する",
+          "engName": "Time-warping",
+          "engText": "Monsters have 4% reduced Attack, Cast and Movement Speed",
+          "tag": "large_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMonsterSpeed",
+          "stats": [
+            {
+              "id": "map_monster_attack_cast_and_movement_speed_+%",
+              "min": -4,
+              "max": -4
+            }
+          ],
+          "groups": [
+            "SanctumMonsterSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumMonsterSpeed2",
+          "name": "クロノマンシー",
+          "text": "モンスターのアタックスピード、キャストスピードおよび移動スピードが5%減少する",
+          "engName": "Chronomancy",
+          "engText": "Monsters have 5% reduced Attack, Cast and Movement Speed",
+          "tag": "large_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMonsterSpeed",
+          "stats": [
+            {
+              "id": "map_monster_attack_cast_and_movement_speed_+%",
+              "min": -5,
+              "max": -5
+            }
+          ],
+          "groups": [
+            "SanctumMonsterSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumMonsterSpeed3",
+          "name": "時間の",
+          "text": "モンスターのアタックスピード、キャストスピードおよび移動スピードが(7-6)%減少する",
+          "engName": "Temporal",
+          "engText": "Monsters have (7-6)% reduced Attack, Cast and Movement Speed",
+          "tag": "large_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 78,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMonsterSpeed",
+          "stats": [
+            {
+              "id": "map_monster_attack_cast_and_movement_speed_+%",
+              "min": -7,
+              "max": -6
+            }
+          ],
+          "groups": [
+            "SanctumMonsterSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SanctumChanceToPreventHonourDeath": [
+        {
+          "key": "SanctumChanceToPreventHonourDeath1",
+          "name": "いかさま師の",
+          "text": "名誉を全て失おうとしている時に(5-8)%の確率で代わりに名誉が1になる",
+          "engName": "Cheater's",
+          "engText": "(5-8)% chance if you were to lose all your Honour to have 1 Honour instead",
+          "tag": "large_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumChanceToPreventHonourDeath",
+          "stats": [
+            {
+              "id": "sanctum_chance_to_prevent_zero_honour_%",
+              "min": 5,
+              "max": 8
+            }
+          ],
+          "groups": [
+            "SanctumChanceToPreventHonourDeath"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumChanceToPreventHonourDeath2",
+          "name": "詐欺師の",
+          "text": "名誉を全て失おうとしている時に(9-12)%の確率で代わりに名誉が1になる",
+          "engName": "Deceiver's",
+          "engText": "(9-12)% chance if you were to lose all your Honour to have 1 Honour instead",
+          "tag": "large_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumChanceToPreventHonourDeath",
+          "stats": [
+            {
+              "id": "sanctum_chance_to_prevent_zero_honour_%",
+              "min": 9,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "SanctumChanceToPreventHonourDeath"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SanctumKeyUpgradeChance": [
+        {
+          "key": "SanctumKeyUpgradeChance1",
+          "name": "向上する",
+          "text": "階層完了時に(3-4)%の確率で所持中のそれぞれの鍵をアップグレードする",
+          "engName": "Enhancing",
+          "engText": "(3-4)% chance for each of your Keys to upgrade on completing a Floor",
+          "tag": "large_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumKeyUpgradeChance",
+          "stats": [
+            {
+              "id": "sanctum_chance_to_upgrade_key_on_floor_completed_%",
+              "min": 3,
+              "max": 4
+            }
+          ],
+          "groups": [
+            "SanctumKeyUpgradeChance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumKeyUpgradeChance2",
+          "name": "再び鍛える",
+          "text": "階層完了時に(5-6)%の確率で所持中のそれぞれの鍵をアップグレードする",
+          "engName": "Reforging",
+          "engText": "(5-6)% chance for each of your Keys to upgrade on completing a Floor",
+          "tag": "large_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumKeyUpgradeChance",
+          "stats": [
+            {
+              "id": "sanctum_chance_to_upgrade_key_on_floor_completed_%",
+              "min": 5,
+              "max": 6
+            }
+          ],
+          "groups": [
+            "SanctumKeyUpgradeChance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumKeyUpgradeChance3",
+          "name": "改善の",
+          "text": "階層完了時に(7-9)%の確率で所持中のそれぞれの鍵をアップグレードする",
+          "engName": "Upgrading",
+          "engText": "(7-9)% chance for each of your Keys to upgrade on completing a Floor",
+          "tag": "large_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 77,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumKeyUpgradeChance",
+          "stats": [
+            {
+              "id": "sanctum_chance_to_upgrade_key_on_floor_completed_%",
+              "min": 7,
+              "max": 9
+            }
+          ],
+          "groups": [
+            "SanctumKeyUpgradeChance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ]
+    },
+    "suffix": {
+      "SanctumGoldOnRoomCompletion": [
+        {
+          "key": "SanctumGoldOnRoomCompletion1",
+          "name": "井戸の",
+          "text": "部屋を完了した時に神聖な水を(11-15)獲得する",
+          "engName": "of the Well",
+          "engText": "Gain (11-15) Sacred Water when you complete a Room",
+          "tag": "large_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumGoldOnRoomCompletion",
+          "stats": [
+            {
+              "id": "gain_x_sanctum_gold_on_room_completion",
+              "min": 11,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "SanctumGoldOnRoomCompletion"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumGoldOnRoomCompletion2",
+          "name": "泉源の",
+          "text": "部屋を完了した時に神聖な水を(16-20)獲得する",
+          "engName": "of the Fountain",
+          "engText": "Gain (16-20) Sacred Water when you complete a Room",
+          "tag": "large_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 56,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumGoldOnRoomCompletion",
+          "stats": [
+            {
+              "id": "gain_x_sanctum_gold_on_room_completion",
+              "min": 16,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "SanctumGoldOnRoomCompletion"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumGoldOnRoomCompletion3",
+          "name": "オアシスの",
+          "text": "部屋を完了した時に神聖な水を(21-30)獲得する",
+          "engName": "of the Oasis",
+          "engText": "Gain (21-30) Sacred Water when you complete a Room",
+          "tag": "large_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 77,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumGoldOnRoomCompletion",
+          "stats": [
+            {
+              "id": "gain_x_sanctum_gold_on_room_completion",
+              "min": 21,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "SanctumGoldOnRoomCompletion"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SanctumResolveOnRoomComplete": [
+        {
+          "key": "SanctumResolveOnRoomComplete1",
+          "name": "進歩の",
+          "text": "部屋完了時に(10-14)の名誉を回復する",
+          "engName": "of Progress",
+          "engText": "Restore (10-14) Honour on room completion",
+          "tag": "large_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumResolveOnRoomComplete",
+          "stats": [
+            {
+              "id": "sanctum_restore_honour_on_room_completion",
+              "min": 10,
+              "max": 14
+            }
+          ],
+          "groups": [
+            "SanctumResolveOnRoomComplete"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumResolveOnRoomComplete2",
+          "name": "進捗の",
+          "text": "部屋完了時に(15-19)の名誉を回復する",
+          "engName": "of Advancement",
+          "engText": "Restore (15-19) Honour on room completion",
+          "tag": "large_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 70,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumResolveOnRoomComplete",
+          "stats": [
+            {
+              "id": "sanctum_restore_honour_on_room_completion",
+              "min": 15,
+              "max": 19
+            }
+          ],
+          "groups": [
+            "SanctumResolveOnRoomComplete"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumResolveOnRoomComplete3",
+          "name": "前進の",
+          "text": "部屋完了時に(20-24)の名誉を回復する",
+          "engName": "of Headway",
+          "engText": "Restore (20-24) Honour on room completion",
+          "tag": "large_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumResolveOnRoomComplete",
+          "stats": [
+            {
+              "id": "sanctum_restore_honour_on_room_completion",
+              "min": 20,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "SanctumResolveOnRoomComplete"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumResolveOnRoomComplete4",
+          "name": "改善の",
+          "text": "部屋完了時に(25-30)の名誉を回復する",
+          "engName": "of Betterment",
+          "engText": "Restore (25-30) Honour on room completion",
+          "tag": "large_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 80,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumResolveOnRoomComplete",
+          "stats": [
+            {
+              "id": "sanctum_restore_honour_on_room_completion",
+              "min": 25,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "SanctumResolveOnRoomComplete"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SanctumRevealExtraRoomEachFloor": [
+        {
+          "key": "SanctumRevealExtraRoomEachFloorLarge1",
+          "name": "照明の",
+          "text": "試練のマップで部屋が追加で(2-3)部屋公開される",
+          "engName": "of Illumination",
+          "engText": "(2-3) additional Rooms are revealed on the Trial Map",
+          "tag": "large_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumRevealExtraRoomEachFloor",
+          "stats": [
+            {
+              "id": "sanctum_map_reveal_extra_room_each_floor",
+              "min": 2,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "SanctumRevealExtraRoomEachFloor"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumRevealExtraRoomEachFloorLarge2",
+          "name": "透視の",
+          "text": "試練のマップで部屋が追加で4部屋公開される",
+          "engName": "of Clairvoyance",
+          "engText": "4 additional Rooms are revealed on the Trial Map",
+          "tag": "large_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 76,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumRevealExtraRoomEachFloor",
+          "stats": [
+            {
+              "id": "sanctum_map_reveal_extra_room_each_floor",
+              "min": 4,
+              "max": 4
+            }
+          ],
+          "groups": [
+            "SanctumRevealExtraRoomEachFloor"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SanctumAvoidAfflictionChance": [
+        {
+          "key": "SanctumAvoidAfflictionChance1",
+          "name": "威厳の",
+          "text": "(6-7)%の確率で不幸を受けない",
+          "engName": "of Dignity",
+          "engText": "(6-7)% chance to Avoid gaining an Affliction",
+          "tag": "large_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumAvoidAfflictionChance",
+          "stats": [
+            {
+              "id": "sanctum_avoid_affliction_chance_%",
+              "min": 6,
+              "max": 7
+            }
+          ],
+          "groups": [
+            "SanctumAvoidAfflictionChance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumAvoidAfflictionChance2",
+          "name": "威光の",
+          "text": "(8-9)%の確率で不幸を受けない",
+          "engName": "of Prestige",
+          "engText": "(8-9)% chance to Avoid gaining an Affliction",
+          "tag": "large_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 55,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumAvoidAfflictionChance",
+          "stats": [
+            {
+              "id": "sanctum_avoid_affliction_chance_%",
+              "min": 8,
+              "max": 9
+            }
+          ],
+          "groups": [
+            "SanctumAvoidAfflictionChance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumAvoidAfflictionChance3",
+          "name": "栄光の",
+          "text": "(10-11)%の確率で不幸を受けない",
+          "engName": "of Glory",
+          "engText": "(10-11)% chance to Avoid gaining an Affliction",
+          "tag": "large_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 69,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumAvoidAfflictionChance",
+          "stats": [
+            {
+              "id": "sanctum_avoid_affliction_chance_%",
+              "min": 10,
+              "max": 11
+            }
+          ],
+          "groups": [
+            "SanctumAvoidAfflictionChance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumAvoidAfflictionChance4",
+          "name": "名誉の",
+          "text": "(12-15)%の確率で不幸を受けない",
+          "engName": "of Honour",
+          "engText": "(12-15)% chance to Avoid gaining an Affliction",
+          "tag": "large_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 78,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumAvoidAfflictionChance",
+          "stats": [
+            {
+              "id": "sanctum_avoid_affliction_chance_%",
+              "min": 12,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "SanctumAvoidAfflictionChance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SanctumHonourOnGainKey": [
+        {
+          "key": "SanctumHonourOnGainKey1",
+          "name": "寄贈の",
+          "text": "鍵を拾った時に(25-35)の名誉を回復する",
+          "engName": "of Donation",
+          "engText": "Restore (25-35) Honour on picking up a Key",
+          "tag": "large_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumHonourOnGainKey",
+          "stats": [
+            {
+              "id": "sanctum_restore_honour_on_gain_key",
+              "min": 25,
+              "max": 35
+            }
+          ],
+          "groups": [
+            "SanctumHonourOnGainKey"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumHonourOnGainKey2",
+          "name": "供物の",
+          "text": "鍵を拾った時に(30-39)の名誉を回復する",
+          "engName": "of Offering",
+          "engText": "Restore (30-39) Honour on picking up a Key",
+          "tag": "large_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 45,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumHonourOnGainKey",
+          "stats": [
+            {
+              "id": "sanctum_restore_honour_on_gain_key",
+              "min": 30,
+              "max": 39
+            }
+          ],
+          "groups": [
+            "SanctumHonourOnGainKey"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumHonourOnGainKey3",
+          "name": "信託の",
+          "text": "鍵を拾った時に(40-49)の名誉を回復する",
+          "engName": "of Entrusting",
+          "engText": "Restore (40-49) Honour on picking up a Key",
+          "tag": "large_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumHonourOnGainKey",
+          "stats": [
+            {
+              "id": "sanctum_restore_honour_on_gain_key",
+              "min": 40,
+              "max": 49
+            }
+          ],
+          "groups": [
+            "SanctumHonourOnGainKey"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumHonourOnGainKey4",
+          "name": "授与の",
+          "text": "鍵を拾った時に(50-59)の名誉を回復する",
+          "engName": "of Bestowing",
+          "engText": "Restore (50-59) Honour on picking up a Key",
+          "tag": "large_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 72,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumHonourOnGainKey",
+          "stats": [
+            {
+              "id": "sanctum_restore_honour_on_gain_key",
+              "min": 50,
+              "max": 59
+            }
+          ],
+          "groups": [
+            "SanctumHonourOnGainKey"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumHonourOnGainKey5",
+          "name": "遺贈の",
+          "text": "鍵を拾った時に(60-75)の名誉を回復する",
+          "engName": "of Bequeathing",
+          "engText": "Restore (60-75) Honour on picking up a Key",
+          "tag": "large_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 78,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumHonourOnGainKey",
+          "stats": [
+            {
+              "id": "sanctum_restore_honour_on_gain_key",
+              "min": 60,
+              "max": 75
+            }
+          ],
+          "groups": [
+            "SanctumHonourOnGainKey"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SanctumMaximumHonourResistance": [
+        {
+          "key": "SanctumMaximumHonourResistance1",
+          "name": "優等の",
+          "text": "名誉耐性の最大値 +(2-3)%",
+          "engName": "of Excellence",
+          "engText": "+(2-3)% to Maximum Honour Resistance",
+          "tag": "large_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMaximumHonourResistance",
+          "stats": [
+            {
+              "id": "sanctum_additional_max_honour_resistance_%",
+              "min": 2,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "SanctumMaximumHonourResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumMaximumHonourResistance2",
+          "name": "才気の",
+          "text": "名誉耐性の最大値 +(4-5)%",
+          "engName": "of Brilliance",
+          "engText": "+(4-5)% to Maximum Honour Resistance",
+          "tag": "large_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 78,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMaximumHonourResistance",
+          "stats": [
+            {
+              "id": "sanctum_additional_max_honour_resistance_%",
+              "min": 4,
+              "max": 5
+            }
+          ],
+          "groups": [
+            "SanctumMaximumHonourResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ]
+    }
+  }
+}

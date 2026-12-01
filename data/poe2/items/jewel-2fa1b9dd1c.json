@@ -1,0 +1,2275 @@
+{
+  "bases": [
+    "Metadata/Items/Jewels/JewelRadiusDex"
+  ],
+  "mods": {
+    "prefix": {
+      "JewelRadiusLargerRadius": [
+        {
+          "key": "JewelRadiusLargeSize",
+          "name": "特大の",
+          "text": "半径を大範囲にアップグレードする",
+          "engName": "Grand",
+          "engText": "Upgrades Radius to Large",
+          "tag": "radius_jewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "JewelRadiusLargerRadius",
+          "stats": [
+            {
+              "id": "local_jewel_effect_base_radius",
+              "min": 300,
+              "max": 300
+            },
+            {
+              "id": "local_jewel_display_radius_change",
+              "min": 2,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "JewelRadiusLargerRadius"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "JewelRadiusMediumSize",
+          "name": "大きな",
+          "text": "半径を中範囲にアップグレードする",
+          "engName": "Greater",
+          "engText": "Upgrades Radius to Medium",
+          "tag": "radius_jewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "JewelRadiusLargerRadius",
+          "stats": [
+            {
+              "id": "local_jewel_effect_base_radius",
+              "min": 150,
+              "max": 150
+            },
+            {
+              "id": "local_jewel_display_radius_change",
+              "min": 1,
+              "max": 1
+            }
+          ],
+          "groups": [
+            "JewelRadiusLargerRadius"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "IncreasedAccuracyPercent": [
+        {
+          "key": "JewelRadiusAccuracy",
+          "name": "正確な",
+          "text": "命中力が(1-2)%増加する",
+          "engName": "Accurate",
+          "engText": "(1-2)% increased Accuracy Rating",
+          "tag": "dex_radius_jewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedAccuracyPercent",
+          "stats": [
+            {
+              "id": "accuracy_rating_+%",
+              "min": 1,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "IncreasedAccuracyPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack"
+          ]
+        }
+      ],
+      "AilmentEffect": [
+        {
+          "key": "JewelRadiusAilmentEffect",
+          "name": "痛烈な",
+          "text": "プレイヤーが付与した状態異常の強度が(3-7)%増加する",
+          "engName": "Acrimonious",
+          "engText": "(3-7)% increased Magnitude of Ailments you inflict",
+          "tag": "dex_radius_jewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AilmentEffect",
+          "stats": [
+            {
+              "id": "ailment_effect_+%",
+              "min": 3,
+              "max": 7
+            }
+          ],
+          "groups": [
+            "AilmentEffect"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage",
+            "ailment"
+          ]
+        }
+      ],
+      "AttackDamage": [
+        {
+          "key": "JewelRadiusAttackDamage",
+          "name": "戦闘する",
+          "text": "アタックダメージが(1-2)%増加する",
+          "engName": "Combat",
+          "engText": "(1-2)% increased Attack Damage",
+          "tag": "dex_radius_jewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AttackDamage",
+          "stats": [
+            {
+              "id": "attack_damage_+%",
+              "min": 1,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "AttackDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage",
+            "attack"
+          ]
+        }
+      ],
+      "BlindEffect": [
+        {
+          "key": "JewelRadiusBlindEffect",
+          "name": "抑止する",
+          "text": "盲目の効果が(3-5)%増加する",
+          "engName": "Stifling",
+          "engText": "(3-5)% increased Blind Effect",
+          "tag": "dex_radius_jewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "BlindEffect",
+          "stats": [
+            {
+              "id": "blind_effect_+%",
+              "min": 3,
+              "max": 5
+            }
+          ],
+          "groups": [
+            "BlindEffect"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "DamageVsRareOrUnique": [
+        {
+          "key": "JewelRadiusDamageVsRareOrUnique",
+          "name": "殺す",
+          "text": "レアまたはユニークの敵に対するヒットダメージが(2-3)%増加する",
+          "engName": "Slaying",
+          "engText": "(2-3)% increased Damage with Hits against Rare and Unique Enemies",
+          "tag": "dex_radius_jewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DamageVsRareOrUnique",
+          "stats": [
+            {
+              "id": "damage_+%_to_rare_and_unique_enemies",
+              "min": 2,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "DamageVsRareOrUnique"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage"
+          ]
+        }
+      ],
+      "SpecificWeaponAccuracy": [
+        {
+          "key": "JewelRadiusBowAccuracyRating",
+          "name": "精密な",
+          "text": "弓の命中力が(1-2)%増加する",
+          "engName": "Precise",
+          "engText": "(1-2)% increased Accuracy Rating with Bows",
+          "tag": "dex_radius_jewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SpecificWeaponAccuracy",
+          "stats": [
+            {
+              "id": "bow_accuracy_rating_+%",
+              "min": 1,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "SpecificWeaponAccuracy"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack"
+          ]
+        }
+      ],
+      "SpecificWeaponDamage": [
+        {
+          "key": "JewelRadiusBowDamage",
+          "name": "穿つ",
+          "text": "弓によるダメージが(2-3)%増加する",
+          "engName": "Perforating",
+          "engText": "(2-3)% increased Damage with Bows",
+          "tag": "dex_radius_jewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SpecificWeaponDamage",
+          "stats": [
+            {
+              "id": "bow_damage_+%",
+              "min": 2,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "SpecificWeaponDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage",
+            "attack"
+          ]
+        },
+        {
+          "key": "JewelRadiusQuarterstaffDamage",
+          "name": "修道僧の",
+          "text": "クォータースタッフによるダメージが(1-2)%増加する",
+          "engName": "Monk's",
+          "engText": "(1-2)% increased Damage with Quarterstaves",
+          "tag": "dex_radius_jewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SpecificWeaponDamage",
+          "stats": [
+            {
+              "id": "quarterstaff_damage_+%",
+              "min": 1,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "SpecificWeaponDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage",
+            "attack"
+          ]
+        }
+      ],
+      "CharmDamageWhileUsing": [
+        {
+          "key": "JewelRadiusCharmDamageWhileUsing",
+          "name": "緑深い",
+          "text": "チャームがアクティブな間ダメージが(2-3)%増加する",
+          "engName": "Verdant",
+          "engText": "(2-3)% increased Damage while you have an active Charm",
+          "tag": "dex_radius_jewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CharmDamageWhileUsing",
+          "stats": [
+            {
+              "id": "damage_+%_while_using_charm",
+              "min": 2,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "CharmDamageWhileUsing"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "charm",
+            "damage"
+          ]
+        }
+      ],
+      "CriticalAilmentEffect": [
+        {
+          "key": "JewelRadiusCriticalAilmentEffect",
+          "name": "恨みのある",
+          "text": "プレイヤーがクリティカルヒットで付与したダメージ性状態異常の強度が(5-10)%増加する",
+          "engName": "Rancorous",
+          "engText": "(5-10)% increased Magnitude of Damaging Ailments you inflict with Critical Hits",
+          "tag": "dex_radius_jewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalAilmentEffect",
+          "stats": [
+            {
+              "id": "critical_hit_damaging_ailment_effect_+%",
+              "min": 5,
+              "max": 10
+            }
+          ],
+          "groups": [
+            "CriticalAilmentEffect"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage",
+            "critical",
+            "ailment"
+          ]
+        }
+      ],
+      "CrossbowDamage": [
+        {
+          "key": "JewelRadiusCrossbowDamage",
+          "name": "ボルトの",
+          "text": "クロスボウのダメージが(2-3)%増加する",
+          "engName": "Bolting",
+          "engText": "(2-3)% increased Damage with Crossbows",
+          "tag": "dex_radius_jewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CrossbowDamage",
+          "stats": [
+            {
+              "id": "crossbow_damage_+%",
+              "min": 2,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "CrossbowDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage",
+            "attack"
+          ]
+        }
+      ],
+      "ElementalDamagePercent": [
+        {
+          "key": "JewelRadiusElementalDamage",
+          "name": "多彩な",
+          "text": "元素ダメージが(1-2)%増加する",
+          "engName": "Prismatic",
+          "engText": "(1-2)% increased Elemental Damage",
+          "tag": "dex_radius_jewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ElementalDamagePercent",
+          "stats": [
+            {
+              "id": "elemental_damage_+%",
+              "min": 1,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "ElementalDamagePercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire",
+            "cold",
+            "lightning"
+          ]
+        }
+      ],
+      "EvasionRatingPercent": [
+        {
+          "key": "JewelRadiusEvasion",
+          "name": "回避する",
+          "text": "回避力が(2-3)%増加する",
+          "engName": "Evasive",
+          "engText": "(2-3)% increased Evasion Rating",
+          "tag": "dex_radius_jewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "EvasionRatingPercent",
+          "stats": [
+            {
+              "id": "evasion_rating_+%",
+              "min": 2,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "EvasionRatingPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "evasion"
+          ]
+        }
+      ],
+      "HeraldDamage": [
+        {
+          "key": "JewelRadiusHeraldDamage",
+          "name": "先触れの",
+          "text": "ヘラルドスキルのダメージが(2-4)%増加する",
+          "engName": "Heralding",
+          "engText": "Herald Skills deal (2-4)% increased Damage",
+          "tag": "dex_radius_jewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "HeraldDamage",
+          "stats": [
+            {
+              "id": "damage_+%_with_herald_skills",
+              "min": 2,
+              "max": 4
+            }
+          ],
+          "groups": [
+            "HeraldDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage"
+          ]
+        }
+      ],
+      "LightningDamagePercentage": [
+        {
+          "key": "JewelRadiusLightningDamage",
+          "name": "電音の",
+          "text": "雷ダメージが(1-2)%増加する",
+          "engName": "Humming",
+          "engText": "(1-2)% increased Lightning Damage",
+          "tag": "dex_radius_jewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningDamagePercentage",
+          "stats": [
+            {
+              "id": "lightning_damage_+%",
+              "min": 1,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "LightningDamagePercentage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "lightning"
+          ]
+        }
+      ],
+      "LightningResistancePenetration": [
+        {
+          "key": "JewelRadiusLightningPenetration",
+          "name": "電流の",
+          "text": "ダメージは(1-2)%の雷耐性を貫通する",
+          "engName": "Surging",
+          "engText": "Damage Penetrates (1-2)% Lightning Resistance",
+          "tag": "dex_radius_jewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningResistancePenetration",
+          "stats": [
+            {
+              "id": "base_reduce_enemy_lightning_resistance_%",
+              "min": 1,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "LightningResistancePenetration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "lightning"
+          ]
+        }
+      ],
+      "CurseEffectiveness": [
+        {
+          "key": "JewelRadiusMarkEffect",
+          "name": "呪を印す",
+          "text": "プレイヤーの呪印スキルの効果が(2-3)%増加する",
+          "engName": "Marking",
+          "engText": "(2-3)% increased Effect of your Mark Skills",
+          "tag": "dex_radius_jewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CurseEffectiveness",
+          "stats": [
+            {
+              "id": "mark_effect_+%",
+              "min": 2,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "CurseEffectiveness"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "PoisonEffect": [
+        {
+          "key": "JewelRadiusPoisonDamage",
+          "name": "有毒な",
+          "text": "プレイヤーが付与した毒の強度が(3-7)%増加する",
+          "engName": "Venomous",
+          "engText": "(3-7)% increased Magnitude of Poison you inflict",
+          "tag": "dex_radius_jewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "PoisonEffect",
+          "stats": [
+            {
+              "id": "base_poison_effect_+%",
+              "min": 3,
+              "max": 7
+            }
+          ],
+          "groups": [
+            "PoisonEffect"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage",
+            "ailment"
+          ]
+        }
+      ],
+      "ProjectileDamage": [
+        {
+          "key": "JewelRadiusProjectileDamage",
+          "name": "弓兵の",
+          "text": "投射物ダメージが(1-2)%増加する",
+          "engName": "Archer's",
+          "engText": "(1-2)% increased Projectile Damage",
+          "tag": "dex_radius_jewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ProjectileDamage",
+          "stats": [
+            {
+              "id": "projectile_damage_+%",
+              "min": 1,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "ProjectileDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage"
+          ]
+        }
+      ],
+      "ProjectileSpeed": [
+        {
+          "key": "JewelRadiusProjectileSpeed",
+          "name": "飛翔する",
+          "text": "投射物スピードが(2-3)%増加する",
+          "engName": "Soaring",
+          "engText": "(2-3)% increased Projectile Speed",
+          "tag": "dex_radius_jewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ProjectileSpeed",
+          "stats": [
+            {
+              "id": "base_projectile_speed_+%",
+              "min": 2,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "ProjectileSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "speed"
+          ]
+        }
+      ],
+      "EquipmentModifierEffect": [
+        {
+          "key": "JewelRadiusQuiverEffect",
+          "name": "矢羽根ある",
+          "text": "装備中の矢筒から得られるボーナスが(2-3)%増加する",
+          "engName": "Fletching",
+          "engText": "(2-3)% increased bonuses gained from Equipped Quiver",
+          "tag": "dex_radius_jewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "EquipmentModifierEffect",
+          "stats": [
+            {
+              "id": "quiver_mod_effect_+%",
+              "min": 2,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "EquipmentModifierEffect"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "ShockEffect": [
+        {
+          "key": "JewelRadiusShockEffect",
+          "name": "動揺させる",
+          "text": "プレイヤーが付与した感電の強度が(5-7)%増加する",
+          "engName": "Jolting",
+          "engText": "(5-7)% increased Magnitude of Shock you inflict",
+          "tag": "dex_radius_jewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ShockEffect",
+          "stats": [
+            {
+              "id": "shock_effect_+%",
+              "min": 5,
+              "max": 7
+            }
+          ],
+          "groups": [
+            "ShockEffect"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental",
+            "lightning",
+            "ailment"
+          ]
+        }
+      ],
+      "SpearDamage": [
+        {
+          "key": "JewelRadiusSpearDamage",
+          "name": "槍先の",
+          "text": "スピアのダメージが(1-2)%増加する",
+          "engName": "Spearheaded",
+          "engText": "(1-2)% increased Damage with Spears",
+          "tag": "dex_radius_jewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SpearDamage",
+          "stats": [
+            {
+              "id": "spear_damage_+%",
+              "min": 1,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "SpearDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage",
+            "attack"
+          ]
+        }
+      ],
+      "ProjectileDamageIfMeleeHitRecently": [
+        {
+          "key": "JewelRadiusProjectileDamageIfMeleeHitRecently",
+          "name": "後退する",
+          "text": "過去8秒間にプレイヤーが近接ヒットを与えていれば投射物ダメージが(2-3)%増加する",
+          "engName": "Retreating",
+          "engText": "(2-3)% increased Projectile Damage if you've dealt a Melee Hit in the past eight seconds",
+          "tag": "dex_radius_jewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ProjectileDamageIfMeleeHitRecently",
+          "stats": [
+            {
+              "id": "projectile_damage_+%_if_youve_dealt_melee_hit_recently",
+              "min": 2,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "ProjectileDamageIfMeleeHitRecently"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage",
+            "attack"
+          ]
+        }
+      ],
+      "MeleeDamageIfProjectileHitRecently": [
+        {
+          "key": "JewelRadiusMeleeDamageIfProjectileHitRecently",
+          "name": "会敵する",
+          "text": "過去8秒間にプレイヤーが投射物アタックヒットを与えていれば近接ダメージが(2-3)%増加する",
+          "engName": "Engaging",
+          "engText": "(2-3)% increased Melee Damage if you've dealt a Projectile Attack Hit in the past eight seconds",
+          "tag": "dex_radius_jewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MeleeDamageIfProjectileHitRecently",
+          "stats": [
+            {
+              "id": "melee_damage_+%_if_youve_dealt_projectile_attack_hit_recently",
+              "min": 2,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "MeleeDamageIfProjectileHitRecently"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage",
+            "attack"
+          ]
+        }
+      ],
+      "AllDamage": [
+        {
+          "key": "JewelRadiusParryDamage",
+          "name": "受け流す",
+          "text": "パリィダメージが(2-3)%増加する",
+          "engName": "Parrying",
+          "engText": "(2-3)% increased Parry Damage",
+          "tag": "dex_radius_jewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AllDamage",
+          "stats": [
+            {
+              "id": "parry_damage_+%",
+              "min": 2,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "AllDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "block",
+            "damage"
+          ]
+        }
+      ],
+      "CompanionDamage": [
+        {
+          "key": "JewelRadiusCompanionDamage",
+          "name": "血族の",
+          "text": "コンパニオンのダメージが(2-3)%増加する",
+          "engName": "Kinship",
+          "engText": "Companions deal (2-3)% increased Damage",
+          "tag": "dex_radius_jewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CompanionDamage",
+          "stats": [
+            {
+              "id": "companion_damage_+%",
+              "min": 2,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "CompanionDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "minion_damage",
+            "damage",
+            "minion"
+          ]
+        }
+      ],
+      "CompanionLife": [
+        {
+          "key": "JewelRadiusCompanionLife",
+          "name": "血縁の",
+          "text": "コンパニオンの最大ライフが(2-3)%増加する",
+          "engName": "Kindred",
+          "engText": "Companions have (2-3)% increased maximum Life",
+          "tag": "dex_radius_jewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CompanionLife",
+          "stats": [
+            {
+              "id": "companion_maximum_life_+%",
+              "min": 2,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "CompanionLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life",
+            "minion"
+          ]
+        }
+      ],
+      "HazardDamage": [
+        {
+          "key": "JewelRadiusHazardDamage",
+          "name": "危機的な",
+          "text": "ハザードのダメージが(2-3)%増加する",
+          "engName": "Hazardous",
+          "engText": "(2-3)% increased Hazard Damage",
+          "tag": "dex_radius_jewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "HazardDamage",
+          "stats": [
+            {
+              "id": "hazard_damage_+%",
+              "min": 2,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "HazardDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage"
+          ]
+        }
+      ],
+      "DamageForm": [
+        {
+          "key": "JewelRadiusPlantDamage",
+          "name": "生い茂る",
+          "text": "プラントスキルのダメージが(1-2)%増加する",
+          "engName": "Overgrown",
+          "engText": "(1-2)% increased Damage with Plant Skills",
+          "tag": "dex_radius_jewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DamageForm",
+          "stats": [
+            {
+              "id": "plant_skill_damage_+%",
+              "min": 1,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "DamageForm"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage"
+          ]
+        }
+      ]
+    },
+    "suffix": {
+      "JewelRadiusSmallNodeEffect": [
+        {
+          "key": "JewelRadiusSmallNodeEffect",
+          "name": "有効性の",
+          "text": "範囲内のスモールパッシブスキルの効果が(15-25)%増加する",
+          "engName": "of Potency",
+          "engText": "(15-25)% increased Effect of Small Passive Skills in Radius",
+          "tag": "radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "JewelRadiusSmallNodeEffect",
+          "stats": [
+            {
+              "id": "local_jewel_small_passive_in_radius_effect_+%",
+              "min": 15,
+              "max": 25
+            }
+          ],
+          "groups": [
+            "JewelRadiusSmallNodeEffect"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "JewelRadiusNotableEffect": [
+        {
+          "key": "JewelRadiusNotableEffectNew",
+          "name": "至上の",
+          "text": "範囲内のノータブルパッシブスキルの効果が(15-25)%増加する",
+          "engName": "of Supremacy",
+          "engText": "(15-25)% increased Effect of Notable Passive Skills in Radius",
+          "tag": "radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "JewelRadiusNotableEffect",
+          "stats": [
+            {
+              "id": "local_jewel_notable_passive_in_radius_effect_+%",
+              "min": 15,
+              "max": 25
+            }
+          ],
+          "groups": [
+            "JewelRadiusNotableEffect"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "AilmentChance": [
+        {
+          "key": "JewelRadiusAilmentChance",
+          "name": "病気の",
+          "text": "状態異常を付与する確率が(3-7)%増加する",
+          "engName": "of Ailing",
+          "engText": "(3-7)% increased chance to inflict Ailments",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AilmentChance",
+          "stats": [
+            {
+              "id": "ailment_chance_+%",
+              "min": 3,
+              "max": 7
+            }
+          ],
+          "groups": [
+            "AilmentChance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "ailment"
+          ]
+        }
+      ],
+      "AilmentThreshold": [
+        {
+          "key": "JewelRadiusAilmentThreshold",
+          "name": "辛抱の",
+          "text": "元素系状態異常閾値が(2-3)%増加する",
+          "engName": "of Enduring",
+          "engText": "(2-3)% increased Elemental Ailment Threshold",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AilmentThreshold",
+          "stats": [
+            {
+              "id": "ailment_threshold_+%",
+              "min": 2,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "AilmentThreshold"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "ailment"
+          ]
+        }
+      ],
+      "CriticalStrikeChanceIncrease": [
+        {
+          "key": "JewelRadiusAttackCriticalChance",
+          "name": "危険の",
+          "text": "アタックのクリティカルヒット率が(3-7)%増加する",
+          "engName": "of Deadliness",
+          "engText": "(3-7)% increased Critical Hit Chance for Attacks",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeChanceIncrease",
+          "stats": [
+            {
+              "id": "attack_critical_strike_chance_+%",
+              "min": 3,
+              "max": 7
+            }
+          ],
+          "groups": [
+            "CriticalStrikeChanceIncrease"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack",
+            "critical"
+          ]
+        }
+      ],
+      "CriticalStrikeMultiplier": [
+        {
+          "key": "JewelRadiusAttackCriticalDamage",
+          "name": "粉砕の",
+          "text": "アタックダメージのクリティカルダメージボーナスが(5-10)%増加する",
+          "engName": "of Demolishing",
+          "engText": "(5-10)% increased Critical Damage Bonus for Attack Damage",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeMultiplier",
+          "stats": [
+            {
+              "id": "attack_critical_strike_multiplier_+",
+              "min": 5,
+              "max": 10
+            }
+          ],
+          "groups": [
+            "CriticalStrikeMultiplier"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage",
+            "attack",
+            "critical"
+          ]
+        }
+      ],
+      "IncreasedAttackSpeed": [
+        {
+          "key": "JewelRadiusAttackSpeed",
+          "name": "敏速さの",
+          "text": "アタックスピードが(1-2)%増加する",
+          "engName": "of Alacrity",
+          "engText": "(1-2)% increased Attack Speed",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedAttackSpeed",
+          "stats": [
+            {
+              "id": "attack_speed_+%",
+              "min": 1,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "IncreasedAttackSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack",
+            "speed"
+          ]
+        }
+      ],
+      "BlindOnHit": [
+        {
+          "key": "JewelRadiusBlindonHit",
+          "name": "盲目化の",
+          "text": "アタックによるヒット時に1%の確率で敵を盲目にする",
+          "engName": "of Blinding",
+          "engText": "1% chance to Blind Enemies on Hit with Attacks",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "BlindOnHit",
+          "stats": [
+            {
+              "id": "attacks_chance_to_blind_on_hit_%",
+              "min": 1,
+              "max": 1
+            }
+          ],
+          "groups": [
+            "BlindOnHit"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack"
+          ]
+        }
+      ],
+      "SpecificWeaponSpeed": [
+        {
+          "key": "JewelRadiusBowSpeed",
+          "name": "矢番えの",
+          "text": "弓のアタックスピードが(1-2)%増加する",
+          "engName": "of Nocking",
+          "engText": "(1-2)% increased Attack Speed with Bows",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SpecificWeaponSpeed",
+          "stats": [
+            {
+              "id": "bow_attack_speed_+%",
+              "min": 1,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "SpecificWeaponSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack",
+            "speed"
+          ]
+        },
+        {
+          "key": "JewelRadiusQuarterstaffSpeed",
+          "name": "連続する",
+          "text": "クォータースタッフのアタックスピードが(1-2)%増加する",
+          "engName": "of Sequencing",
+          "engText": "(1-2)% increased Attack Speed with Quarterstaves",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SpecificWeaponSpeed",
+          "stats": [
+            {
+              "id": "quarterstaff_attack_speed_+%",
+              "min": 1,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "SpecificWeaponSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack",
+            "speed"
+          ]
+        }
+      ],
+      "ChainFromTerrain": [
+        {
+          "key": "JewelRadiusChainFromTerrain",
+          "name": "連鎖の",
+          "text": "投射物は(1-2)%の確率で地形から追加で1回連鎖する",
+          "engName": "of Chaining",
+          "engText": "Projectiles have (1-2)% chance to Chain an additional time from terrain",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ChainFromTerrain",
+          "stats": [
+            {
+              "id": "projectile_chance_to_chain_1_extra_time_from_terrain_%",
+              "min": 1,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "ChainFromTerrain"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "CharmDuration": [
+        {
+          "key": "JewelRadiusCharmDuration",
+          "name": "森林の",
+          "text": "チャームの効果持続時間が(1-2)%増加する",
+          "engName": "of the Woodland",
+          "engText": "(1-2)% increased Charm Effect Duration",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CharmDuration",
+          "stats": [
+            {
+              "id": "charm_duration_+%",
+              "min": 1,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "CharmDuration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "charm"
+          ]
+        }
+      ],
+      "CharmChargesGained": [
+        {
+          "key": "JewelRadiusCharmChargesGained",
+          "name": "密集の",
+          "text": "チャームの獲得チャージが(3-7)%増加する",
+          "engName": "of the Thicker",
+          "engText": "(3-7)% increased Charm Charges gained",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CharmChargesGained",
+          "stats": [
+            {
+              "id": "charm_charges_gained_+%",
+              "min": 3,
+              "max": 7
+            }
+          ],
+          "groups": [
+            "CharmChargesGained"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "charm"
+          ]
+        }
+      ],
+      "CooldownRecovery": [
+        {
+          "key": "JewelRadiusCooldownSpeed",
+          "name": "クロノマンシーの",
+          "text": "クールダウン解消レートが(1-3)%増加する",
+          "engName": "of Chronomancy",
+          "engText": "(1-3)% increased Cooldown Recovery Rate",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CooldownRecovery",
+          "stats": [
+            {
+              "id": "base_cooldown_speed_+%",
+              "min": 1,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "CooldownRecovery"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "CrossbowReloadSpeed": [
+        {
+          "key": "JewelRadiusCrossbowReloadSpeed",
+          "name": "再装填の",
+          "text": "クロスボウのリロードスピードが(5-7)%増加する",
+          "engName": "of Reloading",
+          "engText": "(5-7)% increased Crossbow Reload Speed",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CrossbowReloadSpeed",
+          "stats": [
+            {
+              "id": "reload_speed_+%",
+              "min": 5,
+              "max": 7
+            }
+          ],
+          "groups": [
+            "CrossbowReloadSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack",
+            "speed"
+          ]
+        }
+      ],
+      "CrossbowSpeed": [
+        {
+          "key": "JewelRadiusCrossbowSpeed",
+          "name": "素早さの",
+          "text": "クロスボウのアタックスピードが(1-2)%増加する",
+          "engName": "of Rapidity",
+          "engText": "(1-2)% increased Attack Speed with Crossbows",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CrossbowSpeed",
+          "stats": [
+            {
+              "id": "crossbow_attack_speed_+%",
+              "min": 1,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "CrossbowSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack",
+            "speed"
+          ]
+        }
+      ],
+      "DamagingAilmentDuration": [
+        {
+          "key": "JewelRadiusDamagingAilmentDuration",
+          "name": "漲りの",
+          "text": "敵に付与したダメージ性状態異常の持続時間が(3-5)%増加する",
+          "engName": "of Suffusion",
+          "engText": "(3-5)% increased Duration of Damaging Ailments on Enemies",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DamagingAilmentDuration",
+          "stats": [
+            {
+              "id": "damaging_ailment_duration_+%",
+              "min": 3,
+              "max": 5
+            }
+          ],
+          "groups": [
+            "DamagingAilmentDuration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "ailment"
+          ]
+        }
+      ],
+      "DazeBuildup": [
+        {
+          "key": "JewelRadiusDazeBuildup",
+          "name": "眩暈の",
+          "text": "ヒット時に1%の確率で眩暈を付与する",
+          "engName": "of Dazing",
+          "engText": "1% chance to Daze on Hit",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DazeBuildup",
+          "stats": [
+            {
+              "id": "base_chance_to_daze_%",
+              "min": 1,
+              "max": 1
+            }
+          ],
+          "groups": [
+            "DazeBuildup"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "DebuffTime": [
+        {
+          "key": "JewelRadiusDebuffExpiry",
+          "name": "逓減の",
+          "text": "プレイヤーに対するデバフは(3-5)%速く消える",
+          "engName": "of Diminishing",
+          "engText": "Debuffs on you expire (3-5)% faster",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DebuffTime",
+          "stats": [
+            {
+              "id": "debuff_time_passed_+%",
+              "min": 3,
+              "max": 5
+            }
+          ],
+          "groups": [
+            "DebuffTime"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "ElementalAilmentDuration": [
+        {
+          "key": "JewelRadiusElementalAilmentDuration",
+          "name": "苦しみの",
+          "text": "敵に付与した発火、感電および冷却の持続時間が(3-5)%増加する",
+          "engName": "of Suffering",
+          "engText": "(3-5)% increased Duration of Ignite, Shock and Chill on Enemies",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ElementalAilmentDuration",
+          "stats": [
+            {
+              "id": "ignite_shock_chill_duration_+%",
+              "min": 3,
+              "max": 5
+            }
+          ],
+          "groups": [
+            "ElementalAilmentDuration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental",
+            "fire",
+            "cold",
+            "lightning",
+            "ailment"
+          ]
+        }
+      ],
+      "FasterAilmentDamage": [
+        {
+          "key": "JewelRadiusFasterAilments",
+          "name": "劣化の",
+          "text": "ダメージ性状態異常がダメージを与える速度が(2-3)%速くなる",
+          "engName": "of Decrepifying",
+          "engText": "Damaging Ailments deal damage (2-3)% faster",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FasterAilmentDamage",
+          "stats": [
+            {
+              "id": "damaging_ailments_deal_damage_+%_faster",
+              "min": 2,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "FasterAilmentDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage",
+            "ailment"
+          ]
+        }
+      ],
+      "BeltFlaskChargesGained": [
+        {
+          "key": "JewelRadiusFlaskChargesGained",
+          "name": "採取の",
+          "text": "獲得フラスコチャージが(3-5)%増加する",
+          "engName": "of Gathering",
+          "engText": "(3-5)% increased Flask Charges gained",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "BeltFlaskChargesGained",
+          "stats": [
+            {
+              "id": "flask_charges_gained_+%",
+              "min": 3,
+              "max": 5
+            }
+          ],
+          "groups": [
+            "BeltFlaskChargesGained"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        }
+      ],
+      "FlaskDuration": [
+        {
+          "key": "JewelRadiusFlaskDuration",
+          "name": "長持ちの",
+          "text": "フラスコ効果持続時間が(1-2)%増加する",
+          "engName": "of Prolonging",
+          "engText": "(1-2)% increased Flask Effect Duration",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskDuration",
+          "stats": [
+            {
+              "id": "flask_duration_+%",
+              "min": 1,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "FlaskDuration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        }
+      ],
+      "ForkingProjectiles": [
+        {
+          "key": "JewelRadiusForkingProjectiles",
+          "name": "分岐の",
+          "text": "投射物は分岐する時に(5-7)%の確率で追加の投射物を放つ",
+          "engName": "of Forking",
+          "engText": "Projectiles have (5-7)% chance for an additional Projectile when Forking",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ForkingProjectiles",
+          "stats": [
+            {
+              "id": "chance_to_fork_extra_projectile_%",
+              "min": 5,
+              "max": 7
+            }
+          ],
+          "groups": [
+            "ForkingProjectiles"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "FlaskLifeRecovery": [
+        {
+          "key": "JewelRadiusLifeFlaskRecovery",
+          "name": "回復の",
+          "text": "フラスコによるライフ回復量が(2-3)%増加する",
+          "engName": "of Recovery",
+          "engText": "(2-3)% increased Life Recovery from Flasks",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskLifeRecovery",
+          "stats": [
+            {
+              "id": "flask_life_to_recover_+%",
+              "min": 2,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "FlaskLifeRecovery"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask",
+            "resource",
+            "life"
+          ]
+        }
+      ],
+      "FlaskChargeGenerationPercent": [
+        {
+          "key": "JewelRadiusLifeFlaskChargeGen",
+          "name": "草分けの",
+          "text": "ライフフラスコの獲得チャージが(5-10)%増加する",
+          "engName": "of Pathfinding",
+          "engText": "(5-10)% increased Life Flask Charges gained",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskChargeGenerationPercent",
+          "stats": [
+            {
+              "id": "life_flask_charges_gained_+%",
+              "min": 5,
+              "max": 10
+            }
+          ],
+          "groups": [
+            "FlaskChargeGenerationPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "JewelRadiusManaFlaskChargeGen",
+          "name": "泉の",
+          "text": "獲得マナフラスコチャージが(5-10)%増加する",
+          "engName": "of Fountains",
+          "engText": "(5-10)% increased Mana Flask Charges gained",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskChargeGenerationPercent",
+          "stats": [
+            {
+              "id": "mana_flask_charges_gained_+%",
+              "min": 5,
+              "max": 10
+            }
+          ],
+          "groups": [
+            "FlaskChargeGenerationPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        }
+      ],
+      "FlaskManaRecovery": [
+        {
+          "key": "JewelRadiusManaFlaskRecovery",
+          "name": "急冷の",
+          "text": "フラスコによるマナ回復量が(1-2)%増加する",
+          "engName": "of Quenching",
+          "engText": "(1-2)% increased Mana Recovery from Flasks",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskManaRecovery",
+          "stats": [
+            {
+              "id": "flask_mana_to_recover_+%",
+              "min": 1,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "FlaskManaRecovery"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask",
+            "resource",
+            "mana"
+          ]
+        }
+      ],
+      "ManaLeechAmount": [
+        {
+          "key": "JewelRadiusManaLeech",
+          "name": "渇水の",
+          "text": "マナリーチ量が(1-2)%増加する",
+          "engName": "of Thirsting",
+          "engText": "(1-2)% increased amount of Mana Leeched",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaLeechAmount",
+          "stats": [
+            {
+              "id": "base_mana_leech_amount_+%",
+              "min": 1,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "ManaLeechAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        }
+      ],
+      "CurseCastSpeed": [
+        {
+          "key": "JewelRadiusMarkCastSpeed",
+          "name": "標的の",
+          "text": "呪印スキルのキャストスピードが(2-3)%増加する",
+          "engName": "of Targeting",
+          "engText": "Mark Skills have (2-3)% increased Use Speed",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CurseCastSpeed",
+          "stats": [
+            {
+              "id": "mark_use_speed_+%",
+              "min": 2,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "CurseCastSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "speed"
+          ]
+        }
+      ],
+      "MarkDuration": [
+        {
+          "key": "JewelRadiusMarkDuration",
+          "name": "追跡の",
+          "text": "呪印スキルのスキル効果持続時間が(3-4)%増加する",
+          "engName": "of Tracking",
+          "engText": "Mark Skills have (3-4)% increased Skill Effect Duration",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MarkDuration",
+          "stats": [
+            {
+              "id": "mark_skill_duration_+%",
+              "min": 3,
+              "max": 4
+            }
+          ],
+          "groups": [
+            "MarkDuration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "MovementVelocity": [
+        {
+          "key": "JewelRadiusMovementSpeed",
+          "name": "速さの",
+          "text": "移動スピードが1%増加する",
+          "engName": "of Speed",
+          "engText": "1% increased Movement Speed",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MovementVelocity",
+          "stats": [
+            {
+              "id": "base_movement_velocity_+%",
+              "min": 1,
+              "max": 1
+            }
+          ],
+          "groups": [
+            "MovementVelocity"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "speed"
+          ]
+        }
+      ],
+      "ChanceToPierce": [
+        {
+          "key": "JewelRadiusPiercingProjectiles",
+          "name": "貫通の",
+          "text": "(5-10)%の確率で敵を貫通する",
+          "engName": "of Piercing",
+          "engText": "(5-10)% chance to Pierce an Enemy",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ChanceToPierce",
+          "stats": [
+            {
+              "id": "base_chance_to_pierce_%",
+              "min": 5,
+              "max": 10
+            }
+          ],
+          "groups": [
+            "ChanceToPierce"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "PinBuildup": [
+        {
+          "key": "JewelRadiusPinBuildup",
+          "name": "足止め",
+          "text": "足止め蓄積が(5-10)%増加する",
+          "engName": "of Pinning",
+          "engText": "(5-10)% increased Pin Buildup",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "PinBuildup",
+          "stats": [
+            {
+              "id": "hit_damage_pin_multiplier_+%",
+              "min": 5,
+              "max": 10
+            }
+          ],
+          "groups": [
+            "PinBuildup"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "PoisonChanceIncrease": [
+        {
+          "key": "JewelRadiusPoisonChance",
+          "name": "毒殺の",
+          "text": "ヒット時に1%の確率で毒を付与する",
+          "engName": "of Poisoning",
+          "engText": "1% chance to Poison on Hit",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "PoisonChanceIncrease",
+          "stats": [
+            {
+              "id": "base_chance_to_poison_on_hit_%",
+              "min": 1,
+              "max": 1
+            }
+          ],
+          "groups": [
+            "PoisonChanceIncrease"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "ailment"
+          ]
+        }
+      ],
+      "PoisonDuration": [
+        {
+          "key": "JewelRadiusPoisonDuration",
+          "name": "感染の",
+          "text": "毒持続時間が(3-7)%増加する",
+          "engName": "of Infection",
+          "engText": "(3-7)% increased Poison Duration",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "PoisonDuration",
+          "stats": [
+            {
+              "id": "base_poison_duration_+%",
+              "min": 3,
+              "max": 7
+            }
+          ],
+          "groups": [
+            "PoisonDuration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "poison",
+            "chaos",
+            "ailment"
+          ]
+        }
+      ],
+      "QuarterstaffFreezeBuildup": [
+        {
+          "key": "JewelRadiusQuarterstaffFreezeBuildup",
+          "name": "氷河の",
+          "text": "クォータースタッフによる凍結蓄積が(5-10)%増加する",
+          "engName": "of Glaciers",
+          "engText": "(5-10)% increased Freeze Buildup with Quarterstaves",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "QuarterstaffFreezeBuildup",
+          "stats": [
+            {
+              "id": "quarterstaff_hit_damage_freeze_multiplier_+%",
+              "min": 5,
+              "max": 10
+            }
+          ],
+          "groups": [
+            "QuarterstaffFreezeBuildup"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental",
+            "cold",
+            "ailment"
+          ]
+        }
+      ],
+      "ShockChanceIncrease": [
+        {
+          "key": "JewelRadiusShockChance",
+          "name": "感電の",
+          "text": "感電付与確率が(2-3)%増加する",
+          "engName": "of Shocking",
+          "engText": "(2-3)% increased chance to Shock",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ShockChanceIncrease",
+          "stats": [
+            {
+              "id": "shock_chance_+%",
+              "min": 2,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "ShockChanceIncrease"
+          ],
+          "adds_tags": [
+            "no_fire_spell_mods",
+            "no_cold_spell_mods",
+            "no_chaos_spell_mods"
+          ],
+          "implicit_tags": [
+            "elemental",
+            "lightning",
+            "ailment"
+          ]
+        }
+      ],
+      "ShockDuration": [
+        {
+          "key": "JewelRadiusShockDuration",
+          "name": "麻痺の",
+          "text": "感電の持続時間が(2-3)%増加する",
+          "engName": "of Paralyzing",
+          "engText": "(2-3)% increased Shock Duration",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ShockDuration",
+          "stats": [
+            {
+              "id": "shock_duration_+%",
+              "min": 2,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "ShockDuration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental",
+            "lightning",
+            "ailment"
+          ]
+        }
+      ],
+      "SlowPotency": [
+        {
+          "key": "JewelRadiusSlowEffectOnSelf",
+          "name": "急ぎの",
+          "text": "プレイヤーに対する減速のデバフのポテンシャルが(5-2)%減少する",
+          "engName": "of Hastening",
+          "engText": "(5-2)% reduced Slowing Potency of Debuffs on You",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SlowPotency",
+          "stats": [
+            {
+              "id": "base_slow_potency_+%",
+              "min": -5,
+              "max": -2
+            }
+          ],
+          "groups": [
+            "SlowPotency"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SpearAttackSpeed": [
+        {
+          "key": "JewelRadiusSpearAttackSpeed",
+          "name": "突槍の",
+          "text": "スピアのアタックスピードが(1-2)%増加する",
+          "engName": "of Spearing",
+          "engText": "(1-2)% increased Attack Speed with Spears",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SpearAttackSpeed",
+          "stats": [
+            {
+              "id": "spear_attack_speed_+%",
+              "min": 1,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "SpearAttackSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack",
+            "speed"
+          ]
+        }
+      ],
+      "SpearCriticalDamage": [
+        {
+          "key": "JewelRadiusSpearCriticalDamage",
+          "name": "狩りの",
+          "text": "スピアのクリティカルダメージボーナスが(5-10)%増加する",
+          "engName": "of Hunting",
+          "engText": "(5-10)% increased Critical Damage Bonus with Spears",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SpearCriticalDamage",
+          "stats": [
+            {
+              "id": "spear_critical_strike_multiplier_+",
+              "min": 5,
+              "max": 10
+            }
+          ],
+          "groups": [
+            "SpearCriticalDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack",
+            "critical"
+          ]
+        }
+      ],
+      "IncreasedStunThresholdIfNoRecentStun": [
+        {
+          "key": "JewelRadiusStunThresholdIfNotStunnedRecently",
+          "name": "不壊の",
+          "text": "直近プレイヤーがスタンを受けていなければスタン閾値が(2-3)%増加する",
+          "engName": "of Stoutness",
+          "engText": "(2-3)% increased Stun Threshold if you haven't been Stunned Recently",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedStunThresholdIfNoRecentStun",
+          "stats": [
+            {
+              "id": "stun_threshold_+%_when_not_stunned_recently",
+              "min": 2,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "IncreasedStunThresholdIfNoRecentStun"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "ParriedDebuff": [
+        {
+          "key": "JewelRadiusParriedDebuffDuration",
+          "name": "不安定の",
+          "text": "パリィのデバフの持続時間が(5-10)%増加する",
+          "engName": "of Unsettling",
+          "engText": "(5-10)% increased Parried Debuff Duration",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ParriedDebuff",
+          "stats": [
+            {
+              "id": "parry_skill_effect_duration_+%",
+              "min": 5,
+              "max": 10
+            }
+          ],
+          "groups": [
+            "ParriedDebuff"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "block"
+          ]
+        }
+      ],
+      "StunThresholdDuringParry": [
+        {
+          "key": "JewelRadiusStunThresholdDuringParry",
+          "name": "忍耐の",
+          "text": "パリィしている間スタン閾値が(8-12)%増加する",
+          "engName": "of Biding",
+          "engText": "(8-12)% increased Stun Threshold while Parrying",
+          "tag": "dex_radius_jewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "StunThresholdDuringParry",
+          "stats": [
+            {
+              "id": "parry_stun_threshold_+%_during_parry",
+              "min": 8,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "StunThresholdDuringParry"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "block"
+          ]
+        }
+      ]
+    }
+  }
+}

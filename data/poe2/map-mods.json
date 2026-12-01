@@ -271,7 +271,9 @@
       "MapMonsterDamageAsFire2",
       "MapMonsterDamageAsFire3",
       "MapMonsterDamageAsFire4"
-    ]
+    ],
+    "map_monster_potency_+%_final_from_map": 16,
+    "map_map_item_drop_chance_+%_final_from_map": 15
   },
   "モンスターはダメージの(##)%を追加冷気ダメージとして与える": {
     "mod": "モンスターはダメージの(##)%を追加冷気ダメージとして与える",
@@ -297,7 +299,9 @@
       "MapMonsterDamageAsCold2",
       "MapMonsterDamageAsCold3",
       "MapMonsterDamageAsCold4"
-    ]
+    ],
+    "map_map_item_drop_chance_+%_final_from_map": 15,
+    "map_item_drop_rarity_+%_final_from_map": 14
   },
   "モンスターはダメージの(##)%を追加雷ダメージとして与える": {
     "mod": "モンスターはダメージの(##)%を追加雷ダメージとして与える",
@@ -323,7 +327,9 @@
       "MapMonsterDamageAsLightning2",
       "MapMonsterDamageAsLightning3",
       "MapMonsterDamageAsLightning4"
-    ]
+    ],
+    "map_pack_size_+%_final_from_map": 8,
+    "map_map_item_drop_chance_+%_final_from_map": 15
   },
   "モンスターのダメージが(##)%増加する": {
     "mod": "モンスターのダメージが(##)%増加する",
@@ -346,21 +352,55 @@
     "map_monster_potency_+%": 0,
     "sourceIds": [
       "CorruptedSideAreaDamage",
+      "CustomLeagueMonsterDamage1",
+      "CustomLeagueMonsterDamage2",
+      "CustomLeagueMonsterDamage3",
+      "CustomLeagueMonsterDamage4",
+      "CustomLeagueMonsterDamage5",
+      "IncursionMonsterDamageMap1",
+      "IncursionMonsterDamageMap2",
+      "IncursionMonsterDamageMap3",
+      "MapDamageUniqueMapHUber__",
       "MapMonsterDamage",
+      "MapMonsterDamage1MapWorldsExpedition",
+      "MapMonsterDamage2Map2Tier",
+      "MapMonsterDamage2MapWorlds",
+      "MapMonsterDamage2MapWorldsExpedition",
+      "MapMonsterDamage3Map2Tier",
+      "MapMonsterDamage3MapWorlds",
+      "MapMonsterDamage3MapWorldsExpedition",
+      "MapMonsterDamage3MapWorldsMaven",
+      "MapMonsterDamageAtziri2",
+      "MapMonsterDamageCrafted1___",
+      "MapMonsterDamageCrafted2",
+      "MapMonsterDamageCrafted3",
+      "MapMonsterDamageCrafted4",
       "MapMonsterDamageIncrease1",
       "MapMonsterDamageIncrease2",
       "MapMonsterDamageIncrease3",
       "MapMonsterDamageIncrease4",
+      "MapMonsterDamageLabyrinth1",
+      "MapMonsterDamageLabyrinth2",
+      "MapMonsterDamageLabyrinth3",
+      "MapMonsterDamageMap2Tier_",
+      "MapMonsterDamageMapWorldsExpedition",
+      "MapMonsterDamageMapWorlds_",
       "MapMonsterDamageUniqueMap10",
       "MapMonsterDamageUniqueMap15",
       "MapMonsterDamageUniqueMap5",
       "MapMonsterDamageUniqueMap9",
+      "MapMonsterDamageUnique__1",
+      "MapMonsterDamageUnique__2",
       "MapMonsterDamageUnique__3",
+      "MapMonsterDamageUnique__4_",
       "MapSimulacrumDamage1",
       "MapSimulacrumDamage2",
       "MapSimulacrumDamage3",
+      "MayhemEventDifficultyIncreasedMonsterDamage",
       "StrMissionMonsterDamage"
-    ]
+    ],
+    "map_number_of_magic_and_rare_packs_+%_final_and_rare_monster_modifiers_chance_+%_final_from_map": 25,
+    "map_map_item_drop_chance_+%_final_from_map": 20
   },
   "モンスターのアタックスピード、キャストスピードおよび移動スピードが(##)%増加する": {
     "mod": "モンスターのアタックスピード、キャストスピードおよび移動スピードが(##)%増加する",
@@ -385,8 +425,11 @@
       "MapMonsterSpeedIncrease1",
       "MapMonsterSpeedIncrease2",
       "MapMonsterSpeedIncrease3",
-      "MapMonsterSpeedIncrease4"
-    ]
+      "MapMonsterSpeedIncrease4",
+      "MayhemEventDifficultyIncreasedMovementAndCastSpeed"
+    ],
+    "map_pack_size_+%_final_from_map": 9,
+    "map_map_item_drop_chance_+%_final_from_map": 25
   },
   "モンスターのクリティカルヒット率が(##)%増加する|モンスターのクリティカルダメージボーナス +(##)%": {
     "mod": "モンスターのクリティカルヒット率が(##)%増加する|モンスターのクリティカルダメージボーナス +(##)%",
@@ -409,12 +452,33 @@
     "map_number_of_magic_packs_+%": 0,
     "map_monster_potency_+%": 0,
     "sourceIds": [
+      "IncursionMonsterCrits1",
+      "IncursionMonsterCrits2",
+      "IncursionMonsterCrits3",
       "MapMonsterCritIncrease1",
       "MapMonsterCritIncrease2",
       "MapMonsterCritIncrease3",
       "MapMonsterCritIncrease4",
-      "MapMonsterCriticalStrikesAndDamageUnique__1"
-    ]
+      "MapMonsterCriticalStrikesAndDamage1MapWorldsExpedition_",
+      "MapMonsterCriticalStrikesAndDamage2Map2Tier",
+      "MapMonsterCriticalStrikesAndDamage2MapWorlds",
+      "MapMonsterCriticalStrikesAndDamage2MapWorldsExpedition",
+      "MapMonsterCriticalStrikesAndDamage3Map2Tier",
+      "MapMonsterCriticalStrikesAndDamage3MapWorlds",
+      "MapMonsterCriticalStrikesAndDamage3MapWorldsExpedition",
+      "MapMonsterCriticalStrikesAndDamage3MapWorldsMaven",
+      "MapMonsterCriticalStrikesAndDamageLabyrinth1",
+      "MapMonsterCriticalStrikesAndDamageLabyrinth2",
+      "MapMonsterCriticalStrikesAndDamageLabyrinth3",
+      "MapMonsterCriticalStrikesAndDamageMap2Tier",
+      "MapMonsterCriticalStrikesAndDamageMapWorlds",
+      "MapMonsterCriticalStrikesAndDamageMapWorldsExpedition",
+      "MapMonsterCriticalStrikesAndDamagePathOfEndurance",
+      "MapMonsterCriticalStrikesAndDamageUnique__1",
+      "MayhemEventDifficultyIncreasedMonsterCritical"
+    ],
+    "map_pack_size_+%_final_from_map": 9,
+    "map_map_item_drop_chance_+%_final_from_map": 15
   },
   "モンスターのライフが(##)%上昇する": {
     "mod": "モンスターのライフが(##)%上昇する",
@@ -437,20 +501,57 @@
     "map_monster_potency_+%": 0,
     "sourceIds": [
       "CorruptedSideAreaLife",
+      "CustomLeagueMonsterLife1",
+      "CustomLeagueMonsterLife2",
+      "CustomLeagueMonsterLife3",
+      "CustomLeagueMonsterLife4",
+      "CustomLeagueMonsterLife5",
+      "IncursionMonsterLife1",
+      "IncursionMonsterLife2",
+      "IncursionMonsterLife3",
+      "MapLifeBreachstoneTier5",
+      "MapLifeUberMapHUber",
       "MapMonsterLife",
+      "MapMonsterLife1MapWorldsExpedition",
+      "MapMonsterLife2Map2Tier",
+      "MapMonsterLife2MapWorlds",
+      "MapMonsterLife2MapWorldsExpedition",
+      "MapMonsterLife3Map2Tier",
+      "MapMonsterLife3MapWorlds",
+      "MapMonsterLife3MapWorldsExpedition",
+      "MapMonsterLife3MapWorldsMaven",
+      "MapMonsterLifeAtziri2",
+      "MapMonsterLifeBreach__1",
+      "MapMonsterLifeBreach__2",
+      "MapMonsterLifeBreach___3",
+      "MapMonsterLifeCrafted1",
+      "MapMonsterLifeCrafted2",
+      "MapMonsterLifeCrafted3",
+      "MapMonsterLifeCrafted4",
       "MapMonsterLifeIncrease1",
       "MapMonsterLifeIncrease2",
       "MapMonsterLifeIncrease3",
       "MapMonsterLifeIncrease4",
+      "MapMonsterLifeLabyrinth1",
+      "MapMonsterLifeLabyrinth2",
+      "MapMonsterLifeLabyrinth3",
+      "MapMonsterLifeMap2Tier",
+      "MapMonsterLifeMapWorlds",
+      "MapMonsterLifeMapWorldsExpedition",
+      "MapMonsterLifeUniqueMap10",
       "MapMonsterLifeUniqueMap5",
       "MapMonsterLifeUniqueMap9",
+      "MapMonsterLifeUnique__1",
+      "MapMonsterLifeUnique__2",
       "MapMonsterLifeUnique__3",
       "MapSimulacrumLife1",
       "MapSimulacrumLife2",
       "MapSimulacrumLife3_",
       "StrMissionMonsterLife",
       "UberSimulacrumLife1__"
-    ]
+    ],
+    "map_number_of_magic_and_rare_packs_+%_final_and_rare_monster_modifiers_chance_+%_final_from_map": 23,
+    "map_map_item_drop_chance_+%_final_from_map": 15
   },
   "モンスターの元素耐性 +(##)%": {
     "mod": "モンスターの元素耐性 +(##)%",
@@ -476,7 +577,9 @@
       "MapMonsterElementalResistances2",
       "MapMonsterElementalResistances3",
       "MapMonsterElementalResistances4"
-    ]
+    ],
+    "map_map_item_drop_chance_+%_final_from_map": 10,
+    "map_item_drop_rarity_+%_final_from_map": 14
   },
   "モンスターはアーマーが高い": {
     "mod": "モンスターはアーマーが高い",
@@ -499,7 +602,9 @@
     "map_monster_potency_+%": 0,
     "sourceIds": [
       "MapMonsterArmoured1"
-    ]
+    ],
+    "map_number_of_magic_and_rare_packs_+%_final_and_rare_monster_modifiers_chance_+%_final_from_map": 18,
+    "map_map_item_drop_chance_+%_final_from_map": 15
   },
   "モンスターは回避力が高い": {
     "mod": "モンスターは回避力が高い",
@@ -522,7 +627,9 @@
     "map_monster_potency_+%": 0,
     "sourceIds": [
       "MapMonsterEvasive1"
-    ]
+    ],
+    "map_pack_size_+%_final_from_map": 6,
+    "map_map_item_drop_chance_+%_final_from_map": 15
   },
   "モンスターは最大ライフの#%を追加最大エナジーシールドとして獲得する": {
     "mod": "モンスターは最大ライフの(##)%を追加最大エナジーシールドとして獲得する",
@@ -544,8 +651,18 @@
     "map_number_of_magic_packs_+%": 0,
     "map_monster_potency_+%": 0,
     "sourceIds": [
-      "MapMonsterEnergyShield1"
-    ]
+      "MapMonsterEnergyShield1",
+      "MapMonstersMaximumLifeAddedEnergyShield1MapWorldsExpedition_",
+      "MapMonstersMaximumLifeAddedEnergyShield2MapWorldsExpedition",
+      "MapMonstersMaximumLifeAddedEnergyShield2MapWorlds_____",
+      "MapMonstersMaximumLifeAddedEnergyShield3MapWorlds",
+      "MapMonstersMaximumLifeAddedEnergyShield3MapWorldsExpedition__",
+      "MapMonstersMaximumLifeAddedEnergyShield3MapWorldsMaven",
+      "MapMonstersMaximumLifeAddedEnergyShieldMapWorlds",
+      "MapMonstersMaximumLifeAddedEnergyShieldMapWorldsExpedition"
+    ],
+    "map_map_item_drop_chance_+%_final_from_map": 15,
+    "map_item_drop_rarity_+%_final_from_map": 13
   },
   "モンスターはヒット時に(##)%の確率で毒を付与する": {
     "mod": "モンスターはヒット時に(##)%の確率で毒を付与する",
@@ -571,7 +688,9 @@
       "MapMonsterPoisoning2",
       "MapMonsterPoisoning3",
       "MapMonsterPoisoning4"
-    ]
+    ],
+    "map_pack_size_+%_final_from_map": 7,
+    "map_map_item_drop_chance_+%_final_from_map": 10
   },
   "モンスターはヒット時に(##)%の確率で出血を付与する": {
     "mod": "モンスターはヒット時に(##)%の確率で出血を付与する",
@@ -597,7 +716,9 @@
       "MapMonsterBleeding2",
       "MapMonsterBleeding3",
       "MapMonsterBleeding4"
-    ]
+    ],
+    "map_monster_potency_+%_final_from_map": 13,
+    "map_map_item_drop_chance_+%_final_from_map": 10
   },
   "モンスターのスタン閾値が(##)%増加する|モンスターは状態異常閾値が(##)%増加する": {
     "mod": "モンスターのスタン閾値が(##)%増加する|モンスターは状態異常閾値が(##)%増加する",
@@ -624,7 +745,9 @@
       "MapMonsterStunAilmentThreshold2",
       "MapMonsterStunAilmentThreshold3",
       "MapMonsterStunAilmentThreshold4"
-    ]
+    ],
+    "map_monster_potency_+%_final_from_map": 13,
+    "map_map_item_drop_chance_+%_final_from_map": 10
   },
   "モンスターは与えた物理ダメージの(##)%と同量のアーマーを破壊する": {
     "mod": "モンスターは与えた物理ダメージの(##)%と同量のアーマーを破壊する",
@@ -650,7 +773,9 @@
       "MapMonsterArmourBreak2",
       "MapMonsterArmourBreak3",
       "MapMonsterArmourBreak4"
-    ]
+    ],
+    "map_number_of_magic_and_rare_packs_+%_final_and_rare_monster_modifiers_chance_+%_final_from_map": 19,
+    "map_map_item_drop_chance_+%_final_from_map": 10
   },
   "モンスターの命中力が(##)%増加する": {
     "mod": "モンスターの命中力が(##)%増加する",
@@ -675,8 +800,22 @@
       "MapMonsterAccuracy1",
       "MapMonsterAccuracy2",
       "MapMonsterAccuracy3",
-      "MapMonsterAccuracy4"
-    ]
+      "MapMonsterAccuracy4",
+      "MapPlayersEvasionAndUnluckyDodge1",
+      "MapPlayersEvasionAndUnluckyDodge1MapWorlds",
+      "MapPlayersEvasionAndUnluckyDodge1MapWorldsExpedition",
+      "MapPlayersEvasionAndUnluckyDodge2",
+      "MapPlayersEvasionAndUnluckyDodge2MapWorlds",
+      "MapPlayersEvasionAndUnluckyDodge2MapWorldsExpedition",
+      "MapPlayersEvasionAndUnluckyDodge3",
+      "MapPlayersEvasionAndUnluckyDodge3MapWorlds",
+      "MapPlayersEvasionAndUnluckyDodge3MapWorldsExpedition",
+      "MapPlayersEvasionAndUnluckyDodge3MapWorldsMaven_",
+      "MapPlayersEvasionAndUnluckyDodgeMapWorldsExpedition",
+      "MapPlayersEvasionAndUnluckyDodgePathOfEndurance"
+    ],
+    "map_pack_size_+%_final_from_map": 7,
+    "map_map_item_drop_chance_+%_final_from_map": 10
   },
   "モンスターはダメージの(##)%を追加混沌ダメージとして与える": {
     "mod": "モンスターはダメージの(##)%を追加混沌ダメージとして与える",
@@ -702,7 +841,9 @@
       "MapMonsterDamageAsChaos2",
       "MapMonsterDamageAsChaos3",
       "MapMonsterDamageAsChaos4"
-    ]
+    ],
+    "map_map_item_drop_chance_+%_final_from_map": 15,
+    "map_item_drop_rarity_+%_final_from_map": 15
   },
   "モンスターのスタン蓄積が#%増加する": {
     "mod": "モンスターのスタン蓄積が(##)%増加する",
@@ -728,7 +869,9 @@
       "MapMonsterStunBuildup2",
       "MapMonsterStunBuildup3",
       "MapMonsterStunBuildup4"
-    ]
+    ],
+    "map_monster_potency_+%_final_from_map": 13,
+    "map_map_item_drop_chance_+%_final_from_map": 15
   },
   "モンスターが付与する可燃性の強度が#%増加する|モンスターの凍結蓄積が#%増加する|モンスターの感電付与確率が#%増加する": {
     "mod": "モンスターが付与する可燃性の強度が#%増加する|モンスターの凍結蓄積が#%増加する|モンスターの感電付与確率が#%増加する",
@@ -778,14 +921,24 @@
       "MapMonsterAdditionalProjectiles1",
       "MapMonsterAdditionalProjectiles2",
       "MapMonsterAdditionalProjectiles3",
+      "MapMonsterMultipleProjectiles",
+      "MapMonsterMultipleProjectiles2Map2Tier",
+      "MapMonsterMultipleProjectiles3Map2Tier",
+      "MapMonsterMultipleProjectilesMap2Tier",
       "MapMonsterMultipleProjectilesPathOfEndurance",
       "MapMonsterMultipleProjectilesRaceEvent",
       "MapMonsterMultipleProjectilesStrDexIntMission",
+      "MapMonsterMultipleProjectilesWorlds",
+      "MapMonsterMultipleProjectilesWorldsExpedition_",
+      "MapMonsterMultipleProjectilesWorldsMaven",
+      "MapMultipleProjectilesStrDexIntMission",
       "MapSimulacrumProjectileAdditional1_",
       "MapSimulacrumProjectileAdditional2",
       "MayhemEventDifficultyAdditionalMonsterProjectiles",
       "StrMissionMonsterMultipleProjectiles"
-    ]
+    ],
+    "map_pack_size_+%_final_from_map": 9,
+    "map_map_item_drop_chance_+%_final_from_map": 25
   },
   "エリアはエンフィーブルで定期的に呪われる": {
     "mod": "エリアはエンフィーブルで定期的に呪われる",
@@ -808,7 +961,9 @@
     "map_monster_potency_+%": 16,
     "sourceIds": [
       "MapPlayerEnfeeble1"
-    ]
+    ],
+    "map_monster_potency_+%_final_from_map": 16,
+    "map_map_item_drop_chance_+%_final_from_map": 20
   },
   "エリアはテンポラルチェーンで定期的に呪われる": {
     "mod": "エリアはテンポラルチェーンで定期的に呪われる",
@@ -831,7 +986,9 @@
     "map_monster_potency_+%": 0,
     "sourceIds": [
       "MapPlayerTemporalChains1"
-    ]
+    ],
+    "map_pack_size_+%_final_from_map": 8,
+    "map_map_item_drop_chance_+%_final_from_map": 20
   },
   "エリアはエレメンタルウィークネスで定期的に呪われる": {
     "mod": "エリアはエレメンタルウィークネスで定期的に呪われる",
@@ -854,7 +1011,9 @@
     "map_monster_potency_+%": 0,
     "sourceIds": [
       "MapPlayerElementalWeakness1"
-    ]
+    ],
+    "map_map_item_drop_chance_+%_final_from_map": 20,
+    "map_item_drop_rarity_+%_final_from_map": 13
   },
   "エリアには発火領域がまだらに存在する": {
     "mod": "エリアには発火領域がまだらに存在する",
@@ -877,13 +1036,23 @@
     "map_monster_potency_+%": 15,
     "sourceIds": [
       "MapBurningGround",
+      "MapBurningGround1MapWorldsExpedition_",
+      "MapBurningGround1MapWorlds_",
+      "MapBurningGround2MapWorlds",
+      "MapBurningGround2MapWorldsExpedition",
+      "MapBurningGround3MapWorlds",
+      "MapBurningGround3MapWorldsExpedition_",
+      "MapBurningGround3MapWorldsMaven",
       "MapBurningGroundDescent2",
+      "MapBurningGroundMapWorldsExpedition",
       "MapSpreadBurningGround1",
       "MapSpreadBurningGround2",
       "MapSpreadBurningGround3",
       "MapSpreadBurningGround4",
       "MapUniqueBurningGround"
-    ]
+    ],
+    "map_monster_potency_+%_final_from_map": 15,
+    "map_map_item_drop_chance_+%_final_from_map": 15
   },
   "エリアには冷却領域がまだらに存在する": {
     "mod": "エリアには冷却領域がまだらに存在する",
@@ -908,12 +1077,26 @@
       "MapChilledGround",
       "MapChilledGroundDescent2",
       "MapChilledGroundProphecySignature",
+      "MapChilledGroundStrDexIntMission",
       "MapChilledGroundSuffix",
+      "MapChilledGroundSuffix1Map2Tier",
+      "MapChilledGroundSuffix1MapWorlds",
+      "MapChilledGroundSuffix1MapWorldsExpedition",
+      "MapChilledGroundSuffix2Map2Tier",
+      "MapChilledGroundSuffix2MapWorlds",
+      "MapChilledGroundSuffix2MapWorldsExpedition",
+      "MapChilledGroundSuffix3Map2Tier",
+      "MapChilledGroundSuffix3MapWorldsExpedition",
+      "MapChilledGroundSuffix3MapWorldsMaven",
+      "MapChilledGroundSuffix3MapWorlds_",
+      "MapChilledGroundSuffixMapWorldsExpedition",
       "MapSpreadChilledGround1",
       "MapSpreadChilledGround2",
       "MapSpreadChilledGround3",
       "MapSpreadChilledGround4"
-    ]
+    ],
+    "map_map_item_drop_chance_+%_final_from_map": 15,
+    "map_item_drop_rarity_+%_final_from_map": 12
   },
   "エリアには感電領域がまだらに存在する": {
     "mod": "エリアには感電領域がまだらに存在する",
@@ -936,12 +1119,18 @@
     "map_monster_potency_+%": 0,
     "sourceIds": [
       "MapShockedGround",
+      "MapShockedGround1Map2Tier",
+      "MapShockedGround2Map2Tier",
+      "MapShockedGround3Map2Tier",
       "MapShockedGroundDescent2",
+      "MapShockedGroundStrDexIntMission",
       "MapSpreadShockedGround1",
       "MapSpreadShockedGround2",
       "MapSpreadShockedGround3",
       "MapSpreadShockedGround4"
-    ]
+    ],
+    "map_pack_size_+%_final_from_map": 7,
+    "map_map_item_drop_chance_+%_final_from_map": 15
   },
   "モンスターのダメージは(##)%の元素耐性を貫通する": {
     "mod": "モンスターのダメージは(##)%の元素耐性を貫通する",
@@ -967,7 +1156,9 @@
       "MapMonstersElementalPenetration2",
       "MapMonstersElementalPenetration3",
       "MapMonstersElementalPenetration4"
-    ]
+    ],
+    "map_map_item_drop_chance_+%_final_from_map": 20,
+    "map_item_drop_rarity_+%_final_from_map": 16
   },
   "プレイヤーの耐性の最大値が-(##)%": {
     "mod": "プレイヤーの耐性の最大値が-(##)%",
@@ -991,11 +1182,20 @@
     "sourceIds": [
       "CorruptedSideAreaMaximumResists",
       "MapPlayerMaxResists",
+      "MapPlayerMaxResists1Map2Tier",
+      "MapPlayerMaxResists1MapWorlds",
+      "MapPlayerMaxResists1MapWorldsExpedition",
+      "MapPlayerMaxResists2Map2Tier",
+      "MapPlayerMaxResists2MapWorlds",
+      "MapPlayerMaxResists2MapWorldsExpedition",
+      "MapPlayerMaxResists2MapWorldsMaven",
       "MapPlayerMaximumResists1",
       "MapPlayerMaximumResists2",
       "MapPlayerMaximumResists3",
       "MapPlayerMaximumResists4"
-    ]
+    ],
+    "map_pack_size_+%_final_from_map": 10,
+    "map_map_item_drop_chance_+%_final_from_map": 25
   },
   "全てのプレイヤーの獲得フラスコチャージが(##)%減少する": {
     "mod": "全てのプレイヤーの獲得フラスコチャージが(##)%減少する",
@@ -1020,8 +1220,21 @@
       "MapPlayerFlaskChargeGain1",
       "MapPlayerFlaskChargeGain2",
       "MapPlayerFlaskChargeGain3",
-      "MapPlayerFlaskChargeGain4"
-    ]
+      "MapPlayerFlaskChargeGain4",
+      "MapPlayersGainReducedFlaskCharges",
+      "MapPlayersGainReducedFlaskCharges1MapWorldsExpedition",
+      "MapPlayersGainReducedFlaskCharges2",
+      "MapPlayersGainReducedFlaskCharges2MapWorldsExpedition___",
+      "MapPlayersGainReducedFlaskCharges2MapWorlds_",
+      "MapPlayersGainReducedFlaskCharges3",
+      "MapPlayersGainReducedFlaskCharges3MapWorldsExpedition_",
+      "MapPlayersGainReducedFlaskCharges3MapWorldsMaven",
+      "MapPlayersGainReducedFlaskCharges3MapWorlds_",
+      "MapPlayersGainReducedFlaskChargesMapWorlds",
+      "MapPlayersGainReducedFlaskChargesMapWorldsExpedition_"
+    ],
+    "map_pack_size_+%_final_from_map": 7,
+    "map_map_item_drop_chance_+%_final_from_map": 15
   },
   "全てのプレイヤーのライフとエナジーシールドの回復レートが(##)%低下する": {
     "mod": "全てのプレイヤーのライフとエナジーシールドの回復レートが(##)%低下する",
@@ -1043,11 +1256,31 @@
     "map_number_of_magic_packs_+%": 0,
     "map_monster_potency_+%": 0,
     "sourceIds": [
+      "CorruptedSideAreaReducedRegen",
       "MapPlayerRecoveryRate1",
       "MapPlayerRecoveryRate2",
       "MapPlayerRecoveryRate3",
-      "MapPlayerRecoveryRate4"
-    ]
+      "MapPlayerRecoveryRate4",
+      "MapPlayerReducedRegen",
+      "MapPlayerReducedRegen1Map2Tier",
+      "MapPlayerReducedRegen1MapWorlds",
+      "MapPlayerReducedRegen1MapWorldsExpedition_",
+      "MapPlayerReducedRegen2Map2Tier",
+      "MapPlayerReducedRegen2MapWorldsExpedition_",
+      "MapPlayerReducedRegen2MapWorlds_",
+      "MapPlayerReducedRegen3Breachstone",
+      "MapPlayerReducedRegen3Map2Tier",
+      "MapPlayerReducedRegen3MapWorlds",
+      "MapPlayerReducedRegen3MapWorldsExpedition",
+      "MapPlayerReducedRegen3MapWorldsMaven",
+      "MapPlayerReducedRegenLabyrinth1",
+      "MapPlayerReducedRegenLabyrinth2__",
+      "MapPlayerReducedRegenLabyrinth3",
+      "MapPlayerReducedRegenMapWorldsExpedition",
+      "StrMissionPlayerReducedRegeneration"
+    ],
+    "map_map_item_drop_chance_+%_final_from_map": 20,
+    "map_item_drop_rarity_+%_final_from_map": 15
   },
   "全てのプレイヤーのクールダウン解消レートが(##)%低下する": {
     "mod": "全てのプレイヤーのクールダウン解消レートが(##)%低下する",
@@ -1072,8 +1305,18 @@
       "MapPlayerCooldownRecovery1",
       "MapPlayerCooldownRecovery2",
       "MapPlayerCooldownRecovery3",
-      "MapPlayerCooldownRecovery4"
-    ]
+      "MapPlayerCooldownRecovery4",
+      "MapPlayersLessCooldownRecovery1MapWorldsExpedition_",
+      "MapPlayersLessCooldownRecovery2MapWorlds",
+      "MapPlayersLessCooldownRecovery2MapWorldsExpedition",
+      "MapPlayersLessCooldownRecovery3MapWorlds",
+      "MapPlayersLessCooldownRecovery3MapWorldsExpedition_",
+      "MapPlayersLessCooldownRecovery3MapWorldsMaven",
+      "MapPlayersLessCooldownRecoveryMapWorlds",
+      "MapPlayersLessCooldownRecoveryMapWorldsExpedition__"
+    ],
+    "map_map_item_drop_chance_+%_final_from_map": 15,
+    "map_item_drop_rarity_+%_final_from_map": 12
   },
   "モンスターがクリティカルヒットから受ける追加ダメージが(##)%減少する": {
     "mod": "モンスターがクリティカルヒットから受ける追加ダメージが(##)%減少する",
@@ -1096,10 +1339,23 @@
     "map_monster_potency_+%": 0,
     "sourceIds": [
       "MapMonstersBaseSelfCriticalMultiplier1",
+      "MapMonstersBaseSelfCriticalMultiplier1MapWorldsExpedition",
       "MapMonstersBaseSelfCriticalMultiplier2",
+      "MapMonstersBaseSelfCriticalMultiplier2Map2Tier",
+      "MapMonstersBaseSelfCriticalMultiplier2MapWorlds",
+      "MapMonstersBaseSelfCriticalMultiplier2MapWorldsExpedition_",
       "MapMonstersBaseSelfCriticalMultiplier3",
-      "MapMonstersBaseSelfCriticalMultiplier4"
-    ]
+      "MapMonstersBaseSelfCriticalMultiplier3Map2Tier",
+      "MapMonstersBaseSelfCriticalMultiplier3MapWorlds",
+      "MapMonstersBaseSelfCriticalMultiplier3MapWorldsExpedition___",
+      "MapMonstersBaseSelfCriticalMultiplier3MapWorldsMaven",
+      "MapMonstersBaseSelfCriticalMultiplier4",
+      "MapMonstersBaseSelfCriticalMultiplierMap2Tier",
+      "MapMonstersBaseSelfCriticalMultiplierMapWorlds",
+      "MapMonstersBaseSelfCriticalMultiplierMapWorldsExpedition"
+    ],
+    "map_number_of_magic_and_rare_packs_+%_final_and_rare_monster_modifiers_chance_+%_final_from_map": 18,
+    "map_map_item_drop_chance_+%_final_from_map": 10
   },
   "モンスターに対する呪いの効果が(##)%低下する": {
     "mod": "モンスターに対する呪いの効果が(##)%低下する",
@@ -1121,11 +1377,29 @@
     "map_number_of_magic_packs_+%": 0,
     "map_monster_potency_+%": 0,
     "sourceIds": [
+      "IncursionTempleMonstersCurseEffectOnSelf1_",
+      "IncursionTempleMonstersCurseEffectOnSelf2___",
+      "IncursionTempleMonstersCurseEffectOnSelf3_",
       "MapMonstersCurseEffectOnSelf1",
       "MapMonstersCurseEffectOnSelf2",
       "MapMonstersCurseEffectOnSelf3",
-      "MapMonstersCurseEffectOnSelf4"
-    ]
+      "MapMonstersCurseEffectOnSelf4",
+      "MapMonstersCurseEffectOnSelfFinal",
+      "MapMonstersCurseEffectOnSelfFinal1MapWorldsExpedition",
+      "MapMonstersCurseEffectOnSelfFinal2",
+      "MapMonstersCurseEffectOnSelfFinal2MapWorlds",
+      "MapMonstersCurseEffectOnSelfFinal2MapWorldsExpedition",
+      "MapMonstersCurseEffectOnSelfFinal3",
+      "MapMonstersCurseEffectOnSelfFinal3MapWorlds",
+      "MapMonstersCurseEffectOnSelfFinal3MapWorldsExpedition_",
+      "MapMonstersCurseEffectOnSelfFinal3MapWorldsMaven",
+      "MapMonstersCurseEffectOnSelfFinalMapWorlds",
+      "MapMonstersCurseEffectOnSelfFinalMapWorldsExpedition",
+      "MapMonstersCurseEffectOnSelfPathOfEndurance1",
+      "MapMonstersCurseEffectOnSelfPathOfEndurance2"
+    ],
+    "map_map_item_drop_chance_+%_final_from_map": 10,
+    "map_item_drop_rarity_+%_final_from_map": 10
   },
   "モンスターはヒット時に(##)%の確率でパワーチャージ、フレンジーチャージおよびエンデュランスチャージのスタックを盗む": {
     "mod": "モンスターはヒット時に(##)%の確率でパワーチャージ、フレンジーチャージおよびエンデュランスチャージのスタックを盗む",
@@ -1151,7 +1425,9 @@
       "MapMonstersStealCharges2",
       "MapMonstersStealCharges3",
       "MapMonstersStealCharges4"
-    ]
+    ],
+    "map_pack_size_+%_final_from_map": 7,
+    "map_map_item_drop_chance_+%_final_from_map": 10
   },
   "モンスターの元素系状態異常付与率が(##)%増加する|エリアで見つかるウェイストーンの量が#%上昇する|エリアで見つかるアイテムのレアリティが#%上昇する": {
     "mod": "モンスターの元素系状態異常付与率が(##)%増加する",
@@ -1177,6 +1453,8 @@
       "MapMonsterElementAilmentChance2",
       "MapMonsterElementAilmentChance3",
       "MapMonsterElementAilmentChance4"
-    ]
+    ],
+    "map_map_item_drop_chance_+%_final_from_map": 15,
+    "map_item_drop_rarity_+%_final_from_map": 11
   }
 }

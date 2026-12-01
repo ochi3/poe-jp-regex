@@ -1,0 +1,1628 @@
+{
+  "bases": [
+    "Metadata/Items/Flasks/FourFlaskLife1",
+    "Metadata/Items/Flasks/FourFlaskLife2",
+    "Metadata/Items/Flasks/FourFlaskLife3",
+    "Metadata/Items/Flasks/FourFlaskLife4",
+    "Metadata/Items/Flasks/FourFlaskLife5",
+    "Metadata/Items/Flasks/FourFlaskLife6",
+    "Metadata/Items/Flasks/FourFlaskLife7",
+    "Metadata/Items/Flasks/FourFlaskLife8",
+    "Metadata/Items/Flasks/FourFlaskLife9"
+  ],
+  "mods": {
+    "prefix": {
+      "FlaskRecoverySpeed": [
+        {
+          "key": "FlaskIncreasedRecoverySpeed1",
+          "name": "濃い",
+          "text": "回復レートが(41-45)%増加する",
+          "engName": "Dense",
+          "engText": "(41-45)% increased Recovery rate",
+          "tag": "life_flask",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoverySpeed",
+          "stats": [
+            {
+              "id": "local_flask_recovery_speed_+%",
+              "min": 41,
+              "max": 45
+            }
+          ],
+          "groups": [
+            "FlaskRecoverySpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskPartialInstantRecovery1",
+          "name": "煮え立つ",
+          "text": "回復量の(20-23)%が即時適用される",
+          "engName": "Simmering",
+          "engText": "(20-23)% of Recovery applied Instantly",
+          "tag": "life_flask",
+          "generation_type": "prefix",
+          "required_level": 3,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoverySpeed",
+          "stats": [
+            {
+              "id": "local_flask_recovery_amount_%_to_recover_instantly",
+              "min": 20,
+              "max": 23
+            }
+          ],
+          "groups": [
+            "FlaskRecoverySpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskIncreasedRecoverySpeed2",
+          "name": "無希釈の",
+          "text": "回復レートが(46-50)%増加する",
+          "engName": "Undiluted",
+          "engText": "(46-50)% increased Recovery rate",
+          "tag": "life_flask",
+          "generation_type": "prefix",
+          "required_level": 15,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoverySpeed",
+          "stats": [
+            {
+              "id": "local_flask_recovery_speed_+%",
+              "min": 46,
+              "max": 50
+            }
+          ],
+          "groups": [
+            "FlaskRecoverySpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskPartialInstantRecovery2",
+          "name": "沸騰した",
+          "text": "回復量の(24-27)%が即時適用される",
+          "engName": "Effervescent",
+          "engText": "(24-27)% of Recovery applied Instantly",
+          "tag": "life_flask",
+          "generation_type": "prefix",
+          "required_level": 27,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoverySpeed",
+          "stats": [
+            {
+              "id": "local_flask_recovery_amount_%_to_recover_instantly",
+              "min": 24,
+              "max": 27
+            }
+          ],
+          "groups": [
+            "FlaskRecoverySpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskIncreasedRecoverySpeed3_",
+          "name": "しっかりした",
+          "text": "回復レートが(51-55)%増加する",
+          "engName": "Hearty",
+          "engText": "(51-55)% increased Recovery rate",
+          "tag": "life_flask",
+          "generation_type": "prefix",
+          "required_level": 31,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoverySpeed",
+          "stats": [
+            {
+              "id": "local_flask_recovery_speed_+%",
+              "min": 51,
+              "max": 55
+            }
+          ],
+          "groups": [
+            "FlaskRecoverySpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskIncreasedRecoverySpeed4",
+          "name": "ねっとりした",
+          "text": "回復レートが(56-60)%増加する",
+          "engName": "Viscous",
+          "engText": "(56-60)% increased Recovery rate",
+          "tag": "life_flask",
+          "generation_type": "prefix",
+          "required_level": 46,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoverySpeed",
+          "stats": [
+            {
+              "id": "local_flask_recovery_speed_+%",
+              "min": 56,
+              "max": 60
+            }
+          ],
+          "groups": [
+            "FlaskRecoverySpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskPartialInstantRecovery3",
+          "name": "泡立つ",
+          "text": "回復量の(28-30)%が即時適用される",
+          "engName": "Bubbling",
+          "engText": "(28-30)% of Recovery applied Instantly",
+          "tag": "life_flask",
+          "generation_type": "prefix",
+          "required_level": 46,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoverySpeed",
+          "stats": [
+            {
+              "id": "local_flask_recovery_amount_%_to_recover_instantly",
+              "min": 28,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "FlaskRecoverySpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskIncreasedRecoverySpeed5",
+          "name": "凝縮した",
+          "text": "回復レートが(61-65)%増加する",
+          "engName": "Condensed",
+          "engText": "(61-65)% increased Recovery rate",
+          "tag": "life_flask",
+          "generation_type": "prefix",
+          "required_level": 61,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoverySpeed",
+          "stats": [
+            {
+              "id": "local_flask_recovery_speed_+%",
+              "min": 61,
+              "max": 65
+            }
+          ],
+          "groups": [
+            "FlaskRecoverySpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskIncreasedRecoverySpeed6",
+          "name": "促進された",
+          "text": "回復レートが(66-70)%増加する",
+          "engName": "Catalysed",
+          "engText": "(66-70)% increased Recovery rate",
+          "tag": "life_flask",
+          "generation_type": "prefix",
+          "required_level": 81,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoverySpeed",
+          "stats": [
+            {
+              "id": "local_flask_recovery_speed_+%",
+              "min": 66,
+              "max": 70
+            }
+          ],
+          "groups": [
+            "FlaskRecoverySpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        }
+      ],
+      "FlaskRecoveryAmount": [
+        {
+          "key": "FlaskIncreasedRecoveryAmount1",
+          "name": "不透明な",
+          "text": "回復量が(41-45)%増加する",
+          "engName": "Opaque",
+          "engText": "(41-45)% increased Amount Recovered",
+          "tag": "life_flask",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "local_flask_amount_to_recover_+%",
+              "min": 41,
+              "max": 45
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskIncreasedRecoveryOnLowLife1",
+          "name": "慎重な",
+          "text": "低ライフ時に使用すると回復量が(51-60)%上昇する",
+          "engName": "Prudent",
+          "engText": "(51-60)% more Recovery if used while on Low Life",
+          "tag": "life_flask",
+          "generation_type": "prefix",
+          "required_level": 2,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "local_flask_amount_to_recover_+%_when_on_low_life",
+              "min": 51,
+              "max": 60
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskIncreasedRecoveryAmount2_",
+          "name": "圧縮された",
+          "text": "回復量が(46-50)%増加する",
+          "engName": "Compact",
+          "engText": "(46-50)% increased Amount Recovered",
+          "tag": "life_flask",
+          "generation_type": "prefix",
+          "required_level": 11,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "local_flask_amount_to_recover_+%",
+              "min": 46,
+              "max": 50
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskExtraLifeCostsMana1",
+          "name": "阻害する",
+          "text": "ライフ回復量が(61-68)%増加する\n使用した時に回復したライフの15%をマナから取り除く",
+          "engName": "Impairing",
+          "engText": "(61-68)% increased Life Recovered\nRemoves 15% of Life Recovered from Mana when used",
+          "tag": "life_flask",
+          "generation_type": "prefix",
+          "required_level": 13,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "local_flask_life_to_recover_+%",
+              "min": 61,
+              "max": 68
+            },
+            {
+              "id": "local_flask_removes_%_of_life_recovery_from_mana_on_use",
+              "min": 15,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask",
+            "resource",
+            "life",
+            "mana"
+          ]
+        },
+        {
+          "key": "FlaskIncreasedRecoveryAmount3",
+          "name": "濃厚な",
+          "text": "回復量が(51-55)%増加する",
+          "engName": "Full-bodied",
+          "engText": "(51-55)% increased Amount Recovered",
+          "tag": "life_flask",
+          "generation_type": "prefix",
+          "required_level": 23,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "local_flask_amount_to_recover_+%",
+              "min": 51,
+              "max": 55
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskIncreasedRecoveryOnLowLife2_",
+          "name": "準備のいい",
+          "text": "低ライフ時に使用すると回復量が(61-70)%上昇する",
+          "engName": "Prepared",
+          "engText": "(61-70)% more Recovery if used while on Low Life",
+          "tag": "life_flask",
+          "generation_type": "prefix",
+          "required_level": 25,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "local_flask_amount_to_recover_+%_when_on_low_life",
+              "min": 61,
+              "max": 70
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskExtraLifeCostsMana2",
+          "name": "目眩のする",
+          "text": "ライフ回復量が(69-76)%増加する\n使用した時に回復したライフの15%をマナから取り除く",
+          "engName": "Dizzying",
+          "engText": "(69-76)% increased Life Recovered\nRemoves 15% of Life Recovered from Mana when used",
+          "tag": "life_flask",
+          "generation_type": "prefix",
+          "required_level": 30,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "local_flask_life_to_recover_+%",
+              "min": 69,
+              "max": 76
+            },
+            {
+              "id": "local_flask_removes_%_of_life_recovery_from_mana_on_use",
+              "min": 15,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask",
+            "resource",
+            "life",
+            "mana"
+          ]
+        },
+        {
+          "key": "FlaskIncreasedRecoveryAmount4",
+          "name": "余りある",
+          "text": "回復量が(56-60)%増加する",
+          "engName": "Abundant",
+          "engText": "(56-60)% increased Amount Recovered",
+          "tag": "life_flask",
+          "generation_type": "prefix",
+          "required_level": 34,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "local_flask_amount_to_recover_+%",
+              "min": 56,
+              "max": 60
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskIncreasedRecoveryOnLowLife3",
+          "name": "入念な",
+          "text": "低ライフ時に使用すると回復量が(71-80)%上昇する",
+          "engName": "Wary",
+          "engText": "(71-80)% more Recovery if used while on Low Life",
+          "tag": "life_flask",
+          "generation_type": "prefix",
+          "required_level": 44,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "local_flask_amount_to_recover_+%_when_on_low_life",
+              "min": 71,
+              "max": 80
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskIncreasedRecoveryAmount5",
+          "name": "多量の",
+          "text": "回復量が(61-65)%増加する",
+          "engName": "Substantial",
+          "engText": "(61-65)% increased Amount Recovered",
+          "tag": "life_flask",
+          "generation_type": "prefix",
+          "required_level": 46,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "local_flask_amount_to_recover_+%",
+              "min": 61,
+              "max": 65
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskExtraLifeCostsMana3",
+          "name": "消耗する",
+          "text": "ライフ回復量が(77-84)%増加する\n使用した時に回復したライフの15%をマナから取り除く",
+          "engName": "Depleting",
+          "engText": "(77-84)% increased Life Recovered\nRemoves 15% of Life Recovered from Mana when used",
+          "tag": "life_flask",
+          "generation_type": "prefix",
+          "required_level": 47,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "local_flask_life_to_recover_+%",
+              "min": 77,
+              "max": 84
+            },
+            {
+              "id": "local_flask_removes_%_of_life_recovery_from_mana_on_use",
+              "min": 15,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask",
+            "resource",
+            "life",
+            "mana"
+          ]
+        },
+        {
+          "key": "FlaskIncreasedRecoveryAmount6",
+          "name": "濃縮された",
+          "text": "回復量が(66-70)%増加する",
+          "engName": "Concentrated",
+          "engText": "(66-70)% increased Amount Recovered",
+          "tag": "life_flask",
+          "generation_type": "prefix",
+          "required_level": 56,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "local_flask_amount_to_recover_+%",
+              "min": 66,
+              "max": 70
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskIncreasedRecoveryOnLowLife4",
+          "name": "注意深い",
+          "text": "低ライフ時に使用すると回復量が(81-90)%上昇する",
+          "engName": "Careful",
+          "engText": "(81-90)% more Recovery if used while on Low Life",
+          "tag": "life_flask",
+          "generation_type": "prefix",
+          "required_level": 63,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "local_flask_amount_to_recover_+%_when_on_low_life",
+              "min": 81,
+              "max": 90
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskExtraLifeCostsMana4",
+          "name": "弱化する",
+          "text": "ライフ回復量が(85-92)%増加する\n使用した時に回復したライフの15%をマナから取り除く",
+          "engName": "Vitiating",
+          "engText": "(85-92)% increased Life Recovered\nRemoves 15% of Life Recovered from Mana when used",
+          "tag": "life_flask",
+          "generation_type": "prefix",
+          "required_level": 64,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "local_flask_life_to_recover_+%",
+              "min": 85,
+              "max": 92
+            },
+            {
+              "id": "local_flask_removes_%_of_life_recovery_from_mana_on_use",
+              "min": 15,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask",
+            "resource",
+            "life",
+            "mana"
+          ]
+        },
+        {
+          "key": "FlaskIncreasedRecoveryAmount7",
+          "name": "強力な",
+          "text": "回復量が(71-75)%増加する",
+          "engName": "Potent",
+          "engText": "(71-75)% increased Amount Recovered",
+          "tag": "life_flask",
+          "generation_type": "prefix",
+          "required_level": 67,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "local_flask_amount_to_recover_+%",
+              "min": 71,
+              "max": 75
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskExtraLifeCostsMana5_",
+          "name": "搾り取る",
+          "text": "ライフ回復量が(93-100)%増加する\n使用した時に回復したライフの15%をマナから取り除く",
+          "engName": "Sapping",
+          "engText": "(93-100)% increased Life Recovered\nRemoves 15% of Life Recovered from Mana when used",
+          "tag": "life_flask",
+          "generation_type": "prefix",
+          "required_level": 81,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "local_flask_life_to_recover_+%",
+              "min": 93,
+              "max": 100
+            },
+            {
+              "id": "local_flask_removes_%_of_life_recovery_from_mana_on_use",
+              "min": 15,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask",
+            "resource",
+            "life",
+            "mana"
+          ]
+        },
+        {
+          "key": "FlaskIncreasedRecoveryOnLowLife5",
+          "name": "用心深い",
+          "text": "低ライフ時に使用すると回復量が(91-100)%上昇する",
+          "engName": "Cautious",
+          "engText": "(91-100)% more Recovery if used while on Low Life",
+          "tag": "life_flask",
+          "generation_type": "prefix",
+          "required_level": 82,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "local_flask_amount_to_recover_+%_when_on_low_life",
+              "min": 91,
+              "max": 100
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskIncreasedRecoveryAmount8",
+          "name": "飽和した",
+          "text": "回復量が(76-80)%増加する",
+          "engName": "Saturated",
+          "engText": "(76-80)% increased Amount Recovered",
+          "tag": "life_flask",
+          "generation_type": "prefix",
+          "required_level": 83,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRecoveryAmount",
+          "stats": [
+            {
+              "id": "local_flask_amount_to_recover_+%",
+              "min": 76,
+              "max": 80
+            }
+          ],
+          "groups": [
+            "FlaskRecoveryAmount"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        }
+      ],
+      "FlaskBuffWhileHealing": [
+        {
+          "key": "FlaskFullInstantRecovery1",
+          "name": "沸き立つ",
+          "text": "即時回復\n回復量が50%減少する",
+          "engName": "Seething",
+          "engText": "Instant Recovery\n50% reduced Amount Recovered",
+          "tag": "life_flask",
+          "generation_type": "prefix",
+          "required_level": 42,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskBuffWhileHealing",
+          "stats": [
+            {
+              "id": "local_flask_recovers_instantly",
+              "min": 1,
+              "max": 1
+            },
+            {
+              "id": "local_flask_amount_to_recover_+%",
+              "min": -50,
+              "max": -50
+            }
+          ],
+          "groups": [
+            "FlaskBuffWhileHealing"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        }
+      ],
+      "FlaskHealsOthers": [
+        {
+          "key": "FlaskHealsMinions1",
+          "name": "初心者の",
+          "text": "ライフ回復の(51-56)%をミニオンに付与する",
+          "engName": "Novice's",
+          "engText": "Grants (51-56)% of Life Recovery to Minions",
+          "tag": "life_flask",
+          "generation_type": "prefix",
+          "required_level": 10,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskHealsOthers",
+          "stats": [
+            {
+              "id": "local_flask_minion_heal_%",
+              "min": 51,
+              "max": 56
+            }
+          ],
+          "groups": [
+            "FlaskHealsOthers"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask",
+            "resource",
+            "life",
+            "minion"
+          ]
+        },
+        {
+          "key": "FlaskHealsMinions2",
+          "name": "侍祭の",
+          "text": "ライフ回復の(57-62)%をミニオンに付与する",
+          "engName": "Acolyte's",
+          "engText": "Grants (57-62)% of Life Recovery to Minions",
+          "tag": "life_flask",
+          "generation_type": "prefix",
+          "required_level": 28,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskHealsOthers",
+          "stats": [
+            {
+              "id": "local_flask_minion_heal_%",
+              "min": 57,
+              "max": 62
+            }
+          ],
+          "groups": [
+            "FlaskHealsOthers"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask",
+            "resource",
+            "life",
+            "minion"
+          ]
+        },
+        {
+          "key": "FlaskHealsMinions3",
+          "name": "召喚師の",
+          "text": "ライフ回復の(63-68)%をミニオンに付与する",
+          "engName": "Summoner's",
+          "engText": "Grants (63-68)% of Life Recovery to Minions",
+          "tag": "life_flask",
+          "generation_type": "prefix",
+          "required_level": 46,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskHealsOthers",
+          "stats": [
+            {
+              "id": "local_flask_minion_heal_%",
+              "min": 63,
+              "max": 68
+            }
+          ],
+          "groups": [
+            "FlaskHealsOthers"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask",
+            "resource",
+            "life",
+            "minion"
+          ]
+        },
+        {
+          "key": "FlaskHealsMinions4____",
+          "name": "祈祷師の",
+          "text": "ライフ回復の(69-74)%をミニオンに付与する",
+          "engName": "Conjurer's",
+          "engText": "Grants (69-74)% of Life Recovery to Minions",
+          "tag": "life_flask",
+          "generation_type": "prefix",
+          "required_level": 64,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskHealsOthers",
+          "stats": [
+            {
+              "id": "local_flask_minion_heal_%",
+              "min": 69,
+              "max": 74
+            }
+          ],
+          "groups": [
+            "FlaskHealsOthers"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask",
+            "resource",
+            "life",
+            "minion"
+          ]
+        },
+        {
+          "key": "FlaskHealsMinions5",
+          "name": "死霊術師の",
+          "text": "ライフ回復の(75-80)%をミニオンに付与する",
+          "engName": "Necromancer's",
+          "engText": "Grants (75-80)% of Life Recovery to Minions",
+          "tag": "life_flask",
+          "generation_type": "prefix",
+          "required_level": 82,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskHealsOthers",
+          "stats": [
+            {
+              "id": "local_flask_minion_heal_%",
+              "min": 75,
+              "max": 80
+            }
+          ],
+          "groups": [
+            "FlaskHealsOthers"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask",
+            "resource",
+            "life",
+            "minion"
+          ]
+        }
+      ]
+    },
+    "suffix": {
+      "FlaskRechargeRate": [
+        {
+          "key": "FlaskChargesAddedIncreasePercent1",
+          "name": "絶え間なき",
+          "text": "獲得チャージが(23-30)%増加する",
+          "engName": "of the Constant",
+          "engText": "(23-30)% increased Charges gained",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRechargeRate",
+          "stats": [
+            {
+              "id": "local_charges_added_+%",
+              "min": 23,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "FlaskRechargeRate"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskChanceRechargeOnKill1",
+          "name": "医師の",
+          "text": "プレイヤーが敵を倒した時に(21-25)%の確率でチャージを1獲得する",
+          "engName": "of the Medic",
+          "engText": "(21-25)% Chance to gain a Charge when you kill an enemy",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 8,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRechargeRate",
+          "stats": [
+            {
+              "id": "local_%_chance_to_gain_flask_charge_on_kill",
+              "min": 21,
+              "max": 25
+            }
+          ],
+          "groups": [
+            "FlaskRechargeRate"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskChargesAddedIncreasePercent2_",
+          "name": "恒久の",
+          "text": "獲得チャージが(31-38)%増加する",
+          "engName": "of the Continuous",
+          "engText": "(31-38)% increased Charges gained",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 13,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRechargeRate",
+          "stats": [
+            {
+              "id": "local_charges_added_+%",
+              "min": 31,
+              "max": 38
+            }
+          ],
+          "groups": [
+            "FlaskRechargeRate"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskChanceRechargeOnKill2",
+          "name": "医者の",
+          "text": "プレイヤーが敵を倒した時に(26-30)%の確率でチャージを1獲得する",
+          "engName": "of the Doctor",
+          "engText": "(26-30)% Chance to gain a Charge when you kill an enemy",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 26,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRechargeRate",
+          "stats": [
+            {
+              "id": "local_%_chance_to_gain_flask_charge_on_kill",
+              "min": 26,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "FlaskRechargeRate"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskChargesAddedIncreasePercent3_",
+          "name": "終わりなき",
+          "text": "獲得チャージが(39-46)%増加する",
+          "engName": "of the Endless",
+          "engText": "(39-46)% increased Charges gained",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRechargeRate",
+          "stats": [
+            {
+              "id": "local_charges_added_+%",
+              "min": 39,
+              "max": 46
+            }
+          ],
+          "groups": [
+            "FlaskRechargeRate"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskChanceRechargeOnKill3",
+          "name": "外科医の",
+          "text": "プレイヤーが敵を倒した時に(31-35)%の確率でチャージを1獲得する",
+          "engName": "of the Surgeon",
+          "engText": "(31-35)% Chance to gain a Charge when you kill an enemy",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 45,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRechargeRate",
+          "stats": [
+            {
+              "id": "local_%_chance_to_gain_flask_charge_on_kill",
+              "min": 31,
+              "max": 35
+            }
+          ],
+          "groups": [
+            "FlaskRechargeRate"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskChargesAddedIncreasePercent4_",
+          "name": "底なしの",
+          "text": "獲得チャージが(47-54)%増加する",
+          "engName": "of the Bottomless",
+          "engText": "(47-54)% increased Charges gained",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 48,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRechargeRate",
+          "stats": [
+            {
+              "id": "local_charges_added_+%",
+              "min": 47,
+              "max": 54
+            }
+          ],
+          "groups": [
+            "FlaskRechargeRate"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskChargesAddedIncreasePercent5__",
+          "name": "不朽の",
+          "text": "獲得チャージが(55-62)%増加する",
+          "engName": "of the Perpetual",
+          "engText": "(55-62)% increased Charges gained",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 63,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRechargeRate",
+          "stats": [
+            {
+              "id": "local_charges_added_+%",
+              "min": 55,
+              "max": 62
+            }
+          ],
+          "groups": [
+            "FlaskRechargeRate"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskChargesAddedIncreasePercent6",
+          "name": "永遠の",
+          "text": "獲得チャージが(63-70)%増加する",
+          "engName": "of the Eternal",
+          "engText": "(63-70)% increased Charges gained",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 82,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskRechargeRate",
+          "stats": [
+            {
+              "id": "local_charges_added_+%",
+              "min": 63,
+              "max": 70
+            }
+          ],
+          "groups": [
+            "FlaskRechargeRate"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        }
+      ],
+      "FlaskNumCharges": [
+        {
+          "key": "FlaskExtraCharges1",
+          "name": "広さの",
+          "text": "チャージが(23-30)%増加する",
+          "engName": "of the Wide",
+          "engText": "(23-30)% increased Charges",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskNumCharges",
+          "stats": [
+            {
+              "id": "local_max_charges_+%",
+              "min": 23,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "FlaskNumCharges"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskExtraCharges2__",
+          "name": "大量の",
+          "text": "チャージが(31-38)%増加する",
+          "engName": "of the Copious",
+          "engText": "(31-38)% increased Charges",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 12,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskNumCharges",
+          "stats": [
+            {
+              "id": "local_max_charges_+%",
+              "min": 31,
+              "max": 38
+            }
+          ],
+          "groups": [
+            "FlaskNumCharges"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskExtraCharges3_",
+          "name": "豊富さの",
+          "text": "チャージが(39-46)%増加する",
+          "engName": "of the Plentiful",
+          "engText": "(39-46)% increased Charges",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 32,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskNumCharges",
+          "stats": [
+            {
+              "id": "local_max_charges_+%",
+              "min": 39,
+              "max": 46
+            }
+          ],
+          "groups": [
+            "FlaskNumCharges"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskExtraCharges4__",
+          "name": "豊かさの",
+          "text": "チャージが(47-54)%増加する",
+          "engName": "of the Bountiful",
+          "engText": "(47-54)% increased Charges",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 47,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskNumCharges",
+          "stats": [
+            {
+              "id": "local_max_charges_+%",
+              "min": 47,
+              "max": 54
+            }
+          ],
+          "groups": [
+            "FlaskNumCharges"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskExtraCharges5",
+          "name": "余りある",
+          "text": "チャージが(55-62)%増加する",
+          "engName": "of the Abundant",
+          "engText": "(55-62)% increased Charges",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 62,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskNumCharges",
+          "stats": [
+            {
+              "id": "local_max_charges_+%",
+              "min": 55,
+              "max": 62
+            }
+          ],
+          "groups": [
+            "FlaskNumCharges"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskExtraCharges6",
+          "name": "たっぷりの",
+          "text": "チャージが(63-70)%増加する",
+          "engName": "of the Ample",
+          "engText": "(63-70)% increased Charges",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 81,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskNumCharges",
+          "stats": [
+            {
+              "id": "local_max_charges_+%",
+              "min": 63,
+              "max": 70
+            }
+          ],
+          "groups": [
+            "FlaskNumCharges"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        }
+      ],
+      "FlaskChargesUsed": [
+        {
+          "key": "FlaskChargesUsed1",
+          "name": "弟子の",
+          "text": "使用に必要なチャージ量が(17-15)%減少する",
+          "engName": "of the Apprentice",
+          "engText": "(17-15)% reduced Charges per use",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskChargesUsed",
+          "stats": [
+            {
+              "id": "local_charges_used_+%",
+              "min": -17,
+              "max": -15
+            }
+          ],
+          "groups": [
+            "FlaskChargesUsed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskChargesUsed2",
+          "name": "練習生の",
+          "text": "使用に必要なチャージ量が(20-18)%減少する",
+          "engName": "of the Practitioner",
+          "engText": "(20-18)% reduced Charges per use",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 14,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskChargesUsed",
+          "stats": [
+            {
+              "id": "local_charges_used_+%",
+              "min": -20,
+              "max": -18
+            }
+          ],
+          "groups": [
+            "FlaskChargesUsed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskChargesUsed3__",
+          "name": "混合学者の",
+          "text": "使用に必要なチャージ量が(23-21)%減少する",
+          "engName": "of the Mixologist",
+          "engText": "(23-21)% reduced Charges per use",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 34,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskChargesUsed",
+          "stats": [
+            {
+              "id": "local_charges_used_+%",
+              "min": -23,
+              "max": -21
+            }
+          ],
+          "groups": [
+            "FlaskChargesUsed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskChargesUsed4__",
+          "name": "蒸留者の",
+          "text": "使用に必要なチャージ量が(26-24)%減少する",
+          "engName": "of the Distiller",
+          "engText": "(26-24)% reduced Charges per use",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 49,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskChargesUsed",
+          "stats": [
+            {
+              "id": "local_charges_used_+%",
+              "min": -26,
+              "max": -24
+            }
+          ],
+          "groups": [
+            "FlaskChargesUsed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskChargesUsed5",
+          "name": "醸造者の",
+          "text": "使用に必要なチャージ量が(29-27)%減少する",
+          "engName": "of the Brewer",
+          "engText": "(29-27)% reduced Charges per use",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 64,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskChargesUsed",
+          "stats": [
+            {
+              "id": "local_charges_used_+%",
+              "min": -29,
+              "max": -27
+            }
+          ],
+          "groups": [
+            "FlaskChargesUsed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        },
+        {
+          "key": "FlaskChargesUsed6",
+          "name": "化学者の",
+          "text": "使用に必要なチャージ量が(32-30)%減少する",
+          "engName": "of the Chemist",
+          "engText": "(32-30)% reduced Charges per use",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 83,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskChargesUsed",
+          "stats": [
+            {
+              "id": "local_charges_used_+%",
+              "min": -32,
+              "max": -30
+            }
+          ],
+          "groups": [
+            "FlaskChargesUsed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "flask"
+          ]
+        }
+      ],
+      "FlaskGainCharge": [
+        {
+          "key": "FlaskFillChargesPerMinute1",
+          "name": "枝葉の",
+          "text": "毎秒チャージを0.15獲得する",
+          "engName": "of the Foliage",
+          "engText": "Gains 0.15 Charges per Second",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 8,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskGainCharge",
+          "stats": [
+            {
+              "id": "local_flask_gain_X_charges_every_minute",
+              "min": 9,
+              "max": 9
+            }
+          ],
+          "groups": [
+            "FlaskGainCharge"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "FlaskFillChargesPerMinute2",
+          "name": "新緑の",
+          "text": "毎秒チャージを0.20獲得する",
+          "engName": "of the Verdant",
+          "engText": "Gains 0.20 Charges per Second",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 26,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskGainCharge",
+          "stats": [
+            {
+              "id": "local_flask_gain_X_charges_every_minute",
+              "min": 12,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "FlaskGainCharge"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "FlaskFillChargesPerMinute3",
+          "name": "森の",
+          "text": "毎秒チャージを0.25獲得する",
+          "engName": "of the Sylvan",
+          "engText": "Gains 0.25 Charges per Second",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 45,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FlaskGainCharge",
+          "stats": [
+            {
+              "id": "local_flask_gain_X_charges_every_minute",
+              "min": 15,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "FlaskGainCharge"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ]
+    }
+  }
+}

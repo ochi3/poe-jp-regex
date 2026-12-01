@@ -29,6 +29,8 @@
             <nav>
                 <a class="nav-link active" data-tab="mapContent" href="#map">ウェイストーン</a>
                 <a class="nav-link" data-tab="tabletContent" href="#tablet">石板</a>
+                <a class="nav-link" data-tab="relicContent" href="#relic">レリック</a>
+                <a class="nav-link" data-tab="itemContent" href="#item">装備</a>
                 <a class="nav-link" data-tab="transContent" href="#trans">英語Regex変換</a>
                 <a class="nav-link" data-tab="itemTransContent" href="#itemTrans">装備変換</a>
                 <a class="nav-link" data-tab="vendorContent" href="#vendor">ベンダー(ACT用)</a>
@@ -81,12 +83,27 @@
         <div id="contentArea">
             <!-- グローバル言語切り替えボタン -->
             <div id="globalLangToggleContainer" style="position: absolute; top: 16px; right: 24px; z-index: 1001;">
-                <button id="globalLangToggle" onclick="toggleLanguage()" style="background: var(--bg-secondary); color: var(--accent-primary); border: 1px solid var(--border-color); padding: 8px 16px; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(0,0,0,0.5);">Language: JA</button>
+                <button id="globalLangToggle" class="lang-toggle-btn" title="言語切替 / Language toggle" aria-label="Language toggle">
+                    <span class="lang-badge" data-lang="ja" title="日本語に切替">JA</span>
+                    <span class="lang-badge" data-lang="en" title="Switch to English">EN</span>
+                </button>
             </div>
             <!-- ウェイストーンMODタブ -->
+            <div class="tab-content" id="relicContent" style="display: none;">
+                <div class="card">
+                    <h2 class="section-header" data-lang-support="ja en">レリック Regex</h2>
+                    <div id="relicAffixPage" class="affix-page"></div>
+                </div>
+            </div>
+            <div class="tab-content" id="itemContent" style="display: none;">
+                <div class="card">
+                    <h2 class="section-header" data-lang-support="ja en">装備 Regex</h2>
+                    <div id="itemAffixPage" class="affix-page"></div>
+                </div>
+            </div>
             <div class="tab-content" id="mapContent">
                 <div class="card">
-                    <h2 class="section-header">ウェイストーンMOD Regex</h2>
+                    <h2 class="section-header" data-lang-support="ja en">ウェイストーンMOD Regex</h2>
                     <div class="input-group">
                         <input class="large-input" id="profileName" placeholder="プロファイル名を入力してください。" type="text"/>
                         <button onclick="saveProfile()">保存</button>
@@ -260,7 +277,7 @@
         <!-- 石板Regexタブ -->
         <div class="tab-content" id="tabletContent">
             <div class="card">
-                <h2 class="section-header">石板</h2>
+                <h2 class="section-header" data-lang-support="ja en">石板</h2>
                 <div class="input-group">
                     <input class="large-input" id="tabletProfileName" placeholder="プロファイル名を入力してください。" type="text"/>
                     <button onclick="saveTabletProfile()">保存</button>
@@ -298,7 +315,7 @@
         <!-- 英語Regex変換タブ -->
         <div id="transContent" class="tab-content">
             <div class="card">
-                <h2 class="section-header">英語Regex変換</h2>
+                <h2 class="section-header" data-lang-support="ja">英語Regex変換</h2>
                 <p style="color: var(--text-secondary); margin-bottom: 20px;">
                     英語のMod Regexを日本語Regexに変換します。<br>
                     対象（ウェイストーン / 石板）を選んでから変換・適用してください。<br>
@@ -336,7 +353,7 @@
         <!-- 装備変換タブ -->
         <div id="itemTransContent" class="tab-content">
             <div class="card item-trans-card">
-                <h2 class="section-header item-trans-header">装備変換</h2>
+                <h2 class="section-header item-trans-header" data-lang-support="ja">装備変換</h2>
 
                 <p style="margin: 0 0 12px; color: var(--text-secondary); font-size: 14px;">
                     アイテムのテキストを英語に変換します。<br>
@@ -366,7 +383,7 @@
         <!-- 保存済みRegexタブ -->
         <div class="tab-content" id="savedContent">
             <div class="card">
-                <h2 class="section-header">保存済みRegex一覧</h2>
+                <h2 class="section-header" data-lang-support="ja en">保存済みRegex一覧</h2>
                 <div style="display: flex; gap: 8px; align-items: center; margin-bottom: 8px;">
                     <input id="savedRegexSearch" placeholder="Regexを検索...ドラッグ&amp;ドロップで並び替えできます" style="flex: 1; margin-bottom: 0;" type="text"/>
                 </div>
@@ -428,7 +445,7 @@
         <!-- ベンダーRegexタブ -->
         <div class="tab-content" id="vendorContent">
             <div class="card">
-                <h2 class="section-header">ベンダー(ACT用) Regex ※テスト版</h2>
+                <h2 class="section-header" data-lang-support="ja">ベンダー(ACT用) Regex ※テスト版</h2>
                 <div class="input-group">
                     <input class="large-input" id="vendorProfileName" placeholder="プロファイル名を入力してください。" type="text"/>
                     <button onclick="saveVendorProfile()">保存</button>

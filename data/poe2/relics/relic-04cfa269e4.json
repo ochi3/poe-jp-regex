@@ -1,0 +1,1467 @@
+{
+  "bases": [
+    "Metadata/Items/Relics/SanctumRelic1x2",
+    "Metadata/Items/Relics/SanctumRelic2x1"
+  ],
+  "mods": {
+    "prefix": {
+      "SanctumMaximumLife": [
+        {
+          "key": "SanctumMaximumLife1",
+          "name": "不動の",
+          "text": "最大ライフが(5-8)%増加する",
+          "engName": "Steadfast",
+          "engText": "(5-8)% increased maximum Life",
+          "tag": "small_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMaximumLife",
+          "stats": [
+            {
+              "id": "map_player_maximum_life_+%",
+              "min": 5,
+              "max": 8
+            }
+          ],
+          "groups": [
+            "SanctumMaximumLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumMaximumLife2",
+          "name": "持続する",
+          "text": "最大ライフが(9-12)%増加する",
+          "engName": "Enduring",
+          "engText": "(9-12)% increased maximum Life",
+          "tag": "small_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 40,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMaximumLife",
+          "stats": [
+            {
+              "id": "map_player_maximum_life_+%",
+              "min": 9,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "SanctumMaximumLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumMaximumLife3",
+          "name": "断固とした",
+          "text": "最大ライフが(13-16)%増加する",
+          "engName": "Adamant",
+          "engText": "(13-16)% increased maximum Life",
+          "tag": "small_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 55,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMaximumLife",
+          "stats": [
+            {
+              "id": "map_player_maximum_life_+%",
+              "min": 13,
+              "max": 16
+            }
+          ],
+          "groups": [
+            "SanctumMaximumLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumMaximumLife4",
+          "name": "熱烈な",
+          "text": "最大ライフが(17-20)%増加する",
+          "engName": "Ardent",
+          "engText": "(17-20)% increased maximum Life",
+          "tag": "small_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 67,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMaximumLife",
+          "stats": [
+            {
+              "id": "map_player_maximum_life_+%",
+              "min": 17,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "SanctumMaximumLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumMaximumLife5",
+          "name": "確固たる",
+          "text": "最大ライフが(21-25)%増加する",
+          "engName": "Resolute",
+          "engText": "(21-25)% increased maximum Life",
+          "tag": "small_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 76,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMaximumLife",
+          "stats": [
+            {
+              "id": "map_player_maximum_life_+%",
+              "min": 21,
+              "max": 25
+            }
+          ],
+          "groups": [
+            "SanctumMaximumLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SanctumMaximumHonour": [
+        {
+          "key": "SanctumMaximumHonour1",
+          "name": "名誉ある",
+          "text": "名誉の最大値が(9-12)%増加する",
+          "engName": "Honourable",
+          "engText": "(9-12)% increased maximum Honour",
+          "tag": "small_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMaximumHonour",
+          "stats": [
+            {
+              "id": "sanctum_max_honour_+%",
+              "min": 9,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "SanctumMaximumHonour"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumMaximumHonour2",
+          "name": "道徳的な",
+          "text": "名誉の最大値が(13-16)%増加する",
+          "engName": "Moral",
+          "engText": "(13-16)% increased maximum Honour",
+          "tag": "small_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 40,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMaximumHonour",
+          "stats": [
+            {
+              "id": "sanctum_max_honour_+%",
+              "min": 13,
+              "max": 16
+            }
+          ],
+          "groups": [
+            "SanctumMaximumHonour"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumMaximumHonour3",
+          "name": "高潔な",
+          "text": "名誉の最大値が(17-20)%増加する",
+          "engName": "Principled",
+          "engText": "(17-20)% increased maximum Honour",
+          "tag": "small_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 55,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMaximumHonour",
+          "stats": [
+            {
+              "id": "sanctum_max_honour_+%",
+              "min": 17,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "SanctumMaximumHonour"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumMaximumHonour4",
+          "name": "尊敬される",
+          "text": "名誉の最大値が(21-24)%増加する",
+          "engName": "Respected",
+          "engText": "(21-24)% increased maximum Honour",
+          "tag": "small_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 67,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMaximumHonour",
+          "stats": [
+            {
+              "id": "sanctum_max_honour_+%",
+              "min": 21,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "SanctumMaximumHonour"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumMaximumHonour5",
+          "name": "尊敬に足る",
+          "text": "名誉の最大値が(25-30)%増加する",
+          "engName": "Venerable",
+          "engText": "(25-30)% increased maximum Honour",
+          "tag": "small_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 76,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMaximumHonour",
+          "stats": [
+            {
+              "id": "sanctum_max_honour_+%",
+              "min": 25,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "SanctumMaximumHonour"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SanctumResolveRecovery": [
+        {
+          "key": "SanctumResolveRecoverySmall1",
+          "name": "活力を与える",
+          "text": "名誉の回復量が(6-10)%増加する",
+          "engName": "Revitalising",
+          "engText": "(6-10)% increased Honour restored",
+          "tag": "small_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumResolveRecovery",
+          "stats": [
+            {
+              "id": "sanctum_honour_restored_+%",
+              "min": 6,
+              "max": 10
+            }
+          ],
+          "groups": [
+            "SanctumResolveRecovery"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumResolveRecoverySmall2",
+          "name": "激励する",
+          "text": "名誉の回復量が(11-15)%増加する",
+          "engName": "Galvanising",
+          "engText": "(11-15)% increased Honour restored",
+          "tag": "small_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 50,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumResolveRecovery",
+          "stats": [
+            {
+              "id": "sanctum_honour_restored_+%",
+              "min": 11,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "SanctumResolveRecovery"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumResolveRecoverySmall3",
+          "name": "英気ある",
+          "text": "名誉の回復量が(16-20)%増加する",
+          "engName": "Enlivening",
+          "engText": "(16-20)% increased Honour restored",
+          "tag": "small_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 70,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumResolveRecovery",
+          "stats": [
+            {
+              "id": "sanctum_honour_restored_+%",
+              "min": 16,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "SanctumResolveRecovery"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumResolveRecoverySmall4",
+          "name": "大胆な",
+          "text": "名誉の回復量が(21-24)%増加する",
+          "engName": "Emboldening",
+          "engText": "(21-24)% increased Honour restored",
+          "tag": "small_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumResolveRecovery",
+          "stats": [
+            {
+              "id": "sanctum_honour_restored_+%",
+              "min": 21,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "SanctumResolveRecovery"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumResolveRecoverySmall5",
+          "name": "輝ける",
+          "text": "名誉の回復量が(25-29)%増加する",
+          "engName": "Brightening",
+          "engText": "(25-29)% increased Honour restored",
+          "tag": "small_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 80,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumResolveRecovery",
+          "stats": [
+            {
+              "id": "sanctum_honour_restored_+%",
+              "min": 25,
+              "max": 29
+            }
+          ],
+          "groups": [
+            "SanctumResolveRecovery"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SanctumStartingGold": [
+        {
+          "key": "SanctumStartingGold1",
+          "name": "平民の",
+          "text": "試練の開始時に神聖な水を(30-39)獲得する",
+          "engName": "Commoner's",
+          "engText": "Gain (30-39) Sacred Water at the start of the Trial",
+          "tag": "small_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumStartingGold",
+          "stats": [
+            {
+              "id": "sanctum_starting_gold",
+              "min": 30,
+              "max": 39
+            }
+          ],
+          "groups": [
+            "SanctumStartingGold"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumStartingGold2",
+          "name": "デカーラの",
+          "text": "試練の開始時に神聖な水を(40-49)獲得する",
+          "engName": "Dekhara's",
+          "engText": "Gain (40-49) Sacred Water at the start of the Trial",
+          "tag": "small_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 40,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumStartingGold",
+          "stats": [
+            {
+              "id": "sanctum_starting_gold",
+              "min": 40,
+              "max": 49
+            }
+          ],
+          "groups": [
+            "SanctumStartingGold"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumStartingGold3",
+          "name": "ジンの",
+          "text": "試練の開始時に神聖な水を(50-59)獲得する",
+          "engName": "Djinn's",
+          "engText": "Gain (50-59) Sacred Water at the start of the Trial",
+          "tag": "small_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 55,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumStartingGold",
+          "stats": [
+            {
+              "id": "sanctum_starting_gold",
+              "min": 50,
+              "max": 59
+            }
+          ],
+          "groups": [
+            "SanctumStartingGold"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumStartingGold4",
+          "name": "セケマの",
+          "text": "試練の開始時に神聖な水を(40-49)獲得する",
+          "engName": "Sekhema's",
+          "engText": "Gain (40-49) Sacred Water at the start of the Trial",
+          "tag": "small_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 67,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumStartingGold",
+          "stats": [
+            {
+              "id": "sanctum_starting_gold",
+              "min": 40,
+              "max": 49
+            }
+          ],
+          "groups": [
+            "SanctumStartingGold"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumStartingGold5",
+          "name": "神の",
+          "text": "試練の開始時に神聖な水を(50-59)獲得する",
+          "engName": "Divinity's",
+          "engText": "Gain (50-59) Sacred Water at the start of the Trial",
+          "tag": "small_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 76,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumStartingGold",
+          "stats": [
+            {
+              "id": "sanctum_starting_gold",
+              "min": 50,
+              "max": 59
+            }
+          ],
+          "groups": [
+            "SanctumStartingGold"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SanctumDefences": [
+        {
+          "key": "SanctumDefences1",
+          "name": "補強された",
+          "text": "アーマー、回避力およびエナジーシールドが(20-29)%増加する",
+          "engName": "Reinforced",
+          "engText": "(20-29)% increased Armour, Evasion and Energy Shield",
+          "tag": "small_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumDefences",
+          "stats": [
+            {
+              "id": "map_player_armour_evasion_energy_shield_+%",
+              "min": 20,
+              "max": 29
+            }
+          ],
+          "groups": [
+            "SanctumDefences"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumDefences2",
+          "name": "多層の",
+          "text": "アーマー、回避力およびエナジーシールドが(30-39)%増加する",
+          "engName": "Layered",
+          "engText": "(30-39)% increased Armour, Evasion and Energy Shield",
+          "tag": "small_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 50,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumDefences",
+          "stats": [
+            {
+              "id": "map_player_armour_evasion_energy_shield_+%",
+              "min": 30,
+              "max": 39
+            }
+          ],
+          "groups": [
+            "SanctumDefences"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumDefences3",
+          "name": "分厚い",
+          "text": "アーマー、回避力およびエナジーシールドが(40-49)%増加する",
+          "engName": "Thickened",
+          "engText": "(40-49)% increased Armour, Evasion and Energy Shield",
+          "tag": "small_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 65,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumDefences",
+          "stats": [
+            {
+              "id": "map_player_armour_evasion_energy_shield_+%",
+              "min": 40,
+              "max": 49
+            }
+          ],
+          "groups": [
+            "SanctumDefences"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumDefences4",
+          "name": "纏われた",
+          "text": "アーマー、回避力およびエナジーシールドが(50-70)%増加する",
+          "engName": "Girded",
+          "engText": "(50-70)% increased Armour, Evasion and Energy Shield",
+          "tag": "small_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumDefences",
+          "stats": [
+            {
+              "id": "map_player_armour_evasion_energy_shield_+%",
+              "min": 50,
+              "max": 70
+            }
+          ],
+          "groups": [
+            "SanctumDefences"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SanctumTrapDamage": [
+        {
+          "key": "SanctumReducedTrapDamage2",
+          "name": "曲芸的な",
+          "text": "罠のダメージが(7-5)%減少する",
+          "engName": "Acrobatic",
+          "engText": "Traps deal (7-5)% reduced Damage",
+          "tag": "small_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumTrapDamage",
+          "stats": [
+            {
+              "id": "map_sanctum_traps_damage_+%",
+              "min": -7,
+              "max": -5
+            }
+          ],
+          "groups": [
+            "SanctumTrapDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumReducedTrapDamage3",
+          "name": "しなやかな",
+          "text": "罠のダメージが(10-8)%減少する",
+          "engName": "Limber",
+          "engText": "Traps deal (10-8)% reduced Damage",
+          "tag": "small_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 78,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumTrapDamage",
+          "stats": [
+            {
+              "id": "map_sanctum_traps_damage_+%",
+              "min": -10,
+              "max": -8
+            }
+          ],
+          "groups": [
+            "SanctumTrapDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SanctumMovementSpeed": [
+        {
+          "key": "SanctumMovementSpeed1",
+          "name": "敏速な",
+          "text": "移動スピードが(3-4)%増加する",
+          "engName": "Nimble",
+          "engText": "(3-4)% increased Movement Speed",
+          "tag": "small_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMovementSpeed",
+          "stats": [
+            {
+              "id": "map_players_movement_speed_+%",
+              "min": 3,
+              "max": 4
+            }
+          ],
+          "groups": [
+            "SanctumMovementSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumMovementSpeed2",
+          "name": "迅速な",
+          "text": "移動スピードが(5-6)%増加する",
+          "engName": "Swift",
+          "engText": "(5-6)% increased Movement Speed",
+          "tag": "small_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 55,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMovementSpeed",
+          "stats": [
+            {
+              "id": "map_players_movement_speed_+%",
+              "min": 5,
+              "max": 6
+            }
+          ],
+          "groups": [
+            "SanctumMovementSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumMovementSpeed3",
+          "name": "急な",
+          "text": "移動スピードが(7-10)%増加する",
+          "engName": "Hasted",
+          "engText": "(7-10)% increased Movement Speed",
+          "tag": "small_sanctum_relic",
+          "generation_type": "prefix",
+          "required_level": 78,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMovementSpeed",
+          "stats": [
+            {
+              "id": "map_players_movement_speed_+%",
+              "min": 7,
+              "max": 10
+            }
+          ],
+          "groups": [
+            "SanctumMovementSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ]
+    },
+    "suffix": {
+      "SanctumMonstersDoubleGoldChance": [
+        {
+          "key": "SanctumMonstersDoubleGoldChance1",
+          "name": "湿気の",
+          "text": "モンスターは(5-6)%の確率で二倍の神聖な水をドロップする",
+          "engName": "of Dampening",
+          "engText": "Monsters have (5-6)% chance to drop double Sacred Water",
+          "tag": "small_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMonstersDoubleGoldChance",
+          "stats": [
+            {
+              "id": "sanctum_monster_double_gold_%",
+              "min": 5,
+              "max": 6
+            }
+          ],
+          "groups": [
+            "SanctumMonstersDoubleGoldChance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumMonstersDoubleGoldChance2",
+          "name": "浸漬の",
+          "text": "モンスターは(7-8)%の確率で二倍の神聖な水をドロップする",
+          "engName": "of Soaking",
+          "engText": "Monsters have (7-8)% chance to drop double Sacred Water",
+          "tag": "small_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 35,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMonstersDoubleGoldChance",
+          "stats": [
+            {
+              "id": "sanctum_monster_double_gold_%",
+              "min": 7,
+              "max": 8
+            }
+          ],
+          "groups": [
+            "SanctumMonstersDoubleGoldChance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumMonstersDoubleGoldChance3",
+          "name": "びしょ濡れの",
+          "text": "モンスターは(9-10)%の確率で二倍の神聖な水をドロップする",
+          "engName": "of Drenching",
+          "engText": "Monsters have (9-10)% chance to drop double Sacred Water",
+          "tag": "small_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 54,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMonstersDoubleGoldChance",
+          "stats": [
+            {
+              "id": "sanctum_monster_double_gold_%",
+              "min": 9,
+              "max": 10
+            }
+          ],
+          "groups": [
+            "SanctumMonstersDoubleGoldChance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumMonstersDoubleGoldChance4",
+          "name": "飽和の",
+          "text": "モンスターは(11-15)%の確率で二倍の神聖な水をドロップする",
+          "engName": "of Saturating",
+          "engText": "Monsters have (11-15)% chance to drop double Sacred Water",
+          "tag": "small_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 70,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumMonstersDoubleGoldChance",
+          "stats": [
+            {
+              "id": "sanctum_monster_double_gold_%",
+              "min": 11,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "SanctumMonstersDoubleGoldChance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SanctumFountainDoubleGoldChance": [
+        {
+          "key": "SanctumFountainDoubleGoldChance1",
+          "name": "流れの",
+          "text": "泉は(5-6)%の確率で二倍の神聖な水を付与する",
+          "engName": "of Flowing",
+          "engText": "Fountains have (5-6)% chance to grant double Sacred Water",
+          "tag": "small_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumFountainDoubleGoldChance",
+          "stats": [
+            {
+              "id": "sanctum_fountain_double_gold_%",
+              "min": 5,
+              "max": 6
+            }
+          ],
+          "groups": [
+            "SanctumFountainDoubleGoldChance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumFountainDoubleGoldChance2",
+          "name": "横溢の",
+          "text": "泉は(7-8)%の確率で二倍の神聖な水を付与する",
+          "engName": "of Brimming",
+          "engText": "Fountains have (7-8)% chance to grant double Sacred Water",
+          "tag": "small_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 35,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumFountainDoubleGoldChance",
+          "stats": [
+            {
+              "id": "sanctum_fountain_double_gold_%",
+              "min": 7,
+              "max": 8
+            }
+          ],
+          "groups": [
+            "SanctumFountainDoubleGoldChance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumFountainDoubleGoldChance3",
+          "name": "溢流の",
+          "text": "泉は(9-10)%の確率で二倍の神聖な水を付与する",
+          "engName": "of Overflowing",
+          "engText": "Fountains have (9-10)% chance to grant double Sacred Water",
+          "tag": "small_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 54,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumFountainDoubleGoldChance",
+          "stats": [
+            {
+              "id": "sanctum_fountain_double_gold_%",
+              "min": 9,
+              "max": 10
+            }
+          ],
+          "groups": [
+            "SanctumFountainDoubleGoldChance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumFountainDoubleGoldChance4",
+          "name": "豊富さの",
+          "text": "泉は(11-15)%の確率で二倍の神聖な水を付与する",
+          "engName": "of Abundance",
+          "engText": "Fountains have (11-15)% chance to grant double Sacred Water",
+          "tag": "small_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 70,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumFountainDoubleGoldChance",
+          "stats": [
+            {
+              "id": "sanctum_fountain_double_gold_%",
+              "min": 11,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "SanctumFountainDoubleGoldChance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SanctumRelicQuantity": [
+        {
+          "key": "SanctumRelicQuantity1",
+          "name": "発見の",
+          "text": "モンスターがドロップするレリックの数量が(6-10)%増加する",
+          "engName": "of Discovery",
+          "engText": "(6-10)% increased quantity of Relics dropped by Monsters",
+          "tag": "small_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumRelicQuantity",
+          "stats": [
+            {
+              "id": "map_sanctum_relic_drop_chance_+%",
+              "min": 6,
+              "max": 10
+            }
+          ],
+          "groups": [
+            "SanctumRelicQuantity"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumRelicQuantity2",
+          "name": "学びの",
+          "text": "モンスターがドロップするレリックの数量が(11-15)%増加する",
+          "engName": "of Learning",
+          "engText": "(11-15)% increased quantity of Relics dropped by Monsters",
+          "tag": "small_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 50,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumRelicQuantity",
+          "stats": [
+            {
+              "id": "map_sanctum_relic_drop_chance_+%",
+              "min": 11,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "SanctumRelicQuantity"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumRelicQuantity3",
+          "name": "調査の",
+          "text": "モンスターがドロップするレリックの数量が(16-20)%増加する",
+          "engName": "of Investigation",
+          "engText": "(16-20)% increased quantity of Relics dropped by Monsters",
+          "tag": "small_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 80,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumRelicQuantity",
+          "stats": [
+            {
+              "id": "map_sanctum_relic_drop_chance_+%",
+              "min": 16,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "SanctumRelicQuantity"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SanctumDodgeRollDistance": [
+        {
+          "key": "SanctumDodgeRollDistance1",
+          "name": "飛び出しの",
+          "text": "ドッジロールの距離 +(0.3-0.4)m",
+          "engName": "of Lunging",
+          "engText": "+(0.3-0.4) metres to Dodge Roll distance",
+          "tag": "small_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumDodgeRollDistance",
+          "stats": [
+            {
+              "id": "map_player_dodge_roll_base_travel_distance",
+              "min": 3,
+              "max": 4
+            }
+          ],
+          "groups": [
+            "SanctumDodgeRollDistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumDodgeRollDistance2",
+          "name": "回避の",
+          "text": "ドッジロールの距離 +(0.5-0.7)m",
+          "engName": "of Eluding",
+          "engText": "+(0.5-0.7) metres to Dodge Roll distance",
+          "tag": "small_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 70,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumDodgeRollDistance",
+          "stats": [
+            {
+              "id": "map_player_dodge_roll_base_travel_distance",
+              "min": 5,
+              "max": 7
+            }
+          ],
+          "groups": [
+            "SanctumDodgeRollDistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SanctumSlowResistance": [
+        {
+          "key": "SanctumSlowResistance1",
+          "name": "不屈の",
+          "text": "プレイヤーに対する減速のデバフのポテンシャルが(11-8)%減少する",
+          "engName": "of Unyielding",
+          "engText": "(11-8)% reduced Slowing Potency of Debuffs on You",
+          "tag": "small_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumSlowResistance",
+          "stats": [
+            {
+              "id": "map_player_base_slow_potency_+%",
+              "min": -11,
+              "max": -8
+            }
+          ],
+          "groups": [
+            "SanctumSlowResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumSlowResistance2",
+          "name": "不休の",
+          "text": "プレイヤーに対する減速のデバフのポテンシャルが(15-12)%減少する",
+          "engName": "of Unrelenting",
+          "engText": "(15-12)% reduced Slowing Potency of Debuffs on You",
+          "tag": "small_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 55,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumSlowResistance",
+          "stats": [
+            {
+              "id": "map_player_base_slow_potency_+%",
+              "min": -15,
+              "max": -12
+            }
+          ],
+          "groups": [
+            "SanctumSlowResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumSlowResistance3",
+          "name": "先駆者の",
+          "text": "プレイヤーに対する減速のデバフのポテンシャルが(20-16)%減少する",
+          "engName": "of the Pathfinder",
+          "engText": "(20-16)% reduced Slowing Potency of Debuffs on You",
+          "tag": "small_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 76,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumSlowResistance",
+          "stats": [
+            {
+              "id": "map_player_base_slow_potency_+%",
+              "min": -20,
+              "max": -16
+            }
+          ],
+          "groups": [
+            "SanctumSlowResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SanctumReducedCritDamage": [
+        {
+          "key": "SanctumReducedCritDamage1",
+          "name": "不壊の",
+          "text": "プレイヤーに対するヒットはクリティカルダメージボーナスが(12-15)%減少する",
+          "engName": "of Stoutness",
+          "engText": "Hits against you have (12-15)% reduced Critical Damage Bonus",
+          "tag": "small_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumReducedCritDamage",
+          "stats": [
+            {
+              "id": "map_player_base_self_critical_strike_multiplier_-%",
+              "min": 12,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "SanctumReducedCritDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumReducedCritDamage2",
+          "name": "頑固一徹の",
+          "text": "プレイヤーに対するヒットはクリティカルダメージボーナスが(16-19)%減少する",
+          "engName": "of Tenacity",
+          "engText": "Hits against you have (16-19)% reduced Critical Damage Bonus",
+          "tag": "small_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 55,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumReducedCritDamage",
+          "stats": [
+            {
+              "id": "map_player_base_self_critical_strike_multiplier_-%",
+              "min": 16,
+              "max": 19
+            }
+          ],
+          "groups": [
+            "SanctumReducedCritDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumReducedCritDamage3",
+          "name": "確固不動の",
+          "text": "プレイヤーに対するヒットはクリティカルダメージボーナスが(20-25)%減少する",
+          "engName": "of Unwavering",
+          "engText": "Hits against you have (20-25)% reduced Critical Damage Bonus",
+          "tag": "small_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 76,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumReducedCritDamage",
+          "stats": [
+            {
+              "id": "map_player_base_self_critical_strike_multiplier_-%",
+              "min": 20,
+              "max": 25
+            }
+          ],
+          "groups": [
+            "SanctumReducedCritDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SanctumHonourResistance": [
+        {
+          "key": "SanctumHonourResistance1",
+          "name": "価値の",
+          "text": "名誉耐性 +(8-10)%",
+          "engName": "of Worth",
+          "engText": "+(8-10)% to Honour Resistance",
+          "tag": "small_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumHonourResistance",
+          "stats": [
+            {
+              "id": "sanctum_honour_resistance_%",
+              "min": 8,
+              "max": 10
+            }
+          ],
+          "groups": [
+            "SanctumHonourResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumHonourResistance2",
+          "name": "相応しい",
+          "text": "名誉耐性 +(11-13)%",
+          "engName": "of Deserving",
+          "engText": "+(11-13)% to Honour Resistance",
+          "tag": "small_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 40,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumHonourResistance",
+          "stats": [
+            {
+              "id": "sanctum_honour_resistance_%",
+              "min": 11,
+              "max": 13
+            }
+          ],
+          "groups": [
+            "SanctumHonourResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumHonourResistance3",
+          "name": "正当化の",
+          "text": "名誉耐性 +(14-16)%",
+          "engName": "of Justification",
+          "engText": "+(14-16)% to Honour Resistance",
+          "tag": "small_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 55,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumHonourResistance",
+          "stats": [
+            {
+              "id": "sanctum_honour_resistance_%",
+              "min": 14,
+              "max": 16
+            }
+          ],
+          "groups": [
+            "SanctumHonourResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumHonourResistance4",
+          "name": "権利の",
+          "text": "名誉耐性 +(17-19)%",
+          "engName": "of Entitlement",
+          "engText": "+(17-19)% to Honour Resistance",
+          "tag": "small_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 67,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumHonourResistance",
+          "stats": [
+            {
+              "id": "sanctum_honour_resistance_%",
+              "min": 17,
+              "max": 19
+            }
+          ],
+          "groups": [
+            "SanctumHonourResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumHonourResistance5",
+          "name": "長所の",
+          "text": "名誉耐性 +(20-22)%",
+          "engName": "of Merit",
+          "engText": "+(20-22)% to Honour Resistance",
+          "tag": "small_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 76,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumHonourResistance",
+          "stats": [
+            {
+              "id": "sanctum_honour_resistance_%",
+              "min": 20,
+              "max": 22
+            }
+          ],
+          "groups": [
+            "SanctumHonourResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SanctumKeyDropChance": [
+        {
+          "key": "SanctumKeyDropChance1",
+          "name": "接近の",
+          "text": "モンスターがドロップする鍵の数量が(6-10)%増加する",
+          "engName": "of Access",
+          "engText": "(6-10)% increased quantity of Keys dropped by Monsters",
+          "tag": "small_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumKeyDropChance",
+          "stats": [
+            {
+              "id": "map_sanctum_key_drop_chance_+%",
+              "min": 6,
+              "max": 10
+            }
+          ],
+          "groups": [
+            "SanctumKeyDropChance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumKeyDropChance2",
+          "name": "入場の",
+          "text": "モンスターがドロップする鍵の数量が(11-15)%増加する",
+          "engName": "of Admission",
+          "engText": "(11-15)% increased quantity of Keys dropped by Monsters",
+          "tag": "small_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 50,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumKeyDropChance",
+          "stats": [
+            {
+              "id": "map_sanctum_key_drop_chance_+%",
+              "min": 11,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "SanctumKeyDropChance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumKeyDropChance3",
+          "name": "参加の",
+          "text": "モンスターがドロップする鍵の数量が(16-20)%増加する",
+          "engName": "of Entry",
+          "engText": "(16-20)% increased quantity of Keys dropped by Monsters",
+          "tag": "small_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 65,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumKeyDropChance",
+          "stats": [
+            {
+              "id": "map_sanctum_key_drop_chance_+%",
+              "min": 16,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "SanctumKeyDropChance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "SanctumKeyDropChance4",
+          "name": "入口の",
+          "text": "モンスターがドロップする鍵の数量が(21-25)%増加する",
+          "engName": "of Entrance",
+          "engText": "(21-25)% increased quantity of Keys dropped by Monsters",
+          "tag": "small_sanctum_relic",
+          "generation_type": "suffix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanctumKeyDropChance",
+          "stats": [
+            {
+              "id": "map_sanctum_key_drop_chance_+%",
+              "min": 21,
+              "max": 25
+            }
+          ],
+          "groups": [
+            "SanctumKeyDropChance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ]
+    }
+  }
+}

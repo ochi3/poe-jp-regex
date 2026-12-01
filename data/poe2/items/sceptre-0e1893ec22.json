@@ -1,0 +1,4557 @@
+{
+  "bases": [
+    "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre1",
+    "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre10",
+    "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre11",
+    "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre12",
+    "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre13",
+    "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre2",
+    "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre3",
+    "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre4",
+    "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre5",
+    "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre6a",
+    "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre6b",
+    "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre6c",
+    "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre7",
+    "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre8",
+    "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre9",
+    "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptreUnique1"
+  ],
+  "mods": {
+    "prefix": {
+      "IncreasedMana": [
+        {
+          "key": "IncreasedMana1",
+          "name": "ベリルの",
+          "text": "最大マナ +(10-14)",
+          "engName": "Beryl",
+          "engText": "+(10-14) to maximum Mana",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 10,
+              "max": 14
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana2",
+          "name": "コバルトの",
+          "text": "最大マナ +(15-24)",
+          "engName": "Cobalt",
+          "engText": "+(15-24) to maximum Mana",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 6,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 15,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana3",
+          "name": "淡青な",
+          "text": "最大マナ +(25-34)",
+          "engName": "Azure",
+          "engText": "+(25-34) to maximum Mana",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 25,
+              "max": 34
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana4",
+          "name": "鴨の羽色の",
+          "text": "最大マナ +(35-54)",
+          "engName": "Teal",
+          "engText": "+(35-54) to maximum Mana",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 25,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 35,
+              "max": 54
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana5",
+          "name": "空色の",
+          "text": "最大マナ +(55-64)",
+          "engName": "Cerulean",
+          "engText": "+(55-64) to maximum Mana",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 55,
+              "max": 64
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana6",
+          "name": "アクア",
+          "text": "最大マナ +(65-79)",
+          "engName": "Aqua",
+          "engText": "+(65-79) to maximum Mana",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 38,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 65,
+              "max": 79
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana7",
+          "name": "オパール色の",
+          "text": "最大マナ +(80-89)",
+          "engName": "Opalescent",
+          "engText": "+(80-89) to maximum Mana",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 46,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 80,
+              "max": 89
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana8",
+          "name": "リンドウの",
+          "text": "最大マナ +(90-104)",
+          "engName": "Gentian",
+          "engText": "+(90-104) to maximum Mana",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 54,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 90,
+              "max": 104
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana9",
+          "name": "青鋼の",
+          "text": "最大マナ +(105-124)",
+          "engName": "Chalybeous",
+          "engText": "+(105-124) to maximum Mana",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 105,
+              "max": 124
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana10",
+          "name": "紺色をした",
+          "text": "最大マナ +(125-149)",
+          "engName": "Mazarine",
+          "engText": "+(125-149) to maximum Mana",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 65,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 125,
+              "max": 149
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana11",
+          "name": "青い",
+          "text": "最大マナ +(150-164)",
+          "engName": "Blue",
+          "engText": "+(150-164) to maximum Mana",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 70,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 150,
+              "max": 164
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        }
+      ],
+      "PhysicalDamage": [
+        {
+          "key": "NearbyAlliesAddedPhysicalDamage1",
+          "name": "閃く",
+          "text": "プレイヤーの存在下で味方は(1-2)から(3-4)の追加アタック物理ダメージ",
+          "engName": "Glinting",
+          "engText": "Allies in your Presence deal (1-2) to (3-4) added Attack Physical Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "PhysicalDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_minimum_added_physical_damage",
+              "min": 1,
+              "max": 2
+            },
+            {
+              "id": "allies_in_presence_attack_maximum_added_physical_damage",
+              "min": 3,
+              "max": 4
+            }
+          ],
+          "groups": [
+            "PhysicalDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "physical_damage",
+            "damage",
+            "physical",
+            "attack"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAddedPhysicalDamage2",
+          "name": "艶出しされた",
+          "text": "プレイヤーの存在下で味方は(2-3)から(4-6)の追加アタック物理ダメージ",
+          "engName": "Burnished",
+          "engText": "Allies in your Presence deal (2-3) to (4-6) added Attack Physical Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 8,
+          "max_level": 100,
+          "weight": 1,
+          "family": "PhysicalDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_minimum_added_physical_damage",
+              "min": 2,
+              "max": 3
+            },
+            {
+              "id": "allies_in_presence_attack_maximum_added_physical_damage",
+              "min": 4,
+              "max": 6
+            }
+          ],
+          "groups": [
+            "PhysicalDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "physical_damage",
+            "damage",
+            "physical",
+            "attack"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAddedPhysicalDamage3",
+          "name": "磨かれた",
+          "text": "プレイヤーの存在下で味方は(2-4)から(5-8)の追加アタック物理ダメージ",
+          "engName": "Polished",
+          "engText": "Allies in your Presence deal (2-4) to (5-8) added Attack Physical Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "PhysicalDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_minimum_added_physical_damage",
+              "min": 2,
+              "max": 4
+            },
+            {
+              "id": "allies_in_presence_attack_maximum_added_physical_damage",
+              "min": 5,
+              "max": 8
+            }
+          ],
+          "groups": [
+            "PhysicalDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "physical_damage",
+            "damage",
+            "physical",
+            "attack"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAddedPhysicalDamage4",
+          "name": "研ぎ澄まされた",
+          "text": "プレイヤーの存在下で味方は(4-6)から(8-11)の追加アタック物理ダメージ",
+          "engName": "Honed",
+          "engText": "Allies in your Presence deal (4-6) to (8-11) added Attack Physical Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "PhysicalDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_minimum_added_physical_damage",
+              "min": 4,
+              "max": 6
+            },
+            {
+              "id": "allies_in_presence_attack_maximum_added_physical_damage",
+              "min": 8,
+              "max": 11
+            }
+          ],
+          "groups": [
+            "PhysicalDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "physical_damage",
+            "damage",
+            "physical",
+            "attack"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAddedPhysicalDamage5",
+          "name": "光沢帯びた",
+          "text": "プレイヤーの存在下で味方は(5-7)から(9-13)の追加アタック物理ダメージ",
+          "engName": "Gleaming",
+          "engText": "Allies in your Presence deal (5-7) to (9-13) added Attack Physical Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 46,
+          "max_level": 100,
+          "weight": 1,
+          "family": "PhysicalDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_minimum_added_physical_damage",
+              "min": 5,
+              "max": 7
+            },
+            {
+              "id": "allies_in_presence_attack_maximum_added_physical_damage",
+              "min": 9,
+              "max": 13
+            }
+          ],
+          "groups": [
+            "PhysicalDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "physical_damage",
+            "damage",
+            "physical",
+            "attack"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAddedPhysicalDamage6",
+          "name": "鍛えられた",
+          "text": "プレイヤーの存在下で味方は(6-10)から(12-17)の追加アタック物理ダメージ",
+          "engName": "Annealed",
+          "engText": "Allies in your Presence deal (6-10) to (12-17) added Attack Physical Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 54,
+          "max_level": 100,
+          "weight": 1,
+          "family": "PhysicalDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_minimum_added_physical_damage",
+              "min": 6,
+              "max": 10
+            },
+            {
+              "id": "allies_in_presence_attack_maximum_added_physical_damage",
+              "min": 12,
+              "max": 17
+            }
+          ],
+          "groups": [
+            "PhysicalDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "physical_damage",
+            "damage",
+            "physical",
+            "attack"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAddedPhysicalDamage7",
+          "name": "鋭利な",
+          "text": "プレイヤーの存在下で味方は(7-11)から(14-20)の追加アタック物理ダメージ",
+          "engName": "Razor-sharp",
+          "engText": "Allies in your Presence deal (7-11) to (14-20) added Attack Physical Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "PhysicalDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_minimum_added_physical_damage",
+              "min": 7,
+              "max": 11
+            },
+            {
+              "id": "allies_in_presence_attack_maximum_added_physical_damage",
+              "min": 14,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "PhysicalDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "physical_damage",
+            "damage",
+            "physical",
+            "attack"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAddedPhysicalDamage8",
+          "name": "鍛錬された",
+          "text": "プレイヤーの存在下で味方は(10-15)から(18-26)の追加アタック物理ダメージ",
+          "engName": "Tempered",
+          "engText": "Allies in your Presence deal (10-15) to (18-26) added Attack Physical Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 65,
+          "max_level": 100,
+          "weight": 1,
+          "family": "PhysicalDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_minimum_added_physical_damage",
+              "min": 10,
+              "max": 15
+            },
+            {
+              "id": "allies_in_presence_attack_maximum_added_physical_damage",
+              "min": 18,
+              "max": 26
+            }
+          ],
+          "groups": [
+            "PhysicalDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "physical_damage",
+            "damage",
+            "physical",
+            "attack"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAddedPhysicalDamage9",
+          "name": "猛烈な",
+          "text": "プレイヤーの存在下で味方は(12-19)から(22-32)の追加アタック物理ダメージ",
+          "engName": "Flaring",
+          "engText": "Allies in your Presence deal (12-19) to (22-32) added Attack Physical Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "PhysicalDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_minimum_added_physical_damage",
+              "min": 12,
+              "max": 19
+            },
+            {
+              "id": "allies_in_presence_attack_maximum_added_physical_damage",
+              "min": 22,
+              "max": 32
+            }
+          ],
+          "groups": [
+            "PhysicalDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "physical_damage",
+            "damage",
+            "physical",
+            "attack"
+          ]
+        }
+      ],
+      "FireDamage": [
+        {
+          "key": "NearbyAlliesAddedFireDamage1",
+          "name": "熱した",
+          "text": "プレイヤーの存在下にいる味方は(1-2)から(3-4)の追加アタック火ダメージを与える",
+          "engName": "Heated",
+          "engText": "Allies in your Presence deal (1-2) to (3-4) added Attack Fire Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_minimum_added_fire_damage",
+              "min": 1,
+              "max": 2
+            },
+            {
+              "id": "allies_in_presence_attack_maximum_added_fire_damage",
+              "min": 3,
+              "max": 4
+            }
+          ],
+          "groups": [
+            "FireDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire",
+            "attack"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAddedFireDamage2",
+          "name": "燻る",
+          "text": "プレイヤーの存在下にいる味方は(3-5)から(6-9)の追加アタック火ダメージを与える",
+          "engName": "Smouldering",
+          "engText": "Allies in your Presence deal (3-5) to (6-9) added Attack Fire Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 8,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_minimum_added_fire_damage",
+              "min": 3,
+              "max": 5
+            },
+            {
+              "id": "allies_in_presence_attack_maximum_added_fire_damage",
+              "min": 6,
+              "max": 9
+            }
+          ],
+          "groups": [
+            "FireDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire",
+            "attack"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAddedFireDamage3",
+          "name": "発煙する",
+          "text": "プレイヤーの存在下にいる味方は(6-8)から(10-13)の追加アタック火ダメージを与える",
+          "engName": "Smoking",
+          "engText": "Allies in your Presence deal (6-8) to (10-13) added Attack Fire Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_minimum_added_fire_damage",
+              "min": 6,
+              "max": 8
+            },
+            {
+              "id": "allies_in_presence_attack_maximum_added_fire_damage",
+              "min": 10,
+              "max": 13
+            }
+          ],
+          "groups": [
+            "FireDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire",
+            "attack"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAddedFireDamage4",
+          "name": "燃える",
+          "text": "プレイヤーの存在下にいる味方は(9-11)から(14-17)の追加アタック火ダメージを与える",
+          "engName": "Burning",
+          "engText": "Allies in your Presence deal (9-11) to (14-17) added Attack Fire Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_minimum_added_fire_damage",
+              "min": 9,
+              "max": 11
+            },
+            {
+              "id": "allies_in_presence_attack_maximum_added_fire_damage",
+              "min": 14,
+              "max": 17
+            }
+          ],
+          "groups": [
+            "FireDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire",
+            "attack"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAddedFireDamage5",
+          "name": "燃え立つ",
+          "text": "プレイヤーの存在下にいる味方は(12-13)から(18-20)の追加アタック火ダメージを与える",
+          "engName": "Flaming",
+          "engText": "Allies in your Presence deal (12-13) to (18-20) added Attack Fire Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 46,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_minimum_added_fire_damage",
+              "min": 12,
+              "max": 13
+            },
+            {
+              "id": "allies_in_presence_attack_maximum_added_fire_damage",
+              "min": 18,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "FireDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire",
+            "attack"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAddedFireDamage6",
+          "name": "焼き焦がす",
+          "text": "プレイヤーの存在下にいる味方は(14-16)から(21-26)の追加アタック火ダメージを与える",
+          "engName": "Scorching",
+          "engText": "Allies in your Presence deal (14-16) to (21-26) added Attack Fire Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 54,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_minimum_added_fire_damage",
+              "min": 14,
+              "max": 16
+            },
+            {
+              "id": "allies_in_presence_attack_maximum_added_fire_damage",
+              "min": 21,
+              "max": 26
+            }
+          ],
+          "groups": [
+            "FireDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire",
+            "attack"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAddedFireDamage7",
+          "name": "焼却する",
+          "text": "プレイヤーの存在下にいる味方は(17-19)から(27-30)の追加アタック火ダメージを与える",
+          "engName": "Incinerating",
+          "engText": "Allies in your Presence deal (17-19) to (27-30) added Attack Fire Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_minimum_added_fire_damage",
+              "min": 17,
+              "max": 19
+            },
+            {
+              "id": "allies_in_presence_attack_maximum_added_fire_damage",
+              "min": 27,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "FireDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire",
+            "attack"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAddedFireDamage8",
+          "name": "爆破する",
+          "text": "プレイヤーの存在下にいる味方は(20-24)から(31-38)の追加アタック火ダメージを与える",
+          "engName": "Blasting",
+          "engText": "Allies in your Presence deal (20-24) to (31-38) added Attack Fire Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 65,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_minimum_added_fire_damage",
+              "min": 20,
+              "max": 24
+            },
+            {
+              "id": "allies_in_presence_attack_maximum_added_fire_damage",
+              "min": 31,
+              "max": 38
+            }
+          ],
+          "groups": [
+            "FireDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire",
+            "attack"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAddedFireDamage9",
+          "name": "火葬する",
+          "text": "プレイヤーの存在下にいる味方は(25-29)から(39-45)の追加アタック火ダメージを与える",
+          "engName": "Cremating",
+          "engText": "Allies in your Presence deal (25-29) to (39-45) added Attack Fire Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_minimum_added_fire_damage",
+              "min": 25,
+              "max": 29
+            },
+            {
+              "id": "allies_in_presence_attack_maximum_added_fire_damage",
+              "min": 39,
+              "max": 45
+            }
+          ],
+          "groups": [
+            "FireDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire",
+            "attack"
+          ]
+        }
+      ],
+      "ColdDamage": [
+        {
+          "key": "NearbyAlliesAddedColdDamage1",
+          "name": "凍てついた",
+          "text": "プレイヤーの存在下にいる味方は(1-2)から(3-4)の追加アタック冷気ダメージを与える",
+          "engName": "Frosted",
+          "engText": "Allies in your Presence deal (1-2) to (3-4) added Attack Cold Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_minimum_added_cold_damage",
+              "min": 1,
+              "max": 2
+            },
+            {
+              "id": "allies_in_presence_attack_maximum_added_cold_damage",
+              "min": 3,
+              "max": 4
+            }
+          ],
+          "groups": [
+            "ColdDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "cold",
+            "attack"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAddedColdDamage2",
+          "name": "冷えた",
+          "text": "プレイヤーの存在下にいる味方は(3-4)から(5-8)の追加アタック冷気ダメージを与える",
+          "engName": "Chilled",
+          "engText": "Allies in your Presence deal (3-4) to (5-8) added Attack Cold Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 8,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_minimum_added_cold_damage",
+              "min": 3,
+              "max": 4
+            },
+            {
+              "id": "allies_in_presence_attack_maximum_added_cold_damage",
+              "min": 5,
+              "max": 8
+            }
+          ],
+          "groups": [
+            "ColdDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "cold",
+            "attack"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAddedColdDamage3",
+          "name": "凍った",
+          "text": "プレイヤーの存在下にいる味方は(5-6)から(9-11)の追加アタック冷気ダメージを与える",
+          "engName": "Icy",
+          "engText": "Allies in your Presence deal (5-6) to (9-11) added Attack Cold Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_minimum_added_cold_damage",
+              "min": 5,
+              "max": 6
+            },
+            {
+              "id": "allies_in_presence_attack_maximum_added_cold_damage",
+              "min": 9,
+              "max": 11
+            }
+          ],
+          "groups": [
+            "ColdDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "cold",
+            "attack"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAddedColdDamage4",
+          "name": "凍える",
+          "text": "プレイヤーの存在下にいる味方は(7-8)から(12-14)の追加アタック冷気ダメージを与える",
+          "engName": "Frigid",
+          "engText": "Allies in your Presence deal (7-8) to (12-14) added Attack Cold Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_minimum_added_cold_damage",
+              "min": 7,
+              "max": 8
+            },
+            {
+              "id": "allies_in_presence_attack_maximum_added_cold_damage",
+              "min": 12,
+              "max": 14
+            }
+          ],
+          "groups": [
+            "ColdDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "cold",
+            "attack"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAddedColdDamage5",
+          "name": "凍りつく",
+          "text": "プレイヤーの存在下にいる味方は(9-10)から(15-17)の追加アタック冷気ダメージを与える",
+          "engName": "Freezing",
+          "engText": "Allies in your Presence deal (9-10) to (15-17) added Attack Cold Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 46,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_minimum_added_cold_damage",
+              "min": 9,
+              "max": 10
+            },
+            {
+              "id": "allies_in_presence_attack_maximum_added_cold_damage",
+              "min": 15,
+              "max": 17
+            }
+          ],
+          "groups": [
+            "ColdDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "cold",
+            "attack"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAddedColdDamage6",
+          "name": "凍結した",
+          "text": "プレイヤーの存在下にいる味方は(11-13)から(18-21)の追加アタック冷気ダメージを与える",
+          "engName": "Frozen",
+          "engText": "Allies in your Presence deal (11-13) to (18-21) added Attack Cold Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 54,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_minimum_added_cold_damage",
+              "min": 11,
+              "max": 13
+            },
+            {
+              "id": "allies_in_presence_attack_maximum_added_cold_damage",
+              "min": 18,
+              "max": 21
+            }
+          ],
+          "groups": [
+            "ColdDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "cold",
+            "attack"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAddedColdDamage7",
+          "name": "氷結した",
+          "text": "プレイヤーの存在下にいる味方は(14-15)から(22-24)の追加アタック冷気ダメージを与える",
+          "engName": "Glaciated",
+          "engText": "Allies in your Presence deal (14-15) to (22-24) added Attack Cold Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_minimum_added_cold_damage",
+              "min": 14,
+              "max": 15
+            },
+            {
+              "id": "allies_in_presence_attack_maximum_added_cold_damage",
+              "min": 22,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "ColdDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "cold",
+            "attack"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAddedColdDamage8",
+          "name": "極地の",
+          "text": "プレイヤーの存在下にいる味方は(16-20)から(25-31)の追加アタック冷気ダメージを与える",
+          "engName": "Polar",
+          "engText": "Allies in your Presence deal (16-20) to (25-31) added Attack Cold Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 65,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_minimum_added_cold_damage",
+              "min": 16,
+              "max": 20
+            },
+            {
+              "id": "allies_in_presence_attack_maximum_added_cold_damage",
+              "min": 25,
+              "max": 31
+            }
+          ],
+          "groups": [
+            "ColdDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "cold",
+            "attack"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAddedColdDamage9",
+          "name": "氷葬する",
+          "text": "プレイヤーの存在下にいる味方は(21-24)から(32-37)の追加アタック冷気ダメージを与える",
+          "engName": "Entombing",
+          "engText": "Allies in your Presence deal (21-24) to (32-37) added Attack Cold Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_minimum_added_cold_damage",
+              "min": 21,
+              "max": 24
+            },
+            {
+              "id": "allies_in_presence_attack_maximum_added_cold_damage",
+              "min": 32,
+              "max": 37
+            }
+          ],
+          "groups": [
+            "ColdDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "cold",
+            "attack"
+          ]
+        }
+      ],
+      "LightningDamage": [
+        {
+          "key": "NearbyAlliesAddedLightningDamage1",
+          "name": "電音の",
+          "text": "プレイヤーの存在下にいる味方は1から(5-7)の追加アタック雷ダメージを与える",
+          "engName": "Humming",
+          "engText": "Allies in your Presence deal 1 to (5-7) added Attack Lightning Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_minimum_added_lightning_damage",
+              "min": 1,
+              "max": 1
+            },
+            {
+              "id": "allies_in_presence_attack_maximum_added_lightning_damage",
+              "min": 5,
+              "max": 7
+            }
+          ],
+          "groups": [
+            "LightningDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "lightning",
+            "attack"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAddedLightningDamage2",
+          "name": "電鳴の",
+          "text": "プレイヤーの存在下にいる味方は1から(10-15)の追加アタック雷ダメージを与える",
+          "engName": "Buzzing",
+          "engText": "Allies in your Presence deal 1 to (10-15) added Attack Lightning Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 8,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_minimum_added_lightning_damage",
+              "min": 1,
+              "max": 1
+            },
+            {
+              "id": "allies_in_presence_attack_maximum_added_lightning_damage",
+              "min": 10,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "LightningDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "lightning",
+            "attack"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAddedLightningDamage3",
+          "name": "雷音の",
+          "text": "プレイヤーの存在下にいる味方は1から(16-22)の追加アタック雷ダメージを与える",
+          "engName": "Snapping",
+          "engText": "Allies in your Presence deal 1 to (16-22) added Attack Lightning Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_minimum_added_lightning_damage",
+              "min": 1,
+              "max": 1
+            },
+            {
+              "id": "allies_in_presence_attack_maximum_added_lightning_damage",
+              "min": 16,
+              "max": 22
+            }
+          ],
+          "groups": [
+            "LightningDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "lightning",
+            "attack"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAddedLightningDamage4",
+          "name": "雷鳴の",
+          "text": "プレイヤーの存在下にいる味方は1から(23-27)の追加アタック雷ダメージを与える",
+          "engName": "Crackling",
+          "engText": "Allies in your Presence deal 1 to (23-27) added Attack Lightning Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_minimum_added_lightning_damage",
+              "min": 1,
+              "max": 1
+            },
+            {
+              "id": "allies_in_presence_attack_maximum_added_lightning_damage",
+              "min": 23,
+              "max": 27
+            }
+          ],
+          "groups": [
+            "LightningDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "lightning",
+            "attack"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAddedLightningDamage5",
+          "name": "電光走る",
+          "text": "プレイヤーの存在下にいる味方は1から(28-32)の追加アタック雷ダメージを与える",
+          "engName": "Sparking",
+          "engText": "Allies in your Presence deal 1 to (28-32) added Attack Lightning Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 46,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_minimum_added_lightning_damage",
+              "min": 1,
+              "max": 1
+            },
+            {
+              "id": "allies_in_presence_attack_maximum_added_lightning_damage",
+              "min": 28,
+              "max": 32
+            }
+          ],
+          "groups": [
+            "LightningDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "lightning",
+            "attack"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAddedLightningDamage6",
+          "name": "電弧する",
+          "text": "プレイヤーの存在下にいる味方は(1-2)から(33-40)の追加アタック雷ダメージを与える",
+          "engName": "Arcing",
+          "engText": "Allies in your Presence deal (1-2) to (33-40) added Attack Lightning Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 54,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_minimum_added_lightning_damage",
+              "min": 1,
+              "max": 2
+            },
+            {
+              "id": "allies_in_presence_attack_maximum_added_lightning_damage",
+              "min": 33,
+              "max": 40
+            }
+          ],
+          "groups": [
+            "LightningDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "lightning",
+            "attack"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAddedLightningDamage7",
+          "name": "電撃の",
+          "text": "プレイヤーの存在下にいる味方は(1-2)から(41-47)の追加アタック雷ダメージを与える",
+          "engName": "Shocking",
+          "engText": "Allies in your Presence deal (1-2) to (41-47) added Attack Lightning Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_minimum_added_lightning_damage",
+              "min": 1,
+              "max": 2
+            },
+            {
+              "id": "allies_in_presence_attack_maximum_added_lightning_damage",
+              "min": 41,
+              "max": 47
+            }
+          ],
+          "groups": [
+            "LightningDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "lightning",
+            "attack"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAddedLightningDamage8",
+          "name": "放電する",
+          "text": "プレイヤーの存在下にいる味方は(1-3)から(48-59)の追加アタック雷ダメージを与える",
+          "engName": "Discharging",
+          "engText": "Allies in your Presence deal (1-3) to (48-59) added Attack Lightning Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 65,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_minimum_added_lightning_damage",
+              "min": 1,
+              "max": 3
+            },
+            {
+              "id": "allies_in_presence_attack_maximum_added_lightning_damage",
+              "min": 48,
+              "max": 59
+            }
+          ],
+          "groups": [
+            "LightningDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "lightning",
+            "attack"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAddedLightningDamage9",
+          "name": "感電する",
+          "text": "プレイヤーの存在下にいる味方は(1-4)から(60-71)の追加アタック雷ダメージを与える",
+          "engName": "Electrocuting",
+          "engText": "Allies in your Presence deal (1-4) to (60-71) added Attack Lightning Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_minimum_added_lightning_damage",
+              "min": 1,
+              "max": 4
+            },
+            {
+              "id": "allies_in_presence_attack_maximum_added_lightning_damage",
+              "min": 60,
+              "max": 71
+            }
+          ],
+          "groups": [
+            "LightningDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "lightning",
+            "attack"
+          ]
+        }
+      ],
+      "AllDamage": [
+        {
+          "key": "NearbyAlliesAllDamage1",
+          "name": "強要する",
+          "text": "プレイヤーの存在下にいる味方はダメージが(25-34)%増加する",
+          "engName": "Coercive",
+          "engText": "Allies in your Presence deal (25-34)% increased Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AllDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_damage_+%",
+              "min": 25,
+              "max": 34
+            }
+          ],
+          "groups": [
+            "AllDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAllDamage2",
+          "name": "焚き付ける",
+          "text": "プレイヤーの存在下にいる味方はダメージが(35-44)%増加する",
+          "engName": "Agitative",
+          "engText": "Allies in your Presence deal (35-44)% increased Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 8,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AllDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_damage_+%",
+              "min": 35,
+              "max": 44
+            }
+          ],
+          "groups": [
+            "AllDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAllDamage3",
+          "name": "駆り立てる",
+          "text": "プレイヤーの存在下にいる味方はダメージが(45-54)%増加する",
+          "engName": "Instigative",
+          "engText": "Allies in your Presence deal (45-54)% increased Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AllDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_damage_+%",
+              "min": 45,
+              "max": 54
+            }
+          ],
+          "groups": [
+            "AllDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAllDamage4",
+          "name": "先導する",
+          "text": "プレイヤーの存在下にいる味方はダメージが(55-64)%増加する",
+          "engName": "Provocative",
+          "engText": "Allies in your Presence deal (55-64)% increased Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AllDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_damage_+%",
+              "min": 55,
+              "max": 64
+            }
+          ],
+          "groups": [
+            "AllDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAllDamage5",
+          "name": "説得する",
+          "text": "プレイヤーの存在下にいる味方はダメージが(65-74)%増加する",
+          "engName": "Persuasive",
+          "engText": "Allies in your Presence deal (65-74)% increased Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 46,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AllDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_damage_+%",
+              "min": 65,
+              "max": 74
+            }
+          ],
+          "groups": [
+            "AllDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAllDamage6",
+          "name": "奮起させる",
+          "text": "プレイヤーの存在下にいる味方はダメージが(75-89)%増加する",
+          "engName": "Motivating",
+          "engText": "Allies in your Presence deal (75-89)% increased Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AllDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_damage_+%",
+              "min": 75,
+              "max": 89
+            }
+          ],
+          "groups": [
+            "AllDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAllDamage7",
+          "name": "鼓舞する",
+          "text": "プレイヤーの存在下にいる味方はダメージが(90-104)%増加する",
+          "engName": "Inspirational",
+          "engText": "Allies in your Presence deal (90-104)% increased Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 70,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AllDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_damage_+%",
+              "min": 90,
+              "max": 104
+            }
+          ],
+          "groups": [
+            "AllDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAllDamage8",
+          "name": "激励する",
+          "text": "プレイヤーの存在下にいる味方はダメージが(105-119)%増加する",
+          "engName": "Empowering",
+          "engText": "Allies in your Presence deal (105-119)% increased Damage",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 82,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AllDamage",
+          "stats": [
+            {
+              "id": "allies_in_presence_damage_+%",
+              "min": 105,
+              "max": 119
+            }
+          ],
+          "groups": [
+            "AllDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage"
+          ]
+        }
+      ],
+      "LocalIncreasedSpiritPercent": [
+        {
+          "key": "LocalIncreasedSpiritPercent1",
+          "name": "卿の",
+          "text": "スピリットが(20-26)%増加する",
+          "engName": "Lord's",
+          "engText": "(20-26)% increased Spirit",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LocalIncreasedSpiritPercent",
+          "stats": [
+            {
+              "id": "local_spirit_+%",
+              "min": 20,
+              "max": 26
+            }
+          ],
+          "groups": [
+            "LocalIncreasedSpiritPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "LocalIncreasedSpiritPercent2",
+          "name": "男爵の",
+          "text": "スピリットが(27-32)%増加する",
+          "engName": "Baron's",
+          "engText": "(27-32)% increased Spirit",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 8,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LocalIncreasedSpiritPercent",
+          "stats": [
+            {
+              "id": "local_spirit_+%",
+              "min": 27,
+              "max": 32
+            }
+          ],
+          "groups": [
+            "LocalIncreasedSpiritPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "LocalIncreasedSpiritPercent3",
+          "name": "子爵の",
+          "text": "スピリットが(33-38)%増加する",
+          "engName": "Viscount's",
+          "engText": "(33-38)% increased Spirit",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LocalIncreasedSpiritPercent",
+          "stats": [
+            {
+              "id": "local_spirit_+%",
+              "min": 33,
+              "max": 38
+            }
+          ],
+          "groups": [
+            "LocalIncreasedSpiritPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "LocalIncreasedSpiritPercent4",
+          "name": "侯爵の",
+          "text": "スピリットが(39-44)%増加する",
+          "engName": "Marquess'",
+          "engText": "(39-44)% increased Spirit",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LocalIncreasedSpiritPercent",
+          "stats": [
+            {
+              "id": "local_spirit_+%",
+              "min": 39,
+              "max": 44
+            }
+          ],
+          "groups": [
+            "LocalIncreasedSpiritPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "LocalIncreasedSpiritPercent5",
+          "name": "伯爵の",
+          "text": "スピリットが(45-50)%増加する",
+          "engName": "Count's",
+          "engText": "(45-50)% increased Spirit",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 46,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LocalIncreasedSpiritPercent",
+          "stats": [
+            {
+              "id": "local_spirit_+%",
+              "min": 45,
+              "max": 50
+            }
+          ],
+          "groups": [
+            "LocalIncreasedSpiritPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "LocalIncreasedSpiritPercent6",
+          "name": "公爵の",
+          "text": "スピリットが(51-55)%増加する",
+          "engName": "Duke's",
+          "engText": "(51-55)% increased Spirit",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LocalIncreasedSpiritPercent",
+          "stats": [
+            {
+              "id": "local_spirit_+%",
+              "min": 51,
+              "max": 55
+            }
+          ],
+          "groups": [
+            "LocalIncreasedSpiritPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "LocalIncreasedSpiritPercent7",
+          "name": "王子の",
+          "text": "スピリットが(56-60)%増加する",
+          "engName": "Prince's",
+          "engText": "(56-60)% increased Spirit",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LocalIncreasedSpiritPercent",
+          "stats": [
+            {
+              "id": "local_spirit_+%",
+              "min": 56,
+              "max": 60
+            }
+          ],
+          "groups": [
+            "LocalIncreasedSpiritPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "LocalIncreasedSpiritPercent8",
+          "name": "王の",
+          "text": "スピリットが(61-65)%増加する",
+          "engName": "King's",
+          "engText": "(61-65)% increased Spirit",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 82,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LocalIncreasedSpiritPercent",
+          "stats": [
+            {
+              "id": "local_spirit_+%",
+              "min": 61,
+              "max": 65
+            }
+          ],
+          "groups": [
+            "LocalIncreasedSpiritPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "LocalIncreasedSpiritAndMana": [
+        {
+          "key": "LocalIncreasedSpiritAndMana1",
+          "name": "相談役の",
+          "text": "スピリットが(10-14)%増加する\n最大マナ +(17-20)",
+          "engName": "Advisor's",
+          "engText": "(10-14)% increased Spirit\n+(17-20) to maximum Mana",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 2,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LocalIncreasedSpiritAndMana",
+          "stats": [
+            {
+              "id": "local_spirit_+%",
+              "min": 10,
+              "max": 14
+            },
+            {
+              "id": "base_maximum_mana",
+              "min": 17,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "LocalIncreasedSpiritAndMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "LocalIncreasedSpiritAndMana2",
+          "name": "顧問の",
+          "text": "スピリットが(15-18)%増加する\n最大マナ +(21-24)",
+          "engName": "Counselor's",
+          "engText": "(15-18)% increased Spirit\n+(21-24) to maximum Mana",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 11,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LocalIncreasedSpiritAndMana",
+          "stats": [
+            {
+              "id": "local_spirit_+%",
+              "min": 15,
+              "max": 18
+            },
+            {
+              "id": "base_maximum_mana",
+              "min": 21,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "LocalIncreasedSpiritAndMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "LocalIncreasedSpiritAndMana3",
+          "name": "使者の",
+          "text": "スピリットが(19-22)%増加する\n最大マナ +(25-28)",
+          "engName": "Emissary's",
+          "engText": "(19-22)% increased Spirit\n+(25-28) to maximum Mana",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 26,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LocalIncreasedSpiritAndMana",
+          "stats": [
+            {
+              "id": "local_spirit_+%",
+              "min": 19,
+              "max": 22
+            },
+            {
+              "id": "base_maximum_mana",
+              "min": 25,
+              "max": 28
+            }
+          ],
+          "groups": [
+            "LocalIncreasedSpiritAndMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "LocalIncreasedSpiritAndMana4",
+          "name": "大臣の",
+          "text": "スピリットが(23-26)%増加する\n最大マナ +(29-33)",
+          "engName": "Minister's",
+          "engText": "(23-26)% increased Spirit\n+(29-33) to maximum Mana",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 36,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LocalIncreasedSpiritAndMana",
+          "stats": [
+            {
+              "id": "local_spirit_+%",
+              "min": 23,
+              "max": 26
+            },
+            {
+              "id": "base_maximum_mana",
+              "min": 29,
+              "max": 33
+            }
+          ],
+          "groups": [
+            "LocalIncreasedSpiritAndMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "LocalIncreasedSpiritAndMana5",
+          "name": "特使の",
+          "text": "スピリットが(27-30)%増加する\n最大マナ +(34-37)",
+          "engName": "Envoy's",
+          "engText": "(27-30)% increased Spirit\n+(34-37) to maximum Mana",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 48,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LocalIncreasedSpiritAndMana",
+          "stats": [
+            {
+              "id": "local_spirit_+%",
+              "min": 27,
+              "max": 30
+            },
+            {
+              "id": "base_maximum_mana",
+              "min": 34,
+              "max": 37
+            }
+          ],
+          "groups": [
+            "LocalIncreasedSpiritAndMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "LocalIncreasedSpiritAndMana6",
+          "name": "外交官の",
+          "text": "スピリットが(31-34)%増加する\n最大マナ +(38-41)",
+          "engName": "Diplomat's",
+          "engText": "(31-34)% increased Spirit\n+(38-41) to maximum Mana",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 58,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LocalIncreasedSpiritAndMana",
+          "stats": [
+            {
+              "id": "local_spirit_+%",
+              "min": 31,
+              "max": 34
+            },
+            {
+              "id": "base_maximum_mana",
+              "min": 38,
+              "max": 41
+            }
+          ],
+          "groups": [
+            "LocalIncreasedSpiritAndMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "LocalIncreasedSpiritAndMana7",
+          "name": "宰相の",
+          "text": "スピリットが(35-38)%増加する\n最大マナ +(42-45)",
+          "engName": "Chancellor's",
+          "engText": "(35-38)% increased Spirit\n+(42-45) to maximum Mana",
+          "tag": "sceptre",
+          "generation_type": "prefix",
+          "required_level": 70,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LocalIncreasedSpiritAndMana",
+          "stats": [
+            {
+              "id": "local_spirit_+%",
+              "min": 35,
+              "max": 38
+            },
+            {
+              "id": "base_maximum_mana",
+              "min": 42,
+              "max": 45
+            }
+          ],
+          "groups": [
+            "LocalIncreasedSpiritAndMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ]
+    },
+    "suffix": {
+      "Strength": [
+        {
+          "key": "Strength1",
+          "name": "蛮人の",
+          "text": "筋力 +(5-8)",
+          "engName": "of the Brute",
+          "engText": "+(5-8) to Strength",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Strength",
+          "stats": [
+            {
+              "id": "additional_strength",
+              "min": 5,
+              "max": 8
+            }
+          ],
+          "groups": [
+            "Strength"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Strength2",
+          "name": "レスラーの",
+          "text": "筋力 +(9-12)",
+          "engName": "of the Wrestler",
+          "engText": "+(9-12) to Strength",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 11,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Strength",
+          "stats": [
+            {
+              "id": "additional_strength",
+              "min": 9,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "Strength"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Strength3",
+          "name": "熊の",
+          "text": "筋力 +(13-16)",
+          "engName": "of the Bear",
+          "engText": "+(13-16) to Strength",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 22,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Strength",
+          "stats": [
+            {
+              "id": "additional_strength",
+              "min": 13,
+              "max": 16
+            }
+          ],
+          "groups": [
+            "Strength"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Strength4",
+          "name": "ライオンの",
+          "text": "筋力 +(17-20)",
+          "engName": "of the Lion",
+          "engText": "+(17-20) to Strength",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Strength",
+          "stats": [
+            {
+              "id": "additional_strength",
+              "min": 17,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "Strength"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Strength5",
+          "name": "ゴリラの",
+          "text": "筋力 +(21-24)",
+          "engName": "of the Gorilla",
+          "engText": "+(21-24) to Strength",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 44,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Strength",
+          "stats": [
+            {
+              "id": "additional_strength",
+              "min": 21,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "Strength"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Strength6",
+          "name": "巨躯の",
+          "text": "筋力 +(25-27)",
+          "engName": "of the Goliath",
+          "engText": "+(25-27) to Strength",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 55,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Strength",
+          "stats": [
+            {
+              "id": "additional_strength",
+              "min": 25,
+              "max": 27
+            }
+          ],
+          "groups": [
+            "Strength"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Strength7",
+          "name": "リヴァイアサンの",
+          "text": "筋力 +(28-30)",
+          "engName": "of the Leviathan",
+          "engText": "+(28-30) to Strength",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 66,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Strength",
+          "stats": [
+            {
+              "id": "additional_strength",
+              "min": 28,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "Strength"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Strength8",
+          "name": "タイタンの",
+          "text": "筋力 +(31-33)",
+          "engName": "of the Titan",
+          "engText": "+(31-33) to Strength",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 74,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Strength",
+          "stats": [
+            {
+              "id": "additional_strength",
+              "min": 31,
+              "max": 33
+            }
+          ],
+          "groups": [
+            "Strength"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        }
+      ],
+      "Intelligence": [
+        {
+          "key": "Intelligence1",
+          "name": "生徒の",
+          "text": "知性 +(5-8)",
+          "engName": "of the Pupil",
+          "engText": "+(5-8) to Intelligence",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Intelligence",
+          "stats": [
+            {
+              "id": "additional_intelligence",
+              "min": 5,
+              "max": 8
+            }
+          ],
+          "groups": [
+            "Intelligence"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Intelligence2",
+          "name": "学徒の",
+          "text": "知性 +(9-12)",
+          "engName": "of the Student",
+          "engText": "+(9-12) to Intelligence",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 11,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Intelligence",
+          "stats": [
+            {
+              "id": "additional_intelligence",
+              "min": 9,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "Intelligence"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Intelligence3",
+          "name": "神童の",
+          "text": "知性 +(13-16)",
+          "engName": "of the Prodigy",
+          "engText": "+(13-16) to Intelligence",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 22,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Intelligence",
+          "stats": [
+            {
+              "id": "additional_intelligence",
+              "min": 13,
+              "max": 16
+            }
+          ],
+          "groups": [
+            "Intelligence"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Intelligence4",
+          "name": "占師の",
+          "text": "知性 +(17-20)",
+          "engName": "of the Augur",
+          "engText": "+(17-20) to Intelligence",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Intelligence",
+          "stats": [
+            {
+              "id": "additional_intelligence",
+              "min": 17,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "Intelligence"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Intelligence5",
+          "name": "哲学者の",
+          "text": "知性 +(21-24)",
+          "engName": "of the Philosopher",
+          "engText": "+(21-24) to Intelligence",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 44,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Intelligence",
+          "stats": [
+            {
+              "id": "additional_intelligence",
+              "min": 21,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "Intelligence"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Intelligence6",
+          "name": "賢者の",
+          "text": "知性 +(25-27)",
+          "engName": "of the Sage",
+          "engText": "+(25-27) to Intelligence",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 55,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Intelligence",
+          "stats": [
+            {
+              "id": "additional_intelligence",
+              "min": 25,
+              "max": 27
+            }
+          ],
+          "groups": [
+            "Intelligence"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Intelligence7",
+          "name": "碩学の",
+          "text": "知性 +(28-30)",
+          "engName": "of the Savant",
+          "engText": "+(28-30) to Intelligence",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 66,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Intelligence",
+          "stats": [
+            {
+              "id": "additional_intelligence",
+              "min": 28,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "Intelligence"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Intelligence8",
+          "name": "巨匠の",
+          "text": "知性 +(31-33)",
+          "engName": "of the Virtuoso",
+          "engText": "+(31-33) to Intelligence",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 74,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Intelligence",
+          "stats": [
+            {
+              "id": "additional_intelligence",
+              "min": 31,
+              "max": 33
+            }
+          ],
+          "groups": [
+            "Intelligence"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        }
+      ],
+      "AllResistances": [
+        {
+          "key": "NearbyAlliesAllResistances1",
+          "name": "調整の",
+          "text": "プレイヤーの存在下にいる味方は元素耐性 +(3-5)%",
+          "engName": "of Adjustment",
+          "engText": "Allies in your Presence have +(3-5)% to all Elemental Resistances",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 12,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AllResistances",
+          "stats": [
+            {
+              "id": "allies_in_presence_resist_all_elements_%",
+              "min": 3,
+              "max": 5
+            }
+          ],
+          "groups": [
+            "AllResistances"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "fire_resistance",
+            "lightning_resistance",
+            "elemental",
+            "fire",
+            "cold",
+            "lightning",
+            "resistance"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAllResistances2",
+          "name": "順応の",
+          "text": "プレイヤーの存在下にいる味方は元素耐性 +(6-8)%",
+          "engName": "of Acclimatisation",
+          "engText": "Allies in your Presence have +(6-8)% to all Elemental Resistances",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 26,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AllResistances",
+          "stats": [
+            {
+              "id": "allies_in_presence_resist_all_elements_%",
+              "min": 6,
+              "max": 8
+            }
+          ],
+          "groups": [
+            "AllResistances"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "fire_resistance",
+            "lightning_resistance",
+            "elemental",
+            "fire",
+            "cold",
+            "lightning",
+            "resistance"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAllResistances3",
+          "name": "適応の",
+          "text": "プレイヤーの存在下にいる味方は元素耐性 +(9-11)%",
+          "engName": "of Adaptation",
+          "engText": "Allies in your Presence have +(9-11)% to all Elemental Resistances",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 40,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AllResistances",
+          "stats": [
+            {
+              "id": "allies_in_presence_resist_all_elements_%",
+              "min": 9,
+              "max": 11
+            }
+          ],
+          "groups": [
+            "AllResistances"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "fire_resistance",
+            "lightning_resistance",
+            "elemental",
+            "fire",
+            "cold",
+            "lightning",
+            "resistance"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAllResistances4",
+          "name": "進化の",
+          "text": "プレイヤーの存在下にいる味方は元素耐性 +(12-14)%",
+          "engName": "of Evolution",
+          "engText": "Allies in your Presence have +(12-14)% to all Elemental Resistances",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 54,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AllResistances",
+          "stats": [
+            {
+              "id": "allies_in_presence_resist_all_elements_%",
+              "min": 12,
+              "max": 14
+            }
+          ],
+          "groups": [
+            "AllResistances"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "fire_resistance",
+            "lightning_resistance",
+            "elemental",
+            "fire",
+            "cold",
+            "lightning",
+            "resistance"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAllResistances5",
+          "name": "進歩の",
+          "text": "プレイヤーの存在下にいる味方は元素耐性 +(15-16)%",
+          "engName": "of Progression",
+          "engText": "Allies in your Presence have +(15-16)% to all Elemental Resistances",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 68,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AllResistances",
+          "stats": [
+            {
+              "id": "allies_in_presence_resist_all_elements_%",
+              "min": 15,
+              "max": 16
+            }
+          ],
+          "groups": [
+            "AllResistances"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "fire_resistance",
+            "lightning_resistance",
+            "elemental",
+            "fire",
+            "cold",
+            "lightning",
+            "resistance"
+          ]
+        },
+        {
+          "key": "NearbyAlliesAllResistances6",
+          "name": "変身の",
+          "text": "プレイヤーの存在下にいる味方は元素耐性 +(17-18)%",
+          "engName": "of Metamorphosis",
+          "engText": "Allies in your Presence have +(17-18)% to all Elemental Resistances",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 80,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AllResistances",
+          "stats": [
+            {
+              "id": "allies_in_presence_resist_all_elements_%",
+              "min": 17,
+              "max": 18
+            }
+          ],
+          "groups": [
+            "AllResistances"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "fire_resistance",
+            "lightning_resistance",
+            "elemental",
+            "fire",
+            "cold",
+            "lightning",
+            "resistance"
+          ]
+        }
+      ],
+      "LocalAttributeRequirements": [
+        {
+          "key": "ReducedLocalAttributeRequirements1",
+          "name": "相応しき者の",
+          "text": "要求能力値が15%減少する",
+          "engName": "of the Worthy",
+          "engText": "15% reduced Attribute Requirements",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 24,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LocalAttributeRequirements",
+          "stats": [
+            {
+              "id": "local_attribute_requirements_+%",
+              "min": -15,
+              "max": -15
+            }
+          ],
+          "groups": [
+            "LocalAttributeRequirements"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "ReducedLocalAttributeRequirements2",
+          "name": "秀才の",
+          "text": "要求能力値が20%減少する",
+          "engName": "of the Apt",
+          "engText": "20% reduced Attribute Requirements",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 32,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LocalAttributeRequirements",
+          "stats": [
+            {
+              "id": "local_attribute_requirements_+%",
+              "min": -20,
+              "max": -20
+            }
+          ],
+          "groups": [
+            "LocalAttributeRequirements"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "ReducedLocalAttributeRequirements3",
+          "name": "奇才の",
+          "text": "要求能力値が25%減少する",
+          "engName": "of the Talented",
+          "engText": "25% reduced Attribute Requirements",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 40,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LocalAttributeRequirements",
+          "stats": [
+            {
+              "id": "local_attribute_requirements_+%",
+              "min": -25,
+              "max": -25
+            }
+          ],
+          "groups": [
+            "LocalAttributeRequirements"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "ReducedLocalAttributeRequirements4",
+          "name": "熟練者の",
+          "text": "要求能力値が30%減少する",
+          "engName": "of the Skilled",
+          "engText": "30% reduced Attribute Requirements",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 52,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LocalAttributeRequirements",
+          "stats": [
+            {
+              "id": "local_attribute_requirements_+%",
+              "min": -30,
+              "max": -30
+            }
+          ],
+          "groups": [
+            "LocalAttributeRequirements"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "ReducedLocalAttributeRequirements5",
+          "name": "熟達者の",
+          "text": "要求能力値が35%減少する",
+          "engName": "of the Proficient",
+          "engText": "35% reduced Attribute Requirements",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LocalAttributeRequirements",
+          "stats": [
+            {
+              "id": "local_attribute_requirements_+%",
+              "min": -35,
+              "max": -35
+            }
+          ],
+          "groups": [
+            "LocalAttributeRequirements"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "IncreaseSocketedGemLevel": [
+        {
+          "key": "GlobalMinionSpellSkillGemLevelWeapon1",
+          "name": "監理者の",
+          "text": "全てのミニオンスキルのレベル +1",
+          "engName": "of the Taskmaster",
+          "engText": "+1 to Level of all Minion Skills",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 2,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreaseSocketedGemLevel",
+          "stats": [
+            {
+              "id": "minion_skill_gem_level_+",
+              "min": 1,
+              "max": 1
+            }
+          ],
+          "groups": [
+            "IncreaseSocketedGemLevel"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "minion",
+            "gem"
+          ]
+        },
+        {
+          "key": "GlobalMinionSpellSkillGemLevelWeapon2",
+          "name": "暴君の",
+          "text": "全てのミニオンスキルのレベル +2",
+          "engName": "of the Despot",
+          "engText": "+2 to Level of all Minion Skills",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 25,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreaseSocketedGemLevel",
+          "stats": [
+            {
+              "id": "minion_skill_gem_level_+",
+              "min": 2,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "IncreaseSocketedGemLevel"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "minion",
+            "gem"
+          ]
+        },
+        {
+          "key": "GlobalMinionSpellSkillGemLevelWeapon3",
+          "name": "監視者の",
+          "text": "全てのミニオンスキルのレベル +3",
+          "engName": "of the Overseer",
+          "engText": "+3 to Level of all Minion Skills",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 55,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreaseSocketedGemLevel",
+          "stats": [
+            {
+              "id": "minion_skill_gem_level_+",
+              "min": 3,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "IncreaseSocketedGemLevel"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "minion",
+            "gem"
+          ]
+        },
+        {
+          "key": "GlobalMinionSpellSkillGemLevelWeapon4",
+          "name": "奴隷使いの",
+          "text": "全てのミニオンスキルのレベル +4",
+          "engName": "of the Slavedriver",
+          "engText": "+4 to Level of all Minion Skills",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 78,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreaseSocketedGemLevel",
+          "stats": [
+            {
+              "id": "minion_skill_gem_level_+",
+              "min": 4,
+              "max": 4
+            }
+          ],
+          "groups": [
+            "IncreaseSocketedGemLevel"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "minion",
+            "gem"
+          ]
+        }
+      ],
+      "LifeRegeneration": [
+        {
+          "key": "NearbyAlliesLifeRegeneration1",
+          "name": "イモリの",
+          "text": "プレイヤーの存在下にいる味方は毎秒(1-2)のライフを自動回復する",
+          "engName": "of the Newt",
+          "engText": "Allies in your Presence Regenerate (1-2) Life per second",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeRegeneration",
+          "stats": [
+            {
+              "id": "allies_in_presence_life_regeneration_rate_per_minute",
+              "min": 60,
+              "max": 120
+            }
+          ],
+          "groups": [
+            "LifeRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "NearbyAlliesLifeRegeneration2",
+          "name": "トカゲの",
+          "text": "プレイヤーの存在下にいる味方は毎秒(2.1-3)のライフを自動回復する",
+          "engName": "of the Lizard",
+          "engText": "Allies in your Presence Regenerate (2.1-3) Life per second",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 5,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeRegeneration",
+          "stats": [
+            {
+              "id": "allies_in_presence_life_regeneration_rate_per_minute",
+              "min": 126,
+              "max": 180
+            }
+          ],
+          "groups": [
+            "LifeRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "NearbyAlliesLifeRegeneration3",
+          "name": "プラナリアの",
+          "text": "プレイヤーの存在下にいる味方は毎秒(3.1-4)のライフを自動回復する",
+          "engName": "of the Flatworm",
+          "engText": "Allies in your Presence Regenerate (3.1-4) Life per second",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 11,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeRegeneration",
+          "stats": [
+            {
+              "id": "allies_in_presence_life_regeneration_rate_per_minute",
+              "min": 186,
+              "max": 240
+            }
+          ],
+          "groups": [
+            "LifeRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "NearbyAlliesLifeRegeneration4",
+          "name": "ヒトデの",
+          "text": "プレイヤーの存在下にいる味方は毎秒(4.1-6)のライフを自動回復する",
+          "engName": "of the Starfish",
+          "engText": "Allies in your Presence Regenerate (4.1-6) Life per second",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 17,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeRegeneration",
+          "stats": [
+            {
+              "id": "allies_in_presence_life_regeneration_rate_per_minute",
+              "min": 246,
+              "max": 360
+            }
+          ],
+          "groups": [
+            "LifeRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "NearbyAlliesLifeRegeneration5",
+          "name": "ヒドラの",
+          "text": "プレイヤーの存在下にいる味方は毎秒(6.1-9)のライフを自動回復する",
+          "engName": "of the Hydra",
+          "engText": "Allies in your Presence Regenerate (6.1-9) Life per second",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 26,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeRegeneration",
+          "stats": [
+            {
+              "id": "allies_in_presence_life_regeneration_rate_per_minute",
+              "min": 366,
+              "max": 540
+            }
+          ],
+          "groups": [
+            "LifeRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "NearbyAlliesLifeRegeneration6",
+          "name": "トロルの",
+          "text": "プレイヤーの存在下にいる味方は毎秒(9.1-13)のライフを自動回復する",
+          "engName": "of the Troll",
+          "engText": "Allies in your Presence Regenerate (9.1-13) Life per second",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 35,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeRegeneration",
+          "stats": [
+            {
+              "id": "allies_in_presence_life_regeneration_rate_per_minute",
+              "min": 546,
+              "max": 780
+            }
+          ],
+          "groups": [
+            "LifeRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "NearbyAlliesLifeRegeneration7",
+          "name": "再起の",
+          "text": "プレイヤーの存在下にいる味方は毎秒(13.1-18)のライフを自動回復する",
+          "engName": "of Convalescence",
+          "engText": "Allies in your Presence Regenerate (13.1-18) Life per second",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 47,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeRegeneration",
+          "stats": [
+            {
+              "id": "allies_in_presence_life_regeneration_rate_per_minute",
+              "min": 786,
+              "max": 1080
+            }
+          ],
+          "groups": [
+            "LifeRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "NearbyAlliesLifeRegeneration8",
+          "name": "回復の",
+          "text": "プレイヤーの存在下にいる味方は毎秒(18.1-23)のライフを自動回復する",
+          "engName": "of Recuperation",
+          "engText": "Allies in your Presence Regenerate (18.1-23) Life per second",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 58,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeRegeneration",
+          "stats": [
+            {
+              "id": "allies_in_presence_life_regeneration_rate_per_minute",
+              "min": 1086,
+              "max": 1380
+            }
+          ],
+          "groups": [
+            "LifeRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "NearbyAlliesLifeRegeneration9",
+          "name": "復活の",
+          "text": "プレイヤーの存在下にいる味方は毎秒(23.1-29)のライフを自動回復する",
+          "engName": "of Resurgence",
+          "engText": "Allies in your Presence Regenerate (23.1-29) Life per second",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 68,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeRegeneration",
+          "stats": [
+            {
+              "id": "allies_in_presence_life_regeneration_rate_per_minute",
+              "min": 1386,
+              "max": 1740
+            }
+          ],
+          "groups": [
+            "LifeRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "NearbyAlliesLifeRegeneration10",
+          "name": "不死の",
+          "text": "プレイヤーの存在下にいる味方は毎秒(29.1-33)のライフを自動回復する",
+          "engName": "of Immortality",
+          "engText": "Allies in your Presence Regenerate (29.1-33) Life per second",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeRegeneration",
+          "stats": [
+            {
+              "id": "allies_in_presence_life_regeneration_rate_per_minute",
+              "min": 1746,
+              "max": 1980
+            }
+          ],
+          "groups": [
+            "LifeRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        }
+      ],
+      "ManaRegeneration": [
+        {
+          "key": "ManaRegeneration1",
+          "name": "興奮の",
+          "text": "マナ自動回復レートが(10-19)%増加する",
+          "engName": "of Excitement",
+          "engText": "(10-19)% increased Mana Regeneration Rate",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaRegeneration",
+          "stats": [
+            {
+              "id": "mana_regeneration_rate_+%",
+              "min": 10,
+              "max": 19
+            }
+          ],
+          "groups": [
+            "ManaRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "ManaRegeneration2",
+          "name": "歓喜の",
+          "text": "マナ自動回復レートが(20-29)%増加する",
+          "engName": "of Joy",
+          "engText": "(20-29)% increased Mana Regeneration Rate",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 18,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaRegeneration",
+          "stats": [
+            {
+              "id": "mana_regeneration_rate_+%",
+              "min": 20,
+              "max": 29
+            }
+          ],
+          "groups": [
+            "ManaRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "ManaRegeneration3",
+          "name": "高揚の",
+          "text": "マナ自動回復レートが(30-39)%増加する",
+          "engName": "of Elation",
+          "engText": "(30-39)% increased Mana Regeneration Rate",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 29,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaRegeneration",
+          "stats": [
+            {
+              "id": "mana_regeneration_rate_+%",
+              "min": 30,
+              "max": 39
+            }
+          ],
+          "groups": [
+            "ManaRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "ManaRegeneration4",
+          "name": "至福の",
+          "text": "マナ自動回復レートが(40-49)%増加する",
+          "engName": "of Bliss",
+          "engText": "(40-49)% increased Mana Regeneration Rate",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 42,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaRegeneration",
+          "stats": [
+            {
+              "id": "mana_regeneration_rate_+%",
+              "min": 40,
+              "max": 49
+            }
+          ],
+          "groups": [
+            "ManaRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "ManaRegeneration5",
+          "name": "陶酔の",
+          "text": "マナ自動回復レートが(50-59)%増加する",
+          "engName": "of Euphoria",
+          "engText": "(50-59)% increased Mana Regeneration Rate",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 55,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaRegeneration",
+          "stats": [
+            {
+              "id": "mana_regeneration_rate_+%",
+              "min": 50,
+              "max": 59
+            }
+          ],
+          "groups": [
+            "ManaRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "ManaRegeneration6",
+          "name": "涅槃の",
+          "text": "マナ自動回復レートが(60-69)%増加する",
+          "engName": "of Nirvana",
+          "engText": "(60-69)% increased Mana Regeneration Rate",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 79,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaRegeneration",
+          "stats": [
+            {
+              "id": "mana_regeneration_rate_+%",
+              "min": 60,
+              "max": 69
+            }
+          ],
+          "groups": [
+            "ManaRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        }
+      ],
+      "IncreasedAttackSpeed": [
+        {
+          "key": "NearbyAlliesIncreasedAttackSpeed1",
+          "name": "技術の",
+          "text": "プレイヤーの存在下にいる味方はアタックスピードが(5-7)%増加する",
+          "engName": "of Skill",
+          "engText": "Allies in your Presence have (5-7)% increased Attack Speed",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 5,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedAttackSpeed",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_speed_+%",
+              "min": 5,
+              "max": 7
+            }
+          ],
+          "groups": [
+            "IncreasedAttackSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack",
+            "speed"
+          ]
+        },
+        {
+          "key": "NearbyAlliesIncreasedAttackSpeed2",
+          "name": "容易さの",
+          "text": "プレイヤーの存在下にいる味方はアタックスピードが(8-10)%増加する",
+          "engName": "of Ease",
+          "engText": "Allies in your Presence have (8-10)% increased Attack Speed",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 20,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedAttackSpeed",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_speed_+%",
+              "min": 8,
+              "max": 10
+            }
+          ],
+          "groups": [
+            "IncreasedAttackSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack",
+            "speed"
+          ]
+        },
+        {
+          "key": "NearbyAlliesIncreasedAttackSpeed3",
+          "name": "熟達の",
+          "text": "プレイヤーの存在下にいる味方はアタックスピードが(11-13)%増加する",
+          "engName": "of Mastery",
+          "engText": "Allies in your Presence have (11-13)% increased Attack Speed",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 35,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedAttackSpeed",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_speed_+%",
+              "min": 11,
+              "max": 13
+            }
+          ],
+          "groups": [
+            "IncreasedAttackSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack",
+            "speed"
+          ]
+        },
+        {
+          "key": "NearbyAlliesIncreasedAttackSpeed4",
+          "name": "高名の",
+          "text": "プレイヤーの存在下にいる味方はアタックスピードが(14-16)%増加する",
+          "engName": "of Renown",
+          "engText": "Allies in your Presence have (14-16)% increased Attack Speed",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 55,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedAttackSpeed",
+          "stats": [
+            {
+              "id": "allies_in_presence_attack_speed_+%",
+              "min": 14,
+              "max": 16
+            }
+          ],
+          "groups": [
+            "IncreasedAttackSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack",
+            "speed"
+          ]
+        }
+      ],
+      "IncreasedCastSpeed": [
+        {
+          "key": "NearbyAlliesIncreasedCastSpeed1",
+          "name": "才能の",
+          "text": "プレイヤーの存在下にいる味方はキャストスピードが(5-8)%増加する",
+          "engName": "of Talent",
+          "engText": "Allies in your Presence have (5-8)% increased Cast Speed",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 6,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedCastSpeed",
+          "stats": [
+            {
+              "id": "allies_in_presence_cast_speed_+%",
+              "min": 5,
+              "max": 8
+            }
+          ],
+          "groups": [
+            "IncreasedCastSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_speed",
+            "caster",
+            "speed"
+          ]
+        },
+        {
+          "key": "NearbyAlliesIncreasedCastSpeed2",
+          "name": "軽快さの",
+          "text": "プレイヤーの存在下にいる味方はキャストスピードが(9-12)%増加する",
+          "engName": "of Nimbleness",
+          "engText": "Allies in your Presence have (9-12)% increased Cast Speed",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 21,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedCastSpeed",
+          "stats": [
+            {
+              "id": "allies_in_presence_cast_speed_+%",
+              "min": 9,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "IncreasedCastSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_speed",
+            "caster",
+            "speed"
+          ]
+        },
+        {
+          "key": "NearbyAlliesIncreasedCastSpeed3",
+          "name": "専門性の",
+          "text": "プレイヤーの存在下にいる味方はキャストスピードが(13-16)%増加する",
+          "engName": "of Expertise",
+          "engText": "Allies in your Presence have (13-16)% increased Cast Speed",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 36,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedCastSpeed",
+          "stats": [
+            {
+              "id": "allies_in_presence_cast_speed_+%",
+              "min": 13,
+              "max": 16
+            }
+          ],
+          "groups": [
+            "IncreasedCastSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_speed",
+            "caster",
+            "speed"
+          ]
+        },
+        {
+          "key": "NearbyAlliesIncreasedCastSpeed4",
+          "name": "妖術の",
+          "text": "プレイヤーの存在下にいる味方はキャストスピードが(17-20)%増加する",
+          "engName": "of Sortilege",
+          "engText": "Allies in your Presence have (17-20)% increased Cast Speed",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 56,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedCastSpeed",
+          "stats": [
+            {
+              "id": "allies_in_presence_cast_speed_+%",
+              "min": 17,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "IncreasedCastSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_speed",
+            "caster",
+            "speed"
+          ]
+        }
+      ],
+      "CriticalStrikeChanceIncrease": [
+        {
+          "key": "NearbyAlliesCriticalStrikeChance1",
+          "name": "脅威の",
+          "text": "プレイヤーの存在下にいる味方はクリティカルヒット率が(10-14)%増加する",
+          "engName": "of Menace",
+          "engText": "Allies in your Presence have (10-14)% increased Critical Hit Chance",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 11,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeChanceIncrease",
+          "stats": [
+            {
+              "id": "allies_in_presence_critical_strike_chance_+%",
+              "min": 10,
+              "max": 14
+            }
+          ],
+          "groups": [
+            "CriticalStrikeChanceIncrease"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "critical"
+          ]
+        },
+        {
+          "key": "NearbyAlliesCriticalStrikeChance2",
+          "name": "大破壊の",
+          "text": "プレイヤーの存在下にいる味方はクリティカルヒット率が(15-19)%増加する",
+          "engName": "of Havoc",
+          "engText": "Allies in your Presence have (15-19)% increased Critical Hit Chance",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 21,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeChanceIncrease",
+          "stats": [
+            {
+              "id": "allies_in_presence_critical_strike_chance_+%",
+              "min": 15,
+              "max": 19
+            }
+          ],
+          "groups": [
+            "CriticalStrikeChanceIncrease"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "critical"
+          ]
+        },
+        {
+          "key": "NearbyAlliesCriticalStrikeChance3",
+          "name": "災害の",
+          "text": "プレイヤーの存在下にいる味方はクリティカルヒット率が(20-24)%増加する",
+          "engName": "of Disaster",
+          "engText": "Allies in your Presence have (20-24)% increased Critical Hit Chance",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 28,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeChanceIncrease",
+          "stats": [
+            {
+              "id": "allies_in_presence_critical_strike_chance_+%",
+              "min": 20,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "CriticalStrikeChanceIncrease"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "critical"
+          ]
+        },
+        {
+          "key": "NearbyAlliesCriticalStrikeChance4",
+          "name": "厄災の",
+          "text": "プレイヤーの存在下にいる味方はクリティカルヒット率が(25-29)%増加する",
+          "engName": "of Calamity",
+          "engText": "Allies in your Presence have (25-29)% increased Critical Hit Chance",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 41,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeChanceIncrease",
+          "stats": [
+            {
+              "id": "allies_in_presence_critical_strike_chance_+%",
+              "min": 25,
+              "max": 29
+            }
+          ],
+          "groups": [
+            "CriticalStrikeChanceIncrease"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "critical"
+          ]
+        },
+        {
+          "key": "NearbyAlliesCriticalStrikeChance5",
+          "name": "滅びの",
+          "text": "プレイヤーの存在下にいる味方はクリティカルヒット率が(30-34)%増加する",
+          "engName": "of Ruin",
+          "engText": "Allies in your Presence have (30-34)% increased Critical Hit Chance",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 59,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeChanceIncrease",
+          "stats": [
+            {
+              "id": "allies_in_presence_critical_strike_chance_+%",
+              "min": 30,
+              "max": 34
+            }
+          ],
+          "groups": [
+            "CriticalStrikeChanceIncrease"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "critical"
+          ]
+        },
+        {
+          "key": "NearbyAlliesCriticalStrikeChance6",
+          "name": "帰無の",
+          "text": "プレイヤーの存在下にいる味方はクリティカルヒット率が(35-38)%増加する",
+          "engName": "of Unmaking",
+          "engText": "Allies in your Presence have (35-38)% increased Critical Hit Chance",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 76,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeChanceIncrease",
+          "stats": [
+            {
+              "id": "allies_in_presence_critical_strike_chance_+%",
+              "min": 35,
+              "max": 38
+            }
+          ],
+          "groups": [
+            "CriticalStrikeChanceIncrease"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "critical"
+          ]
+        }
+      ],
+      "CriticalStrikeMultiplier": [
+        {
+          "key": "NearbyAlliesCriticalMultiplier1",
+          "name": "痛憤の",
+          "text": "プレイヤーの存在下にいる味方はクリティカルダメージボーナスが(10-14)%増加する",
+          "engName": "of Ire",
+          "engText": "Allies in your Presence have (10-14)% increased Critical Damage Bonus",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 8,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeMultiplier",
+          "stats": [
+            {
+              "id": "allies_in_presence_critical_strike_multiplier_+",
+              "min": 10,
+              "max": 14
+            }
+          ],
+          "groups": [
+            "CriticalStrikeMultiplier"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage",
+            "critical"
+          ]
+        },
+        {
+          "key": "NearbyAlliesCriticalMultiplier2",
+          "name": "怒りの",
+          "text": "プレイヤーの存在下にいる味方はクリティカルダメージボーナスが(15-19)%増加する",
+          "engName": "of Anger",
+          "engText": "Allies in your Presence have (15-19)% increased Critical Damage Bonus",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 21,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeMultiplier",
+          "stats": [
+            {
+              "id": "allies_in_presence_critical_strike_multiplier_+",
+              "min": 15,
+              "max": 19
+            }
+          ],
+          "groups": [
+            "CriticalStrikeMultiplier"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage",
+            "critical"
+          ]
+        },
+        {
+          "key": "NearbyAlliesCriticalMultiplier3",
+          "name": "激怒の",
+          "text": "プレイヤーの存在下にいる味方はクリティカルダメージボーナスが(20-24)%増加する",
+          "engName": "of Rage",
+          "engText": "Allies in your Presence have (20-24)% increased Critical Damage Bonus",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 30,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeMultiplier",
+          "stats": [
+            {
+              "id": "allies_in_presence_critical_strike_multiplier_+",
+              "min": 20,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "CriticalStrikeMultiplier"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage",
+            "critical"
+          ]
+        },
+        {
+          "key": "NearbyAlliesCriticalMultiplier4",
+          "name": "憤激の",
+          "text": "プレイヤーの存在下にいる味方はクリティカルダメージボーナスが(25-29)%増加する",
+          "engName": "of Fury",
+          "engText": "Allies in your Presence have (25-29)% increased Critical Damage Bonus",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 44,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeMultiplier",
+          "stats": [
+            {
+              "id": "allies_in_presence_critical_strike_multiplier_+",
+              "min": 25,
+              "max": 29
+            }
+          ],
+          "groups": [
+            "CriticalStrikeMultiplier"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage",
+            "critical"
+          ]
+        },
+        {
+          "key": "NearbyAlliesCriticalMultiplier5",
+          "name": "凶暴性の",
+          "text": "プレイヤーの存在下にいる味方はクリティカルダメージボーナスが(30-34)%増加する",
+          "engName": "of Ferocity",
+          "engText": "Allies in your Presence have (30-34)% increased Critical Damage Bonus",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 59,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeMultiplier",
+          "stats": [
+            {
+              "id": "allies_in_presence_critical_strike_multiplier_+",
+              "min": 30,
+              "max": 34
+            }
+          ],
+          "groups": [
+            "CriticalStrikeMultiplier"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage",
+            "critical"
+          ]
+        },
+        {
+          "key": "NearbyAlliesCriticalMultiplier6",
+          "name": "破壊の",
+          "text": "プレイヤーの存在下にいる味方はクリティカルダメージボーナスが(35-39)%増加する",
+          "engName": "of Destruction",
+          "engText": "Allies in your Presence have (35-39)% increased Critical Damage Bonus",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 73,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeMultiplier",
+          "stats": [
+            {
+              "id": "allies_in_presence_critical_strike_multiplier_+",
+              "min": 35,
+              "max": 39
+            }
+          ],
+          "groups": [
+            "CriticalStrikeMultiplier"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage",
+            "critical"
+          ]
+        }
+      ],
+      "LightRadiusAndManaRegeneration": [
+        {
+          "key": "LightRadiusAndManaRegeneration1",
+          "name": "暖かさの",
+          "text": "光半径が5%増加する\nマナ自動回復レートが(8-12)%増加する",
+          "engName": "of Warmth",
+          "engText": "5% increased Light Radius\n(8-12)% increased Mana Regeneration Rate",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 8,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightRadiusAndManaRegeneration",
+          "stats": [
+            {
+              "id": "light_radius_+%",
+              "min": 5,
+              "max": 5
+            },
+            {
+              "id": "mana_regeneration_rate_+%",
+              "min": 8,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "LightRadiusAndManaRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "LightRadiusAndManaRegeneration2",
+          "name": "点火の",
+          "text": "光半径が10%増加する\nマナ自動回復レートが(13-17)%増加する",
+          "engName": "of Kindling",
+          "engText": "10% increased Light Radius\n(13-17)% increased Mana Regeneration Rate",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 15,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightRadiusAndManaRegeneration",
+          "stats": [
+            {
+              "id": "light_radius_+%",
+              "min": 10,
+              "max": 10
+            },
+            {
+              "id": "mana_regeneration_rate_+%",
+              "min": 13,
+              "max": 17
+            }
+          ],
+          "groups": [
+            "LightRadiusAndManaRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "LightRadiusAndManaRegeneration3",
+          "name": "路床の",
+          "text": "光半径が15%増加する\nマナ自動回復レートが(18-22)%増加する",
+          "engName": "of the Hearth",
+          "engText": "15% increased Light Radius\n(18-22)% increased Mana Regeneration Rate",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 30,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightRadiusAndManaRegeneration",
+          "stats": [
+            {
+              "id": "light_radius_+%",
+              "min": 15,
+              "max": 15
+            },
+            {
+              "id": "mana_regeneration_rate_+%",
+              "min": 18,
+              "max": 22
+            }
+          ],
+          "groups": [
+            "LightRadiusAndManaRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        }
+      ],
+      "PresenceRadius": [
+        {
+          "key": "PresenceRadius1",
+          "name": "指示の",
+          "text": "存在下の効果範囲が(36-45)%増加する",
+          "engName": "of Direction",
+          "engText": "(36-45)% increased Presence Area of Effect",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 23,
+          "max_level": 100,
+          "weight": 1,
+          "family": "PresenceRadius",
+          "stats": [
+            {
+              "id": "presence_area_+%",
+              "min": 36,
+              "max": 45
+            }
+          ],
+          "groups": [
+            "PresenceRadius"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "aura"
+          ]
+        },
+        {
+          "key": "PresenceRadius2",
+          "name": "差し伸べの",
+          "text": "存在下の効果範囲が(46-55)%増加する",
+          "engName": "of Outreach",
+          "engText": "(46-55)% increased Presence Area of Effect",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 40,
+          "max_level": 100,
+          "weight": 1,
+          "family": "PresenceRadius",
+          "stats": [
+            {
+              "id": "presence_area_+%",
+              "min": 46,
+              "max": 55
+            }
+          ],
+          "groups": [
+            "PresenceRadius"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "aura"
+          ]
+        },
+        {
+          "key": "PresenceRadius3",
+          "name": "導きの",
+          "text": "存在下の効果範囲が(56-65)%増加する",
+          "engName": "of Guidance",
+          "engText": "(56-65)% increased Presence Area of Effect",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 56,
+          "max_level": 100,
+          "weight": 1,
+          "family": "PresenceRadius",
+          "stats": [
+            {
+              "id": "presence_area_+%",
+              "min": 56,
+              "max": 65
+            }
+          ],
+          "groups": [
+            "PresenceRadius"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "aura"
+          ]
+        },
+        {
+          "key": "PresenceRadius4",
+          "name": "感化の",
+          "text": "存在下の効果範囲が(66-80)%増加する",
+          "engName": "of Influence",
+          "engText": "(66-80)% increased Presence Area of Effect",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 72,
+          "max_level": 100,
+          "weight": 1,
+          "family": "PresenceRadius",
+          "stats": [
+            {
+              "id": "presence_area_+%",
+              "min": 66,
+              "max": 80
+            }
+          ],
+          "groups": [
+            "PresenceRadius"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "aura"
+          ]
+        }
+      ],
+      "MinionLife": [
+        {
+          "key": "MinionLife1",
+          "name": "師の",
+          "text": "ミニオンの最大ライフが(21-25)%増加する",
+          "engName": "of the Mentor",
+          "engText": "Minions have (21-25)% increased maximum Life",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 2,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MinionLife",
+          "stats": [
+            {
+              "id": "minion_maximum_life_+%",
+              "min": 21,
+              "max": 25
+            }
+          ],
+          "groups": [
+            "MinionLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life",
+            "minion"
+          ]
+        },
+        {
+          "key": "MinionLife2",
+          "name": "教師の",
+          "text": "ミニオンの最大ライフが(26-30)%増加する",
+          "engName": "of the Tutor",
+          "engText": "Minions have (26-30)% increased maximum Life",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MinionLife",
+          "stats": [
+            {
+              "id": "minion_maximum_life_+%",
+              "min": 26,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "MinionLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life",
+            "minion"
+          ]
+        },
+        {
+          "key": "MinionLife3",
+          "name": "指示者の",
+          "text": "ミニオンの最大ライフが(31-35)%増加する",
+          "engName": "of the Director",
+          "engText": "Minions have (31-35)% increased maximum Life",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 32,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MinionLife",
+          "stats": [
+            {
+              "id": "minion_maximum_life_+%",
+              "min": 31,
+              "max": 35
+            }
+          ],
+          "groups": [
+            "MinionLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life",
+            "minion"
+          ]
+        },
+        {
+          "key": "MinionLife4",
+          "name": "教頭の",
+          "text": "ミニオンの最大ライフが(36-40)%増加する",
+          "engName": "of the Headmaster",
+          "engText": "Minions have (36-40)% increased maximum Life",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 48,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MinionLife",
+          "stats": [
+            {
+              "id": "minion_maximum_life_+%",
+              "min": 36,
+              "max": 40
+            }
+          ],
+          "groups": [
+            "MinionLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life",
+            "minion"
+          ]
+        },
+        {
+          "key": "MinionLife5",
+          "name": "管理者の",
+          "text": "ミニオンの最大ライフが(41-45)%増加する",
+          "engName": "of the Administrator",
+          "engText": "Minions have (41-45)% increased maximum Life",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 64,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MinionLife",
+          "stats": [
+            {
+              "id": "minion_maximum_life_+%",
+              "min": 41,
+              "max": 45
+            }
+          ],
+          "groups": [
+            "MinionLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life",
+            "minion"
+          ]
+        },
+        {
+          "key": "MinionLife6",
+          "name": "牧師の",
+          "text": "ミニオンの最大ライフが(46-50)%増加する",
+          "engName": "of the Rector",
+          "engText": "Minions have (46-50)% increased maximum Life",
+          "tag": "sceptre",
+          "generation_type": "suffix",
+          "required_level": 80,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MinionLife",
+          "stats": [
+            {
+              "id": "minion_maximum_life_+%",
+              "min": 46,
+              "max": 50
+            }
+          ],
+          "groups": [
+            "MinionLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life",
+            "minion"
+          ]
+        }
+      ]
+    }
+  }
+}

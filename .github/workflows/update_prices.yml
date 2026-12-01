@@ -6,6 +6,10 @@ on:
     - cron: '0 */4 * * *'
   workflow_dispatch: # 手動実行も可能にする
 
+concurrency:
+  group: price-update
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
@@ -24,19 +28,17 @@ jobs:
       - name: Run update script
         env:
           POE_LEAGUE: Covens
-        run: python tooling/data/update-prices.py
+        run: python .github/scripts/update-prices.py --strict
 
       - name: Set up Node
         uses: actions/setup-node@v4
         with:
           node-version: '24'
-          cache: npm
 
       - name: Build updated price data
         run: |
-          npm ci --ignore-scripts
-          npm run build
-          npm run check:release
+          node .github/scripts/refresh-data.mjs
+          node .github/scripts/check-site.mjs
 
       - name: Commit and push changes
         run: |
