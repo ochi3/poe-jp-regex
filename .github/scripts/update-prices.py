@@ -2,10 +2,14 @@ import urllib.request
 import json
 import os
 import sys
+from pathlib import Path
 
 # 定数
 USER_AGENT = 'PoE-JP-Regex-Tool/1.0 (contact: user)'
-DEFAULT_LEAGUE = "Covens"
+with (Path(__file__).resolve().parents[2] / 'data' / 'site-config.json').open(encoding='utf-8') as config_file:
+    DEFAULT_LEAGUE = json.load(config_file)['games']['poe1']['league']
+if not isinstance(DEFAULT_LEAGUE, str) or not DEFAULT_LEAGUE.strip():
+    raise ValueError('PoE1 league is missing from data/site-config.json')
 
 # poe.ninja API URL
 NINJA_BEAST_API = "https://poe.ninja/poe1/api/economy/stash/current/item/overview?league={league}&type=Beast"

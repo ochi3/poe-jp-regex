@@ -2,9 +2,9 @@
 function getLeagueName() {
     const select = getElement('leagueSelect');
     if (select.value === '__custom__') {
-        return getElement('leagueInput').value.trim() || 'Covens';
+        return getElement('leagueInput').value.trim() || getGameConfig('poe1').league;
     }
-    return select.value;
+    return select.value || getGameConfig('poe1').league;
 }
 
 function saveTradeSettings() {
@@ -44,12 +44,8 @@ function saveTradeSettings() {
 }
 
 function loadTradeSettings() {
-    let league = readStoredText('poeTradeLeague') || "Covens";
     const leagueIsCustom = readStoredText('poeTradeLeagueIsCustom') === 'true';
-    if (!leagueIsCustom && /^(?:(?:Hardcore|Ruthless|HC Ruthless) )?Allflame$/.test(league)) {
-        league = league.replace(/Allflame$/, 'Covens');
-        writeStoredText('poeTradeLeague', league);
-    }
+    const league = restoreConfiguredLeague('poe1', 'poeTradeLeague', leagueIsCustom);
     let method = readStoredText('poeTradeMethod');
     if (method === null) method = "securable";
     let minModCount = readStoredText('poeTradeMinModCount');

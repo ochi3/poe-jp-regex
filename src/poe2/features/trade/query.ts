@@ -5,7 +5,7 @@ function buildTradeUrl() {
     // UIから設定を取得
     const league = (typeof getLeagueName === 'function' ? getLeagueName() : null)
         || getElement('leagueInput')?.value
-        || "Mirage";
+        || getGameConfig('poe2').league;
     let tradeMethod = getElement('tradeMethodSelect').value || "any";
     let minModCount = parseInt(getElement('minModCountInput').value) || 0;
 

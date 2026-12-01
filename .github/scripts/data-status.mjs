@@ -17,6 +17,8 @@ function categorySources(root,game) {
   return Object.fromEntries(Object.entries(candidates).map(([key,files])=>[key,files.filter(file=>fs.existsSync(path.join(root,file)))]).filter(([,files])=>files.length));
 }
 export function refreshDataStatus(root,now=new Date().toISOString()) {
+  const configFile=path.join(root,'data/site-config.json');
+  const configured=fs.existsSync(configFile)?JSON.parse(fs.readFileSync(configFile,'utf8')).games:{};
   const target=path.join(root,'data/status.json');
   const previous=fs.existsSync(target)?JSON.parse(fs.readFileSync(target,'utf8')):{};
   const output={schemaVersion:1,games:{}};
@@ -42,7 +44,7 @@ export function refreshDataStatus(root,now=new Date().toISOString()) {
       const stamp=(kind,values)=>{const fingerprint=hash(values);return {fingerprint,updatedAt:oldCategory[kind]?.fingerprint===fingerprint?oldCategory[kind].updatedAt:now};};
       categories[category]={mods:stamp('mods',modValues),prices:priceValues.length?stamp('prices',priceValues):null};
     }
-    output.games[game]={gameVersion:old.gameVersion||null,versionNote:old.versionNote||'',mods:next('mods',mods),prices:prices.length?next('prices',prices):null,categories};
+    output.games[game]={gameVersion:configured?.[game]?.version??old.gameVersion??null,versionNote:configured?.[game]?.versionNote??old.versionNote??'',mods:next('mods',mods),prices:prices.length?next('prices',prices):null,categories};
   }
   const text=JSON.stringify(output,null,2)+'\n';
   if(!fs.existsSync(target)||fs.readFileSync(target,'utf8')!==text)fs.writeFileSync(target,text);

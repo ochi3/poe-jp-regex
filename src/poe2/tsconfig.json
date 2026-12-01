@@ -14,6 +14,7 @@
     "../../src/poe2/types/browser-api.d.ts",
     "../../src/shared/core/dom.ts",
     "../../src/shared/core/storage.ts",
+    "../../src/shared/core/game-config.ts",
     "../../src/shared/core/regex.ts",
     "../../src/shared/features/trade.ts",
     "../../src/shared/features/map.ts",

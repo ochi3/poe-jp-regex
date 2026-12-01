@@ -162,6 +162,25 @@ function removeStoredValue(key) {
 function readLanguagePreference(key) {
     return readStoredText(key) === 'en' ? 'en' : 'ja';
 }
+function getGameConfig(game) {
+    return siteConfig.games[game];
+}
+function restoreConfiguredLeague(game, key, isCustom) {
+    const settings = getGameConfig(game);
+    const saved = readStoredText(key);
+    if (!saved)
+        return settings.league;
+    if (isCustom)
+        return saved;
+    for (const prefix of settings.leaguePrefixes) {
+        if (settings.previousLeagues.some(previous => saved === prefix + previous)) {
+            const current = prefix + settings.league;
+            writeStoredText(key, current);
+            return current;
+        }
+    }
+    return saved;
+}
 function getFixedRangeRegex(num, basePattern, optimize = false) {
     const parsedNumber = parseInt(String(num));
     num = parsedNumber;
@@ -1222,7 +1241,7 @@ function buildTradeUrl() {
     // UIから設定を取得
     const league = (typeof getLeagueName === 'function' ? getLeagueName() : null)
         || getElement('leagueInput')?.value
-        || "Mirage";
+        || getGameConfig('poe2').league;
     let tradeMethod = getElement('tradeMethodSelect').value || "any";
     let minModCount = parseInt(getElement('minModCountInput').value) || 0;
     const notStats = [];
@@ -2438,9 +2457,9 @@ function findModsFromJpRegex(jpRegex, sourceList) {
 function getLeagueName() {
     const select = getElement('leagueSelect');
     if (select.value === '__custom__') {
-        return getElement('leagueInput').value.trim() || 'Mirage';
+        return getElement('leagueInput').value.trim() || getGameConfig('poe2').league;
     }
-    return select.value;
+    return select.value || getGameConfig('poe2').league;
 }
 function saveTradeSettings() {
     const league = getLeagueName();
@@ -2473,8 +2492,8 @@ function saveTradeSettings() {
     writeStoredText('poe2_poeTradeDeliriumMax', String(deliriumMax));
 }
 function loadTradeSettings() {
-    const league = readStoredText('poe2_poeTradeLeague') || "Fate of the Vaal";
     const leagueIsCustom = readStoredText('poe2_poeTradeLeagueIsCustom') === 'true';
+    const league = restoreConfiguredLeague('poe2', 'poe2_poeTradeLeague', leagueIsCustom);
     let method = readStoredText('poe2_poeTradeMethod');
     if (method === null)
         method = "securable";

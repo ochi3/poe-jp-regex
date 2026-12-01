@@ -2,9 +2,9 @@
 function getLeagueName() {
     const select = getElement('leagueSelect');
     if (select.value === '__custom__') {
-        return getElement('leagueInput').value.trim() || 'Mirage';
+        return getElement('leagueInput').value.trim() || getGameConfig('poe2').league;
     }
-    return select.value;
+    return select.value || getGameConfig('poe2').league;
 }
 
 function saveTradeSettings() {
@@ -40,8 +40,8 @@ function saveTradeSettings() {
 }
 
 function loadTradeSettings() {
-    const league = readStoredText('poe2_poeTradeLeague') || "Fate of the Vaal";
     const leagueIsCustom = readStoredText('poe2_poeTradeLeagueIsCustom') === 'true';
+    const league = restoreConfiguredLeague('poe2', 'poe2_poeTradeLeague', leagueIsCustom);
     let method = readStoredText('poe2_poeTradeMethod');
     if (method === null) method = "securable";
     let minModCount = readStoredText('poe2_poeTradeMinModCount');

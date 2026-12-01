@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "games": {
+    "poe1": {
+      "league": "Covens",
+      "previousLeagues": ["Allflame"],
+      "version": "3.30",
+      "versionNote": "",
+      "leaguePrefixes": ["", "Hardcore ", "Ruthless ", "HC Ruthless "],
+      "permanentLeagues": ["Standard", "Hardcore", "Ruthless", "Hardcore Ruthless"]
+    },
+    "poe2": {
+      "league": "Forbidden Rites",
+      "previousLeagues": ["Fate of the Vaal", "Mirage"],
+      "version": "0.5",
+      "versionNote": "",
+      "leaguePrefixes": ["", "Hardcore ", "Ruthless ", "HC Ruthless "],
+      "permanentLeagues": ["Standard", "Hardcore", "Ruthless", "Hardcore Ruthless"]
+    }
+  }
+}

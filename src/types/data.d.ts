@@ -1,4 +1,13 @@
 declare const mapModList: Record<string, ModDefinition>;
+interface GameSiteConfig {
+    league: string;
+    previousLeagues: string[];
+    version: string;
+    versionNote: string;
+    leaguePrefixes: string[];
+    permanentLeagues: string[];
+}
+declare const siteConfig: {schemaVersion: number; games: Record<'poe1' | 'poe2', GameSiteConfig>};
 interface ItemBaseOption {base:string;value:string;name:string;engName:string;category:string;itemType:string;file:string;}
 declare const itemBaseList: Record<string, ItemBaseOption>;
 declare const chartModList: Record<string, ModDefinition>;

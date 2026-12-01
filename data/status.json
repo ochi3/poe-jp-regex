@@ -115,7 +115,7 @@
       }
     },
     "poe2": {
-      "gameVersion": null,
+      "gameVersion": "0.5",
       "versionNote": "",
       "mods": {
         "fingerprint": "ac7c187dc817121fb47e9ef95034f82296a54bc42243e4d366e7f7f4f6f2d9ed",
