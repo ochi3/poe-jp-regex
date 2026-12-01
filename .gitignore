@@ -11,7 +11,10 @@
 !/google*.html
 !/assets/
 !/data/
+!/src/
 !/.github/
+/src/**/__pycache__/
+/src/**/*.tsbuildinfo
 /assets/**/*.map
 /.github/*
 !/.github/workflows/
