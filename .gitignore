@@ -12,6 +12,7 @@
 !/assets/
 !/data/
 !/src/
+!/tsconfig.base.json
 !/.github/
 /src/**/__pycache__/
 /src/**/*.tsbuildinfo
@@ -30,3 +31,6 @@
 !/.github/scripts/refresh-data.mjs
 !/.github/scripts/check-site.mjs
 !/.github/scripts/site-config.mjs
+!/.github/scripts/build.mjs
+!/.github/scripts/package.json
+!/.github/scripts/package-lock.json

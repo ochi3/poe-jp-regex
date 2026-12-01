@@ -16,4 +16,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
+          cache: npm
+          cache-dependency-path: .github/scripts/package-lock.json
+      - name: Install build dependency
+        run: npm ci --prefix .github/scripts --ignore-scripts
+      - name: Verify source and published bundles match
+        run: npm run check:build --prefix .github/scripts
       - run: node .github/scripts/check-site.mjs
