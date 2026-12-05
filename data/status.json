@@ -9,8 +9,8 @@
         "updatedAt": "2026-12-01T03:44:17.433Z"
       },
       "prices": {
-        "fingerprint": "d05e85e9a2920071d52eb98a7de13d7cfd7e19ab77bef39ea6c02cacb6f6ea09",
-        "updatedAt": "2026-12-05T05:34:28.552Z"
+        "fingerprint": "1fe1d55b896fbadb01376cbd7419a68763cd44625d34165c8b977b1fc178268c",
+        "updatedAt": "2026-12-05T16:43:40.935Z"
       },
       "categories": {
         "map": {
@@ -47,8 +47,8 @@
             "updatedAt": "2026-10-30T00:36:25.893Z"
           },
           "prices": {
-            "fingerprint": "6c6c3059bb70bd0c1b0670c2552b28fd127ad287b2a24dbe6fea6c8b3dbeac28",
-            "updatedAt": "2026-12-05T05:34:28.552Z"
+            "fingerprint": "cbb26dc0dadd7ee9c09c9bd6ae5ff346cc0e91752e64819d6db27da702499b28",
+            "updatedAt": "2026-12-05T16:43:40.935Z"
           }
         },
         "scarab": {
@@ -67,8 +67,8 @@
             "updatedAt": "2026-10-30T00:36:25.893Z"
           },
           "prices": {
-            "fingerprint": "5b757d28888a5d2f92af63f7c8eb201ebeb86b3110aaa276eae7710acba41b8e",
-            "updatedAt": "2026-12-05T05:34:28.552Z"
+            "fingerprint": "f4f42cd44cf277aaedee63f0abf0c142599413875c918715163801f0078d60f4",
+            "updatedAt": "2026-12-05T16:43:40.935Z"
           }
         },
         "tattoo": {
@@ -77,8 +77,8 @@
             "updatedAt": "2026-10-30T00:36:25.893Z"
           },
           "prices": {
-            "fingerprint": "96e43bbe0d32c866b0e6d24db8f247bfd333b1995115328b8a87d7e2fd5dcb77",
-            "updatedAt": "2026-12-05T05:34:28.552Z"
+            "fingerprint": "fb91b710f095f5213d81cfb1f8b6366920bfe4c5f8e26f7b296be6d34091bd25",
+            "updatedAt": "2026-12-05T16:43:40.935Z"
           }
         },
         "runegraft": {
@@ -87,8 +87,8 @@
             "updatedAt": "2026-10-30T00:36:25.893Z"
           },
           "prices": {
-            "fingerprint": "3040d913508e8301d9be369c1cecc79817ec50f1b9aad506ceb57a8ba0ae7a95",
-            "updatedAt": "2026-12-05T05:34:28.552Z"
+            "fingerprint": "3645f4f18cd7e1fcae951dc7c316086d79ce481a9e49cae580f8f94f11350cc9",
+            "updatedAt": "2026-12-05T16:43:40.935Z"
           }
         },
         "vendor": {
