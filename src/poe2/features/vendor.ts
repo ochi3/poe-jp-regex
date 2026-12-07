@@ -119,6 +119,7 @@ const VENDOR_GROUPS = [
       { id: 'common_int', label: '知性', regex: '知性 +' },
       { id: 'common_all_attributes', label: '全ての能力値 ', regex: '能力値 +' },
       { id: 'common_max_life', label: '最大ライフ', regex: '大ライ' },
+      { id: 'common_item_rarity', label: 'アイテムレアリティ', regex: POE2_ITEM_RARITY_REGEX.ja },
       { id: 'common_resist', label: '耐性', regex: '耐性' },
       { id: 'common_spirit', label: 'スピリット', regex: 'リット +' },
     ]
