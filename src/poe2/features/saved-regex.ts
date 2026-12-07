@@ -605,7 +605,7 @@ function createDetailedView(profile, type) {
       const excludeNames = enabledExcludeWeapons.map(key =>
         typeof window.getWeaponLabel === 'function' ? window.getWeaponLabel(key) : key
       );
-      container.appendChild(createDetailRow('NG武器ベース（除外）', excludeNames.join(', ')));
+      container.appendChild(createDetailRow('NG装備ベース（除外）', excludeNames.join(', ')));
     }
 
     const enabledWeapons = Object.entries(settings.weapon || {})
@@ -615,7 +615,7 @@ function createDetailedView(profile, type) {
       const weaponNames = enabledWeapons.map(key =>
         typeof window.getWeaponLabel === 'function' ? window.getWeaponLabel(key) : key
       );
-      container.appendChild(createDetailRow('武器ベース', weaponNames.join(', ')));
+      container.appendChild(createDetailRow('装備ベース', weaponNames.join(', ')));
     }
   } else if (type === 'tablet') {
     const mods = profile.mods || [];

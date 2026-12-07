@@ -28,6 +28,7 @@
     "../../src/shared/features/vendor.ts",
     "../../src/poe1/features/trade/query.ts",
     "../../src/shared/features/regex-converter.ts",
+    "../../src/shared/features/regex-converter-core.ts",
     "../../src/poe1/app/state.ts",
     "../../src/poe1/ui/language.ts",
     "../../src/poe1/features/map/regex.ts",

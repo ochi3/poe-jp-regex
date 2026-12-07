@@ -1401,65 +1401,9 @@ function getConvertModList() {
     return typeof ModList !== 'undefined' ? ModList : {};
 }
 function convertRegex() {
-    const engRegex = getElement('engRegexInput').value;
-    let jpRegexParts = new Set();
-    let details = [];
-    const sourceList = getConvertModList();
-    // !確認
-    const isNegated = engRegex.startsWith('"!');
-    const cleanEngRegex = engRegex.replace(/^"|"$/g, '').replace(/^!/, '');
-    const engParts = cleanEngRegex.split('|');
-    engParts.forEach(part => {
-        const trimmedPart = part.trim();
-        // 空文字列はスキップ
-        if (!trimmedPart)
-            return;
-        // 完全一致を優先して検索
-        let foundExact = false;
-        for (const [key, value] of Object.entries(sourceList)) {
-            if (value.engRegex === trimmedPart) {
-                jpRegexParts.add(value.Regex);
-                details.push(value.mod);
-                foundExact = true;
-                break;
-            }
-        }
-        // 完全一致が見つからなかった場合、パターンマッチングを実行
-        if (!foundExact) {
-            const matches = findMatchingMods(trimmedPart);
-            matches.forEach(match => {
-                jpRegexParts.add(match.Regex);
-                details.push(match.mod);
-            });
-            // マッチが見つからなかった場合は警告を表示
-            if (matches.length === 0) {
-                console.warn(`パターン "${trimmedPart}" に一致するModが見つかりませんでした`);
-            }
-        }
-    });
-    let jpRegex = Array.from(jpRegexParts).join('|');
-    if (isNegated) {
-        jpRegex = `"!${jpRegex}"`;
-    }
-    else if (engRegex.startsWith('"') && engRegex.endsWith('"')) {
-        jpRegex = `"${jpRegex}"`;
-    }
-    getElement('jpRegexOutput').textContent = jpRegex;
-    const detailsList = getElement('detailsList');
-    detailsList.innerHTML = '';
-    if (details.length === 0) {
-        const li = document.createElement('li');
-        li.textContent = '一致するModが見つかりませんでした';
-        li.style.color = 'var(--text-secondary)';
-        detailsList.appendChild(li);
-    }
-    else {
-        details.forEach(detail => {
-            const li = document.createElement('li');
-            li.textContent = detail;
-            detailsList.appendChild(li);
-        });
-    }
+    if (window.convertPoe2VendorRegex?.())
+        return;
+    convertMapSearchRegex();
 }
 /**
  * 英語パターンに一致するModを検索
@@ -1493,82 +1437,10 @@ function findMatchingMods(pattern) {
     }
     return matches;
 }
-/**
- * より詳細なマッチング情報を表示する拡張版
- */
 function convertRegexWithDetails() {
-    const engRegex = getElement('engRegexInput').value;
-    let jpRegexParts = new Set();
-    let detailsWithMatch = [];
-    const sourceList = getConvertModList();
-    const isNegated = engRegex.startsWith('"!');
-    const cleanEngRegex = engRegex.replace(/^"|"$/g, '').replace(/^!/, '');
-    const engParts = cleanEngRegex.split('|');
-    engParts.forEach(part => {
-        const trimmedPart = part.trim();
-        if (!trimmedPart)
-            return;
-        // 完全一致チェック
-        let foundExact = false;
-        for (const [key, value] of Object.entries(sourceList)) {
-            if (value.engRegex === trimmedPart) {
-                jpRegexParts.add(value.Regex);
-                detailsWithMatch.push({
-                    pattern: trimmedPart,
-                    mod: value.mod,
-                    matchType: '完全一致'
-                });
-                foundExact = true;
-                break;
-            }
-        }
-        if (!foundExact) {
-            const matches = findMatchingMods(trimmedPart);
-            matches.forEach(match => {
-                jpRegexParts.add(match.Regex);
-                detailsWithMatch.push({
-                    pattern: trimmedPart,
-                    mod: match.mod,
-                    matchType: 'パターン一致'
-                });
-            });
-            if (matches.length === 0) {
-                detailsWithMatch.push({
-                    pattern: trimmedPart,
-                    mod: null,
-                    matchType: '未マッチ'
-                });
-            }
-        }
-    });
-    let jpRegex = Array.from(jpRegexParts).join('|');
-    if (isNegated) {
-        jpRegex = `"!${jpRegex}"`;
-    }
-    else if (engRegex.startsWith('"') && engRegex.endsWith('"')) {
-        jpRegex = `"${jpRegex}"`;
-    }
-    getElement('jpRegexOutput').textContent = jpRegex;
-    const detailsList = getElement('detailsList');
-    detailsList.innerHTML = '';
-    if (detailsWithMatch.length === 0) {
-        const li = document.createElement('li');
-        li.textContent = '検索パターンが入力されていません';
-        li.style.color = 'var(--text-secondary)';
-        detailsList.appendChild(li);
-    }
-    else {
-        detailsWithMatch.forEach(detail => {
-            const li = document.createElement('li');
-            if (detail.matchType === '未マッチ') {
-                li.innerHTML = `<span style="color: #FCA5A5;">"${detail.pattern}" - マッチなし</span>`;
-            }
-            else {
-                li.innerHTML = `${detail.mod} <span style="color: var(--text-secondary); font-size: 0.9em;">(${detail.matchType})</span>`;
-            }
-            detailsList.appendChild(li);
-        });
-    }
+    if (window.convertPoe2VendorRegex?.())
+        return;
+    convertMapSearchRegex();
 }
 function copyJpRegex() {
     const jpRegex = getElement('jpRegexOutput').textContent;
@@ -1588,6 +1460,168 @@ function copyJpRegex() {
             alert('クリップボードへのコピーに失敗しました。');
         }
     });
+}
+function tokenizeRegexSearch(input) {
+    const source = input.trim();
+    if (!source)
+        return [];
+    if (source.length > 4096)
+        throw new Error('入力が長すぎます。条件を分けて変換してください。');
+    const terms = [];
+    const add = (body, quoted) => {
+        const negated = body.startsWith('!');
+        terms.push({ body: negated ? body.slice(1) : body, quoted, negated });
+    };
+    if (!source.includes('"')) {
+        add(source, false);
+        return terms;
+    }
+    let i = 0;
+    while (i < source.length) {
+        if (/\s/.test(source[i])) {
+            i++;
+            continue;
+        }
+        const quoted = source[i] === '"';
+        if (quoted)
+            i++;
+        let body = '', escaped = false, closed = !quoted;
+        for (; i < source.length; i++) {
+            const char = source[i];
+            if (escaped) {
+                body += char;
+                escaped = false;
+                continue;
+            }
+            if (char === '\\') {
+                body += char;
+                escaped = true;
+                continue;
+            }
+            if (quoted && char === '"') {
+                i++;
+                closed = true;
+                break;
+            }
+            if (!quoted && /\s/.test(char))
+                break;
+            if (!quoted && char === '"')
+                throw new Error('引用符の区切りを確認してください。');
+            body += char;
+        }
+        if (!closed)
+            throw new Error('閉じていない引用符があります。');
+        if (quoted && i < source.length && !/\s/.test(source[i]))
+            throw new Error('条件の間を空白で区切ってください。');
+        add(body, quoted);
+    }
+    return terms;
+}
+function splitRegexOrBranches(pattern) {
+    let depth = 0, inClass = false, escaped = false, start = 0;
+    const parts = [];
+    for (let i = 0; i < pattern.length; i++) {
+        const char = pattern[i];
+        if (escaped) {
+            escaped = false;
+            continue;
+        }
+        if (char === '\\') {
+            escaped = true;
+            continue;
+        }
+        if (char === '[' && !inClass) {
+            inClass = true;
+            continue;
+        }
+        if (char === ']' && inClass) {
+            inClass = false;
+            continue;
+        }
+        if (inClass)
+            continue;
+        if (char === '(') {
+            depth++;
+            if (depth > 16)
+                throw new Error('括弧の入れ子が深すぎます。');
+        }
+        if (char === ')' && --depth < 0)
+            throw new Error('括弧が対応していません。');
+        if (char === '|' && depth === 0) {
+            parts.push(pattern.slice(start, i));
+            start = i + 1;
+        }
+    }
+    if (depth || inClass || escaped)
+        throw new Error('括弧・文字クラス・エスケープの終端を確認してください。');
+    parts.push(pattern.slice(start));
+    return parts;
+}
+function formatTranslatedSearchTerm(term, translated) {
+    if (!translated)
+        return '';
+    return term.quoted || term.negated ? `"${term.negated ? '!' : ''}${translated}"` : translated;
+}
+function renderRegexTranslation(result) {
+    const output = getElement('jpRegexOutput');
+    output.textContent = result.output;
+    const unmatched = result.details.filter(detail => detail.unsupported);
+    output.dataset.partial = String(unmatched.length > 0);
+    output.style.borderColor = unmatched.length ? '#FCA5A5' : '';
+    const button = document.getElementById('applyConvertedBtn');
+    if (button)
+        button.disabled = !result.output || unmatched.length > 0;
+    const list = getElement('detailsList');
+    list.textContent = '';
+    const summary = document.createElement('li');
+    summary.className = 'regex-conversion-summary';
+    summary.textContent = !result.details.length ? 'Regexを入力してください' : unmatched.length
+        ? `未対応 ${unmatched.length}件。${result.output ? '出力は変換できた部分のみです。未対応部分を確認してください。' : '変換できる部分がありません。'}`
+        : 'すべての条件を変換しました';
+    summary.style.color = unmatched.length ? '#FCA5A5' : 'var(--text-secondary)';
+    list.appendChild(summary);
+    for (const detail of result.details) {
+        const item = document.createElement('li');
+        item.className = detail.unsupported ? 'regex-unmatched' : 'regex-matched';
+        item.textContent = `${detail.unsupported ? '未対応: ' : ''}${detail.pattern} → ${detail.label}（${detail.method}）`;
+        if (detail.unsupported)
+            item.style.color = '#FCA5A5';
+        list.appendChild(item);
+    }
+}
+function convertMapSearchRegex() {
+    const input = getElement('engRegexInput').value;
+    const details = [], outputs = [];
+    try {
+        const source = getConvertModList();
+        for (const term of tokenizeRegexSearch(input)) {
+            const translated = new Set();
+            for (const raw of splitRegexOrBranches(term.body)) {
+                const part = raw.trim();
+                if (!part) {
+                    details.push({ pattern: '（空条件）', label: '空のOR条件は変換できません', method: '入力確認', unsupported: true });
+                    continue;
+                }
+                const exact = Object.values(source).find(mod => mod.engRegex === part);
+                const matches = exact ? [exact] : findMatchingMods(part);
+                const usable = matches.filter(mod => mod.Regex?.trim());
+                if (!usable.length)
+                    details.push({ pattern: part, label: matches.length ? '日本語Regexが未設定です' : '対応するModが見つかりません', method: 'Mod変換', unsupported: true });
+                for (const mod of usable) {
+                    translated.add(mod.Regex);
+                    details.push({ pattern: part, label: mod.mod, method: exact ? '完全一致' : 'パターン一致' });
+                }
+            }
+            const result = formatTranslatedSearchTerm(term, [...translated].join('|'));
+            if (result)
+                outputs.push(result);
+        }
+    }
+    catch (error) {
+        details.push({ pattern: input, label: error.message, method: '入力確認', unsupported: true });
+        outputs.length = 0;
+    }
+    renderRegexTranslation({ output: outputs.join(' '), details });
 }
 let ModList = { ...mapModList };
 let currentLanguage = readLanguagePreference('poeLanguage');

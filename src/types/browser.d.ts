@@ -5,6 +5,7 @@ interface Window {
   JpPoeUtils?: ItemTranslationEngine;
   JpPoe2Utils?: ItemTranslationEngine;
   getPoe2ConvertModList?: () => Record<string, ModDefinition>;
+  convertPoe2VendorRegex?: () => boolean;
   showNotification: typeof showNotification;
   rawFlaskMods?: AffixMod[];
   rawItemMods?: AffixMod[];

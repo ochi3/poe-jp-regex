@@ -25,6 +25,7 @@ var JpPoe2Utils = (() => {
   __export(browser_exports, {
     detectItemTextDirection: () => detectItemTextDirection,
     directionLabel: () => directionLabel,
+    getStatTranslations: () => getStatTranslations,
     translateItemText: () => translateItemText,
     translateItemTextAuto: () => translateItemTextAuto,
     translateItemTextToJa: () => translateItemTextToJa
@@ -230629,6 +230630,9 @@ var JpPoe2Utils = (() => {
   };
 
   // src/browser.ts
+  function getStatTranslations() {
+    return DATA.stats;
+  }
   var ja2en = new TranslatorFactory().getTextTranslator();
   var en2ja = new En2JaTranslatorFactory().getTextTranslator();
   function translateItemText(text) {

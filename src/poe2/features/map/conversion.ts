@@ -3,6 +3,7 @@ function getConvertTarget() {
 }
 
 function getPoe2ConvertModList() {
+    if (getConvertTarget() === 'vendor') return {};
     if (getConvertTarget() === 'tablet' && typeof tabletModList !== 'undefined') {
         return tabletModList;
     }
@@ -14,20 +15,23 @@ function onConvertTargetChange() {
     const target = getConvertTarget();
     const btn = getElement('applyConvertedBtn');
     if (btn) {
+        btn.style.display = target === 'vendor' ? 'none' : '';
+        btn.disabled = true;
         btn.textContent = target === 'tablet' ? '石板に適用' : 'ウェイストーンに適用';
     }
     const input = getElement('engRegexInput');
     if (input) {
-        input.placeholder = target === 'tablet' ? '例: eness$|Ra.*fou' : '例: Unde|Bea';
+        input.placeholder = target === 'vendor' ? '例: "y: r|\\d+% i.+mov|s: (tali|he)|to attacks"' : target === 'tablet' ? '例: eness$|Ra.*fou' : '例: Unde|Bea';
     }
     // 対象切替時は前回の変換結果をクリア
     const output = getElement('jpRegexOutput');
-    if (output) output.textContent = '';
+    if (output) {output.textContent = ''; output.dataset.partial = 'false'; output.style.borderColor = '';}
     const detailsList = getElement('detailsList');
     if (detailsList) detailsList.innerHTML = '';
 }
 
 function applyConvertedMods() {
+    if (getConvertTarget() === 'vendor' || getElement('jpRegexOutput').dataset.partial === 'true') return;
     if (getConvertTarget() === 'tablet') {
         applyConvertedToTabletMods();
     } else {

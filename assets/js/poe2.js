@@ -1467,6 +1467,8 @@ function setLanguage(lang) {
         updateTabletCombinedRegex();
     if (typeof refreshPoe2AffixLanguage === 'function')
         refreshPoe2AffixLanguage();
+    if (typeof vendorInitialized !== 'undefined' && vendorInitialized)
+        updateVendorRegex();
     // 保存済み一覧が表示中なら再描画
     const savedContent = getElement('savedContent');
     if (savedContent && savedContent.style.display !== 'none') {
@@ -2355,6 +2357,8 @@ function getConvertTarget() {
     return document.querySelector('input[name="convertTarget"]:checked')?.value || 'waystone';
 }
 function getPoe2ConvertModList() {
+    if (getConvertTarget() === 'vendor')
+        return {};
     if (getConvertTarget() === 'tablet' && typeof tabletModList !== 'undefined') {
         return tabletModList;
     }
@@ -2365,21 +2369,28 @@ function onConvertTargetChange() {
     const target = getConvertTarget();
     const btn = getElement('applyConvertedBtn');
     if (btn) {
+        btn.style.display = target === 'vendor' ? 'none' : '';
+        btn.disabled = true;
         btn.textContent = target === 'tablet' ? '石板に適用' : 'ウェイストーンに適用';
     }
     const input = getElement('engRegexInput');
     if (input) {
-        input.placeholder = target === 'tablet' ? '例: eness$|Ra.*fou' : '例: Unde|Bea';
+        input.placeholder = target === 'vendor' ? '例: "y: r|\\d+% i.+mov|s: (tali|he)|to attacks"' : target === 'tablet' ? '例: eness$|Ra.*fou' : '例: Unde|Bea';
     }
     // 対象切替時は前回の変換結果をクリア
     const output = getElement('jpRegexOutput');
-    if (output)
+    if (output) {
         output.textContent = '';
+        output.dataset.partial = 'false';
+        output.style.borderColor = '';
+    }
     const detailsList = getElement('detailsList');
     if (detailsList)
         detailsList.innerHTML = '';
 }
 function applyConvertedMods() {
+    if (getConvertTarget() === 'vendor' || getElement('jpRegexOutput').dataset.partial === 'true')
+        return;
     if (getConvertTarget() === 'tablet') {
         applyConvertedToTabletMods();
     }
@@ -3445,65 +3456,9 @@ function getConvertModList() {
     return typeof ModList !== 'undefined' ? ModList : {};
 }
 function convertRegex() {
-    const engRegex = getElement('engRegexInput').value;
-    let jpRegexParts = new Set();
-    let details = [];
-    const sourceList = getConvertModList();
-    // !確認
-    const isNegated = engRegex.startsWith('"!');
-    const cleanEngRegex = engRegex.replace(/^"|"$/g, '').replace(/^!/, '');
-    const engParts = cleanEngRegex.split('|');
-    engParts.forEach(part => {
-        const trimmedPart = part.trim();
-        // 空文字列はスキップ
-        if (!trimmedPart)
-            return;
-        // 完全一致を優先して検索
-        let foundExact = false;
-        for (const [key, value] of Object.entries(sourceList)) {
-            if (value.engRegex === trimmedPart) {
-                jpRegexParts.add(value.Regex);
-                details.push(value.mod);
-                foundExact = true;
-                break;
-            }
-        }
-        // 完全一致が見つからなかった場合、パターンマッチングを実行
-        if (!foundExact) {
-            const matches = findMatchingMods(trimmedPart);
-            matches.forEach(match => {
-                jpRegexParts.add(match.Regex);
-                details.push(match.mod);
-            });
-            // マッチが見つからなかった場合は警告を表示
-            if (matches.length === 0) {
-                console.warn(`パターン "${trimmedPart}" に一致するModが見つかりませんでした`);
-            }
-        }
-    });
-    let jpRegex = Array.from(jpRegexParts).join('|');
-    if (isNegated) {
-        jpRegex = `"!${jpRegex}"`;
-    }
-    else if (engRegex.startsWith('"') && engRegex.endsWith('"')) {
-        jpRegex = `"${jpRegex}"`;
-    }
-    getElement('jpRegexOutput').textContent = jpRegex;
-    const detailsList = getElement('detailsList');
-    detailsList.innerHTML = '';
-    if (details.length === 0) {
-        const li = document.createElement('li');
-        li.textContent = '一致するModが見つかりませんでした';
-        li.style.color = 'var(--text-secondary)';
-        detailsList.appendChild(li);
-    }
-    else {
-        details.forEach(detail => {
-            const li = document.createElement('li');
-            li.textContent = detail;
-            detailsList.appendChild(li);
-        });
-    }
+    if (window.convertPoe2VendorRegex?.())
+        return;
+    convertMapSearchRegex();
 }
 /**
  * 英語パターンに一致するModを検索
@@ -3537,82 +3492,10 @@ function findMatchingMods(pattern) {
     }
     return matches;
 }
-/**
- * より詳細なマッチング情報を表示する拡張版
- */
 function convertRegexWithDetails() {
-    const engRegex = getElement('engRegexInput').value;
-    let jpRegexParts = new Set();
-    let detailsWithMatch = [];
-    const sourceList = getConvertModList();
-    const isNegated = engRegex.startsWith('"!');
-    const cleanEngRegex = engRegex.replace(/^"|"$/g, '').replace(/^!/, '');
-    const engParts = cleanEngRegex.split('|');
-    engParts.forEach(part => {
-        const trimmedPart = part.trim();
-        if (!trimmedPart)
-            return;
-        // 完全一致チェック
-        let foundExact = false;
-        for (const [key, value] of Object.entries(sourceList)) {
-            if (value.engRegex === trimmedPart) {
-                jpRegexParts.add(value.Regex);
-                detailsWithMatch.push({
-                    pattern: trimmedPart,
-                    mod: value.mod,
-                    matchType: '完全一致'
-                });
-                foundExact = true;
-                break;
-            }
-        }
-        if (!foundExact) {
-            const matches = findMatchingMods(trimmedPart);
-            matches.forEach(match => {
-                jpRegexParts.add(match.Regex);
-                detailsWithMatch.push({
-                    pattern: trimmedPart,
-                    mod: match.mod,
-                    matchType: 'パターン一致'
-                });
-            });
-            if (matches.length === 0) {
-                detailsWithMatch.push({
-                    pattern: trimmedPart,
-                    mod: null,
-                    matchType: '未マッチ'
-                });
-            }
-        }
-    });
-    let jpRegex = Array.from(jpRegexParts).join('|');
-    if (isNegated) {
-        jpRegex = `"!${jpRegex}"`;
-    }
-    else if (engRegex.startsWith('"') && engRegex.endsWith('"')) {
-        jpRegex = `"${jpRegex}"`;
-    }
-    getElement('jpRegexOutput').textContent = jpRegex;
-    const detailsList = getElement('detailsList');
-    detailsList.innerHTML = '';
-    if (detailsWithMatch.length === 0) {
-        const li = document.createElement('li');
-        li.textContent = '検索パターンが入力されていません';
-        li.style.color = 'var(--text-secondary)';
-        detailsList.appendChild(li);
-    }
-    else {
-        detailsWithMatch.forEach(detail => {
-            const li = document.createElement('li');
-            if (detail.matchType === '未マッチ') {
-                li.innerHTML = `<span style="color: #FCA5A5;">"${detail.pattern}" - マッチなし</span>`;
-            }
-            else {
-                li.innerHTML = `${detail.mod} <span style="color: var(--text-secondary); font-size: 0.9em;">(${detail.matchType})</span>`;
-            }
-            detailsList.appendChild(li);
-        });
-    }
+    if (window.convertPoe2VendorRegex?.())
+        return;
+    convertMapSearchRegex();
 }
 function copyJpRegex() {
     const jpRegex = getElement('jpRegexOutput').textContent;
@@ -3633,6 +3516,168 @@ function copyJpRegex() {
         }
     });
 }
+function tokenizeRegexSearch(input) {
+    const source = input.trim();
+    if (!source)
+        return [];
+    if (source.length > 4096)
+        throw new Error('入力が長すぎます。条件を分けて変換してください。');
+    const terms = [];
+    const add = (body, quoted) => {
+        const negated = body.startsWith('!');
+        terms.push({ body: negated ? body.slice(1) : body, quoted, negated });
+    };
+    if (!source.includes('"')) {
+        add(source, false);
+        return terms;
+    }
+    let i = 0;
+    while (i < source.length) {
+        if (/\s/.test(source[i])) {
+            i++;
+            continue;
+        }
+        const quoted = source[i] === '"';
+        if (quoted)
+            i++;
+        let body = '', escaped = false, closed = !quoted;
+        for (; i < source.length; i++) {
+            const char = source[i];
+            if (escaped) {
+                body += char;
+                escaped = false;
+                continue;
+            }
+            if (char === '\\') {
+                body += char;
+                escaped = true;
+                continue;
+            }
+            if (quoted && char === '"') {
+                i++;
+                closed = true;
+                break;
+            }
+            if (!quoted && /\s/.test(char))
+                break;
+            if (!quoted && char === '"')
+                throw new Error('引用符の区切りを確認してください。');
+            body += char;
+        }
+        if (!closed)
+            throw new Error('閉じていない引用符があります。');
+        if (quoted && i < source.length && !/\s/.test(source[i]))
+            throw new Error('条件の間を空白で区切ってください。');
+        add(body, quoted);
+    }
+    return terms;
+}
+function splitRegexOrBranches(pattern) {
+    let depth = 0, inClass = false, escaped = false, start = 0;
+    const parts = [];
+    for (let i = 0; i < pattern.length; i++) {
+        const char = pattern[i];
+        if (escaped) {
+            escaped = false;
+            continue;
+        }
+        if (char === '\\') {
+            escaped = true;
+            continue;
+        }
+        if (char === '[' && !inClass) {
+            inClass = true;
+            continue;
+        }
+        if (char === ']' && inClass) {
+            inClass = false;
+            continue;
+        }
+        if (inClass)
+            continue;
+        if (char === '(') {
+            depth++;
+            if (depth > 16)
+                throw new Error('括弧の入れ子が深すぎます。');
+        }
+        if (char === ')' && --depth < 0)
+            throw new Error('括弧が対応していません。');
+        if (char === '|' && depth === 0) {
+            parts.push(pattern.slice(start, i));
+            start = i + 1;
+        }
+    }
+    if (depth || inClass || escaped)
+        throw new Error('括弧・文字クラス・エスケープの終端を確認してください。');
+    parts.push(pattern.slice(start));
+    return parts;
+}
+function formatTranslatedSearchTerm(term, translated) {
+    if (!translated)
+        return '';
+    return term.quoted || term.negated ? `"${term.negated ? '!' : ''}${translated}"` : translated;
+}
+function renderRegexTranslation(result) {
+    const output = getElement('jpRegexOutput');
+    output.textContent = result.output;
+    const unmatched = result.details.filter(detail => detail.unsupported);
+    output.dataset.partial = String(unmatched.length > 0);
+    output.style.borderColor = unmatched.length ? '#FCA5A5' : '';
+    const button = document.getElementById('applyConvertedBtn');
+    if (button)
+        button.disabled = !result.output || unmatched.length > 0;
+    const list = getElement('detailsList');
+    list.textContent = '';
+    const summary = document.createElement('li');
+    summary.className = 'regex-conversion-summary';
+    summary.textContent = !result.details.length ? 'Regexを入力してください' : unmatched.length
+        ? `未対応 ${unmatched.length}件。${result.output ? '出力は変換できた部分のみです。未対応部分を確認してください。' : '変換できる部分がありません。'}`
+        : 'すべての条件を変換しました';
+    summary.style.color = unmatched.length ? '#FCA5A5' : 'var(--text-secondary)';
+    list.appendChild(summary);
+    for (const detail of result.details) {
+        const item = document.createElement('li');
+        item.className = detail.unsupported ? 'regex-unmatched' : 'regex-matched';
+        item.textContent = `${detail.unsupported ? '未対応: ' : ''}${detail.pattern} → ${detail.label}（${detail.method}）`;
+        if (detail.unsupported)
+            item.style.color = '#FCA5A5';
+        list.appendChild(item);
+    }
+}
+function convertMapSearchRegex() {
+    const input = getElement('engRegexInput').value;
+    const details = [], outputs = [];
+    try {
+        const source = getConvertModList();
+        for (const term of tokenizeRegexSearch(input)) {
+            const translated = new Set();
+            for (const raw of splitRegexOrBranches(term.body)) {
+                const part = raw.trim();
+                if (!part) {
+                    details.push({ pattern: '（空条件）', label: '空のOR条件は変換できません', method: '入力確認', unsupported: true });
+                    continue;
+                }
+                const exact = Object.values(source).find(mod => mod.engRegex === part);
+                const matches = exact ? [exact] : findMatchingMods(part);
+                const usable = matches.filter(mod => mod.Regex?.trim());
+                if (!usable.length)
+                    details.push({ pattern: part, label: matches.length ? '日本語Regexが未設定です' : '対応するModが見つかりません', method: 'Mod変換', unsupported: true });
+                for (const mod of usable) {
+                    translated.add(mod.Regex);
+                    details.push({ pattern: part, label: mod.mod, method: exact ? '完全一致' : 'パターン一致' });
+                }
+            }
+            const result = formatTranslatedSearchTerm(term, [...translated].join('|'));
+            if (result)
+                outputs.push(result);
+        }
+    }
+    catch (error) {
+        details.push({ pattern: input, label: error.message, method: '入力確認', unsupported: true });
+        outputs.length = 0;
+    }
+    renderRegexTranslation({ output: outputs.join(' '), details });
+}
 let vendorInitialized = false;
 let vendorInitPromise = null;
 function labelToRegexPart(label) {
@@ -3642,6 +3687,16 @@ function toWeaponRegexPart(label) {
     return `: ${String(label).replace(/^: /, '')}`;
 }
 const WEAPON_GROUPS = [
+    {
+        name: '防具',
+        items: [
+            { key: 'helmet', label: '兜', regex: ': 兜' },
+            { key: 'bodyArmour', label: '鎧', regex: ': 鎧' },
+            { key: 'gloves', label: '手袋', regex: ': 手袋' },
+            { key: 'boots', label: '靴', regex: ': 靴' },
+            { key: 'shield', label: '盾', regex: ': 盾' },
+        ]
+    },
     {
         name: '片手武器',
         items: [
@@ -3789,10 +3844,39 @@ const VENDOR_COLUMNS = [
     { className: 'half-width', groupNames: ['ダメージMOD', 'ジェムレベル'] },
     { className: 'vendor-weapon-column', groupNames: ['武器', 'NG武器'] }
 ];
+// Reference: veiset/poe.re, poe2/src/pages/vendor/VendorResult.ts (2026-12-07).
+// Keep our separate increased / added / added-to-attacks choices distinct.
+const VENDOR_ENGLISH_REGEX = {
+    prop_quality: 'y: \\+', prop_sockets: 'ts: S',
+    speed_attack: 'ck spe', speed_cast: 'st spe',
+    move_all: '\\d+% i.+mov',
+    ...Object.fromEntries(MOVEMENT_SPEED_PCTS.map(pct => [`move_${pct}`, `${pct}% i.+mov`])),
+    common_str: 'o (all a|str)', common_dex: 'o (all a|d)', common_int: 'o (all a|int)',
+    common_all_attributes: 'o all a', common_max_life: '\\d.+m life',
+    common_resist: 'resist', common_spirit: 'o sp',
+    rarity_normal: 'y: n', rarity_magic: 'y: m', rarity_rare: 'y: r',
+    build_phys_pct: '% i.+ph.+da', build_fire_pct: '% i.+f.+da',
+    build_cold_pct: '% i.+co.+da', build_lightning_pct: '% i.+l.+da',
+    build_phys_add: '\\d ph.+ge$', build_fire_add: '\\d f.+ge$',
+    build_cold_add: '\\d co.+ge$', build_lightning_add: '\\d l.+ge$',
+    build_phys_attack_add: '\\d ph.+to att', build_fire_attack_add: '\\d f.+to att',
+    build_cold_attack_add: '\\d co.+to att', build_lightning_attack_add: '\\d l.+to att',
+    build_melee_level: '^\\+.*ee skills$', build_projectile_level: '^\\+.*ile skills$',
+    build_spell_level: '^\\+.*all sp.*ls$', build_fire_spell: '^\\+.*re sp.*ls$',
+    build_cold_spell: '^\\+.*ld sp.*ls$', build_lightning_spell: '^\\+.*ng sp.*ls$',
+    build_chaos_spell: '^\\+.*os sp.*ls$', build_physical_spell: '^\\+.*al sp.*ls$',
+    build_minion_skill: '^\\+.*ion skills$',
+};
+const VENDOR_ENGLISH_WEAPONS = {
+    helmet: 'he', bodyArmour: 'bod', gloves: 'gl', boots: 'boo', shield: 'sh',
+    wand: 'wa', oneHandMace: 'on', sceptre: 'sc', spear: 'spe', bow: 'bow', staff: 'st',
+    twoHandMace: 'tw', quarterstaff: 'qua', crossbow: 'cr', talisman: 'tali',
+    quiver: 'qui', buckler: 'bu', focus: 'fo',
+};
 const vendorItemMap = {};
 VENDOR_GROUPS.forEach(group => {
     group.items.forEach(item => {
-        vendorItemMap[item.id] = { ...item, group: group.name };
+        vendorItemMap[item.id] = { ...item, group: group.name, engRegex: VENDOR_ENGLISH_REGEX[item.id] };
     });
 });
 // 複数選択時に (火|理).*… の形式へまとめる設定
@@ -3861,6 +3945,22 @@ const VENDOR_REGEX_MERGE_CONFIG = [
         items: Object.fromEntries(MOVEMENT_SPEED_PCTS.map(pct => [`move_${pct}`, `${pct}%`])),
     },
 ];
+const VENDOR_ENGLISH_REGEX_MERGE_CONFIG = [
+    { prefixLiteral: 'o ', suffix: '',
+        items: { common_str: 'str', common_dex: 'd', common_int: 'int', common_all_attributes: 'all a', common_spirit: 'sp' },
+        alwaysIncludePrefixes: ['all a'], alwaysIncludeWhenAny: ['common_str', 'common_dex', 'common_int'] },
+    { prefixLiteral: '% i.+', suffix: '.+da',
+        items: { build_phys_pct: 'ph', build_fire_pct: 'f', build_cold_pct: 'co', build_lightning_pct: 'l' } },
+    { prefixLiteral: '\\d ', suffix: '.+ge$',
+        items: { build_phys_add: 'ph', build_fire_add: 'f', build_cold_add: 'co', build_lightning_add: 'l' } },
+    { prefixLiteral: '\\d ', suffix: '.+to att',
+        items: { build_phys_attack_add: 'ph', build_fire_attack_add: 'f', build_cold_attack_add: 'co', build_lightning_attack_add: 'l' } },
+    { prefixLiteral: '^\\+.*', suffix: ' sp.*ls$',
+        items: { build_fire_spell: 're', build_cold_spell: 'ld', build_lightning_spell: 'ng', build_chaos_spell: 'os', build_physical_spell: 'al' } },
+    { prefixLiteral: '^\\+.*', suffix: ' skills$', items: { build_melee_level: 'ee', build_projectile_level: 'ile' } },
+    { suffix: '% i.+mov', items: Object.fromEntries(MOVEMENT_SPEED_PCTS.map(pct => [`move_${pct}`, String(pct)])) },
+    { prefixLiteral: 'y: ', suffix: '', items: { rarity_normal: 'n', rarity_magic: 'm', rarity_rare: 'r' } },
+];
 function sortAlternationPrefixes(prefixes) {
     return [...prefixes].sort((a, b) => b.length - a.length);
 }
@@ -3885,14 +3985,22 @@ function applyAlwaysIncludePrefixes(activePrefixes, mergeConfig, selectedIds) {
     });
     return merged;
 }
-function buildOptimizedVendorRegexParts(settings = vendorSettings) {
+function buildOptimizedVendorRegexParts(settings = vendorSettings, language = currentLanguage) {
     const selectedItems = getSelectedItems(settings);
     const selectedIds = new Set(selectedItems.map(item => item.id));
     const usedIds = new Set();
     const parts = [];
-    VENDOR_REGEX_MERGE_CONFIG.forEach(mergeConfig => {
+    if (language === 'en') {
+        const movementIds = MOVEMENT_SPEED_PCTS.map(pct => `move_${pct}`);
+        if (selectedIds.has('move_all') || movementIds.every(id => selectedIds.has(id))) {
+            parts.push(VENDOR_ENGLISH_REGEX.move_all);
+            ['move_all', ...movementIds].forEach(id => usedIds.add(id));
+        }
+    }
+    const mergeConfigs = language === 'en' ? VENDOR_ENGLISH_REGEX_MERGE_CONFIG : VENDOR_REGEX_MERGE_CONFIG;
+    mergeConfigs.forEach(mergeConfig => {
         let activePrefixes = Object.entries(mergeConfig.items)
-            .filter(([id]) => selectedIds.has(id))
+            .filter(([id]) => selectedIds.has(id) && !usedIds.has(id))
             .map(([, prefix]) => prefix);
         if (activePrefixes.length >= 2) {
             activePrefixes = applyAlwaysIncludePrefixes(activePrefixes, mergeConfig, selectedIds);
@@ -3905,12 +4013,17 @@ function buildOptimizedVendorRegexParts(settings = vendorSettings) {
     });
     selectedItems.forEach(item => {
         if (!usedIds.has(item.id)) {
-            parts.push(getItemRegexPart(item));
+            parts.push(getItemRegexPart(item, language));
         }
     });
     return parts;
 }
-function getItemRegexPart(item) {
+function getItemRegexPart(item, language = currentLanguage) {
+    if (language === 'en') {
+        if (!item.engRegex)
+            throw new Error('英語Regexが未設定です: ' + item.id);
+        return item.engRegex;
+    }
     return item.regex ?? labelToRegexPart(item.label);
 }
 function getSelectedItems(settings = vendorSettings) {
@@ -3920,29 +4033,33 @@ function getSelectedItems(settings = vendorSettings) {
         .map(([id]) => vendorItemMap[id])
         .filter(Boolean);
 }
+function buildVendorWeaponRegex(selected = {}) {
+    const english = currentLanguage === 'en';
+    const names = [...new Set(Object.entries(selected)
+            .filter(([key, value]) => value && weaponMapping[key])
+            .map(([key]) => english ? VENDOR_ENGLISH_WEAPONS[key] : weaponMapping[key].replace(/^: /, '')))];
+    if (names.some(name => !name))
+        throw new Error('装備の英語Regexが未設定です。');
+    if (names.length === 0)
+        return '';
+    const prefix = english ? 's: ' : ': ';
+    return prefix + (names.length === 1 ? names[0] : `(${names.join('|')})`);
+}
 function generateVendorRegex() {
     const settings = vendorSettings;
     const parts = buildOptimizedVendorRegexParts(settings);
-    const weapons = [];
-    Object.entries(settings.weapon || {}).forEach(([key, value]) => {
-        if (value && weaponMapping[key])
-            weapons.push(weaponMapping[key]);
-    });
-    if (weapons.length > 0)
-        parts.push(weapons.join('|'));
+    const weapons = buildVendorWeaponRegex(settings.weapon);
+    if (weapons)
+        parts.push(weapons);
     const mainRegex = parts.join('|');
-    const excludeWeapons = [];
-    Object.entries(settings.excludeWeapons || {}).forEach(([key, value]) => {
-        if (value && weaponMapping[key])
-            excludeWeapons.push(weaponMapping[key]);
-    });
-    if (mainRegex && excludeWeapons.length > 0) {
-        return `"${mainRegex}" "!.*(?:${excludeWeapons.join('|')})"`;
+    const excludeWeapons = buildVendorWeaponRegex(settings.excludeWeapons);
+    if (mainRegex && excludeWeapons) {
+        return `"${mainRegex}" "!.*(?:${excludeWeapons})"`;
     }
     if (mainRegex)
         return `"${mainRegex}"`;
-    if (excludeWeapons.length > 0)
-        return `"!.*(?:${excludeWeapons.join('|')})"`;
+    if (excludeWeapons)
+        return `"!.*(?:${excludeWeapons})"`;
     return '';
 }
 function updateVendorCharCount() {
@@ -4123,11 +4240,11 @@ function buildCategorySection(groupName, isFirstInColumn) {
         const section = document.createElement('div');
         section.className = 'vendor-weapon-section';
         const title = document.createElement('h3');
-        title.textContent = '武器ベース';
+        title.textContent = '装備ベース';
         title.style.cssText = 'color: var(--accent-primary); border-bottom: 2px solid var(--accent-primary);';
         section.appendChild(title);
         const note = document.createElement('p');
-        note.textContent = '選択した武器タイプは、ソケットやリンクに関係なく常にハイライトされます';
+        note.textContent = '選択した装備タイプは、ソケットやリンクに関係なく常にハイライトされます';
         note.style.cssText = 'color: #FCA5A5;';
         section.appendChild(note);
         section.appendChild(buildWeaponGroupsUI(false));
@@ -4137,12 +4254,12 @@ function buildCategorySection(groupName, isFirstInColumn) {
         const section = document.createElement('div');
         section.className = 'vendor-weapon-section';
         const title = document.createElement('h3');
-        title.textContent = 'NG武器ベース（除外）';
+        title.textContent = 'NG装備ベース（除外）';
         title.className = 'vendor-ng-title';
         title.style.cssText = 'color: #FCA5A5; border-bottom: 2px solid #FCA5A5;';
         section.appendChild(title);
         const note = document.createElement('p');
-        note.textContent = '選択した武器タイプを除外します（これらの武器はハイライトされません）';
+        note.textContent = '選択した装備タイプを除外します（これらの装備はハイライトされません）';
         note.style.cssText = 'color: #FCA5A5;';
         section.appendChild(note);
         section.appendChild(buildWeaponGroupsUI(true));
@@ -4394,6 +4511,296 @@ window.deleteVendorProfile = deleteVendorProfile;
 window.generateVendorRegex = generateVendorRegex;
 window.generateVendorRegexFromProfile = generateVendorRegexFromProfile;
 window.vendorSettings = vendorSettings;
+/** Expand only finite alternatives. Do not guess the meaning of arbitrary regex. */
+function expandVendorAlternatives(expression) {
+    let index = 0, depth = 0;
+    const unique = (values) => {
+        const result = [...new Set(values)];
+        if (result.length > 512)
+            throw new Error('候補が多すぎるため、この表現は未対応です');
+        return result;
+    };
+    const sequence = () => {
+        let values = [''];
+        while (index < expression.length && !['|', ')'].includes(expression[index])) {
+            const char = expression[index++];
+            let next;
+            if (char === '(') {
+                if (++depth > 16)
+                    throw new Error('括弧が深すぎます');
+                if (expression.slice(index, index + 2) === '?:')
+                    index += 2;
+                next = alternatives();
+                if (expression[index++] !== ')')
+                    throw new Error('括弧が対応していません');
+                depth--;
+            }
+            else if (char === '[') {
+                next = [];
+                while (index < expression.length && expression[index] !== ']') {
+                    const start = expression[index++];
+                    if (['^', '\\', '['].includes(start))
+                        throw new Error('この文字クラスは未対応です');
+                    if (expression[index] === '-' && expression[index + 1] !== ']') {
+                        index++;
+                        const end = expression[index++];
+                        if (!end || end.charCodeAt(0) < start.charCodeAt(0) || end.charCodeAt(0) - start.charCodeAt(0) > 64)
+                            throw new Error('文字範囲が未対応です');
+                        for (let n = start.charCodeAt(0); n <= end.charCodeAt(0); n++)
+                            next.push(String.fromCharCode(n));
+                    }
+                    else
+                        next.push(start);
+                }
+                if (expression[index++] !== ']' || !next.length)
+                    throw new Error('文字クラスが対応していません');
+            }
+            else {
+                if ('\\.*+?^${}'.includes(char))
+                    throw new Error('この繰り返し・特殊表現は未対応です');
+                next = [char];
+            }
+            if (values.length * next.length > 512)
+                throw new Error('候補が多すぎます');
+            values = unique(values.flatMap(value => next.map(part => value + part)));
+        }
+        return values;
+    };
+    const alternatives = () => {
+        let values = sequence();
+        while (expression[index] === '|') {
+            index++;
+            values = unique([...values, ...sequence()]);
+        }
+        return values;
+    };
+    const result = alternatives();
+    if (index !== expression.length || result.some(value => !value))
+        throw new Error('この選択式は未対応です');
+    return result;
+}
+function isWholeVendorGroup(pattern) {
+    if (!pattern.startsWith('(') || !pattern.endsWith(')') || (pattern.startsWith('(?') && !pattern.startsWith('(?:')))
+        return false;
+    let depth = 0, escaped = false, inClass = false;
+    for (let i = 0; i < pattern.length; i++) {
+        const char = pattern[i];
+        if (escaped) {
+            escaped = false;
+            continue;
+        }
+        if (char === '\\') {
+            escaped = true;
+            continue;
+        }
+        if (char === '[')
+            inClass = true;
+        if (char === ']')
+            inClass = false;
+        if (inClass)
+            continue;
+        if (char === '(')
+            depth++;
+        if (char === ')' && --depth === 0)
+            return i === pattern.length - 1;
+    }
+    return false;
+}
+function translatePoe2VendorSearch(input) {
+    const details = [];
+    const unknown = (pattern, label = '日本語の変換ルールがありません') => {
+        details.push({ pattern, label, method: 'PoERe表現', unsupported: true });
+        return '';
+    };
+    const fallback = (pattern, label = '日本語の変換ルールがありません') => {
+        const result = findVendorModFallback(pattern);
+        if (result.output) {
+            details.push({ pattern, label: result.label, method: '装備変換Modデータ' });
+            return result.output;
+        }
+        details.push({ pattern, label: `${label}。${result.label}`, method: 'PoERe表現 / Mod照合', unsupported: true });
+        return '';
+    };
+    const known = (pattern, regex, label) => {
+        details.push({ pattern, label, method: 'PoERe表現' });
+        return regex;
+    };
+    const fromItems = (pattern, ids) => {
+        const items = [...new Set(ids)].map(id => vendorItemMap[id]);
+        return known(pattern, [...new Set(items.map(item => getItemRegexPart(item, 'ja')))].join('|'), items.map(item => item.label).join(' / '));
+    };
+    const classes = Object.fromEntries(Object.entries(VENDOR_ENGLISH_WEAPONS)
+        .map(([key, value]) => [value, weaponMapping[key].replace(/^: /, '')]));
+    Object.assign(classes, { am: 'アミュレット', ri: '指輪', be: 'ベルト' });
+    const translate = (raw) => {
+        const pattern = raw.trim();
+        if (!pattern)
+            return unknown('（空条件）', '空のOR条件は変換できません');
+        const alternatives = splitRegexOrBranches(pattern);
+        if (alternatives.length > 1)
+            return [...new Set(alternatives.map(translate).filter(Boolean))].join('|');
+        if (isWholeVendorGroup(pattern)) {
+            const nonCapturing = pattern.startsWith('(?:');
+            const value = translate(pattern.slice(nonCapturing ? 3 : 1, -1));
+            return value ? `${nonCapturing ? '(?:' : '('}${value})` : '';
+        }
+        try {
+            if (/^(?:m level:|s: level )/.test(pattern))
+                return unknown(pattern, 'レベル範囲の変換は未対応です');
+            if (pattern.startsWith('s: ')) {
+                const names = [];
+                for (const token of expandVendorAlternatives(pattern.slice(3))) {
+                    if (classes[token])
+                        names.push(classes[token]);
+                    else
+                        unknown('s: ' + token, 'この装備クラスは未対応です');
+                }
+                const unique = [...new Set(names)];
+                return unique.length ? known(pattern, ': ' + (unique.length === 1 ? unique[0] : `(${unique.join('|')})`), unique.join(' / ')) : '';
+            }
+            if (pattern === '\\d+% i.+mov')
+                return known(pattern, '移動ス.*\\d+%増', '移動速度増加（数値指定なし）');
+            if (pattern.endsWith('% i.+mov')) {
+                const values = expandVendorAlternatives(pattern.slice(0, -'% i.+mov'.length));
+                if (!values.every(value => /^\d{1,3}$/.test(value)))
+                    return unknown(pattern, '移動速度の数値表現が未対応です');
+                return known(pattern, `移動ス.*${values.length === 1 ? values[0] : '(' + values.join('|') + ')'}%増`, '移動速度 ' + values.join(' / ') + '%');
+            }
+            // Paired game text: "Adds ... Damage to Attacks" / "…ダメージをアタックに追加する".
+            if (/^to attacks$/i.test(pattern))
+                return known(pattern, 'をアタックに', 'アタックへの追加');
+            if (pattern.endsWith(' res')) {
+                const values = expandVendorAlternatives(pattern.slice(0, -4)), names = [];
+                const namesByToken = { re: '火', ld: '冷気', ng: '雷', os: '混沌' };
+                for (const value of values) {
+                    if (namesByToken[value])
+                        names.push(namesByToken[value]);
+                    else
+                        unknown(value + ' res', 'この耐性表現は未対応です');
+                }
+                return names.length ? known(pattern, (names.length === 1 ? names[0] : '(' + names.join('|') + ')') + '耐性', names.join(' / ') + '耐性') : '';
+            }
+            const exact = Object.keys(VENDOR_ENGLISH_REGEX).find(id => VENDOR_ENGLISH_REGEX[id] === pattern);
+            if (exact && !pattern.startsWith('o '))
+                return fromItems(pattern, [exact]);
+            for (const rule of VENDOR_ENGLISH_REGEX_MERGE_CONFIG) {
+                const prefix = rule.prefixLiteral || '';
+                if (!pattern.startsWith(prefix) || !pattern.endsWith(rule.suffix) || rule.suffix === '% i.+mov')
+                    continue;
+                const middle = pattern.slice(prefix.length, rule.suffix ? -rule.suffix.length : undefined);
+                const values = expandVendorAlternatives(middle), ids = [], extra = [];
+                for (const value of values) {
+                    const id = Object.keys(rule.items).find(id => rule.items[id] === value);
+                    if (id)
+                        ids.push(id);
+                    else
+                        extra.push(fallback(prefix + value + rule.suffix));
+                }
+                return [ids.length ? fromItems(pattern, ids) : '', ...extra].filter(Boolean).join('|');
+            }
+            if (pattern === 'ph.*da')
+                return fromItems(pattern, ['build_phys_pct', 'build_phys_add', 'build_phys_attack_add']);
+            if (pattern.startsWith('\\d ') && pattern.endsWith('.+da')) {
+                const values = expandVendorAlternatives(pattern.slice(3, -4)), ids = [], extra = [];
+                const types = { ph: 'phys', f: 'fire', co: 'cold', l: 'lightning', c: 'cold' };
+                for (const value of values) {
+                    if (types[value])
+                        ids.push('build_' + types[value] + '_add', 'build_' + types[value] + '_attack_add');
+                    if (!types[value] || value === 'c')
+                        extra.push(fallback('\\d ' + (value === 'c' ? 'ch' : value) + '.+da', '未登録のダメージ種類です'));
+                }
+                return [ids.length ? fromItems(pattern, ids) : '', ...extra].filter(Boolean).join('|');
+            }
+        }
+        catch (error) {
+            return unknown(pattern, error.message);
+        }
+        const missing = { 'ell.*ge$': 'スペルダメージ', 'd rari': '発見アイテムのレアリティ増加', '\\d.+mana': '最大マナ', '^\\+.*ills$': '種類を問わないスキルレベル' };
+        return fallback(pattern, missing[pattern] ? missing[pattern] + 'の変換ルールは未登録です' : undefined);
+    };
+    const output = [];
+    try {
+        for (const term of tokenizeRegexSearch(input)) {
+            const value = translate(term.body);
+            const translated = formatTranslatedSearchTerm(term, value);
+            if (translated)
+                output.push(translated);
+        }
+    }
+    catch (error) {
+        details.push({ pattern: input, label: error.message, method: '入力確認', unsupported: true });
+        output.length = 0;
+    }
+    return { output: output.join(' '), details };
+}
+function convertPoe2VendorRegex() {
+    const input = getElement('engRegexInput').value;
+    if (getConvertTarget() === 'waystone' && /(?:^|["|(])s: /.test(input)) {
+        const option = document.querySelector('input[name="convertTarget"][value="vendor"]');
+        if (option) {
+            option.checked = true;
+            onConvertTargetChange();
+        }
+    }
+    if (getConvertTarget() !== 'vendor')
+        return false;
+    renderRegexTranslation(translatePoe2VendorSearch(input));
+    return true;
+}
+window.convertPoe2VendorRegex = convertPoe2VendorRegex;
+// These are the meanings of PoERe's vendor choices, not translations.
+// The Japanese text always comes from the item translator's game-text database.
+const VENDOR_MOD_TEMPLATE_CHOICES = {
+    'ell.*ge$': ['{0}% increased Spell Damage'],
+    'd rari': ['{0}% increased Rarity of Items found'],
+    '\\d.+mana': ['{0} to maximum Mana'],
+    '\\d ch.+da': ['Adds {0} to {1} Chaos Damage', 'Adds {0} to {1} Chaos Damage to Attack', 'Adds # to # Chaos Damage to Attacks'],
+};
+function vendorModTemplateRegex(text) {
+    const escape = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    return '^' + text.split(/(\{\d+\}|#)/g)
+        .map(part => /^(?:\{\d+\}|#)$/.test(part) ? '[+-]?[\\d.]+' : escape(part)).join('') + '$';
+}
+function findVendorModFallback(pattern) {
+    const rows = window.JpPoe2Utils?.getStatTranslations?.();
+    if (!rows)
+        return { label: '装備変換Modデータを読み込めませんでした' };
+    if (pattern.length > 200 || /\d/.test(pattern))
+        return { label: '数値指定・長い条件は自動変換できません。数値条件を保持するルールが必要です' };
+    // Avoid expensive nested repetitions and features not used by vendor snippets.
+    if (/\\[1-9]|\(\?|\)[*+{]/.test(pattern))
+        return { label: 'この複雑な表現は装備変換Modデータでの照合に未対応です' };
+    let regex;
+    try {
+        regex = new RegExp(pattern, 'im');
+    }
+    catch {
+        return { label: '正規表現の書式を確認してください' };
+    }
+    if (regex.test(''))
+        return { label: '空文字にも一致するため、対応Modを絞り込めません' };
+    const templates = VENDOR_MOD_TEMPLATE_CHOICES[pattern];
+    const matches = new Map();
+    for (const row of rows) {
+        if (row.refs || !row.en || !/[\u3040-\u30ff\u3400-\u9fff]/.test(row.ja) || /[\r\n]|\\n/.test(row.ja + row.en))
+            continue;
+        const matched = templates ? templates.includes(row.en) : ['1', '10', '123'].some(number => regex.test(row.en.replace(/\{\d+\}|#/g, number)));
+        if (!matched)
+            continue;
+        // Do not generalize fixed numbers embedded in the text into wildcards.
+        const output = vendorModTemplateRegex(row.ja);
+        matches.set(output, row.ja);
+    }
+    if (!matches.size)
+        return { label: '装備変換Modデータにも対応する日本語が見つかりません' };
+    const labels = [...matches.values()];
+    if (matches.size > 8)
+        return { label: `装備変換Modデータで${matches.size}候補に一致しました。条件を絞ってください。候補例: ${labels.slice(0, 3).join(' / ')}` };
+    const output = [...matches.keys()].join('|');
+    if (output.length > 500)
+        return { label: `装備変換Modデータに${matches.size}候補ありますが、出力が長いため条件を絞ってください。候補例: ${labels.slice(0, 3).join(' / ')}` };
+    return { output, label: labels.join(' / ') };
+}
 let isDragging = false;
 let dragStartIndex = -1;
 let dragEndIndex = -1;
@@ -4968,14 +5375,14 @@ function createDetailedView(profile, type) {
             .map(([key]) => key);
         if (enabledExcludeWeapons.length > 0) {
             const excludeNames = enabledExcludeWeapons.map(key => typeof window.getWeaponLabel === 'function' ? window.getWeaponLabel(key) : key);
-            container.appendChild(createDetailRow('NG武器ベース（除外）', excludeNames.join(', ')));
+            container.appendChild(createDetailRow('NG装備ベース（除外）', excludeNames.join(', ')));
         }
         const enabledWeapons = Object.entries(settings.weapon || {})
             .filter(([, value]) => value)
             .map(([key]) => key);
         if (enabledWeapons.length > 0) {
             const weaponNames = enabledWeapons.map(key => typeof window.getWeaponLabel === 'function' ? window.getWeaponLabel(key) : key);
-            container.appendChild(createDetailRow('武器ベース', weaponNames.join(', ')));
+            container.appendChild(createDetailRow('装備ベース', weaponNames.join(', ')));
         }
     }
     else if (type === 'tablet') {

@@ -99,6 +99,7 @@ interface VendorSettings {
 }
 
 interface ItemTranslationEngine {
+  getStatTranslations?(): ReadonlyArray<{readonly ja: string; readonly en: string; readonly id?: string; readonly refs?: Record<string, string>}>;
   translateItemTextAuto(text: string): { result: string; direction: 'ja2en' | 'en2ja' };
 }
 

@@ -317,9 +317,9 @@
             <div class="card">
                 <h2 class="section-header" data-lang-support="ja">英語Regex変換</h2>
                 <p style="color: var(--text-secondary); margin-bottom: 20px;">
-                    英語のMod Regexを日本語Regexに変換します。<br>
-                    対象（ウェイストーン / 石板）を選んでから変換・適用してください。<br>
-                    テスト中なので、反応しないものや反応しすぎるものがあるかもしれません。
+                    英語のRegexを日本語Regexに変換します。<br>
+                    ACTベンダーはPoEReの表現に対応しています。装備クラス（s: ）を含む入力は自動で対象を切り替えます。<br>
+                    対応表にない条件は装備変換のModデータで照合します。未対応・候補が多すぎる条件は結果の下に表示します。コピー前に内容を確認してください。
                 </p>
 
                 <div class="input-group" style="align-items: center; gap: 16px;">
@@ -332,6 +332,10 @@
                         <input type="radio" name="convertTarget" value="tablet" onchange="onConvertTargetChange()">
                         石板
                     </label>
+                    <label style="display: flex; align-items: center; gap: 6px; cursor: pointer;">
+                        <input type="radio" name="convertTarget" value="vendor" onchange="onConvertTargetChange()">
+                        ACTベンダー
+                    </label>
                 </div>
 
                 <div class="input-group">
@@ -340,13 +344,13 @@
                 </div>
 
                 <div class="input-group" style="margin-top: 16px;">
-                    <button id="applyConvertedBtn" onclick="applyConvertedMods()">ウェイストーンに適用</button>
+                    <button id="applyConvertedBtn" onclick="applyConvertedMods()" disabled>ウェイストーンに適用</button>
                 </div>
 
                 <div class="output-area" id="jpRegexOutput"></div>
                 <button onclick="copyJpRegex()">コピー</button>
 
-                <h3 style="margin-top: 24px; margin-bottom: 12px;">Mod一覧</h3>
+                <h3 style="margin-top: 24px; margin-bottom: 12px;">変換内容・未対応の条件</h3>
                 <ul id="detailsList" style="list-style-position: inside;"></ul>
             </div>
         </div>
@@ -445,7 +449,7 @@
         <!-- ベンダーRegexタブ -->
         <div class="tab-content" id="vendorContent">
             <div class="card">
-                <h2 class="section-header" data-lang-support="ja">ベンダー(ACT用) Regex ※テスト版</h2>
+                <h2 class="section-header" data-lang-support="ja en">ベンダー(ACT用) Regex ※テスト版</h2>
                 <div class="input-group">
                     <input class="large-input" id="vendorProfileName" placeholder="プロファイル名を入力してください。" type="text"/>
                     <button onclick="saveVendorProfile()">保存</button>

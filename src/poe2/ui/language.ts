@@ -14,6 +14,7 @@ function setLanguage(lang: string) {
     if (typeof updateTabletModList === 'function') updateTabletModList();
     if (typeof updateTabletCombinedRegex === 'function') updateTabletCombinedRegex();
     if (typeof refreshPoe2AffixLanguage === 'function') refreshPoe2AffixLanguage();
+    if (typeof vendorInitialized !== 'undefined' && vendorInitialized) updateVendorRegex();
     // 保存済み一覧が表示中なら再描画
     const savedContent = getElement('savedContent');
     if (savedContent && savedContent.style.display !== 'none') {

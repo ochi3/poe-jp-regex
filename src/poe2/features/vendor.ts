@@ -11,6 +11,16 @@ function toWeaponRegexPart(label) {
 
 const WEAPON_GROUPS = [
   {
+    name: '防具',
+    items: [
+      { key: 'helmet', label: '兜', regex: ': 兜' },
+      { key: 'bodyArmour', label: '鎧', regex: ': 鎧' },
+      { key: 'gloves', label: '手袋', regex: ': 手袋' },
+      { key: 'boots', label: '靴', regex: ': 靴' },
+      { key: 'shield', label: '盾', regex: ': 盾' },
+    ]
+  },
+  {
     name: '片手武器',
     items: [
       // { key: 'claw', label: '鉤爪', regex: ': 鉤爪' },
@@ -170,10 +180,40 @@ const VENDOR_COLUMNS = [
   { className: 'vendor-weapon-column', groupNames: ['武器', 'NG武器'] }
 ];
 
+// Reference: veiset/poe.re, poe2/src/pages/vendor/VendorResult.ts (2026-12-07).
+// Keep our separate increased / added / added-to-attacks choices distinct.
+const VENDOR_ENGLISH_REGEX: Record<string, string> = {
+  prop_quality: 'y: \\+', prop_sockets: 'ts: S',
+  speed_attack: 'ck spe', speed_cast: 'st spe',
+  move_all: '\\d+% i.+mov',
+  ...Object.fromEntries(MOVEMENT_SPEED_PCTS.map(pct => [`move_${pct}`, `${pct}% i.+mov`])),
+  common_str: 'o (all a|str)', common_dex: 'o (all a|d)', common_int: 'o (all a|int)',
+  common_all_attributes: 'o all a', common_max_life: '\\d.+m life',
+  common_resist: 'resist', common_spirit: 'o sp',
+  rarity_normal: 'y: n', rarity_magic: 'y: m', rarity_rare: 'y: r',
+  build_phys_pct: '% i.+ph.+da', build_fire_pct: '% i.+f.+da',
+  build_cold_pct: '% i.+co.+da', build_lightning_pct: '% i.+l.+da',
+  build_phys_add: '\\d ph.+ge$', build_fire_add: '\\d f.+ge$',
+  build_cold_add: '\\d co.+ge$', build_lightning_add: '\\d l.+ge$',
+  build_phys_attack_add: '\\d ph.+to att', build_fire_attack_add: '\\d f.+to att',
+  build_cold_attack_add: '\\d co.+to att', build_lightning_attack_add: '\\d l.+to att',
+  build_melee_level: '^\\+.*ee skills$', build_projectile_level: '^\\+.*ile skills$',
+  build_spell_level: '^\\+.*all sp.*ls$', build_fire_spell: '^\\+.*re sp.*ls$',
+  build_cold_spell: '^\\+.*ld sp.*ls$', build_lightning_spell: '^\\+.*ng sp.*ls$',
+  build_chaos_spell: '^\\+.*os sp.*ls$', build_physical_spell: '^\\+.*al sp.*ls$',
+  build_minion_skill: '^\\+.*ion skills$',
+};
+const VENDOR_ENGLISH_WEAPONS: Record<string, string> = {
+  helmet: 'he', bodyArmour: 'bod', gloves: 'gl', boots: 'boo', shield: 'sh',
+  wand: 'wa', oneHandMace: 'on', sceptre: 'sc', spear: 'spe', bow: 'bow', staff: 'st',
+  twoHandMace: 'tw', quarterstaff: 'qua', crossbow: 'cr', talisman: 'tali',
+  quiver: 'qui', buckler: 'bu', focus: 'fo',
+};
+
 const vendorItemMap = {};
 VENDOR_GROUPS.forEach(group => {
   group.items.forEach(item => {
-    vendorItemMap[item.id] = { ...item, group: group.name };
+    vendorItemMap[item.id] = { ...item, group: group.name, engRegex: VENDOR_ENGLISH_REGEX[item.id] };
   });
 });
 
@@ -246,6 +286,23 @@ const VENDOR_REGEX_MERGE_CONFIG = [
   },
 ];
 
+const VENDOR_ENGLISH_REGEX_MERGE_CONFIG = [
+  {prefixLiteral: 'o ', suffix: '',
+    items: {common_str: 'str', common_dex: 'd', common_int: 'int', common_all_attributes: 'all a', common_spirit: 'sp'},
+    alwaysIncludePrefixes: ['all a'], alwaysIncludeWhenAny: ['common_str', 'common_dex', 'common_int']},
+  {prefixLiteral: '% i.+', suffix: '.+da',
+    items: {build_phys_pct: 'ph', build_fire_pct: 'f', build_cold_pct: 'co', build_lightning_pct: 'l'}},
+  {prefixLiteral: '\\d ', suffix: '.+ge$',
+    items: {build_phys_add: 'ph', build_fire_add: 'f', build_cold_add: 'co', build_lightning_add: 'l'}},
+  {prefixLiteral: '\\d ', suffix: '.+to att',
+    items: {build_phys_attack_add: 'ph', build_fire_attack_add: 'f', build_cold_attack_add: 'co', build_lightning_attack_add: 'l'}},
+  {prefixLiteral: '^\\+.*', suffix: ' sp.*ls$',
+    items: {build_fire_spell: 're', build_cold_spell: 'ld', build_lightning_spell: 'ng', build_chaos_spell: 'os', build_physical_spell: 'al'}},
+  {prefixLiteral: '^\\+.*', suffix: ' skills$', items: {build_melee_level: 'ee', build_projectile_level: 'ile'}},
+  {suffix: '% i.+mov', items: Object.fromEntries(MOVEMENT_SPEED_PCTS.map(pct => [`move_${pct}`, String(pct)]))},
+  {prefixLiteral: 'y: ', suffix: '', items: {rarity_normal: 'n', rarity_magic: 'm', rarity_rare: 'r'}},
+];
+
 function sortAlternationPrefixes(prefixes) {
   return [...prefixes].sort((a, b) => b.length - a.length);
 }
@@ -272,15 +329,23 @@ function applyAlwaysIncludePrefixes(activePrefixes, mergeConfig, selectedIds) {
   return merged;
 }
 
-function buildOptimizedVendorRegexParts(settings = vendorSettings) {
+function buildOptimizedVendorRegexParts(settings = vendorSettings, language = currentLanguage) {
   const selectedItems = getSelectedItems(settings);
   const selectedIds = new Set(selectedItems.map(item => item.id));
   const usedIds = new Set<string>();
   const parts = [];
 
-  VENDOR_REGEX_MERGE_CONFIG.forEach(mergeConfig => {
+  if (language === 'en') {
+    const movementIds = MOVEMENT_SPEED_PCTS.map(pct => `move_${pct}`);
+    if (selectedIds.has('move_all') || movementIds.every(id => selectedIds.has(id))) {
+      parts.push(VENDOR_ENGLISH_REGEX.move_all);
+      ['move_all', ...movementIds].forEach(id => usedIds.add(id));
+    }
+  }
+  const mergeConfigs = language === 'en' ? VENDOR_ENGLISH_REGEX_MERGE_CONFIG : VENDOR_REGEX_MERGE_CONFIG;
+  mergeConfigs.forEach(mergeConfig => {
     let activePrefixes = Object.entries(mergeConfig.items)
-      .filter(([id]) => selectedIds.has(id))
+      .filter(([id]) => selectedIds.has(id) && !usedIds.has(id))
       .map(([, prefix]) => prefix);
 
     if (activePrefixes.length >= 2) {
@@ -294,14 +359,18 @@ function buildOptimizedVendorRegexParts(settings = vendorSettings) {
 
   selectedItems.forEach(item => {
     if (!usedIds.has(item.id)) {
-      parts.push(getItemRegexPart(item));
+      parts.push(getItemRegexPart(item, language));
     }
   });
 
   return parts;
 }
 
-function getItemRegexPart(item) {
+function getItemRegexPart(item, language = currentLanguage) {
+  if (language === 'en') {
+    if (!item.engRegex) throw new Error('英語Regexが未設定です: ' + item.id);
+    return item.engRegex;
+  }
   return item.regex ?? labelToRegexPart(item.label);
 }
 
@@ -313,27 +382,32 @@ function getSelectedItems(settings = vendorSettings) {
     .filter(Boolean);
 }
 
+function buildVendorWeaponRegex(selected: Record<string, boolean> = {}) {
+  const english = currentLanguage === 'en';
+  const names = [...new Set(Object.entries(selected)
+    .filter(([key, value]) => value && weaponMapping[key])
+    .map(([key]) => english ? VENDOR_ENGLISH_WEAPONS[key] : weaponMapping[key].replace(/^: /, '')))];
+  if (names.some(name => !name)) throw new Error('装備の英語Regexが未設定です。');
+  if (names.length === 0) return '';
+  const prefix = english ? 's: ' : ': ';
+  return prefix + (names.length === 1 ? names[0] : `(${names.join('|')})`);
+}
+
 function generateVendorRegex() {
   const settings = vendorSettings;
   const parts = buildOptimizedVendorRegexParts(settings);
 
-  const weapons = [];
-  Object.entries(settings.weapon || {}).forEach(([key, value]) => {
-    if (value && weaponMapping[key]) weapons.push(weaponMapping[key]);
-  });
-  if (weapons.length > 0) parts.push(weapons.join('|'));
+  const weapons = buildVendorWeaponRegex(settings.weapon);
+  if (weapons) parts.push(weapons);
 
   const mainRegex = parts.join('|');
-  const excludeWeapons = [];
-  Object.entries(settings.excludeWeapons || {}).forEach(([key, value]) => {
-    if (value && weaponMapping[key]) excludeWeapons.push(weaponMapping[key]);
-  });
+  const excludeWeapons = buildVendorWeaponRegex(settings.excludeWeapons);
 
-  if (mainRegex && excludeWeapons.length > 0) {
-    return `"${mainRegex}" "!.*(?:${excludeWeapons.join('|')})"`;
+  if (mainRegex && excludeWeapons) {
+    return `"${mainRegex}" "!.*(?:${excludeWeapons})"`;
   }
   if (mainRegex) return `"${mainRegex}"`;
-  if (excludeWeapons.length > 0) return `"!.*(?:${excludeWeapons.join('|')})"`;
+  if (excludeWeapons) return `"!.*(?:${excludeWeapons})"`;
   return '';
 }
 
@@ -529,12 +603,12 @@ function buildCategorySection(groupName, isFirstInColumn) {
     section.className = 'vendor-weapon-section';
 
     const title = document.createElement('h3');
-    title.textContent = '武器ベース';
+    title.textContent = '装備ベース';
     title.style.cssText = 'color: var(--accent-primary); border-bottom: 2px solid var(--accent-primary);';
     section.appendChild(title);
 
     const note = document.createElement('p');
-    note.textContent = '選択した武器タイプは、ソケットやリンクに関係なく常にハイライトされます';
+    note.textContent = '選択した装備タイプは、ソケットやリンクに関係なく常にハイライトされます';
     note.style.cssText = 'color: #FCA5A5;';
     section.appendChild(note);
 
@@ -547,13 +621,13 @@ function buildCategorySection(groupName, isFirstInColumn) {
     section.className = 'vendor-weapon-section';
 
     const title = document.createElement('h3');
-    title.textContent = 'NG武器ベース（除外）';
+    title.textContent = 'NG装備ベース（除外）';
     title.className = 'vendor-ng-title';
     title.style.cssText = 'color: #FCA5A5; border-bottom: 2px solid #FCA5A5;';
     section.appendChild(title);
 
     const note = document.createElement('p');
-    note.textContent = '選択した武器タイプを除外します（これらの武器はハイライトされません）';
+    note.textContent = '選択した装備タイプを除外します（これらの装備はハイライトされません）';
     note.style.cssText = 'color: #FCA5A5;';
     section.appendChild(note);
 
