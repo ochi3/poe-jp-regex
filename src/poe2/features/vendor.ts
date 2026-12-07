@@ -126,9 +126,9 @@ const VENDOR_GROUPS = [
   {
     name: 'レアリティ',
     items: [
-      { id: 'rarity_normal', label: 'ノーマル', regex: 'ル$' },
-      { id: 'rarity_magic', label: 'マジック', regex: 'ク$' },
-      { id: 'rarity_rare', label: 'レア', regex: 'ア$' },
+      { id: 'rarity_normal', label: 'ノーマル', regex: 'マル$' },
+      { id: 'rarity_magic', label: 'マジック', regex: 'ック$' },
+      { id: 'rarity_rare', label: 'レア', regex: 'レア$' },
     ]
   },
   {
