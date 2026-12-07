@@ -9,8 +9,8 @@
         "updatedAt": "2026-12-01T03:44:17.433Z"
       },
       "prices": {
-        "fingerprint": "c548a350dfdb35cd5061d69d091bd2a8b8169ab1c5efeb17288279e2846ec4df",
-        "updatedAt": "2026-12-06T22:33:10.514Z"
+        "fingerprint": "8b8ff81cc21d3c9183378cc83f7428d1beb441dd254181f2d51a8fbc68a2fe7b",
+        "updatedAt": "2026-12-07T05:38:31.377Z"
       },
       "categories": {
         "map": {
@@ -47,8 +47,8 @@
             "updatedAt": "2026-10-30T00:36:25.893Z"
           },
           "prices": {
-            "fingerprint": "4fcf6cdb65eadc26c2825b2ab7ea1015bf6e954fac85d83fec97865b8939d5f7",
-            "updatedAt": "2026-12-06T22:33:10.514Z"
+            "fingerprint": "a771b3a608313b1da542218b4196ea4b283a4ed6691168de14f5e4fdd039d013",
+            "updatedAt": "2026-12-07T05:38:31.377Z"
           }
         },
         "scarab": {
@@ -67,8 +67,8 @@
             "updatedAt": "2026-10-30T00:36:25.893Z"
           },
           "prices": {
-            "fingerprint": "83e2d415073d30456a22229746f85cd079762c56875a3050c59ab217c8ba686a",
-            "updatedAt": "2026-12-06T22:33:10.514Z"
+            "fingerprint": "5630d790a7babdf9620d7bdbeda56ae65d1cd81b516da586da7b08560a42c99b",
+            "updatedAt": "2026-12-07T05:38:31.377Z"
           }
         },
         "tattoo": {
@@ -77,8 +77,8 @@
             "updatedAt": "2026-10-30T00:36:25.893Z"
           },
           "prices": {
-            "fingerprint": "fe779e5e1d6bef03360536a8d33846dea8b5eb971f5ce13a1d623796e7b71c1e",
-            "updatedAt": "2026-12-06T22:33:10.514Z"
+            "fingerprint": "5899a7ecc93eab5ed7cb6fd816a5165df636cdfd4311b8ad3696e377f3f39cc5",
+            "updatedAt": "2026-12-07T05:38:31.377Z"
           }
         },
         "runegraft": {
@@ -87,8 +87,8 @@
             "updatedAt": "2026-10-30T00:36:25.893Z"
           },
           "prices": {
-            "fingerprint": "f3a206c367fbfa62c54eded597854392d5afb05e567353dfa6e7e9fa0551baaa",
-            "updatedAt": "2026-12-06T22:33:10.514Z"
+            "fingerprint": "05552ec5f79f2b74d6b998d49f944ea49765b1464b6bb5bd7d26d253df484714",
+            "updatedAt": "2026-12-07T05:38:31.377Z"
           }
         },
         "vendor": {
@@ -100,8 +100,8 @@
         },
         "itemtrans": {
           "mods": {
-            "fingerprint": "c93642998a7a54fa713d9e543f1cc4ee3d257661942cc33a3b1bbd56c4bda14b",
-            "updatedAt": "2026-12-07T04:18:40.561Z"
+            "fingerprint": "96aebbccbe60f20d55cbe4f3b39039816f62295e6ed9d7e5cc9847d02c30f268",
+            "updatedAt": "2026-12-07T05:38:31.377Z"
           },
           "prices": null
         },
