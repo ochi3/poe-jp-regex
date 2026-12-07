@@ -119,9 +119,16 @@ const VENDOR_GROUPS = [
       { id: 'common_int', label: '知性', regex: '知性 +' },
       { id: 'common_all_attributes', label: '全ての能力値 ', regex: '能力値 +' },
       { id: 'common_max_life', label: '最大ライフ', regex: '大ライ' },
-      { id: 'common_item_rarity', label: 'アイテムレアリティ', regex: POE2_ITEM_RARITY_REGEX.ja },
       { id: 'common_resist', label: '耐性', regex: '耐性' },
       { id: 'common_spirit', label: 'スピリット', regex: 'リット +' },
+    ]
+  },
+  {
+    name: 'レアリティ',
+    items: [
+      { id: 'rarity_normal', label: 'ノーマル', regex: 'ル$' },
+      { id: 'rarity_magic', label: 'マジック', regex: 'ク$' },
+      { id: 'rarity_rare', label: 'レア', regex: 'ア$' },
     ]
   },
   {
@@ -158,7 +165,7 @@ const VENDOR_GROUPS = [
 ];
 
 const VENDOR_COLUMNS = [
-  { className: 'half-width', groupNames: ['性質', 'スピード', '移動速度', '共通'] },
+  { className: 'half-width', groupNames: ['性質', 'スピード', '移動速度', '共通', 'レアリティ'] },
   { className: 'half-width', groupNames: ['ダメージMOD', 'ジェムレベル'] },
   { className: 'vendor-weapon-column', groupNames: ['武器', 'NG武器'] }
 ];

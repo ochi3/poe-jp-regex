@@ -1,5 +1,4 @@
 const POE2_REGEX_CHAR_LIMIT = 250;
-const POE2_ITEM_RARITY_REGEX = {ja: 'ムレア.*', en: 'm rar.*'};
 
 function getPoe2MapProfileSettings() {
   return {

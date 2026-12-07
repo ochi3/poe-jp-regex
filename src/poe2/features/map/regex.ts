@@ -281,7 +281,7 @@ function updateCombinedRegex() {
     }
 
     if (rarityValue) {
-        const rarityRegex = getFixedRangeRegex(rarityValue, POE2_ITEM_RARITY_REGEX[currentLanguage]);
+        const rarityRegex = getFixedRangeRegex(rarityValue, currentLanguage === 'ja' ? 'ムレア.*' : 'm rar.*');
         combinedResult += ` ${rarityRegex}`;
     }
 
