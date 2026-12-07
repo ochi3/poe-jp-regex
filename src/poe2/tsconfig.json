@@ -49,6 +49,7 @@
     "../../src/shared/features/item-translator.ts",
     "../../src/shared/features/profile-backup.ts",
     "../../src/poe2/features/selection-tools.ts",
+    "../../src/poe2/ui/regex-source.ts",
     "../../src/shared/ui/site-tools.ts"
   ]
 }

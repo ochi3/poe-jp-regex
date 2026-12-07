@@ -2366,6 +2366,7 @@ function getPoe2ConvertModList() {
 }
 window.getPoe2ConvertModList = getPoe2ConvertModList;
 function onConvertTargetChange() {
+    refreshRegexSourceLink();
     const target = getConvertTarget();
     const btn = getElement('applyConvertedBtn');
     if (btn) {
@@ -3212,6 +3213,7 @@ class Poe2AffixPage {
     async loadBase(restore) {
         this.closeModal();
         const base = this.el('.affix-base').value;
+        refreshRegexSourceLink();
         const profile = this.profileForBase(base);
         if (!profile)
             return;
@@ -6032,6 +6034,44 @@ function selectionPanels() {
         { outputId: 'tabletRegexOutput', choices: () => [...tabletCheckedMods].map(key => ({ kind: '選択', label: formatTabletModText(currentLanguage === 'ja' ? tabletModList[key]?.mod : tabletModList[key]?.engMod, tabletModList[key]?.value) || key, remove: () => { tabletCheckedMods.delete(key); saveTabletState(); updateTabletModList(); updateTabletCombinedRegex(); } })) },
     ];
 }
+function getPageRegexSource(tab) {
+    if (tab === 'mapContent')
+        return { path: 'data/poe2/map-mods.json' };
+    if (tab === 'tabletContent')
+        return { path: 'data/poe2/tablet-mods.json' };
+    if (tab === 'itemContent' || tab === 'relicContent') {
+        const type = tab === 'itemContent' ? 'item' : 'relic';
+        const page = poe2AffixPages.get(type);
+        const selected = page?.el('.affix-base')?.value;
+        const path = page?.index && page.profileForBase(selected)?.file;
+        return { path: path || `data/poe2/${type === 'item' ? 'items' : 'relics'}`, folder: !path };
+    }
+    if (tab === 'transContent') {
+        const target = getConvertTarget();
+        if (target === 'vendor')
+            return { path: 'src/poe2/features/vendor-conversion.ts', code: true };
+        return { path: `data/poe2/${target === 'tablet' ? 'tablet' : 'map'}-mods.json` };
+    }
+    if (tab === 'vendorContent')
+        return { path: 'src/poe2/features/vendor.ts', code: true };
+    if (tab === 'itemTransContent')
+        return { path: 'assets/vendor/jp-poe2-utils-translator.js', code: true };
+}
+function refreshRegexSourceLink() {
+    const link = document.getElementById('regexSourceLink');
+    if (!link)
+        return;
+    const tab = link.closest('.tab-content')?.id;
+    const source = tab && getPageRegexSource(tab);
+    link.hidden = !source;
+    if (!source) {
+        link.removeAttribute('href');
+        return;
+    }
+    link.href = 'https://github.com/ochi3/poe-jp-regex/' + (source.folder ? 'tree' : 'blob') + '/main/' + source.path.split('/').map(encodeURIComponent).join('/');
+    link.setAttribute('aria-label', source.code ? 'Regexの処理をGitHubで開く（新しいタブ）' : 'RegexデータをGitHubで開く（新しいタブ）');
+    link.title = `表示中のページの${source.code ? '処理' : 'データ'}をGitHubで確認・修正: ${source.path}`;
+}
 function toolsElement(tag, text = '', className = '') {
     const element = document.createElement(tag);
     element.textContent = text;
@@ -6231,6 +6271,7 @@ function positionSiteUtilities(tabId) {
             card.prepend(header);
     }
     header.append(tools);
+    refreshRegexSourceLink();
     renderDataStatus();
 }
 function initSiteTools() {
@@ -6240,12 +6281,28 @@ function initSiteTools() {
     const tools = toolsElement('div', '', 'site-utilities');
     tools.id = 'siteUtilities';
     mountDataStatus(tools);
+    const source = toolsElement('a', '', 'regex-source-link');
+    source.id = 'regexSourceLink';
+    source.target = '_blank';
+    source.rel = 'noopener noreferrer';
+    source.hidden = true;
+    tools.append(source);
+    const icon = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    icon.setAttribute('viewBox', '0 0 16 16');
+    icon.setAttribute('aria-hidden', 'true');
+    icon.setAttribute('focusable', 'false');
+    const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+    path.setAttribute('fill', 'currentColor');
+    path.setAttribute('d', 'M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.65 7.65 0 0 1 8 3.86c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z');
+    icon.append(path);
+    source.append(icon);
     const language = document.getElementById('globalLangToggleContainer');
     if (language) {
         language.removeAttribute('style');
         tools.append(language);
     }
     area.prepend(tools);
+    area.addEventListener('change', refreshRegexSourceLink);
     positionSiteUtilities();
     mountProfileBackup();
     mountSelectedConditions();

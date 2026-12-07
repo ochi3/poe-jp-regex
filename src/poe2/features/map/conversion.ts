@@ -12,6 +12,7 @@ function getPoe2ConvertModList() {
 window.getPoe2ConvertModList = getPoe2ConvertModList;
 
 function onConvertTargetChange() {
+    refreshRegexSourceLink();
     const target = getConvertTarget();
     const btn = getElement('applyConvertedBtn');
     if (btn) {

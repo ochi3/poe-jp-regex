@@ -130,6 +130,7 @@ class Poe2AffixPage {
   async loadBase(restore?:string[]){
     this.closeModal();
     const base=this.el<HTMLSelectElement>('.affix-base').value;
+    refreshRegexSourceLink();
     const profile=this.profileForBase(base);if(!profile)return;
     this.base=base;
     if(this.profileId===profile.id){this.updateOutput();return;}

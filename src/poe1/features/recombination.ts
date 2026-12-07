@@ -279,7 +279,9 @@ async function loadItemMods() {
     return;
   }
   
-  const selected = itemTypeSelect.value;if(!selected)return;
+  const selected = itemTypeSelect.value;
+  refreshRegexSourceLink();
+  if(!selected)return;
   const base=getItemBaseOption(selected),itemType=base?.itemType||selected;
   const displayName=getItemBaseDisplayName(selected);
   const fileName = base?.file||itemFileMapping[itemType] || `${itemType}_item_mods.json`;

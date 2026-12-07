@@ -1850,7 +1850,12 @@ button.btn-secondary-highlight:hover {
 }
 .main-card-heading { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; padding-bottom: 8px; border-bottom: 2px solid var(--accent-primary); }
 .main-card-heading > .section-header { margin: 0; padding-bottom: 0; border-bottom: 0; }
-.site-utilities { margin-left: auto; max-width: 100%; display: flex; align-items: center; justify-content: flex-end; gap: 16px; }
+.site-utilities { margin-left: auto; max-width: 100%; display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px 16px; }
+.regex-source-link { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; width: 28px; height: 28px; border-radius: 4px; color: var(--text-secondary); }
+.regex-source-link svg { width: 20px; height: 20px; }
+.regex-source-link:hover { color: var(--accent-primary); background: var(--bg-secondary); }
+.regex-source-link:focus-visible { outline: 2px solid var(--accent-primary); outline-offset: 2px; }
+.regex-source-link[hidden] { display: none; }
 #dataStatusTools { margin: 0; font-size: 12px; color: var(--text-secondary); overflow-wrap: anywhere; }
 #siteUtilities #globalLangToggleContainer { flex-shrink: 0; }
 .site-tools { border: 1px solid var(--border-color); border-radius: 6px; padding: 12px; margin: 12px 0; min-width: 0; }

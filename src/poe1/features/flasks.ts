@@ -44,6 +44,7 @@ async function loadFlaskMods() {
   }
   
   const flaskType = flaskTypeSelect.value;
+  refreshRegexSourceLink();
   
   try {
     statusElement.textContent = `${flaskType} フラスコModデータを読み込み中...`;
