@@ -1445,7 +1445,7 @@ function buildTradeUrl() {
 }
 let ModList = { ...mapModList };
 let currentLanguage = readLanguagePreference('poe2_poeLanguage');
-const CHANGELOG_VERSION = 'poe2-2026-10-13';
+const CHANGELOG_VERSION = 'poe2-2026-12-07';
 const CHANGELOG_STORAGE_KEY = 'poe2ChangelogSeenVersion';
 let checkedMods = new Map(); // キー -> 'ng' または 'wanted'
 function toggleLanguage() {
