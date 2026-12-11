@@ -413,13 +413,13 @@
       "TowerStoneCircleChance"
     ]
   },
-  "マップはランダムなモッドを追加で(##)個持つ": {
-    "mod": "マップはランダムなモッドを追加で(##)個持つ",
-    "engMod": "Map has (##) additional random Modifiers",
-    "value": "1-2",
+  "マップはランダムなモッドを追加で#個持つ": {
+    "mod": "マップはランダムなモッドを追加で#個持つ",
+    "engMod": "Map has # additional random Modifier",
+    "value": "1",
     "type": "Suffix",
-    "engRegex": "ndo",
-    "Regex": "ラン",
+    "engRegex": "dom M",
+    "Regex": "ムなモ",
     "groups": [
       "MapAdditionalModifier"
     ],
@@ -429,6 +429,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerMapAdditionalModifier"
+    ],
+    "legacyKeys": [
+      "マップはランダムなモッドを追加で(##)個持つ"
     ]
   },
   "ユニークモンスターはレアモッドを追加で#個持つ": {
@@ -611,13 +614,13 @@
       "TowerExpeditionExplosionPlacement"
     ]
   },
-  "マップでルーニックモンスターがドロップするエクスペディションログブックの数量が(##)%増加する": {
-    "mod": "マップでルーニックモンスターがドロップするエクスペディションログブックの数量が(##)%増加する",
+  "マップでルーニックモンスターのドロップするエクスペディションログブックの数量が(##)%増加する": {
+    "mod": "マップでルーニックモンスターのドロップするエクスペディションログブックの数量が(##)%増加する",
     "engMod": "(##)% increased Quantity of Expedition Logbooks dropped by Runic Monsters in Map",
     "value": "15-25",
     "type": "Suffix",
-    "engRegex": "ok",
-    "Regex": "ログブック",
+    "engRegex": "d by R",
+    "Regex": "ックの数",
     "groups": [
       "ExpeditionLogbookIncrease"
     ],
@@ -627,6 +630,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerExpeditionLogbookIncrease"
+    ],
+    "legacyKeys": [
+      "マップでルーニックモンスターがドロップするエクスペディションログブックの数量が(##)%増加する"
     ]
   },
   "マップのレア エクスペディションモンスターの数が(##)%増加する": {

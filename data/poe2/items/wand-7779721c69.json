@@ -1,0 +1,3270 @@
+{
+  "bases": [
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand2",
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand8"
+  ],
+  "mods": {
+    "prefix": {
+      "IncreasedMana": [
+        {
+          "key": "IncreasedMana1",
+          "name": "ベリルの",
+          "text": "最大マナ +(10-14)",
+          "engName": "Beryl",
+          "engText": "+(10-14) to maximum Mana",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 10,
+              "max": 14
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana2",
+          "name": "コバルトの",
+          "text": "最大マナ +(15-24)",
+          "engName": "Cobalt",
+          "engText": "+(15-24) to maximum Mana",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 6,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 15,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana3",
+          "name": "淡青な",
+          "text": "最大マナ +(25-34)",
+          "engName": "Azure",
+          "engText": "+(25-34) to maximum Mana",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 25,
+              "max": 34
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana4",
+          "name": "鴨の羽色の",
+          "text": "最大マナ +(35-54)",
+          "engName": "Teal",
+          "engText": "+(35-54) to maximum Mana",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 25,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 35,
+              "max": 54
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana5",
+          "name": "空色の",
+          "text": "最大マナ +(55-64)",
+          "engName": "Cerulean",
+          "engText": "+(55-64) to maximum Mana",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 55,
+              "max": 64
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana6",
+          "name": "アクア",
+          "text": "最大マナ +(65-79)",
+          "engName": "Aqua",
+          "engText": "+(65-79) to maximum Mana",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 38,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 65,
+              "max": 79
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana7",
+          "name": "オパール色の",
+          "text": "最大マナ +(80-89)",
+          "engName": "Opalescent",
+          "engText": "+(80-89) to maximum Mana",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 46,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 80,
+              "max": 89
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana8",
+          "name": "リンドウの",
+          "text": "最大マナ +(90-104)",
+          "engName": "Gentian",
+          "engText": "+(90-104) to maximum Mana",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 54,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 90,
+              "max": 104
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana9",
+          "name": "青鋼の",
+          "text": "最大マナ +(105-124)",
+          "engName": "Chalybeous",
+          "engText": "+(105-124) to maximum Mana",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 105,
+              "max": 124
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana10",
+          "name": "紺色をした",
+          "text": "最大マナ +(125-149)",
+          "engName": "Mazarine",
+          "engText": "+(125-149) to maximum Mana",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 65,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 125,
+              "max": 149
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana11",
+          "name": "青い",
+          "text": "最大マナ +(150-164)",
+          "engName": "Blue",
+          "engText": "+(150-164) to maximum Mana",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 70,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 150,
+              "max": 164
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        }
+      ],
+      "WeaponCasterDamagePrefix": [
+        {
+          "key": "MoreSpellDamageOnWeapon1",
+          "name": "弟子の",
+          "text": "スペルダメージが(20-23)%上昇する",
+          "engName": "Apprentice's",
+          "engText": "(20-23)% more Spell Damage",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "WeaponCasterDamagePrefix",
+          "stats": [
+            {
+              "id": "wand_mod_all_spell_damage_+%_final",
+              "min": 20,
+              "max": 23
+            }
+          ],
+          "groups": [
+            "WeaponCasterDamagePrefix"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "MoreSpellDamageOnWeapon2",
+          "name": "達人の",
+          "text": "スペルダメージが(24-26)%上昇する",
+          "engName": "Adept's",
+          "engText": "(24-26)% more Spell Damage",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 8,
+          "max_level": 100,
+          "weight": 1,
+          "family": "WeaponCasterDamagePrefix",
+          "stats": [
+            {
+              "id": "wand_mod_all_spell_damage_+%_final",
+              "min": 24,
+              "max": 26
+            }
+          ],
+          "groups": [
+            "WeaponCasterDamagePrefix"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "MoreSpellDamageOnWeapon3",
+          "name": "学者の",
+          "text": "スペルダメージが(27-31)%上昇する",
+          "engName": "Scholar's",
+          "engText": "(27-31)% more Spell Damage",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "WeaponCasterDamagePrefix",
+          "stats": [
+            {
+              "id": "wand_mod_all_spell_damage_+%_final",
+              "min": 27,
+              "max": 31
+            }
+          ],
+          "groups": [
+            "WeaponCasterDamagePrefix"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "MoreSpellDamageOnWeapon4",
+          "name": "教授の",
+          "text": "スペルダメージが(32-36)%上昇する",
+          "engName": "Professor's",
+          "engText": "(32-36)% more Spell Damage",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "WeaponCasterDamagePrefix",
+          "stats": [
+            {
+              "id": "wand_mod_all_spell_damage_+%_final",
+              "min": 32,
+              "max": 36
+            }
+          ],
+          "groups": [
+            "WeaponCasterDamagePrefix"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "MoreSpellDamageOnWeapon5",
+          "name": "オカルティストの",
+          "text": "スペルダメージが(37-41)%上昇する",
+          "engName": "Occultist's",
+          "engText": "(37-41)% more Spell Damage",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 46,
+          "max_level": 100,
+          "weight": 1,
+          "family": "WeaponCasterDamagePrefix",
+          "stats": [
+            {
+              "id": "wand_mod_all_spell_damage_+%_final",
+              "min": 37,
+              "max": 41
+            }
+          ],
+          "groups": [
+            "WeaponCasterDamagePrefix"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "MoreSpellDamageOnWeapon6",
+          "name": "呪術師の",
+          "text": "スペルダメージが(42-46)%上昇する",
+          "engName": "Incanter's",
+          "engText": "(42-46)% more Spell Damage",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "WeaponCasterDamagePrefix",
+          "stats": [
+            {
+              "id": "wand_mod_all_spell_damage_+%_final",
+              "min": 42,
+              "max": 46
+            }
+          ],
+          "groups": [
+            "WeaponCasterDamagePrefix"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "MoreSpellDamageOnWeapon7",
+          "name": "グリフの",
+          "text": "スペルダメージが(47-51)%上昇する",
+          "engName": "Glyphic",
+          "engText": "(47-51)% more Spell Damage",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 70,
+          "max_level": 100,
+          "weight": 1,
+          "family": "WeaponCasterDamagePrefix",
+          "stats": [
+            {
+              "id": "wand_mod_all_spell_damage_+%_final",
+              "min": 47,
+              "max": 51
+            }
+          ],
+          "groups": [
+            "WeaponCasterDamagePrefix"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "MoreSpellDamageOnWeapon8",
+          "name": "ルーンの",
+          "text": "スペルダメージが(52-57)%上昇する",
+          "engName": "Runic",
+          "engText": "(52-57)% more Spell Damage",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 80,
+          "max_level": 100,
+          "weight": 1,
+          "family": "WeaponCasterDamagePrefix",
+          "stats": [
+            {
+              "id": "wand_mod_all_spell_damage_+%_final",
+              "min": 52,
+              "max": 57
+            }
+          ],
+          "groups": [
+            "WeaponCasterDamagePrefix"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SpellDamageAndMana": [
+        {
+          "key": "MoreSpellDamageAndManaOnWeapon1",
+          "name": "術者の",
+          "text": "スペルダメージが(9-10)%上昇する\n最大マナ +(17-20)",
+          "engName": "Caster's",
+          "engText": "(9-10)% more Spell Damage\n+(17-20) to maximum Mana",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 2,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SpellDamageAndMana",
+          "stats": [
+            {
+              "id": "wand_mod_all_spell_damage_+%_final",
+              "min": 9,
+              "max": 10
+            },
+            {
+              "id": "base_maximum_mana",
+              "min": 17,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "SpellDamageAndMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "MoreSpellDamageAndManaOnWeapon2",
+          "name": "祈祷師の",
+          "text": "スペルダメージが(11-12)%上昇する\n最大マナ +(21-24)",
+          "engName": "Conjuror's",
+          "engText": "(11-12)% more Spell Damage\n+(21-24) to maximum Mana",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 11,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SpellDamageAndMana",
+          "stats": [
+            {
+              "id": "wand_mod_all_spell_damage_+%_final",
+              "min": 11,
+              "max": 12
+            },
+            {
+              "id": "base_maximum_mana",
+              "min": 21,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "SpellDamageAndMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "MoreSpellDamageAndManaOnWeapon3",
+          "name": "魔法使いの",
+          "text": "スペルダメージが(13-15)%上昇する\n最大マナ +(25-28)",
+          "engName": "Wizard's",
+          "engText": "(13-15)% more Spell Damage\n+(25-28) to maximum Mana",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 23,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SpellDamageAndMana",
+          "stats": [
+            {
+              "id": "wand_mod_all_spell_damage_+%_final",
+              "min": 13,
+              "max": 15
+            },
+            {
+              "id": "base_maximum_mana",
+              "min": 25,
+              "max": 28
+            }
+          ],
+          "groups": [
+            "SpellDamageAndMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "MoreSpellDamageAndManaOnWeapon4",
+          "name": "黒魔導師の",
+          "text": "スペルダメージが(16-18)%上昇する\n最大マナ +(29-33)",
+          "engName": "Warlock's",
+          "engText": "(16-18)% more Spell Damage\n+(29-33) to maximum Mana",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 38,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SpellDamageAndMana",
+          "stats": [
+            {
+              "id": "wand_mod_all_spell_damage_+%_final",
+              "min": 16,
+              "max": 18
+            },
+            {
+              "id": "base_maximum_mana",
+              "min": 29,
+              "max": 33
+            }
+          ],
+          "groups": [
+            "SpellDamageAndMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "MoreSpellDamageAndManaOnWeapon5",
+          "name": "魔道師の",
+          "text": "スペルダメージが(19-21)%上昇する\n最大マナ +(34-37)",
+          "engName": "Mage's",
+          "engText": "(19-21)% more Spell Damage\n+(34-37) to maximum Mana",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 46,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SpellDamageAndMana",
+          "stats": [
+            {
+              "id": "wand_mod_all_spell_damage_+%_final",
+              "min": 19,
+              "max": 21
+            },
+            {
+              "id": "base_maximum_mana",
+              "min": 34,
+              "max": 37
+            }
+          ],
+          "groups": [
+            "SpellDamageAndMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "MoreSpellDamageAndManaOnWeapon6",
+          "name": "大魔道師の",
+          "text": "スペルダメージが(22-24)%上昇する\n最大マナ +(38-41)",
+          "engName": "Archmage's",
+          "engText": "(22-24)% more Spell Damage\n+(38-41) to maximum Mana",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SpellDamageAndMana",
+          "stats": [
+            {
+              "id": "wand_mod_all_spell_damage_+%_final",
+              "min": 22,
+              "max": 24
+            },
+            {
+              "id": "base_maximum_mana",
+              "min": 38,
+              "max": 41
+            }
+          ],
+          "groups": [
+            "SpellDamageAndMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "MoreSpellDamageAndManaOnWeapon7",
+          "name": "リッチの",
+          "text": "スペルダメージが(25-28)%上昇する\n最大マナ +(42-45)",
+          "engName": "Lich's",
+          "engText": "(25-28)% more Spell Damage\n+(42-45) to maximum Mana",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 80,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SpellDamageAndMana",
+          "stats": [
+            {
+              "id": "wand_mod_all_spell_damage_+%_final",
+              "min": 25,
+              "max": 28
+            },
+            {
+              "id": "base_maximum_mana",
+              "min": 42,
+              "max": 45
+            }
+          ],
+          "groups": [
+            "SpellDamageAndMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "IncreaseSocketedGemLevel": [
+        {
+          "key": "GlobalPhysicalSpellGemsLevelWeaponPrefix1",
+          "name": "責め立てる",
+          "text": "全ての物理スペルスキルのレベル +1",
+          "engName": "Agonising",
+          "engText": "+1 to Level of all Physical Spell Skills",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 2,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreaseSocketedGemLevel",
+          "stats": [
+            {
+              "id": "physical_spell_skill_gem_level_+",
+              "min": 1,
+              "max": 1
+            }
+          ],
+          "groups": [
+            "IncreaseSocketedGemLevel"
+          ],
+          "adds_tags": [
+            "no_fire_spell_mods",
+            "no_cold_spell_mods",
+            "no_lightning_spell_mods",
+            "no_chaos_spell_mods"
+          ],
+          "implicit_tags": [
+            "physical",
+            "caster",
+            "gem"
+          ]
+        },
+        {
+          "key": "GlobalSpellGemsLevelWeaponPrefix1",
+          "name": "魔道師の",
+          "text": "全てのスペルスキルのレベル +1",
+          "engName": "Mage's",
+          "engText": "+1 to Level of all Spell Skills",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 5,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreaseSocketedGemLevel",
+          "stats": [
+            {
+              "id": "spell_skill_gem_level_+",
+              "min": 1,
+              "max": 1
+            }
+          ],
+          "groups": [
+            "IncreaseSocketedGemLevel"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster",
+            "gem"
+          ]
+        },
+        {
+          "key": "GlobalPhysicalSpellGemsLevelWeaponPrefix2",
+          "name": "拷問の",
+          "text": "全ての物理スペルスキルのレベル +2",
+          "engName": "Torturous",
+          "engText": "+2 to Level of all Physical Spell Skills",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 24,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreaseSocketedGemLevel",
+          "stats": [
+            {
+              "id": "physical_spell_skill_gem_level_+",
+              "min": 2,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "IncreaseSocketedGemLevel"
+          ],
+          "adds_tags": [
+            "no_fire_spell_mods",
+            "no_cold_spell_mods",
+            "no_lightning_spell_mods",
+            "no_chaos_spell_mods"
+          ],
+          "implicit_tags": [
+            "physical",
+            "caster",
+            "gem"
+          ]
+        },
+        {
+          "key": "GlobalSpellGemsLevelWeaponPrefix2",
+          "name": "エンチャンターの",
+          "text": "全てのスペルスキルのレベル +2",
+          "engName": "Enchanter's",
+          "engText": "+2 to Level of all Spell Skills",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 35,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreaseSocketedGemLevel",
+          "stats": [
+            {
+              "id": "spell_skill_gem_level_+",
+              "min": 2,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "IncreaseSocketedGemLevel"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster",
+            "gem"
+          ]
+        },
+        {
+          "key": "GlobalPhysicalSpellGemsLevelWeaponPrefix3",
+          "name": "苛む",
+          "text": "全ての物理スペルスキルのレベル +3",
+          "engName": "Tormenting",
+          "engText": "+3 to Level of all Physical Spell Skills",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 48,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreaseSocketedGemLevel",
+          "stats": [
+            {
+              "id": "physical_spell_skill_gem_level_+",
+              "min": 3,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "IncreaseSocketedGemLevel"
+          ],
+          "adds_tags": [
+            "no_fire_spell_mods",
+            "no_cold_spell_mods",
+            "no_lightning_spell_mods",
+            "no_chaos_spell_mods"
+          ],
+          "implicit_tags": [
+            "physical",
+            "caster",
+            "gem"
+          ]
+        },
+        {
+          "key": "GlobalSpellGemsLevelWeaponPrefix3",
+          "name": "妖術師の",
+          "text": "全てのスペルスキルのレベル +3",
+          "engName": "Sorceror's",
+          "engText": "+3 to Level of all Spell Skills",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreaseSocketedGemLevel",
+          "stats": [
+            {
+              "id": "spell_skill_gem_level_+",
+              "min": 3,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "IncreaseSocketedGemLevel"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster",
+            "gem"
+          ]
+        },
+        {
+          "key": "GlobalPhysicalSpellGemsLevelWeaponPrefix4",
+          "name": "荒廃させる",
+          "text": "全ての物理スペルスキルのレベル +4",
+          "engName": "Desolating",
+          "engText": "+4 to Level of all Physical Spell Skills",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreaseSocketedGemLevel",
+          "stats": [
+            {
+              "id": "physical_spell_skill_gem_level_+",
+              "min": 4,
+              "max": 4
+            }
+          ],
+          "groups": [
+            "IncreaseSocketedGemLevel"
+          ],
+          "adds_tags": [
+            "no_fire_spell_mods",
+            "no_cold_spell_mods",
+            "no_lightning_spell_mods",
+            "no_chaos_spell_mods"
+          ],
+          "implicit_tags": [
+            "physical",
+            "caster",
+            "gem"
+          ]
+        }
+      ],
+      "FireDamage": [
+        {
+          "key": "SpellDamageGainedAsFire1",
+          "name": "熱血な",
+          "text": "ダメージの(13-15)%を追加火ダメージとして獲得する",
+          "engName": "Fervent",
+          "engText": "Gain (13-15)% of Damage as Extra Fire Damage",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 5,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireDamage",
+          "stats": [
+            {
+              "id": "non_skill_base_all_damage_%_to_gain_as_fire",
+              "min": 13,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "FireDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire"
+          ]
+        },
+        {
+          "key": "SpellDamageGainedAsFire2",
+          "name": "熱烈な",
+          "text": "ダメージの(16-18)%を追加火ダメージとして獲得する",
+          "engName": "Ardent",
+          "engText": "Gain (16-18)% of Damage as Extra Fire Damage",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireDamage",
+          "stats": [
+            {
+              "id": "non_skill_base_all_damage_%_to_gain_as_fire",
+              "min": 16,
+              "max": 18
+            }
+          ],
+          "groups": [
+            "FireDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire"
+          ]
+        },
+        {
+          "key": "SpellDamageGainedAsFire3",
+          "name": "熱狂者の",
+          "text": "ダメージの(19-21)%を追加火ダメージとして獲得する",
+          "engName": "Fanatic's",
+          "engText": "Gain (19-21)% of Damage as Extra Fire Damage",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireDamage",
+          "stats": [
+            {
+              "id": "non_skill_base_all_damage_%_to_gain_as_fire",
+              "min": 19,
+              "max": 21
+            }
+          ],
+          "groups": [
+            "FireDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire"
+          ]
+        },
+        {
+          "key": "SpellDamageGainedAsFire4",
+          "name": "狂信者の",
+          "text": "ダメージの(22-24)%を追加火ダメージとして獲得する",
+          "engName": "Zealot's",
+          "engText": "Gain (22-24)% of Damage as Extra Fire Damage",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 46,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireDamage",
+          "stats": [
+            {
+              "id": "non_skill_base_all_damage_%_to_gain_as_fire",
+              "min": 22,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "FireDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire"
+          ]
+        },
+        {
+          "key": "SpellDamageGainedAsFire5",
+          "name": "業炎の",
+          "text": "ダメージの(25-27)%を追加火ダメージとして獲得する",
+          "engName": "Infernal",
+          "engText": "Gain (25-27)% of Damage as Extra Fire Damage",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireDamage",
+          "stats": [
+            {
+              "id": "non_skill_base_all_damage_%_to_gain_as_fire",
+              "min": 25,
+              "max": 27
+            }
+          ],
+          "groups": [
+            "FireDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire"
+          ]
+        },
+        {
+          "key": "SpellDamageGainedAsFire6",
+          "name": "炎縛の",
+          "text": "ダメージの(28-30)%を追加火ダメージとして獲得する",
+          "engName": "Flamebound",
+          "engText": "Gain (28-30)% of Damage as Extra Fire Damage",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 80,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireDamage",
+          "stats": [
+            {
+              "id": "non_skill_base_all_damage_%_to_gain_as_fire",
+              "min": 28,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "FireDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire"
+          ]
+        }
+      ],
+      "ColdDamage": [
+        {
+          "key": "SpellDamageGainedAsCold1",
+          "name": "悪意ある",
+          "text": "ダメージの(13-15)%を追加冷気ダメージとして獲得する",
+          "engName": "Malignant",
+          "engText": "Gain (13-15)% of Damage as Extra Cold Damage",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 5,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdDamage",
+          "stats": [
+            {
+              "id": "non_skill_base_all_damage_%_to_gain_as_cold",
+              "min": 13,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "ColdDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "cold"
+          ]
+        },
+        {
+          "key": "SpellDamageGainedAsCold2",
+          "name": "致命的な",
+          "text": "ダメージの(16-18)%を追加冷気ダメージとして獲得する",
+          "engName": "Pernicious",
+          "engText": "Gain (16-18)% of Damage as Extra Cold Damage",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdDamage",
+          "stats": [
+            {
+              "id": "non_skill_base_all_damage_%_to_gain_as_cold",
+              "min": 16,
+              "max": 18
+            }
+          ],
+          "groups": [
+            "ColdDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "cold"
+          ]
+        },
+        {
+          "key": "SpellDamageGainedAsCold3",
+          "name": "破壊する",
+          "text": "ダメージの(19-21)%を追加冷気ダメージとして獲得する",
+          "engName": "Destructive",
+          "engText": "Gain (19-21)% of Damage as Extra Cold Damage",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdDamage",
+          "stats": [
+            {
+              "id": "non_skill_base_all_damage_%_to_gain_as_cold",
+              "min": 19,
+              "max": 21
+            }
+          ],
+          "groups": [
+            "ColdDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "cold"
+          ]
+        },
+        {
+          "key": "SpellDamageGainedAsCold4",
+          "name": "害意ある",
+          "text": "ダメージの(22-24)%を追加冷気ダメージとして獲得する",
+          "engName": "Malicious",
+          "engText": "Gain (22-24)% of Damage as Extra Cold Damage",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 46,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdDamage",
+          "stats": [
+            {
+              "id": "non_skill_base_all_damage_%_to_gain_as_cold",
+              "min": 22,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "ColdDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "cold"
+          ]
+        },
+        {
+          "key": "SpellDamageGainedAsCold5",
+          "name": "非情な",
+          "text": "ダメージの(25-27)%を追加冷気ダメージとして獲得する",
+          "engName": "Ruthless",
+          "engText": "Gain (25-27)% of Damage as Extra Cold Damage",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdDamage",
+          "stats": [
+            {
+              "id": "non_skill_base_all_damage_%_to_gain_as_cold",
+              "min": 25,
+              "max": 27
+            }
+          ],
+          "groups": [
+            "ColdDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "cold"
+          ]
+        },
+        {
+          "key": "SpellDamageGainedAsCold6",
+          "name": "氷縛の",
+          "text": "ダメージの(28-30)%を追加冷気ダメージとして獲得する",
+          "engName": "Frostbound",
+          "engText": "Gain (28-30)% of Damage as Extra Cold Damage",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 80,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdDamage",
+          "stats": [
+            {
+              "id": "non_skill_base_all_damage_%_to_gain_as_cold",
+              "min": 28,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "ColdDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "cold"
+          ]
+        }
+      ],
+      "LightningDamage": [
+        {
+          "key": "SpellDamageGainedAsLightning1",
+          "name": "危険な",
+          "text": "ダメージの(13-15)%を追加雷ダメージとして獲得する",
+          "engName": "Deadly",
+          "engText": "Gain (13-15)% of Damage as Extra Lightning Damage",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 5,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningDamage",
+          "stats": [
+            {
+              "id": "non_skill_base_all_damage_%_to_gain_as_lightning",
+              "min": 13,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "LightningDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "lightning"
+          ]
+        },
+        {
+          "key": "SpellDamageGainedAsLightning2",
+          "name": "致命的な",
+          "text": "ダメージの(16-18)%を追加雷ダメージとして獲得する",
+          "engName": "Lethal",
+          "engText": "Gain (16-18)% of Damage as Extra Lightning Damage",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningDamage",
+          "stats": [
+            {
+              "id": "non_skill_base_all_damage_%_to_gain_as_lightning",
+              "min": 16,
+              "max": 18
+            }
+          ],
+          "groups": [
+            "LightningDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "lightning"
+          ]
+        },
+        {
+          "key": "SpellDamageGainedAsLightning3",
+          "name": "命取りな",
+          "text": "ダメージの(19-21)%を追加雷ダメージとして獲得する",
+          "engName": "Fatal",
+          "engText": "Gain (19-21)% of Damage as Extra Lightning Damage",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningDamage",
+          "stats": [
+            {
+              "id": "non_skill_base_all_damage_%_to_gain_as_lightning",
+              "min": 19,
+              "max": 21
+            }
+          ],
+          "groups": [
+            "LightningDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "lightning"
+          ]
+        },
+        {
+          "key": "SpellDamageGainedAsLightning4",
+          "name": "ヴォーパル",
+          "text": "ダメージの(22-24)%を追加雷ダメージとして獲得する",
+          "engName": "Vorpal",
+          "engText": "Gain (22-24)% of Damage as Extra Lightning Damage",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 46,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningDamage",
+          "stats": [
+            {
+              "id": "non_skill_base_all_damage_%_to_gain_as_lightning",
+              "min": 22,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "LightningDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "lightning"
+          ]
+        },
+        {
+          "key": "SpellDamageGainedAsLightning5",
+          "name": "導電する",
+          "text": "ダメージの(25-27)%を追加雷ダメージとして獲得する",
+          "engName": "Electrifying",
+          "engText": "Gain (25-27)% of Damage as Extra Lightning Damage",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningDamage",
+          "stats": [
+            {
+              "id": "non_skill_base_all_damage_%_to_gain_as_lightning",
+              "min": 25,
+              "max": 27
+            }
+          ],
+          "groups": [
+            "LightningDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "lightning"
+          ]
+        },
+        {
+          "key": "SpellDamageGainedAsLightning6",
+          "name": "嵐縛の",
+          "text": "ダメージの(28-30)%を追加雷ダメージとして獲得する",
+          "engName": "Stormbound",
+          "engText": "Gain (28-30)% of Damage as Extra Lightning Damage",
+          "tag": "wand",
+          "generation_type": "prefix",
+          "required_level": 80,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningDamage",
+          "stats": [
+            {
+              "id": "non_skill_base_all_damage_%_to_gain_as_lightning",
+              "min": 28,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "LightningDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "lightning"
+          ]
+        }
+      ]
+    },
+    "suffix": {
+      "Intelligence": [
+        {
+          "key": "Intelligence1",
+          "name": "生徒の",
+          "text": "知性 +(5-8)",
+          "engName": "of the Pupil",
+          "engText": "+(5-8) to Intelligence",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Intelligence",
+          "stats": [
+            {
+              "id": "additional_intelligence",
+              "min": 5,
+              "max": 8
+            }
+          ],
+          "groups": [
+            "Intelligence"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Intelligence2",
+          "name": "学徒の",
+          "text": "知性 +(9-12)",
+          "engName": "of the Student",
+          "engText": "+(9-12) to Intelligence",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 11,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Intelligence",
+          "stats": [
+            {
+              "id": "additional_intelligence",
+              "min": 9,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "Intelligence"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Intelligence3",
+          "name": "神童の",
+          "text": "知性 +(13-16)",
+          "engName": "of the Prodigy",
+          "engText": "+(13-16) to Intelligence",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 22,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Intelligence",
+          "stats": [
+            {
+              "id": "additional_intelligence",
+              "min": 13,
+              "max": 16
+            }
+          ],
+          "groups": [
+            "Intelligence"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Intelligence4",
+          "name": "占師の",
+          "text": "知性 +(17-20)",
+          "engName": "of the Augur",
+          "engText": "+(17-20) to Intelligence",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Intelligence",
+          "stats": [
+            {
+              "id": "additional_intelligence",
+              "min": 17,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "Intelligence"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Intelligence5",
+          "name": "哲学者の",
+          "text": "知性 +(21-24)",
+          "engName": "of the Philosopher",
+          "engText": "+(21-24) to Intelligence",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 44,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Intelligence",
+          "stats": [
+            {
+              "id": "additional_intelligence",
+              "min": 21,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "Intelligence"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Intelligence6",
+          "name": "賢者の",
+          "text": "知性 +(25-27)",
+          "engName": "of the Sage",
+          "engText": "+(25-27) to Intelligence",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 55,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Intelligence",
+          "stats": [
+            {
+              "id": "additional_intelligence",
+              "min": 25,
+              "max": 27
+            }
+          ],
+          "groups": [
+            "Intelligence"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Intelligence7",
+          "name": "碩学の",
+          "text": "知性 +(28-30)",
+          "engName": "of the Savant",
+          "engText": "+(28-30) to Intelligence",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 66,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Intelligence",
+          "stats": [
+            {
+              "id": "additional_intelligence",
+              "min": 28,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "Intelligence"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Intelligence8",
+          "name": "巨匠の",
+          "text": "知性 +(31-33)",
+          "engName": "of the Virtuoso",
+          "engText": "+(31-33) to Intelligence",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 74,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Intelligence",
+          "stats": [
+            {
+              "id": "additional_intelligence",
+              "min": 31,
+              "max": 33
+            }
+          ],
+          "groups": [
+            "Intelligence"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        }
+      ],
+      "LocalAttributeRequirements": [
+        {
+          "key": "ReducedLocalAttributeRequirements1",
+          "name": "相応しき者の",
+          "text": "要求能力値が15%減少する",
+          "engName": "of the Worthy",
+          "engText": "15% reduced Attribute Requirements",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 24,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LocalAttributeRequirements",
+          "stats": [
+            {
+              "id": "local_attribute_requirements_+%",
+              "min": -15,
+              "max": -15
+            }
+          ],
+          "groups": [
+            "LocalAttributeRequirements"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "ReducedLocalAttributeRequirements2",
+          "name": "秀才の",
+          "text": "要求能力値が20%減少する",
+          "engName": "of the Apt",
+          "engText": "20% reduced Attribute Requirements",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 32,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LocalAttributeRequirements",
+          "stats": [
+            {
+              "id": "local_attribute_requirements_+%",
+              "min": -20,
+              "max": -20
+            }
+          ],
+          "groups": [
+            "LocalAttributeRequirements"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "ReducedLocalAttributeRequirements3",
+          "name": "奇才の",
+          "text": "要求能力値が25%減少する",
+          "engName": "of the Talented",
+          "engText": "25% reduced Attribute Requirements",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 40,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LocalAttributeRequirements",
+          "stats": [
+            {
+              "id": "local_attribute_requirements_+%",
+              "min": -25,
+              "max": -25
+            }
+          ],
+          "groups": [
+            "LocalAttributeRequirements"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "ReducedLocalAttributeRequirements4",
+          "name": "熟練者の",
+          "text": "要求能力値が30%減少する",
+          "engName": "of the Skilled",
+          "engText": "30% reduced Attribute Requirements",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 52,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LocalAttributeRequirements",
+          "stats": [
+            {
+              "id": "local_attribute_requirements_+%",
+              "min": -30,
+              "max": -30
+            }
+          ],
+          "groups": [
+            "LocalAttributeRequirements"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "ReducedLocalAttributeRequirements5",
+          "name": "熟達者の",
+          "text": "要求能力値が35%減少する",
+          "engName": "of the Proficient",
+          "engText": "35% reduced Attribute Requirements",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LocalAttributeRequirements",
+          "stats": [
+            {
+              "id": "local_attribute_requirements_+%",
+              "min": -35,
+              "max": -35
+            }
+          ],
+          "groups": [
+            "LocalAttributeRequirements"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "ManaRegeneration": [
+        {
+          "key": "ManaRegeneration1",
+          "name": "興奮の",
+          "text": "マナ自動回復レートが(10-19)%増加する",
+          "engName": "of Excitement",
+          "engText": "(10-19)% increased Mana Regeneration Rate",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaRegeneration",
+          "stats": [
+            {
+              "id": "mana_regeneration_rate_+%",
+              "min": 10,
+              "max": 19
+            }
+          ],
+          "groups": [
+            "ManaRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "ManaRegeneration2",
+          "name": "歓喜の",
+          "text": "マナ自動回復レートが(20-29)%増加する",
+          "engName": "of Joy",
+          "engText": "(20-29)% increased Mana Regeneration Rate",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 18,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaRegeneration",
+          "stats": [
+            {
+              "id": "mana_regeneration_rate_+%",
+              "min": 20,
+              "max": 29
+            }
+          ],
+          "groups": [
+            "ManaRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "ManaRegeneration3",
+          "name": "高揚の",
+          "text": "マナ自動回復レートが(30-39)%増加する",
+          "engName": "of Elation",
+          "engText": "(30-39)% increased Mana Regeneration Rate",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 29,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaRegeneration",
+          "stats": [
+            {
+              "id": "mana_regeneration_rate_+%",
+              "min": 30,
+              "max": 39
+            }
+          ],
+          "groups": [
+            "ManaRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "ManaRegeneration4",
+          "name": "至福の",
+          "text": "マナ自動回復レートが(40-49)%増加する",
+          "engName": "of Bliss",
+          "engText": "(40-49)% increased Mana Regeneration Rate",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 42,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaRegeneration",
+          "stats": [
+            {
+              "id": "mana_regeneration_rate_+%",
+              "min": 40,
+              "max": 49
+            }
+          ],
+          "groups": [
+            "ManaRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "ManaRegeneration5",
+          "name": "陶酔の",
+          "text": "マナ自動回復レートが(50-59)%増加する",
+          "engName": "of Euphoria",
+          "engText": "(50-59)% increased Mana Regeneration Rate",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 55,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaRegeneration",
+          "stats": [
+            {
+              "id": "mana_regeneration_rate_+%",
+              "min": 50,
+              "max": 59
+            }
+          ],
+          "groups": [
+            "ManaRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "ManaRegeneration6",
+          "name": "涅槃の",
+          "text": "マナ自動回復レートが(60-69)%増加する",
+          "engName": "of Nirvana",
+          "engText": "(60-69)% increased Mana Regeneration Rate",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 79,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaRegeneration",
+          "stats": [
+            {
+              "id": "mana_regeneration_rate_+%",
+              "min": 60,
+              "max": 69
+            }
+          ],
+          "groups": [
+            "ManaRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        }
+      ],
+      "LifeGainedFromEnemyDeath": [
+        {
+          "key": "LifeGainedFromEnemyDeath1",
+          "name": "成功の",
+          "text": "倒した敵1体ごとに(4-6)のライフを獲得する",
+          "engName": "of Success",
+          "engText": "Gain (4-6) Life per enemy killed",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeGainedFromEnemyDeath",
+          "stats": [
+            {
+              "id": "base_life_gained_on_enemy_death",
+              "min": 4,
+              "max": 6
+            }
+          ],
+          "groups": [
+            "LifeGainedFromEnemyDeath"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "LifeGainedFromEnemyDeath2",
+          "name": "戦勝の",
+          "text": "倒した敵1体ごとに(7-9)のライフを獲得する",
+          "engName": "of Victory",
+          "engText": "Gain (7-9) Life per enemy killed",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 11,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeGainedFromEnemyDeath",
+          "stats": [
+            {
+              "id": "base_life_gained_on_enemy_death",
+              "min": 7,
+              "max": 9
+            }
+          ],
+          "groups": [
+            "LifeGainedFromEnemyDeath"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "LifeGainedFromEnemyDeath3",
+          "name": "勝利の",
+          "text": "倒した敵1体ごとに(10-18)のライフを獲得する",
+          "engName": "of Triumph",
+          "engText": "Gain (10-18) Life per enemy killed",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 22,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeGainedFromEnemyDeath",
+          "stats": [
+            {
+              "id": "base_life_gained_on_enemy_death",
+              "min": 10,
+              "max": 18
+            }
+          ],
+          "groups": [
+            "LifeGainedFromEnemyDeath"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "LifeGainedFromEnemyDeath4",
+          "name": "征伐の",
+          "text": "倒した敵1体ごとに(19-28)のライフを獲得する",
+          "engName": "of Conquest",
+          "engText": "Gain (19-28) Life per enemy killed",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeGainedFromEnemyDeath",
+          "stats": [
+            {
+              "id": "base_life_gained_on_enemy_death",
+              "min": 19,
+              "max": 28
+            }
+          ],
+          "groups": [
+            "LifeGainedFromEnemyDeath"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "LifeGainedFromEnemyDeath5",
+          "name": "討伐の",
+          "text": "倒した敵1体ごとに(29-40)のライフを獲得する",
+          "engName": "of Vanquishing",
+          "engText": "Gain (29-40) Life per enemy killed",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 44,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeGainedFromEnemyDeath",
+          "stats": [
+            {
+              "id": "base_life_gained_on_enemy_death",
+              "min": 29,
+              "max": 40
+            }
+          ],
+          "groups": [
+            "LifeGainedFromEnemyDeath"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "LifeGainedFromEnemyDeath6",
+          "name": "武勇の",
+          "text": "倒した敵1体ごとに(41-53)のライフを獲得する",
+          "engName": "of Valour",
+          "engText": "Gain (41-53) Life per enemy killed",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 55,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeGainedFromEnemyDeath",
+          "stats": [
+            {
+              "id": "base_life_gained_on_enemy_death",
+              "min": 41,
+              "max": 53
+            }
+          ],
+          "groups": [
+            "LifeGainedFromEnemyDeath"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "LifeGainedFromEnemyDeath7",
+          "name": "栄光の",
+          "text": "倒した敵1体ごとに(54-68)のライフを獲得する",
+          "engName": "of Glory",
+          "engText": "Gain (54-68) Life per enemy killed",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 66,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeGainedFromEnemyDeath",
+          "stats": [
+            {
+              "id": "base_life_gained_on_enemy_death",
+              "min": 54,
+              "max": 68
+            }
+          ],
+          "groups": [
+            "LifeGainedFromEnemyDeath"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "LifeGainedFromEnemyDeath8",
+          "name": "伝説の",
+          "text": "倒した敵1体ごとに(69-84)のライフを獲得する",
+          "engName": "of Legend",
+          "engText": "Gain (69-84) Life per enemy killed",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 77,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeGainedFromEnemyDeath",
+          "stats": [
+            {
+              "id": "base_life_gained_on_enemy_death",
+              "min": 69,
+              "max": 84
+            }
+          ],
+          "groups": [
+            "LifeGainedFromEnemyDeath"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        }
+      ],
+      "ManaGainedFromEnemyDeath": [
+        {
+          "key": "ManaGainedFromEnemyDeath1",
+          "name": "吸収の",
+          "text": "倒した敵1体ごとに(2-3)のマナを獲得する",
+          "engName": "of Absorption",
+          "engText": "Gain (2-3) Mana per enemy killed",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaGainedFromEnemyDeath",
+          "stats": [
+            {
+              "id": "base_mana_gained_on_enemy_death",
+              "min": 2,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "ManaGainedFromEnemyDeath"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "ManaGainedFromEnemyDeath2",
+          "name": "浸透の",
+          "text": "倒した敵1体ごとに(4-5)のマナを獲得する",
+          "engName": "of Osmosis",
+          "engText": "Gain (4-5) Mana per enemy killed",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 12,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaGainedFromEnemyDeath",
+          "stats": [
+            {
+              "id": "base_mana_gained_on_enemy_death",
+              "min": 4,
+              "max": 5
+            }
+          ],
+          "groups": [
+            "ManaGainedFromEnemyDeath"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "ManaGainedFromEnemyDeath3",
+          "name": "注入の",
+          "text": "倒した敵1体ごとに(6-9)のマナを獲得する",
+          "engName": "of Infusion",
+          "engText": "Gain (6-9) Mana per enemy killed",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 23,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaGainedFromEnemyDeath",
+          "stats": [
+            {
+              "id": "base_mana_gained_on_enemy_death",
+              "min": 6,
+              "max": 9
+            }
+          ],
+          "groups": [
+            "ManaGainedFromEnemyDeath"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "ManaGainedFromEnemyDeath4",
+          "name": "包み込みの",
+          "text": "倒した敵1体ごとに(10-14)のマナを獲得する",
+          "engName": "of Enveloping",
+          "engText": "Gain (10-14) Mana per enemy killed",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 34,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaGainedFromEnemyDeath",
+          "stats": [
+            {
+              "id": "base_mana_gained_on_enemy_death",
+              "min": 10,
+              "max": 14
+            }
+          ],
+          "groups": [
+            "ManaGainedFromEnemyDeath"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "ManaGainedFromEnemyDeath5",
+          "name": "摂食の",
+          "text": "倒した敵1体ごとに(15-20)のマナを獲得する",
+          "engName": "of Consumption",
+          "engText": "Gain (15-20) Mana per enemy killed",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 45,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaGainedFromEnemyDeath",
+          "stats": [
+            {
+              "id": "base_mana_gained_on_enemy_death",
+              "min": 15,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "ManaGainedFromEnemyDeath"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "ManaGainedFromEnemyDeath6",
+          "name": "抽出の",
+          "text": "倒した敵1体ごとに(21-27)のマナを獲得する",
+          "engName": "of Siphoning",
+          "engText": "Gain (21-27) Mana per enemy killed",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 56,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaGainedFromEnemyDeath",
+          "stats": [
+            {
+              "id": "base_mana_gained_on_enemy_death",
+              "min": 21,
+              "max": 27
+            }
+          ],
+          "groups": [
+            "ManaGainedFromEnemyDeath"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "ManaGainedFromEnemyDeath7",
+          "name": "捕食の",
+          "text": "倒した敵1体ごとに(28-35)のマナを獲得する",
+          "engName": "of Devouring",
+          "engText": "Gain (28-35) Mana per enemy killed",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 67,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaGainedFromEnemyDeath",
+          "stats": [
+            {
+              "id": "base_mana_gained_on_enemy_death",
+              "min": 28,
+              "max": 35
+            }
+          ],
+          "groups": [
+            "ManaGainedFromEnemyDeath"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "ManaGainedFromEnemyDeath8",
+          "name": "同化の",
+          "text": "倒した敵1体ごとに(36-45)のマナを獲得する",
+          "engName": "of Assimilation",
+          "engText": "Gain (36-45) Mana per enemy killed",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 78,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaGainedFromEnemyDeath",
+          "stats": [
+            {
+              "id": "base_mana_gained_on_enemy_death",
+              "min": 36,
+              "max": 45
+            }
+          ],
+          "groups": [
+            "ManaGainedFromEnemyDeath"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        }
+      ],
+      "IncreasedCastSpeed": [
+        {
+          "key": "IncreasedCastSpeed1",
+          "name": "才能の",
+          "text": "キャストスピードが(9-12)%増加する",
+          "engName": "of Talent",
+          "engText": "(9-12)% increased Cast Speed",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedCastSpeed",
+          "stats": [
+            {
+              "id": "base_cast_speed_+%",
+              "min": 9,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "IncreasedCastSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_speed",
+            "caster",
+            "speed"
+          ]
+        },
+        {
+          "key": "IncreasedCastSpeed2",
+          "name": "軽快さの",
+          "text": "キャストスピードが(13-15)%増加する",
+          "engName": "of Nimbleness",
+          "engText": "(13-15)% increased Cast Speed",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 15,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedCastSpeed",
+          "stats": [
+            {
+              "id": "base_cast_speed_+%",
+              "min": 13,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "IncreasedCastSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_speed",
+            "caster",
+            "speed"
+          ]
+        },
+        {
+          "key": "IncreasedCastSpeed3",
+          "name": "専門性の",
+          "text": "キャストスピードが(16-18)%増加する",
+          "engName": "of Expertise",
+          "engText": "(16-18)% increased Cast Speed",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 30,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedCastSpeed",
+          "stats": [
+            {
+              "id": "base_cast_speed_+%",
+              "min": 16,
+              "max": 18
+            }
+          ],
+          "groups": [
+            "IncreasedCastSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_speed",
+            "caster",
+            "speed"
+          ]
+        },
+        {
+          "key": "IncreasedCastSpeed4",
+          "name": "妖術の",
+          "text": "キャストスピードが(19-21)%増加する",
+          "engName": "of Sortilege",
+          "engText": "(19-21)% increased Cast Speed",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 45,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedCastSpeed",
+          "stats": [
+            {
+              "id": "base_cast_speed_+%",
+              "min": 19,
+              "max": 21
+            }
+          ],
+          "groups": [
+            "IncreasedCastSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_speed",
+            "caster",
+            "speed"
+          ]
+        },
+        {
+          "key": "IncreasedCastSpeed5",
+          "name": "誤魔化しの",
+          "text": "キャストスピードが(22-24)%増加する",
+          "engName": "of Legerdemain",
+          "engText": "(22-24)% increased Cast Speed",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedCastSpeed",
+          "stats": [
+            {
+              "id": "base_cast_speed_+%",
+              "min": 22,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "IncreasedCastSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_speed",
+            "caster",
+            "speed"
+          ]
+        },
+        {
+          "key": "IncreasedCastSpeed6",
+          "name": "手品の",
+          "text": "キャストスピードが(25-27)%増加する",
+          "engName": "of Prestidigitation",
+          "engText": "(25-27)% increased Cast Speed",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 70,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedCastSpeed",
+          "stats": [
+            {
+              "id": "base_cast_speed_+%",
+              "min": 25,
+              "max": 27
+            }
+          ],
+          "groups": [
+            "IncreasedCastSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_speed",
+            "caster",
+            "speed"
+          ]
+        },
+        {
+          "key": "IncreasedCastSpeed7",
+          "name": "技巧の",
+          "text": "キャストスピードが(28-30)%増加する",
+          "engName": "of Finesse",
+          "engText": "(28-30)% increased Cast Speed",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 80,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedCastSpeed",
+          "stats": [
+            {
+              "id": "base_cast_speed_+%",
+              "min": 28,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "IncreasedCastSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_speed",
+            "caster",
+            "speed"
+          ]
+        }
+      ],
+      "SpellCriticalStrikeChanceIncrease": [
+        {
+          "key": "SpellCriticalStrikeChance1",
+          "name": "脅威の",
+          "text": "スペルのクリティカルヒット率が(27-33)%増加する",
+          "engName": "of Menace",
+          "engText": "(27-33)% increased Critical Hit Chance for Spells",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 11,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SpellCriticalStrikeChanceIncrease",
+          "stats": [
+            {
+              "id": "spell_critical_strike_chance_+%",
+              "min": 27,
+              "max": 33
+            }
+          ],
+          "groups": [
+            "SpellCriticalStrikeChanceIncrease"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_critical",
+            "caster",
+            "critical"
+          ]
+        },
+        {
+          "key": "SpellCriticalStrikeChance2",
+          "name": "致命的な",
+          "text": "スペルのクリティカルヒット率が(34-39)%増加する",
+          "engName": "of Havoc",
+          "engText": "(34-39)% increased Critical Hit Chance for Spells",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 21,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SpellCriticalStrikeChanceIncrease",
+          "stats": [
+            {
+              "id": "spell_critical_strike_chance_+%",
+              "min": 34,
+              "max": 39
+            }
+          ],
+          "groups": [
+            "SpellCriticalStrikeChanceIncrease"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_critical",
+            "caster",
+            "critical"
+          ]
+        },
+        {
+          "key": "SpellCriticalStrikeChance3",
+          "name": "災害の",
+          "text": "スペルのクリティカルヒット率が(40-46)%増加する",
+          "engName": "of Disaster",
+          "engText": "(40-46)% increased Critical Hit Chance for Spells",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 28,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SpellCriticalStrikeChanceIncrease",
+          "stats": [
+            {
+              "id": "spell_critical_strike_chance_+%",
+              "min": 40,
+              "max": 46
+            }
+          ],
+          "groups": [
+            "SpellCriticalStrikeChanceIncrease"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_critical",
+            "caster",
+            "critical"
+          ]
+        },
+        {
+          "key": "SpellCriticalStrikeChance4",
+          "name": "厄災の",
+          "text": "スペルのクリティカルヒット率が(47-53)%増加する",
+          "engName": "of Calamity",
+          "engText": "(47-53)% increased Critical Hit Chance for Spells",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 41,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SpellCriticalStrikeChanceIncrease",
+          "stats": [
+            {
+              "id": "spell_critical_strike_chance_+%",
+              "min": 47,
+              "max": 53
+            }
+          ],
+          "groups": [
+            "SpellCriticalStrikeChanceIncrease"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_critical",
+            "caster",
+            "critical"
+          ]
+        },
+        {
+          "key": "SpellCriticalStrikeChance5",
+          "name": "滅びの",
+          "text": "スペルのクリティカルヒット率が(54-59)%増加する",
+          "engName": "of Ruin",
+          "engText": "(54-59)% increased Critical Hit Chance for Spells",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 59,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SpellCriticalStrikeChanceIncrease",
+          "stats": [
+            {
+              "id": "spell_critical_strike_chance_+%",
+              "min": 54,
+              "max": 59
+            }
+          ],
+          "groups": [
+            "SpellCriticalStrikeChanceIncrease"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_critical",
+            "caster",
+            "critical"
+          ]
+        },
+        {
+          "key": "SpellCriticalStrikeChance6_",
+          "name": "帰無の",
+          "text": "スペルのクリティカルヒット率が(60-73)%増加する",
+          "engName": "of Unmaking",
+          "engText": "(60-73)% increased Critical Hit Chance for Spells",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 76,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SpellCriticalStrikeChanceIncrease",
+          "stats": [
+            {
+              "id": "spell_critical_strike_chance_+%",
+              "min": 60,
+              "max": 73
+            }
+          ],
+          "groups": [
+            "SpellCriticalStrikeChanceIncrease"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_critical",
+            "caster",
+            "critical"
+          ]
+        }
+      ],
+      "CriticalStrikeMultiplier": [
+        {
+          "key": "SpellCriticalStrikeMultiplier1",
+          "name": "痛憤の",
+          "text": "スペルクリティカルダメージボーナスが(10-14)%増加する",
+          "engName": "of Ire",
+          "engText": "(10-14)% increased Critical Spell Damage Bonus",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 8,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeMultiplier",
+          "stats": [
+            {
+              "id": "base_spell_critical_strike_multiplier_+",
+              "min": 10,
+              "max": 14
+            }
+          ],
+          "groups": [
+            "CriticalStrikeMultiplier"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_critical",
+            "caster",
+            "critical"
+          ]
+        },
+        {
+          "key": "SpellCriticalStrikeMultiplier2",
+          "name": "怒りの",
+          "text": "スペルクリティカルダメージボーナスが(15-19)%増加する",
+          "engName": "of Anger",
+          "engText": "(15-19)% increased Critical Spell Damage Bonus",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 21,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeMultiplier",
+          "stats": [
+            {
+              "id": "base_spell_critical_strike_multiplier_+",
+              "min": 15,
+              "max": 19
+            }
+          ],
+          "groups": [
+            "CriticalStrikeMultiplier"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_critical",
+            "caster",
+            "critical"
+          ]
+        },
+        {
+          "key": "SpellCriticalStrikeMultiplier3",
+          "name": "激怒の",
+          "text": "スペルクリティカルダメージボーナスが(20-24)%増加する",
+          "engName": "of Rage",
+          "engText": "(20-24)% increased Critical Spell Damage Bonus",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 30,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeMultiplier",
+          "stats": [
+            {
+              "id": "base_spell_critical_strike_multiplier_+",
+              "min": 20,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "CriticalStrikeMultiplier"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_critical",
+            "caster",
+            "critical"
+          ]
+        },
+        {
+          "key": "SpellCriticalStrikeMultiplier4",
+          "name": "憤激の",
+          "text": "スペルクリティカルダメージボーナスが(25-29)%増加する",
+          "engName": "of Fury",
+          "engText": "(25-29)% increased Critical Spell Damage Bonus",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 44,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeMultiplier",
+          "stats": [
+            {
+              "id": "base_spell_critical_strike_multiplier_+",
+              "min": 25,
+              "max": 29
+            }
+          ],
+          "groups": [
+            "CriticalStrikeMultiplier"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_critical",
+            "caster",
+            "critical"
+          ]
+        },
+        {
+          "key": "SpellCriticalStrikeMultiplier5",
+          "name": "凶暴性の",
+          "text": "スペルクリティカルダメージボーナスが(30-34)%増加する",
+          "engName": "of Ferocity",
+          "engText": "(30-34)% increased Critical Spell Damage Bonus",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 59,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeMultiplier",
+          "stats": [
+            {
+              "id": "base_spell_critical_strike_multiplier_+",
+              "min": 30,
+              "max": 34
+            }
+          ],
+          "groups": [
+            "CriticalStrikeMultiplier"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_critical",
+            "caster",
+            "critical"
+          ]
+        },
+        {
+          "key": "SpellCriticalStrikeMultiplier6",
+          "name": "破壊の",
+          "text": "スペルクリティカルダメージボーナスが(35-39)%増加する",
+          "engName": "of Destruction",
+          "engText": "(35-39)% increased Critical Spell Damage Bonus",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 73,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeMultiplier",
+          "stats": [
+            {
+              "id": "base_spell_critical_strike_multiplier_+",
+              "min": 35,
+              "max": 39
+            }
+          ],
+          "groups": [
+            "CriticalStrikeMultiplier"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_critical",
+            "caster",
+            "critical"
+          ]
+        }
+      ],
+      "LightRadiusAndManaRegeneration": [
+        {
+          "key": "LightRadiusAndManaRegeneration1",
+          "name": "暖かさの",
+          "text": "光半径が5%増加する\nマナ自動回復レートが(8-12)%増加する",
+          "engName": "of Warmth",
+          "engText": "5% increased Light Radius\n(8-12)% increased Mana Regeneration Rate",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 8,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightRadiusAndManaRegeneration",
+          "stats": [
+            {
+              "id": "light_radius_+%",
+              "min": 5,
+              "max": 5
+            },
+            {
+              "id": "mana_regeneration_rate_+%",
+              "min": 8,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "LightRadiusAndManaRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "LightRadiusAndManaRegeneration2",
+          "name": "点火の",
+          "text": "光半径が10%増加する\nマナ自動回復レートが(13-17)%増加する",
+          "engName": "of Kindling",
+          "engText": "10% increased Light Radius\n(13-17)% increased Mana Regeneration Rate",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 15,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightRadiusAndManaRegeneration",
+          "stats": [
+            {
+              "id": "light_radius_+%",
+              "min": 10,
+              "max": 10
+            },
+            {
+              "id": "mana_regeneration_rate_+%",
+              "min": 13,
+              "max": 17
+            }
+          ],
+          "groups": [
+            "LightRadiusAndManaRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "LightRadiusAndManaRegeneration3",
+          "name": "路床の",
+          "text": "光半径が15%増加する\nマナ自動回復レートが(18-22)%増加する",
+          "engName": "of the Hearth",
+          "engText": "15% increased Light Radius\n(18-22)% increased Mana Regeneration Rate",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 30,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightRadiusAndManaRegeneration",
+          "stats": [
+            {
+              "id": "light_radius_+%",
+              "min": 15,
+              "max": 15
+            },
+            {
+              "id": "mana_regeneration_rate_+%",
+              "min": 18,
+              "max": 22
+            }
+          ],
+          "groups": [
+            "LightRadiusAndManaRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        }
+      ],
+      "AdditionalChargeChance": [
+        {
+          "key": "ChanceForAdditionalPower1",
+          "name": "力強さの",
+          "text": "パワーチャージを獲得する時に(30-50)%の確率でパワーチャージを追加で1個獲得する",
+          "engName": "of Power",
+          "engText": "(30-50)% chance when you gain a Power Charge to gain an additional Power Charge",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 50,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AdditionalChargeChance",
+          "stats": [
+            {
+              "id": "chance_to_gain_1_more_power_charge_%",
+              "min": 30,
+              "max": 50
+            }
+          ],
+          "groups": [
+            "AdditionalChargeChance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "CurseEffectiveness": [
+        {
+          "key": "CurseMagnitude1",
+          "name": "of Affliction",
+          "text": "呪いの強度が(13-18)%増加する",
+          "engName": "of Affliction",
+          "engText": "(13-18)% increased Curse Magnitudes",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 45,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CurseEffectiveness",
+          "stats": [
+            {
+              "id": "curse_effect_+%",
+              "min": 13,
+              "max": 18
+            }
+          ],
+          "groups": [
+            "CurseEffectiveness"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster",
+            "curse"
+          ]
+        },
+        {
+          "key": "CurseMagnitude2",
+          "name": "of Torment",
+          "text": "呪いの強度が(19-25)%増加する",
+          "engName": "of Torment",
+          "engText": "(19-25)% increased Curse Magnitudes",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CurseEffectiveness",
+          "stats": [
+            {
+              "id": "curse_effect_+%",
+              "min": 19,
+              "max": 25
+            }
+          ],
+          "groups": [
+            "CurseEffectiveness"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster",
+            "curse"
+          ]
+        }
+      ],
+      "SpellsFire2AdditionalProjectileChance": [
+        {
+          "key": "SpellChanceForTwoAdditionalProjectiles1",
+          "name": "of Splintering",
+          "text": "(10-15)%の確率でスペルスキルは投射物を追加で2個放つ",
+          "engName": "of Splintering",
+          "engText": "(10-15)% chance for Spell Skills to fire 2 additional Projectiles",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 45,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SpellsFire2AdditionalProjectileChance",
+          "stats": [
+            {
+              "id": "spell_skills_fire_2_additional_projectiles_final_chance_%",
+              "min": 10,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "SpellsFire2AdditionalProjectileChance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster"
+          ]
+        },
+        {
+          "key": "SpellChanceForTwoAdditionalProjectiles2",
+          "name": "of Abundance",
+          "text": "(16-20)%の確率でスペルスキルは投射物を追加で2個放つ",
+          "engName": "of Abundance",
+          "engText": "(16-20)% chance for Spell Skills to fire 2 additional Projectiles",
+          "tag": "wand",
+          "generation_type": "suffix",
+          "required_level": 78,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SpellsFire2AdditionalProjectileChance",
+          "stats": [
+            {
+              "id": "spell_skills_fire_2_additional_projectiles_final_chance_%",
+              "min": 16,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "SpellsFire2AdditionalProjectileChance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster"
+          ]
+        }
+      ]
+    }
+  }
+}

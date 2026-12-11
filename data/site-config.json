@@ -10,9 +10,9 @@
       "permanentLeagues": ["Standard", "Hardcore", "Ruthless", "Hardcore Ruthless"]
     },
     "poe2": {
-      "league": "Forbidden Rites",
-      "previousLeagues": ["Fate of the Vaal", "Mirage"],
-      "version": "0.5",
+      "league": "Conquerors of Wraeclast",
+      "previousLeagues": ["Forbidden Rites", "Fate of the Vaal", "Mirage"],
+      "version": "1.0",
       "versionNote": "",
       "leaguePrefixes": ["", "Hardcore ", "Ruthless ", "HC Ruthless "],
       "permanentLeagues": ["Standard", "Hardcore", "Ruthless", "Hardcore Ruthless"]

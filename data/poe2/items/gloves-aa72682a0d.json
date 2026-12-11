@@ -1,0 +1,5872 @@
+{
+  "bases": [
+    "Metadata/Items/Armours/Gloves/FourGlovesStr1",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr1Verisium",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr1VerisiumUnique1",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr2",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr2Cruel",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr2Endgame",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr2EndgameVerisium",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr2Verisium",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr2VerisiumUnique1",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr3",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr3Cruel",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr3Verisium",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr3VerisiumUnique1",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr4",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr4Cruel",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr4CruelVerisium",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr4Endgame",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr4EndgameVerisium",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr4Verisium",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr4VerisiumUnique1",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr5",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr5Cruel",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr5CruelVerisium",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr5Endgame",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr5EndgameVerisium",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr5Verisium",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr5VerisiumUnique1",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr6",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr6Endgame",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr6EndgameVerisium",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr6Verisium",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr7",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr7Verisium",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr7VerisiumUnique1",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr8",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr8Verisium"
+  ],
+  "mods": {
+    "prefix": {
+      "IncreasedLife": [
+        {
+          "key": "IncreasedLife1",
+          "name": "強健な",
+          "text": "最大ライフ +(10-19)",
+          "engName": "Hale",
+          "engText": "+(10-19) to maximum Life",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedLife",
+          "stats": [
+            {
+              "id": "base_maximum_life",
+              "min": 10,
+              "max": 19
+            }
+          ],
+          "groups": [
+            "IncreasedLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "IncreasedLife2",
+          "name": "健康な",
+          "text": "最大ライフ +(20-29)",
+          "engName": "Healthy",
+          "engText": "+(20-29) to maximum Life",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 6,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedLife",
+          "stats": [
+            {
+              "id": "base_maximum_life",
+              "min": 20,
+              "max": 29
+            }
+          ],
+          "groups": [
+            "IncreasedLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "IncreasedLife3",
+          "name": "血色良い",
+          "text": "最大ライフ +(30-39)",
+          "engName": "Sanguine",
+          "engText": "+(30-39) to maximum Life",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedLife",
+          "stats": [
+            {
+              "id": "base_maximum_life",
+              "min": 30,
+              "max": 39
+            }
+          ],
+          "groups": [
+            "IncreasedLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "IncreasedLife4",
+          "name": "屈強な",
+          "text": "最大ライフ +(40-59)",
+          "engName": "Stalwart",
+          "engText": "+(40-59) to maximum Life",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 24,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedLife",
+          "stats": [
+            {
+              "id": "base_maximum_life",
+              "min": 40,
+              "max": 59
+            }
+          ],
+          "groups": [
+            "IncreasedLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "IncreasedLife5",
+          "name": "頑強な",
+          "text": "最大ライフ +(60-79)",
+          "engName": "Stout",
+          "engText": "+(60-79) to maximum Life",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedLife",
+          "stats": [
+            {
+              "id": "base_maximum_life",
+              "min": 60,
+              "max": 79
+            }
+          ],
+          "groups": [
+            "IncreasedLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "IncreasedLife6",
+          "name": "頑健な",
+          "text": "最大ライフ +(80-99)",
+          "engName": "Robust",
+          "engText": "+(80-99) to maximum Life",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 38,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedLife",
+          "stats": [
+            {
+              "id": "base_maximum_life",
+              "min": 80,
+              "max": 99
+            }
+          ],
+          "groups": [
+            "IncreasedLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "IncreasedLife7",
+          "name": "丸々とした",
+          "text": "最大ライフ +(100-119)",
+          "engName": "Rotund",
+          "engText": "+(100-119) to maximum Life",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 46,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedLife",
+          "stats": [
+            {
+              "id": "base_maximum_life",
+              "min": 100,
+              "max": 119
+            }
+          ],
+          "groups": [
+            "IncreasedLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "IncreasedLife8",
+          "name": "雄健な",
+          "text": "最大ライフ +(120-139)",
+          "engName": "Virile",
+          "engText": "+(120-139) to maximum Life",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 54,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedLife",
+          "stats": [
+            {
+              "id": "base_maximum_life",
+              "min": 120,
+              "max": 139
+            }
+          ],
+          "groups": [
+            "IncreasedLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "IncreasedLife9",
+          "name": "競技者の",
+          "text": "最大ライフ +(140-159)",
+          "engName": "Athlete's",
+          "engText": "+(140-159) to maximum Life",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedLife",
+          "stats": [
+            {
+              "id": "base_maximum_life",
+              "min": 140,
+              "max": 159
+            }
+          ],
+          "groups": [
+            "IncreasedLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        }
+      ],
+      "IncreasedMana": [
+        {
+          "key": "IncreasedMana1",
+          "name": "ベリルの",
+          "text": "最大マナ +(10-14)",
+          "engName": "Beryl",
+          "engText": "+(10-14) to maximum Mana",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 10,
+              "max": 14
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana2",
+          "name": "コバルトの",
+          "text": "最大マナ +(15-24)",
+          "engName": "Cobalt",
+          "engText": "+(15-24) to maximum Mana",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 6,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 15,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana3",
+          "name": "淡青な",
+          "text": "最大マナ +(25-34)",
+          "engName": "Azure",
+          "engText": "+(25-34) to maximum Mana",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 25,
+              "max": 34
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana4",
+          "name": "鴨の羽色の",
+          "text": "最大マナ +(35-54)",
+          "engName": "Teal",
+          "engText": "+(35-54) to maximum Mana",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 25,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 35,
+              "max": 54
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana5",
+          "name": "空色の",
+          "text": "最大マナ +(55-64)",
+          "engName": "Cerulean",
+          "engText": "+(55-64) to maximum Mana",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 55,
+              "max": 64
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana6",
+          "name": "アクア",
+          "text": "最大マナ +(65-79)",
+          "engName": "Aqua",
+          "engText": "+(65-79) to maximum Mana",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 38,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 65,
+              "max": 79
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana7",
+          "name": "オパール色の",
+          "text": "最大マナ +(80-89)",
+          "engName": "Opalescent",
+          "engText": "+(80-89) to maximum Mana",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 46,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 80,
+              "max": 89
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana8",
+          "name": "リンドウの",
+          "text": "最大マナ +(90-104)",
+          "engName": "Gentian",
+          "engText": "+(90-104) to maximum Mana",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 54,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 90,
+              "max": 104
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "IncreasedMana9",
+          "name": "青鋼の",
+          "text": "最大マナ +(105-124)",
+          "engName": "Chalybeous",
+          "engText": "+(105-124) to maximum Mana",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedMana",
+          "stats": [
+            {
+              "id": "base_maximum_mana",
+              "min": 105,
+              "max": 124
+            }
+          ],
+          "groups": [
+            "IncreasedMana"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        }
+      ],
+      "BaseLocalDefences": [
+        {
+          "key": "LocalIncreasedPhysicalDamageReductionRating1",
+          "name": "塗装された",
+          "text": "アーマー +(16-27)",
+          "engName": "Lacquered",
+          "engText": "+(16-27) to Armour",
+          "tag": "str_armour",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "BaseLocalDefences",
+          "stats": [
+            {
+              "id": "local_base_physical_damage_reduction_rating",
+              "min": 16,
+              "max": 27
+            }
+          ],
+          "groups": [
+            "BaseLocalDefences"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "armour"
+          ]
+        },
+        {
+          "key": "LocalIncreasedPhysicalDamageReductionRating2",
+          "name": "スタッド付き",
+          "text": "アーマー +(28-56)",
+          "engName": "Studded",
+          "engText": "+(28-56) to Armour",
+          "tag": "str_armour",
+          "generation_type": "prefix",
+          "required_level": 8,
+          "max_level": 100,
+          "weight": 1,
+          "family": "BaseLocalDefences",
+          "stats": [
+            {
+              "id": "local_base_physical_damage_reduction_rating",
+              "min": 28,
+              "max": 56
+            }
+          ],
+          "groups": [
+            "BaseLocalDefences"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "armour"
+          ]
+        },
+        {
+          "key": "LocalIncreasedPhysicalDamageReductionRating3",
+          "name": "畝付き",
+          "text": "アーマー +(57-77)",
+          "engName": "Ribbed",
+          "engText": "+(57-77) to Armour",
+          "tag": "str_armour",
+          "generation_type": "prefix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "BaseLocalDefences",
+          "stats": [
+            {
+              "id": "local_base_physical_damage_reduction_rating",
+              "min": 57,
+              "max": 77
+            }
+          ],
+          "groups": [
+            "BaseLocalDefences"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "armour"
+          ]
+        },
+        {
+          "key": "LocalIncreasedPhysicalDamageReductionRating4",
+          "name": "強靭な",
+          "text": "アーマー +(78-98)",
+          "engName": "Fortified",
+          "engText": "+(78-98) to Armour",
+          "tag": "str_armour",
+          "generation_type": "prefix",
+          "required_level": 25,
+          "max_level": 100,
+          "weight": 1,
+          "family": "BaseLocalDefences",
+          "stats": [
+            {
+              "id": "local_base_physical_damage_reduction_rating",
+              "min": 78,
+              "max": 98
+            }
+          ],
+          "groups": [
+            "BaseLocalDefences"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "armour"
+          ]
+        },
+        {
+          "key": "LocalIncreasedPhysicalDamageReductionRating5",
+          "name": "板金付き",
+          "text": "アーマー +(99-127)",
+          "engName": "Plated",
+          "engText": "+(99-127) to Armour",
+          "tag": "str_armour",
+          "generation_type": "prefix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "BaseLocalDefences",
+          "stats": [
+            {
+              "id": "local_base_physical_damage_reduction_rating",
+              "min": 99,
+              "max": 127
+            }
+          ],
+          "groups": [
+            "BaseLocalDefences"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "armour"
+          ]
+        },
+        {
+          "key": "LocalIncreasedPhysicalDamageReductionRating6",
+          "name": "甲皮付き",
+          "text": "アーマー +(128-159)",
+          "engName": "Carapaced",
+          "engText": "+(128-159) to Armour",
+          "tag": "str_armour",
+          "generation_type": "prefix",
+          "required_level": 46,
+          "max_level": 100,
+          "weight": 1,
+          "family": "BaseLocalDefences",
+          "stats": [
+            {
+              "id": "local_base_physical_damage_reduction_rating",
+              "min": 128,
+              "max": 159
+            }
+          ],
+          "groups": [
+            "BaseLocalDefences"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "armour"
+          ]
+        },
+        {
+          "key": "LocalIncreasedPhysicalDamageReductionRating7__",
+          "name": "保護する",
+          "text": "アーマー +(160-190)",
+          "engName": "Encased",
+          "engText": "+(160-190) to Armour",
+          "tag": "str_armour",
+          "generation_type": "prefix",
+          "required_level": 54,
+          "max_level": 100,
+          "weight": 1,
+          "family": "BaseLocalDefences",
+          "stats": [
+            {
+              "id": "local_base_physical_damage_reduction_rating",
+              "min": 160,
+              "max": 190
+            }
+          ],
+          "groups": [
+            "BaseLocalDefences"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "armour"
+          ]
+        }
+      ],
+      "DefencesPercent": [
+        {
+          "key": "LocalIncreasedPhysicalDamageReductionRatingPercent1",
+          "name": "補強された",
+          "text": "アーマーが(15-26)%増加する",
+          "engName": "Reinforced",
+          "engText": "(15-26)% increased Armour",
+          "tag": "str_armour",
+          "generation_type": "prefix",
+          "required_level": 2,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DefencesPercent",
+          "stats": [
+            {
+              "id": "local_physical_damage_reduction_rating_+%",
+              "min": 15,
+              "max": 26
+            }
+          ],
+          "groups": [
+            "DefencesPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "armour"
+          ]
+        },
+        {
+          "key": "LocalIncreasedPhysicalDamageReductionRatingPercent2",
+          "name": "多層の",
+          "text": "アーマーが(27-42)%増加する",
+          "engName": "Layered",
+          "engText": "(27-42)% increased Armour",
+          "tag": "str_armour",
+          "generation_type": "prefix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DefencesPercent",
+          "stats": [
+            {
+              "id": "local_physical_damage_reduction_rating_+%",
+              "min": 27,
+              "max": 42
+            }
+          ],
+          "groups": [
+            "DefencesPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "armour"
+          ]
+        },
+        {
+          "key": "LocalIncreasedPhysicalDamageReductionRatingPercent3",
+          "name": "甲殻付き",
+          "text": "アーマーが(43-55)%増加する",
+          "engName": "Lobstered",
+          "engText": "(43-55)% increased Armour",
+          "tag": "str_armour",
+          "generation_type": "prefix",
+          "required_level": 35,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DefencesPercent",
+          "stats": [
+            {
+              "id": "local_physical_damage_reduction_rating_+%",
+              "min": 43,
+              "max": 55
+            }
+          ],
+          "groups": [
+            "DefencesPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "armour"
+          ]
+        },
+        {
+          "key": "LocalIncreasedPhysicalDamageReductionRatingPercent4",
+          "name": "強固な",
+          "text": "アーマーが(56-67)%増加する",
+          "engName": "Buttressed",
+          "engText": "(56-67)% increased Armour",
+          "tag": "str_armour",
+          "generation_type": "prefix",
+          "required_level": 46,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DefencesPercent",
+          "stats": [
+            {
+              "id": "local_physical_damage_reduction_rating_+%",
+              "min": 56,
+              "max": 67
+            }
+          ],
+          "groups": [
+            "DefencesPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "armour"
+          ]
+        },
+        {
+          "key": "LocalIncreasedPhysicalDamageReductionRatingPercent5",
+          "name": "分厚い",
+          "text": "アーマーが(68-79)%増加する",
+          "engName": "Thickened",
+          "engText": "(68-79)% increased Armour",
+          "tag": "str_armour",
+          "generation_type": "prefix",
+          "required_level": 54,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DefencesPercent",
+          "stats": [
+            {
+              "id": "local_physical_damage_reduction_rating_+%",
+              "min": 68,
+              "max": 79
+            }
+          ],
+          "groups": [
+            "DefencesPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "armour"
+          ]
+        },
+        {
+          "key": "LocalIncreasedPhysicalDamageReductionRatingPercent6",
+          "name": "纏われた",
+          "text": "アーマーが(80-91)%増加する",
+          "engName": "Girded",
+          "engText": "(80-91)% increased Armour",
+          "tag": "str_armour",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DefencesPercent",
+          "stats": [
+            {
+              "id": "local_physical_damage_reduction_rating_+%",
+              "min": 80,
+              "max": 91
+            }
+          ],
+          "groups": [
+            "DefencesPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "armour"
+          ]
+        },
+        {
+          "key": "LocalIncreasedPhysicalDamageReductionRatingPercent7",
+          "name": "堅固な",
+          "text": "アーマーが(92-100)%増加する",
+          "engName": "Impregnable",
+          "engText": "(92-100)% increased Armour",
+          "tag": "str_armour",
+          "generation_type": "prefix",
+          "required_level": 65,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DefencesPercent",
+          "stats": [
+            {
+              "id": "local_physical_damage_reduction_rating_+%",
+              "min": 92,
+              "max": 100
+            }
+          ],
+          "groups": [
+            "DefencesPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "armour"
+          ]
+        }
+      ],
+      "BaseLocalDefencesAndLife": [
+        {
+          "key": "LocalIncreasedArmourAndLife1",
+          "name": "牡蠣の",
+          "text": "アーマーが(6-13)%増加する\n最大ライフ +(7-10)",
+          "engName": "Oyster's",
+          "engText": "(6-13)% increased Armour\n+(7-10) to maximum Life",
+          "tag": "str_armour",
+          "generation_type": "prefix",
+          "required_level": 8,
+          "max_level": 100,
+          "weight": 1,
+          "family": "BaseLocalDefencesAndLife",
+          "stats": [
+            {
+              "id": "local_physical_damage_reduction_rating_+%",
+              "min": 6,
+              "max": 13
+            },
+            {
+              "id": "base_maximum_life",
+              "min": 7,
+              "max": 10
+            }
+          ],
+          "groups": [
+            "BaseLocalDefencesAndLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "resource",
+            "life",
+            "armour"
+          ]
+        },
+        {
+          "key": "LocalIncreasedArmourAndLife2",
+          "name": "ザリガニの",
+          "text": "アーマーが(14-20)%増加する\n最大ライフ +(11-19)",
+          "engName": "Lobster's",
+          "engText": "(14-20)% increased Armour\n+(11-19) to maximum Life",
+          "tag": "str_armour",
+          "generation_type": "prefix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "BaseLocalDefencesAndLife",
+          "stats": [
+            {
+              "id": "local_physical_damage_reduction_rating_+%",
+              "min": 14,
+              "max": 20
+            },
+            {
+              "id": "base_maximum_life",
+              "min": 11,
+              "max": 19
+            }
+          ],
+          "groups": [
+            "BaseLocalDefencesAndLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "resource",
+            "life",
+            "armour"
+          ]
+        },
+        {
+          "key": "LocalIncreasedArmourAndLife3",
+          "name": "ウニの",
+          "text": "アーマーが(21-26)%増加する\n最大ライフ +(20-25)",
+          "engName": "Urchin's",
+          "engText": "(21-26)% increased Armour\n+(20-25) to maximum Life",
+          "tag": "str_armour",
+          "generation_type": "prefix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "BaseLocalDefencesAndLife",
+          "stats": [
+            {
+              "id": "local_physical_damage_reduction_rating_+%",
+              "min": 21,
+              "max": 26
+            },
+            {
+              "id": "base_maximum_life",
+              "min": 20,
+              "max": 25
+            }
+          ],
+          "groups": [
+            "BaseLocalDefencesAndLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "resource",
+            "life",
+            "armour"
+          ]
+        },
+        {
+          "key": "LocalIncreasedArmourAndLife4",
+          "name": "オウムガイの",
+          "text": "アーマーが(27-32)%増加する\n最大ライフ +(26-32)",
+          "engName": "Nautilus'",
+          "engText": "(27-32)% increased Armour\n+(26-32) to maximum Life",
+          "tag": "str_armour",
+          "generation_type": "prefix",
+          "required_level": 46,
+          "max_level": 100,
+          "weight": 1,
+          "family": "BaseLocalDefencesAndLife",
+          "stats": [
+            {
+              "id": "local_physical_damage_reduction_rating_+%",
+              "min": 27,
+              "max": 32
+            },
+            {
+              "id": "base_maximum_life",
+              "min": 26,
+              "max": 32
+            }
+          ],
+          "groups": [
+            "BaseLocalDefencesAndLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "resource",
+            "life",
+            "armour"
+          ]
+        },
+        {
+          "key": "LocalIncreasedArmourAndLife5",
+          "name": "タコの",
+          "text": "アーマーが(33-38)%増加する\n最大ライフ +(33-41)",
+          "engName": "Octopus'",
+          "engText": "(33-38)% increased Armour\n+(33-41) to maximum Life",
+          "tag": "str_armour",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "BaseLocalDefencesAndLife",
+          "stats": [
+            {
+              "id": "local_physical_damage_reduction_rating_+%",
+              "min": 33,
+              "max": 38
+            },
+            {
+              "id": "base_maximum_life",
+              "min": 33,
+              "max": 41
+            }
+          ],
+          "groups": [
+            "BaseLocalDefencesAndLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "resource",
+            "life",
+            "armour"
+          ]
+        },
+        {
+          "key": "LocalIncreasedArmourAndLife6",
+          "name": "ワニの",
+          "text": "アーマーが(39-42)%増加する\n最大ライフ +(42-49)",
+          "engName": "Crocodile's",
+          "engText": "(39-42)% increased Armour\n+(42-49) to maximum Life",
+          "tag": "str_armour",
+          "generation_type": "prefix",
+          "required_level": 78,
+          "max_level": 100,
+          "weight": 1,
+          "family": "BaseLocalDefencesAndLife",
+          "stats": [
+            {
+              "id": "local_physical_damage_reduction_rating_+%",
+              "min": 39,
+              "max": 42
+            },
+            {
+              "id": "base_maximum_life",
+              "min": 42,
+              "max": 49
+            }
+          ],
+          "groups": [
+            "BaseLocalDefencesAndLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "resource",
+            "life",
+            "armour"
+          ]
+        }
+      ],
+      "PhysicalDamage": [
+        {
+          "key": "AddedPhysicalDamage1",
+          "name": "閃く",
+          "text": "(1-2)から3の物理ダメージをアタックに追加する",
+          "engName": "Glinting",
+          "engText": "Adds (1-2) to 3 Physical Damage to Attacks",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "PhysicalDamage",
+          "stats": [
+            {
+              "id": "attack_minimum_added_physical_damage",
+              "min": 1,
+              "max": 2
+            },
+            {
+              "id": "attack_maximum_added_physical_damage",
+              "min": 3,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "PhysicalDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "physical_damage",
+            "damage",
+            "physical",
+            "attack"
+          ]
+        },
+        {
+          "key": "AddedPhysicalDamage2",
+          "name": "艶出しされた",
+          "text": "(2-3)から(4-6)の物理ダメージをアタックに追加する",
+          "engName": "Burnished",
+          "engText": "Adds (2-3) to (4-6) Physical Damage to Attacks",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 8,
+          "max_level": 100,
+          "weight": 1,
+          "family": "PhysicalDamage",
+          "stats": [
+            {
+              "id": "attack_minimum_added_physical_damage",
+              "min": 2,
+              "max": 3
+            },
+            {
+              "id": "attack_maximum_added_physical_damage",
+              "min": 4,
+              "max": 6
+            }
+          ],
+          "groups": [
+            "PhysicalDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "physical_damage",
+            "damage",
+            "physical",
+            "attack"
+          ]
+        },
+        {
+          "key": "AddedPhysicalDamage3",
+          "name": "磨かれた",
+          "text": "(2-4)から(5-8)の物理ダメージをアタックに追加する",
+          "engName": "Polished",
+          "engText": "Adds (2-4) to (5-8) Physical Damage to Attacks",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "PhysicalDamage",
+          "stats": [
+            {
+              "id": "attack_minimum_added_physical_damage",
+              "min": 2,
+              "max": 4
+            },
+            {
+              "id": "attack_maximum_added_physical_damage",
+              "min": 5,
+              "max": 8
+            }
+          ],
+          "groups": [
+            "PhysicalDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "physical_damage",
+            "damage",
+            "physical",
+            "attack"
+          ]
+        },
+        {
+          "key": "AddedPhysicalDamage4",
+          "name": "研ぎ澄まされた",
+          "text": "(4-6)から(8-11)の物理ダメージをアタックに追加する",
+          "engName": "Honed",
+          "engText": "Adds (4-6) to (8-11) Physical Damage to Attacks",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "PhysicalDamage",
+          "stats": [
+            {
+              "id": "attack_minimum_added_physical_damage",
+              "min": 4,
+              "max": 6
+            },
+            {
+              "id": "attack_maximum_added_physical_damage",
+              "min": 8,
+              "max": 11
+            }
+          ],
+          "groups": [
+            "PhysicalDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "physical_damage",
+            "damage",
+            "physical",
+            "attack"
+          ]
+        },
+        {
+          "key": "AddedPhysicalDamage5",
+          "name": "光沢帯びた",
+          "text": "(5-7)から(9-13)の物理ダメージをアタックに追加する",
+          "engName": "Gleaming",
+          "engText": "Adds (5-7) to (9-13) Physical Damage to Attacks",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 46,
+          "max_level": 100,
+          "weight": 1,
+          "family": "PhysicalDamage",
+          "stats": [
+            {
+              "id": "attack_minimum_added_physical_damage",
+              "min": 5,
+              "max": 7
+            },
+            {
+              "id": "attack_maximum_added_physical_damage",
+              "min": 9,
+              "max": 13
+            }
+          ],
+          "groups": [
+            "PhysicalDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "physical_damage",
+            "damage",
+            "physical",
+            "attack"
+          ]
+        },
+        {
+          "key": "AddedPhysicalDamage6",
+          "name": "鍛えられた",
+          "text": "(6-10)から(12-17)の物理ダメージをアタックに追加する",
+          "engName": "Annealed",
+          "engText": "Adds (6-10) to (12-17) Physical Damage to Attacks",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 54,
+          "max_level": 100,
+          "weight": 1,
+          "family": "PhysicalDamage",
+          "stats": [
+            {
+              "id": "attack_minimum_added_physical_damage",
+              "min": 6,
+              "max": 10
+            },
+            {
+              "id": "attack_maximum_added_physical_damage",
+              "min": 12,
+              "max": 17
+            }
+          ],
+          "groups": [
+            "PhysicalDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "physical_damage",
+            "damage",
+            "physical",
+            "attack"
+          ]
+        },
+        {
+          "key": "AddedPhysicalDamage7",
+          "name": "鋭利な",
+          "text": "(7-11)から(14-20)の物理ダメージをアタックに追加する",
+          "engName": "Razor-sharp",
+          "engText": "Adds (7-11) to (14-20) Physical Damage to Attacks",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "PhysicalDamage",
+          "stats": [
+            {
+              "id": "attack_minimum_added_physical_damage",
+              "min": 7,
+              "max": 11
+            },
+            {
+              "id": "attack_maximum_added_physical_damage",
+              "min": 14,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "PhysicalDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "physical_damage",
+            "damage",
+            "physical",
+            "attack"
+          ]
+        },
+        {
+          "key": "AddedPhysicalDamage8",
+          "name": "鍛錬された",
+          "text": "(10-15)から(18-26)の物理ダメージをアタックに追加する",
+          "engName": "Tempered",
+          "engText": "Adds (10-15) to (18-26) Physical Damage to Attacks",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 65,
+          "max_level": 100,
+          "weight": 1,
+          "family": "PhysicalDamage",
+          "stats": [
+            {
+              "id": "attack_minimum_added_physical_damage",
+              "min": 10,
+              "max": 15
+            },
+            {
+              "id": "attack_maximum_added_physical_damage",
+              "min": 18,
+              "max": 26
+            }
+          ],
+          "groups": [
+            "PhysicalDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "physical_damage",
+            "damage",
+            "physical",
+            "attack"
+          ]
+        },
+        {
+          "key": "AddedPhysicalDamage9",
+          "name": "猛烈な",
+          "text": "(12-19)から(22-32)の物理ダメージをアタックに追加する",
+          "engName": "Flaring",
+          "engText": "Adds (12-19) to (22-32) Physical Damage to Attacks",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "PhysicalDamage",
+          "stats": [
+            {
+              "id": "attack_minimum_added_physical_damage",
+              "min": 12,
+              "max": 19
+            },
+            {
+              "id": "attack_maximum_added_physical_damage",
+              "min": 22,
+              "max": 32
+            }
+          ],
+          "groups": [
+            "PhysicalDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "physical_damage",
+            "damage",
+            "physical",
+            "attack"
+          ]
+        }
+      ],
+      "FireDamage": [
+        {
+          "key": "AddedFireDamage1",
+          "name": "熱した",
+          "text": "(1-2)から3の火ダメージをアタックに追加する",
+          "engName": "Heated",
+          "engText": "Adds (1-2) to 3 Fire damage to Attacks",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireDamage",
+          "stats": [
+            {
+              "id": "attack_minimum_added_fire_damage",
+              "min": 1,
+              "max": 2
+            },
+            {
+              "id": "attack_maximum_added_fire_damage",
+              "min": 3,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "FireDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire",
+            "attack"
+          ]
+        },
+        {
+          "key": "AddedFireDamage2",
+          "name": "燻る",
+          "text": "(3-5)から(6-9)の火ダメージをアタックに追加する",
+          "engName": "Smouldering",
+          "engText": "Adds (3-5) to (6-9) Fire damage to Attacks",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 8,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireDamage",
+          "stats": [
+            {
+              "id": "attack_minimum_added_fire_damage",
+              "min": 3,
+              "max": 5
+            },
+            {
+              "id": "attack_maximum_added_fire_damage",
+              "min": 6,
+              "max": 9
+            }
+          ],
+          "groups": [
+            "FireDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire",
+            "attack"
+          ]
+        },
+        {
+          "key": "AddedFireDamage3",
+          "name": "発煙する",
+          "text": "(6-8)から(10-13)の火ダメージをアタックに追加する",
+          "engName": "Smoking",
+          "engText": "Adds (6-8) to (10-13) Fire damage to Attacks",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireDamage",
+          "stats": [
+            {
+              "id": "attack_minimum_added_fire_damage",
+              "min": 6,
+              "max": 8
+            },
+            {
+              "id": "attack_maximum_added_fire_damage",
+              "min": 10,
+              "max": 13
+            }
+          ],
+          "groups": [
+            "FireDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire",
+            "attack"
+          ]
+        },
+        {
+          "key": "AddedFireDamage4",
+          "name": "燃える",
+          "text": "(9-11)から(14-17)の火ダメージをアタックに追加する",
+          "engName": "Burning",
+          "engText": "Adds (9-11) to (14-17) Fire damage to Attacks",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireDamage",
+          "stats": [
+            {
+              "id": "attack_minimum_added_fire_damage",
+              "min": 9,
+              "max": 11
+            },
+            {
+              "id": "attack_maximum_added_fire_damage",
+              "min": 14,
+              "max": 17
+            }
+          ],
+          "groups": [
+            "FireDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire",
+            "attack"
+          ]
+        },
+        {
+          "key": "AddedFireDamage5",
+          "name": "燃え立つ",
+          "text": "(12-13)から(18-20)の火ダメージをアタックに追加する",
+          "engName": "Flaming",
+          "engText": "Adds (12-13) to (18-20) Fire damage to Attacks",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 46,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireDamage",
+          "stats": [
+            {
+              "id": "attack_minimum_added_fire_damage",
+              "min": 12,
+              "max": 13
+            },
+            {
+              "id": "attack_maximum_added_fire_damage",
+              "min": 18,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "FireDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire",
+            "attack"
+          ]
+        },
+        {
+          "key": "AddedFireDamage6",
+          "name": "焼き焦がす",
+          "text": "(11-16)から(21-26)の火ダメージをアタックに追加する",
+          "engName": "Scorching",
+          "engText": "Adds (11-16) to (21-26) Fire damage to Attacks",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 54,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireDamage",
+          "stats": [
+            {
+              "id": "attack_minimum_added_fire_damage",
+              "min": 11,
+              "max": 16
+            },
+            {
+              "id": "attack_maximum_added_fire_damage",
+              "min": 21,
+              "max": 26
+            }
+          ],
+          "groups": [
+            "FireDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire",
+            "attack"
+          ]
+        },
+        {
+          "key": "AddedFireDamage7",
+          "name": "焼却する",
+          "text": "(13-19)から(27-32)の火ダメージをアタックに追加する",
+          "engName": "Incinerating",
+          "engText": "Adds (13-19) to (27-32) Fire damage to Attacks",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireDamage",
+          "stats": [
+            {
+              "id": "attack_minimum_added_fire_damage",
+              "min": 13,
+              "max": 19
+            },
+            {
+              "id": "attack_maximum_added_fire_damage",
+              "min": 27,
+              "max": 32
+            }
+          ],
+          "groups": [
+            "FireDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire",
+            "attack"
+          ]
+        },
+        {
+          "key": "AddedFireDamage8",
+          "name": "爆破する",
+          "text": "(20-24)から(33-36)の火ダメージをアタックに追加する",
+          "engName": "Blasting",
+          "engText": "Adds (20-24) to (33-36) Fire damage to Attacks",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 65,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireDamage",
+          "stats": [
+            {
+              "id": "attack_minimum_added_fire_damage",
+              "min": 20,
+              "max": 24
+            },
+            {
+              "id": "attack_maximum_added_fire_damage",
+              "min": 33,
+              "max": 36
+            }
+          ],
+          "groups": [
+            "FireDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire",
+            "attack"
+          ]
+        },
+        {
+          "key": "AddedFireDamage9",
+          "name": "火葬する",
+          "text": "(25-29)から(37-45)の火ダメージをアタックに追加する",
+          "engName": "Cremating",
+          "engText": "Adds (25-29) to (37-45) Fire damage to Attacks",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireDamage",
+          "stats": [
+            {
+              "id": "attack_minimum_added_fire_damage",
+              "min": 25,
+              "max": 29
+            },
+            {
+              "id": "attack_maximum_added_fire_damage",
+              "min": 37,
+              "max": 45
+            }
+          ],
+          "groups": [
+            "FireDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire",
+            "attack"
+          ]
+        }
+      ],
+      "ColdDamage": [
+        {
+          "key": "AddedColdDamage1",
+          "name": "凍てついた",
+          "text": "1から(2-3)の冷気ダメージをアタックに追加する",
+          "engName": "Frosted",
+          "engText": "Adds 1 to (2-3) Cold damage to Attacks",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdDamage",
+          "stats": [
+            {
+              "id": "attack_minimum_added_cold_damage",
+              "min": 1,
+              "max": 1
+            },
+            {
+              "id": "attack_maximum_added_cold_damage",
+              "min": 2,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "ColdDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "cold",
+            "attack"
+          ]
+        },
+        {
+          "key": "AddedColdDamage2",
+          "name": "冷えた",
+          "text": "(3-4)から(5-8)の冷気ダメージをアタックに追加する",
+          "engName": "Chilled",
+          "engText": "Adds (3-4) to (5-8) Cold damage to Attacks",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 8,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdDamage",
+          "stats": [
+            {
+              "id": "attack_minimum_added_cold_damage",
+              "min": 3,
+              "max": 4
+            },
+            {
+              "id": "attack_maximum_added_cold_damage",
+              "min": 5,
+              "max": 8
+            }
+          ],
+          "groups": [
+            "ColdDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "cold",
+            "attack"
+          ]
+        },
+        {
+          "key": "AddedColdDamage3",
+          "name": "凍った",
+          "text": "(5-6)から(9-11)の冷気ダメージをアタックに追加する",
+          "engName": "Icy",
+          "engText": "Adds (5-6) to (9-11) Cold damage to Attacks",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdDamage",
+          "stats": [
+            {
+              "id": "attack_minimum_added_cold_damage",
+              "min": 5,
+              "max": 6
+            },
+            {
+              "id": "attack_maximum_added_cold_damage",
+              "min": 9,
+              "max": 11
+            }
+          ],
+          "groups": [
+            "ColdDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "cold",
+            "attack"
+          ]
+        },
+        {
+          "key": "AddedColdDamage4",
+          "name": "凍える",
+          "text": "(7-8)から(12-14)の冷気ダメージをアタックに追加する",
+          "engName": "Frigid",
+          "engText": "Adds (7-8) to (12-14) Cold damage to Attacks",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdDamage",
+          "stats": [
+            {
+              "id": "attack_minimum_added_cold_damage",
+              "min": 7,
+              "max": 8
+            },
+            {
+              "id": "attack_maximum_added_cold_damage",
+              "min": 12,
+              "max": 14
+            }
+          ],
+          "groups": [
+            "ColdDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "cold",
+            "attack"
+          ]
+        },
+        {
+          "key": "AddedColdDamage5",
+          "name": "凍りつく",
+          "text": "(9-10)から(15-17)の冷気ダメージをアタックに追加する",
+          "engName": "Freezing",
+          "engText": "Adds (9-10) to (15-17) Cold damage to Attacks",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 46,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdDamage",
+          "stats": [
+            {
+              "id": "attack_minimum_added_cold_damage",
+              "min": 9,
+              "max": 10
+            },
+            {
+              "id": "attack_maximum_added_cold_damage",
+              "min": 15,
+              "max": 17
+            }
+          ],
+          "groups": [
+            "ColdDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "cold",
+            "attack"
+          ]
+        },
+        {
+          "key": "AddedColdDamage6",
+          "name": "凍結した",
+          "text": "(11-13)から(18-21)の冷気ダメージをアタックに追加する",
+          "engName": "Frozen",
+          "engText": "Adds (11-13) to (18-21) Cold damage to Attacks",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 54,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdDamage",
+          "stats": [
+            {
+              "id": "attack_minimum_added_cold_damage",
+              "min": 11,
+              "max": 13
+            },
+            {
+              "id": "attack_maximum_added_cold_damage",
+              "min": 18,
+              "max": 21
+            }
+          ],
+          "groups": [
+            "ColdDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "cold",
+            "attack"
+          ]
+        },
+        {
+          "key": "AddedColdDamage7",
+          "name": "氷結した",
+          "text": "(14-15)から(22-24)の冷気ダメージをアタックに追加する",
+          "engName": "Glaciated",
+          "engText": "Adds (14-15) to (22-24) Cold damage to Attacks",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdDamage",
+          "stats": [
+            {
+              "id": "attack_minimum_added_cold_damage",
+              "min": 14,
+              "max": 15
+            },
+            {
+              "id": "attack_maximum_added_cold_damage",
+              "min": 22,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "ColdDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "cold",
+            "attack"
+          ]
+        },
+        {
+          "key": "AddedColdDamage8",
+          "name": "極地の",
+          "text": "(16-20)から(25-31)の冷気ダメージをアタックに追加する",
+          "engName": "Polar",
+          "engText": "Adds (16-20) to (25-31) Cold damage to Attacks",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 65,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdDamage",
+          "stats": [
+            {
+              "id": "attack_minimum_added_cold_damage",
+              "min": 16,
+              "max": 20
+            },
+            {
+              "id": "attack_maximum_added_cold_damage",
+              "min": 25,
+              "max": 31
+            }
+          ],
+          "groups": [
+            "ColdDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "cold",
+            "attack"
+          ]
+        },
+        {
+          "key": "AddedColdDamage9",
+          "name": "氷葬する",
+          "text": "(21-24)から(32-37)の冷気ダメージをアタックに追加する",
+          "engName": "Entombing",
+          "engText": "Adds (21-24) to (32-37) Cold damage to Attacks",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdDamage",
+          "stats": [
+            {
+              "id": "attack_minimum_added_cold_damage",
+              "min": 21,
+              "max": 24
+            },
+            {
+              "id": "attack_maximum_added_cold_damage",
+              "min": 32,
+              "max": 37
+            }
+          ],
+          "groups": [
+            "ColdDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "cold",
+            "attack"
+          ]
+        }
+      ],
+      "LightningDamage": [
+        {
+          "key": "AddedLightningDamage1",
+          "name": "電音の",
+          "text": "1から(4-6)の雷ダメージをアタックに追加する",
+          "engName": "Humming",
+          "engText": "Adds 1 to (4-6) Lightning damage to Attacks",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningDamage",
+          "stats": [
+            {
+              "id": "attack_minimum_added_lightning_damage",
+              "min": 1,
+              "max": 1
+            },
+            {
+              "id": "attack_maximum_added_lightning_damage",
+              "min": 4,
+              "max": 6
+            }
+          ],
+          "groups": [
+            "LightningDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "lightning",
+            "attack"
+          ]
+        },
+        {
+          "key": "AddedLightningDamage2",
+          "name": "電鳴の",
+          "text": "1から(10-15)の雷ダメージをアタックに追加する",
+          "engName": "Buzzing",
+          "engText": "Adds 1 to (10-15) Lightning damage to Attacks",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 8,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningDamage",
+          "stats": [
+            {
+              "id": "attack_minimum_added_lightning_damage",
+              "min": 1,
+              "max": 1
+            },
+            {
+              "id": "attack_maximum_added_lightning_damage",
+              "min": 10,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "LightningDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "lightning",
+            "attack"
+          ]
+        },
+        {
+          "key": "AddedLightningDamage3",
+          "name": "雷音の",
+          "text": "1から(16-22)の雷ダメージをアタックに追加する",
+          "engName": "Snapping",
+          "engText": "Adds 1 to (16-22) Lightning damage to Attacks",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningDamage",
+          "stats": [
+            {
+              "id": "attack_minimum_added_lightning_damage",
+              "min": 1,
+              "max": 1
+            },
+            {
+              "id": "attack_maximum_added_lightning_damage",
+              "min": 16,
+              "max": 22
+            }
+          ],
+          "groups": [
+            "LightningDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "lightning",
+            "attack"
+          ]
+        },
+        {
+          "key": "AddedLightningDamage4",
+          "name": "雷鳴の",
+          "text": "1から(23-27)の雷ダメージをアタックに追加する",
+          "engName": "Crackling",
+          "engText": "Adds 1 to (23-27) Lightning damage to Attacks",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningDamage",
+          "stats": [
+            {
+              "id": "attack_minimum_added_lightning_damage",
+              "min": 1,
+              "max": 1
+            },
+            {
+              "id": "attack_maximum_added_lightning_damage",
+              "min": 23,
+              "max": 27
+            }
+          ],
+          "groups": [
+            "LightningDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "lightning",
+            "attack"
+          ]
+        },
+        {
+          "key": "AddedLightningDamage5",
+          "name": "電光走る",
+          "text": "1から(28-32)の雷ダメージをアタックに追加する",
+          "engName": "Sparking",
+          "engText": "Adds 1 to (28-32) Lightning damage to Attacks",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 46,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningDamage",
+          "stats": [
+            {
+              "id": "attack_minimum_added_lightning_damage",
+              "min": 1,
+              "max": 1
+            },
+            {
+              "id": "attack_maximum_added_lightning_damage",
+              "min": 28,
+              "max": 32
+            }
+          ],
+          "groups": [
+            "LightningDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "lightning",
+            "attack"
+          ]
+        },
+        {
+          "key": "AddedLightningDamage6",
+          "name": "電弧する",
+          "text": "(1-2)から(33-40)の雷ダメージをアタックに追加する",
+          "engName": "Arcing",
+          "engText": "Adds (1-2) to (33-40) Lightning damage to Attacks",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 54,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningDamage",
+          "stats": [
+            {
+              "id": "attack_minimum_added_lightning_damage",
+              "min": 1,
+              "max": 2
+            },
+            {
+              "id": "attack_maximum_added_lightning_damage",
+              "min": 33,
+              "max": 40
+            }
+          ],
+          "groups": [
+            "LightningDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "lightning",
+            "attack"
+          ]
+        },
+        {
+          "key": "AddedLightningDamage7",
+          "name": "電撃の",
+          "text": "(1-2)から(41-47)の雷ダメージをアタックに追加する",
+          "engName": "Shocking",
+          "engText": "Adds (1-2) to (41-47) Lightning damage to Attacks",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningDamage",
+          "stats": [
+            {
+              "id": "attack_minimum_added_lightning_damage",
+              "min": 1,
+              "max": 2
+            },
+            {
+              "id": "attack_maximum_added_lightning_damage",
+              "min": 41,
+              "max": 47
+            }
+          ],
+          "groups": [
+            "LightningDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "lightning",
+            "attack"
+          ]
+        },
+        {
+          "key": "AddedLightningDamage8",
+          "name": "放電する",
+          "text": "(1-3)から(48-59)の雷ダメージをアタックに追加する",
+          "engName": "Discharging",
+          "engText": "Adds (1-3) to (48-59) Lightning damage to Attacks",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 65,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningDamage",
+          "stats": [
+            {
+              "id": "attack_minimum_added_lightning_damage",
+              "min": 1,
+              "max": 3
+            },
+            {
+              "id": "attack_maximum_added_lightning_damage",
+              "min": 48,
+              "max": 59
+            }
+          ],
+          "groups": [
+            "LightningDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "lightning",
+            "attack"
+          ]
+        },
+        {
+          "key": "AddedLightningDamage9",
+          "name": "感電する",
+          "text": "(1-4)から(60-71)の雷ダメージをアタックに追加する",
+          "engName": "Electrocuting",
+          "engText": "Adds (1-4) to (60-71) Lightning damage to Attacks",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 75,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningDamage",
+          "stats": [
+            {
+              "id": "attack_minimum_added_lightning_damage",
+              "min": 1,
+              "max": 4
+            },
+            {
+              "id": "attack_maximum_added_lightning_damage",
+              "min": 60,
+              "max": 71
+            }
+          ],
+          "groups": [
+            "LightningDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "lightning",
+            "attack"
+          ]
+        }
+      ],
+      "IncreasedAccuracy": [
+        {
+          "key": "IncreasedAccuracy1",
+          "name": "精密な",
+          "text": "命中力 +(11-32)",
+          "engName": "Precise",
+          "engText": "+(11-32) to Accuracy Rating",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedAccuracy",
+          "stats": [
+            {
+              "id": "accuracy_rating",
+              "min": 11,
+              "max": 32
+            }
+          ],
+          "groups": [
+            "IncreasedAccuracy"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack"
+          ]
+        },
+        {
+          "key": "IncreasedAccuracy2",
+          "name": "堅実な",
+          "text": "命中力 +(33-60)",
+          "engName": "Reliable",
+          "engText": "+(33-60) to Accuracy Rating",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 11,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedAccuracy",
+          "stats": [
+            {
+              "id": "accuracy_rating",
+              "min": 33,
+              "max": 60
+            }
+          ],
+          "groups": [
+            "IncreasedAccuracy"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack"
+          ]
+        },
+        {
+          "key": "IncreasedAccuracy3",
+          "name": "集中する",
+          "text": "命中力 +(61-84)",
+          "engName": "Focused",
+          "engText": "+(61-84) to Accuracy Rating",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 18,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedAccuracy",
+          "stats": [
+            {
+              "id": "accuracy_rating",
+              "min": 61,
+              "max": 84
+            }
+          ],
+          "groups": [
+            "IncreasedAccuracy"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack"
+          ]
+        },
+        {
+          "key": "IncreasedAccuracy4",
+          "name": "慎重な",
+          "text": "命中力 +(85-123)",
+          "engName": "Deliberate",
+          "engText": "+(85-123) to Accuracy Rating",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 26,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedAccuracy",
+          "stats": [
+            {
+              "id": "accuracy_rating",
+              "min": 85,
+              "max": 123
+            }
+          ],
+          "groups": [
+            "IncreasedAccuracy"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack"
+          ]
+        },
+        {
+          "key": "IncreasedAccuracy5",
+          "name": "一貫した",
+          "text": "命中力 +(124-167)",
+          "engName": "Consistent",
+          "engText": "+(124-167) to Accuracy Rating",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 36,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedAccuracy",
+          "stats": [
+            {
+              "id": "accuracy_rating",
+              "min": 124,
+              "max": 167
+            }
+          ],
+          "groups": [
+            "IncreasedAccuracy"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack"
+          ]
+        },
+        {
+          "key": "IncreasedAccuracy6",
+          "name": "安定した",
+          "text": "命中力 +(168-236)",
+          "engName": "Steady",
+          "engText": "+(168-236) to Accuracy Rating",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 48,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedAccuracy",
+          "stats": [
+            {
+              "id": "accuracy_rating",
+              "min": 168,
+              "max": 236
+            }
+          ],
+          "groups": [
+            "IncreasedAccuracy"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack"
+          ]
+        },
+        {
+          "key": "IncreasedAccuracy7",
+          "name": "狩人の",
+          "text": "命中力 +(237-346)",
+          "engName": "Hunter's",
+          "engText": "+(237-346) to Accuracy Rating",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 58,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedAccuracy",
+          "stats": [
+            {
+              "id": "accuracy_rating",
+              "min": 237,
+              "max": 346
+            }
+          ],
+          "groups": [
+            "IncreasedAccuracy"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack"
+          ]
+        },
+        {
+          "key": "IncreasedAccuracy8",
+          "name": "レンジャーの",
+          "text": "命中力 +(347-450)",
+          "engName": "Ranger's",
+          "engText": "+(347-450) to Accuracy Rating",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 67,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedAccuracy",
+          "stats": [
+            {
+              "id": "accuracy_rating",
+              "min": 347,
+              "max": 450
+            }
+          ],
+          "groups": [
+            "IncreasedAccuracy"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack"
+          ]
+        },
+        {
+          "key": "IncreasedAccuracy9",
+          "name": "アマゾンの",
+          "text": "命中力 +(451-550)",
+          "engName": "Amazon's",
+          "engText": "+(451-550) to Accuracy Rating",
+          "tag": "gloves",
+          "generation_type": "prefix",
+          "required_level": 76,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedAccuracy",
+          "stats": [
+            {
+              "id": "accuracy_rating",
+              "min": 451,
+              "max": 550
+            }
+          ],
+          "groups": [
+            "IncreasedAccuracy"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack"
+          ]
+        }
+      ]
+    },
+    "suffix": {
+      "Strength": [
+        {
+          "key": "Strength1",
+          "name": "蛮人の",
+          "text": "筋力 +(5-8)",
+          "engName": "of the Brute",
+          "engText": "+(5-8) to Strength",
+          "tag": "str_armour",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Strength",
+          "stats": [
+            {
+              "id": "additional_strength",
+              "min": 5,
+              "max": 8
+            }
+          ],
+          "groups": [
+            "Strength"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Strength2",
+          "name": "レスラーの",
+          "text": "筋力 +(9-12)",
+          "engName": "of the Wrestler",
+          "engText": "+(9-12) to Strength",
+          "tag": "str_armour",
+          "generation_type": "suffix",
+          "required_level": 11,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Strength",
+          "stats": [
+            {
+              "id": "additional_strength",
+              "min": 9,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "Strength"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Strength3",
+          "name": "熊の",
+          "text": "筋力 +(13-16)",
+          "engName": "of the Bear",
+          "engText": "+(13-16) to Strength",
+          "tag": "str_armour",
+          "generation_type": "suffix",
+          "required_level": 22,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Strength",
+          "stats": [
+            {
+              "id": "additional_strength",
+              "min": 13,
+              "max": 16
+            }
+          ],
+          "groups": [
+            "Strength"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Strength4",
+          "name": "ライオンの",
+          "text": "筋力 +(17-20)",
+          "engName": "of the Lion",
+          "engText": "+(17-20) to Strength",
+          "tag": "str_armour",
+          "generation_type": "suffix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Strength",
+          "stats": [
+            {
+              "id": "additional_strength",
+              "min": 17,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "Strength"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Strength5",
+          "name": "ゴリラの",
+          "text": "筋力 +(21-24)",
+          "engName": "of the Gorilla",
+          "engText": "+(21-24) to Strength",
+          "tag": "str_armour",
+          "generation_type": "suffix",
+          "required_level": 44,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Strength",
+          "stats": [
+            {
+              "id": "additional_strength",
+              "min": 21,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "Strength"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Strength6",
+          "name": "巨躯の",
+          "text": "筋力 +(25-27)",
+          "engName": "of the Goliath",
+          "engText": "+(25-27) to Strength",
+          "tag": "str_armour",
+          "generation_type": "suffix",
+          "required_level": 55,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Strength",
+          "stats": [
+            {
+              "id": "additional_strength",
+              "min": 25,
+              "max": 27
+            }
+          ],
+          "groups": [
+            "Strength"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Strength7",
+          "name": "リヴァイアサンの",
+          "text": "筋力 +(28-30)",
+          "engName": "of the Leviathan",
+          "engText": "+(28-30) to Strength",
+          "tag": "str_armour",
+          "generation_type": "suffix",
+          "required_level": 66,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Strength",
+          "stats": [
+            {
+              "id": "additional_strength",
+              "min": 28,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "Strength"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Strength8",
+          "name": "タイタンの",
+          "text": "筋力 +(31-33)",
+          "engName": "of the Titan",
+          "engText": "+(31-33) to Strength",
+          "tag": "str_armour",
+          "generation_type": "suffix",
+          "required_level": 74,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Strength",
+          "stats": [
+            {
+              "id": "additional_strength",
+              "min": 31,
+              "max": 33
+            }
+          ],
+          "groups": [
+            "Strength"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        }
+      ],
+      "Dexterity": [
+        {
+          "key": "Dexterity1",
+          "name": "マングースの",
+          "text": "器用さ +(5-8)",
+          "engName": "of the Mongoose",
+          "engText": "+(5-8) to Dexterity",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Dexterity",
+          "stats": [
+            {
+              "id": "additional_dexterity",
+              "min": 5,
+              "max": 8
+            }
+          ],
+          "groups": [
+            "Dexterity"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Dexterity2",
+          "name": "リンクスの",
+          "text": "器用さ +(9-12)",
+          "engName": "of the Lynx",
+          "engText": "+(9-12) to Dexterity",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 11,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Dexterity",
+          "stats": [
+            {
+              "id": "additional_dexterity",
+              "min": 9,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "Dexterity"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Dexterity3",
+          "name": "狐の",
+          "text": "器用さ +(13-16)",
+          "engName": "of the Fox",
+          "engText": "+(13-16) to Dexterity",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 22,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Dexterity",
+          "stats": [
+            {
+              "id": "additional_dexterity",
+              "min": 13,
+              "max": 16
+            }
+          ],
+          "groups": [
+            "Dexterity"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Dexterity4",
+          "name": "隼の",
+          "text": "器用さ +(17-20)",
+          "engName": "of the Falcon",
+          "engText": "+(17-20) to Dexterity",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Dexterity",
+          "stats": [
+            {
+              "id": "additional_dexterity",
+              "min": 17,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "Dexterity"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Dexterity5",
+          "name": "パンサーの",
+          "text": "器用さ +(21-24)",
+          "engName": "of the Panther",
+          "engText": "+(21-24) to Dexterity",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 44,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Dexterity",
+          "stats": [
+            {
+              "id": "additional_dexterity",
+              "min": 21,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "Dexterity"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Dexterity6",
+          "name": "豹の",
+          "text": "器用さ +(25-27)",
+          "engName": "of the Leopard",
+          "engText": "+(25-27) to Dexterity",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 55,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Dexterity",
+          "stats": [
+            {
+              "id": "additional_dexterity",
+              "min": 25,
+              "max": 27
+            }
+          ],
+          "groups": [
+            "Dexterity"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Dexterity7",
+          "name": "ジャガーの",
+          "text": "器用さ +(28-30)",
+          "engName": "of the Jaguar",
+          "engText": "+(28-30) to Dexterity",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 66,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Dexterity",
+          "stats": [
+            {
+              "id": "additional_dexterity",
+              "min": 28,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "Dexterity"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Dexterity8",
+          "name": "幻像の",
+          "text": "器用さ +(31-33)",
+          "engName": "of the Phantom",
+          "engText": "+(31-33) to Dexterity",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 74,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Dexterity",
+          "stats": [
+            {
+              "id": "additional_dexterity",
+              "min": 31,
+              "max": 33
+            }
+          ],
+          "groups": [
+            "Dexterity"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        },
+        {
+          "key": "Dexterity9",
+          "name": "風の",
+          "text": "器用さ +(34-36)",
+          "engName": "of the Wind",
+          "engText": "+(34-36) to Dexterity",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 81,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Dexterity",
+          "stats": [
+            {
+              "id": "additional_dexterity",
+              "min": 34,
+              "max": 36
+            }
+          ],
+          "groups": [
+            "Dexterity"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attribute"
+          ]
+        }
+      ],
+      "FireResistance": [
+        {
+          "key": "FireResist1",
+          "name": "仔竜の",
+          "text": "火耐性 +(6-10)%",
+          "engName": "of the Whelpling",
+          "engText": "+(6-10)% to Fire Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireResistance",
+          "stats": [
+            {
+              "id": "base_fire_damage_resistance_%",
+              "min": 6,
+              "max": 10
+            }
+          ],
+          "groups": [
+            "FireResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "fire_resistance",
+            "elemental",
+            "fire",
+            "resistance"
+          ]
+        },
+        {
+          "key": "FireResist2",
+          "name": "サラマンダーの",
+          "text": "火耐性 +(11-15)%",
+          "engName": "of the Salamander",
+          "engText": "+(11-15)% to Fire Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 12,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireResistance",
+          "stats": [
+            {
+              "id": "base_fire_damage_resistance_%",
+              "min": 11,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "FireResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "fire_resistance",
+            "elemental",
+            "fire",
+            "resistance"
+          ]
+        },
+        {
+          "key": "FireResist3",
+          "name": "ドレイクの",
+          "text": "火耐性 +(16-20)%",
+          "engName": "of the Drake",
+          "engText": "+(16-20)% to Fire Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 24,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireResistance",
+          "stats": [
+            {
+              "id": "base_fire_damage_resistance_%",
+              "min": 16,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "FireResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "fire_resistance",
+            "elemental",
+            "fire",
+            "resistance"
+          ]
+        },
+        {
+          "key": "FireResist4",
+          "name": "窯の",
+          "text": "火耐性 +(21-25)%",
+          "engName": "of the Kiln",
+          "engText": "+(21-25)% to Fire Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 36,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireResistance",
+          "stats": [
+            {
+              "id": "base_fire_damage_resistance_%",
+              "min": 21,
+              "max": 25
+            }
+          ],
+          "groups": [
+            "FireResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "fire_resistance",
+            "elemental",
+            "fire",
+            "resistance"
+          ]
+        },
+        {
+          "key": "FireResist5",
+          "name": "炉の",
+          "text": "火耐性 +(26-30)%",
+          "engName": "of the Furnace",
+          "engText": "+(26-30)% to Fire Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 48,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireResistance",
+          "stats": [
+            {
+              "id": "base_fire_damage_resistance_%",
+              "min": 26,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "FireResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "fire_resistance",
+            "elemental",
+            "fire",
+            "resistance"
+          ]
+        },
+        {
+          "key": "FireResist6",
+          "name": "火山の",
+          "text": "火耐性 +(31-35)%",
+          "engName": "of the Volcano",
+          "engText": "+(31-35)% to Fire Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireResistance",
+          "stats": [
+            {
+              "id": "base_fire_damage_resistance_%",
+              "min": 31,
+              "max": 35
+            }
+          ],
+          "groups": [
+            "FireResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "fire_resistance",
+            "elemental",
+            "fire",
+            "resistance"
+          ]
+        },
+        {
+          "key": "FireResist7",
+          "name": "マグマの",
+          "text": "火耐性 +(36-40)%",
+          "engName": "of Magma",
+          "engText": "+(36-40)% to Fire Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 71,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireResistance",
+          "stats": [
+            {
+              "id": "base_fire_damage_resistance_%",
+              "min": 36,
+              "max": 40
+            }
+          ],
+          "groups": [
+            "FireResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "fire_resistance",
+            "elemental",
+            "fire",
+            "resistance"
+          ]
+        },
+        {
+          "key": "FireResist8",
+          "name": "ツティオシュの",
+          "text": "火耐性 +(41-45)%",
+          "engName": "of Tzteosh",
+          "engText": "+(41-45)% to Fire Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 82,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireResistance",
+          "stats": [
+            {
+              "id": "base_fire_damage_resistance_%",
+              "min": 41,
+              "max": 45
+            }
+          ],
+          "groups": [
+            "FireResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "fire_resistance",
+            "elemental",
+            "fire",
+            "resistance"
+          ]
+        }
+      ],
+      "ColdResistance": [
+        {
+          "key": "ColdResist1",
+          "name": "アシカの",
+          "text": "冷気耐性 +(6-10)%",
+          "engName": "of the Seal",
+          "engText": "+(6-10)% to Cold Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdResistance",
+          "stats": [
+            {
+              "id": "base_cold_damage_resistance_%",
+              "min": 6,
+              "max": 10
+            }
+          ],
+          "groups": [
+            "ColdResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "elemental",
+            "cold",
+            "resistance"
+          ]
+        },
+        {
+          "key": "ColdResist2",
+          "name": "ペンギンの",
+          "text": "冷気耐性 +(11-15)%",
+          "engName": "of the Penguin",
+          "engText": "+(11-15)% to Cold Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 14,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdResistance",
+          "stats": [
+            {
+              "id": "base_cold_damage_resistance_%",
+              "min": 11,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "ColdResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "elemental",
+            "cold",
+            "resistance"
+          ]
+        },
+        {
+          "key": "ColdResist3",
+          "name": "イッカクの",
+          "text": "冷気耐性 +(16-20)%",
+          "engName": "of the Narwhal",
+          "engText": "+(16-20)% to Cold Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 26,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdResistance",
+          "stats": [
+            {
+              "id": "base_cold_damage_resistance_%",
+              "min": 16,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "ColdResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "elemental",
+            "cold",
+            "resistance"
+          ]
+        },
+        {
+          "key": "ColdResist4",
+          "name": "イエティの",
+          "text": "冷気耐性 +(21-25)%",
+          "engName": "of the Yeti",
+          "engText": "+(21-25)% to Cold Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 38,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdResistance",
+          "stats": [
+            {
+              "id": "base_cold_damage_resistance_%",
+              "min": 21,
+              "max": 25
+            }
+          ],
+          "groups": [
+            "ColdResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "elemental",
+            "cold",
+            "resistance"
+          ]
+        },
+        {
+          "key": "ColdResist5",
+          "name": "セイウチの",
+          "text": "冷気耐性 +(26-30)%",
+          "engName": "of the Walrus",
+          "engText": "+(26-30)% to Cold Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 50,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdResistance",
+          "stats": [
+            {
+              "id": "base_cold_damage_resistance_%",
+              "min": 26,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "ColdResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "elemental",
+            "cold",
+            "resistance"
+          ]
+        },
+        {
+          "key": "ColdResist6",
+          "name": "ホッキョクグマの",
+          "text": "冷気耐性 +(31-35)%",
+          "engName": "of the Polar Bear",
+          "engText": "+(31-35)% to Cold Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdResistance",
+          "stats": [
+            {
+              "id": "base_cold_damage_resistance_%",
+              "min": 31,
+              "max": 35
+            }
+          ],
+          "groups": [
+            "ColdResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "elemental",
+            "cold",
+            "resistance"
+          ]
+        },
+        {
+          "key": "ColdResist7",
+          "name": "氷の",
+          "text": "冷気耐性 +(36-40)%",
+          "engName": "of the Ice",
+          "engText": "+(36-40)% to Cold Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 71,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdResistance",
+          "stats": [
+            {
+              "id": "base_cold_damage_resistance_%",
+              "min": 36,
+              "max": 40
+            }
+          ],
+          "groups": [
+            "ColdResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "elemental",
+            "cold",
+            "resistance"
+          ]
+        },
+        {
+          "key": "ColdResist8",
+          "name": "ハーストの",
+          "text": "冷気耐性 +(41-45)%",
+          "engName": "of Haast",
+          "engText": "+(41-45)% to Cold Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 82,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdResistance",
+          "stats": [
+            {
+              "id": "base_cold_damage_resistance_%",
+              "min": 41,
+              "max": 45
+            }
+          ],
+          "groups": [
+            "ColdResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "elemental",
+            "cold",
+            "resistance"
+          ]
+        }
+      ],
+      "LightningResistance": [
+        {
+          "key": "LightningResist1",
+          "name": "雲の",
+          "text": "雷耐性 +(6-10)%",
+          "engName": "of the Cloud",
+          "engText": "+(6-10)% to Lightning Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningResistance",
+          "stats": [
+            {
+              "id": "base_lightning_damage_resistance_%",
+              "min": 6,
+              "max": 10
+            }
+          ],
+          "groups": [
+            "LightningResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "lightning_resistance",
+            "elemental",
+            "lightning",
+            "resistance"
+          ]
+        },
+        {
+          "key": "LightningResist2",
+          "name": "スコールの",
+          "text": "雷耐性 +(11-15)%",
+          "engName": "of the Squall",
+          "engText": "+(11-15)% to Lightning Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 13,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningResistance",
+          "stats": [
+            {
+              "id": "base_lightning_damage_resistance_%",
+              "min": 11,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "LightningResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "lightning_resistance",
+            "elemental",
+            "lightning",
+            "resistance"
+          ]
+        },
+        {
+          "key": "LightningResist3",
+          "name": "嵐の",
+          "text": "雷耐性 +(16-20)%",
+          "engName": "of the Storm",
+          "engText": "+(16-20)% to Lightning Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 25,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningResistance",
+          "stats": [
+            {
+              "id": "base_lightning_damage_resistance_%",
+              "min": 16,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "LightningResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "lightning_resistance",
+            "elemental",
+            "lightning",
+            "resistance"
+          ]
+        },
+        {
+          "key": "LightningResist4",
+          "name": "雷雲の",
+          "text": "雷耐性 +(21-25)%",
+          "engName": "of the Thunderhead",
+          "engText": "+(21-25)% to Lightning Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 37,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningResistance",
+          "stats": [
+            {
+              "id": "base_lightning_damage_resistance_%",
+              "min": 21,
+              "max": 25
+            }
+          ],
+          "groups": [
+            "LightningResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "lightning_resistance",
+            "elemental",
+            "lightning",
+            "resistance"
+          ]
+        },
+        {
+          "key": "LightningResist5",
+          "name": "雷雨の",
+          "text": "雷耐性 +(26-30)%",
+          "engName": "of the Tempest",
+          "engText": "+(26-30)% to Lightning Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 49,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningResistance",
+          "stats": [
+            {
+              "id": "base_lightning_damage_resistance_%",
+              "min": 26,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "LightningResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "lightning_resistance",
+            "elemental",
+            "lightning",
+            "resistance"
+          ]
+        },
+        {
+          "key": "LightningResist6",
+          "name": "大渦の",
+          "text": "雷耐性 +(31-35)%",
+          "engName": "of the Maelstrom",
+          "engText": "+(31-35)% to Lightning Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningResistance",
+          "stats": [
+            {
+              "id": "base_lightning_damage_resistance_%",
+              "min": 31,
+              "max": 35
+            }
+          ],
+          "groups": [
+            "LightningResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "lightning_resistance",
+            "elemental",
+            "lightning",
+            "resistance"
+          ]
+        },
+        {
+          "key": "LightningResist7",
+          "name": "雷の",
+          "text": "雷耐性 +(36-40)%",
+          "engName": "of the Lightning",
+          "engText": "+(36-40)% to Lightning Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 71,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningResistance",
+          "stats": [
+            {
+              "id": "base_lightning_damage_resistance_%",
+              "min": 36,
+              "max": 40
+            }
+          ],
+          "groups": [
+            "LightningResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "lightning_resistance",
+            "elemental",
+            "lightning",
+            "resistance"
+          ]
+        },
+        {
+          "key": "LightningResist8",
+          "name": "エフィジの",
+          "text": "雷耐性 +(41-45)%",
+          "engName": "of Ephij",
+          "engText": "+(41-45)% to Lightning Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 82,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LightningResistance",
+          "stats": [
+            {
+              "id": "base_lightning_damage_resistance_%",
+              "min": 41,
+              "max": 45
+            }
+          ],
+          "groups": [
+            "LightningResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "lightning_resistance",
+            "elemental",
+            "lightning",
+            "resistance"
+          ]
+        }
+      ],
+      "ChaosResistance": [
+        {
+          "key": "ChaosResist1",
+          "name": "迷い子の",
+          "text": "混沌耐性 +(4-7)%",
+          "engName": "of the Lost",
+          "engText": "+(4-7)% to Chaos Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ChaosResistance",
+          "stats": [
+            {
+              "id": "base_chaos_damage_resistance_%",
+              "min": 4,
+              "max": 7
+            }
+          ],
+          "groups": [
+            "ChaosResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "chaos_resistance",
+            "chaos",
+            "resistance"
+          ]
+        },
+        {
+          "key": "ChaosResist2",
+          "name": "流刑の",
+          "text": "混沌耐性 +(8-11)%",
+          "engName": "of Banishment",
+          "engText": "+(8-11)% to Chaos Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 30,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ChaosResistance",
+          "stats": [
+            {
+              "id": "base_chaos_damage_resistance_%",
+              "min": 8,
+              "max": 11
+            }
+          ],
+          "groups": [
+            "ChaosResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "chaos_resistance",
+            "chaos",
+            "resistance"
+          ]
+        },
+        {
+          "key": "ChaosResist3",
+          "name": "排出の",
+          "text": "混沌耐性 +(12-15)%",
+          "engName": "of Eviction",
+          "engText": "+(12-15)% to Chaos Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 44,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ChaosResistance",
+          "stats": [
+            {
+              "id": "base_chaos_damage_resistance_%",
+              "min": 12,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "ChaosResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "chaos_resistance",
+            "chaos",
+            "resistance"
+          ]
+        },
+        {
+          "key": "ChaosResist4",
+          "name": "排除の",
+          "text": "混沌耐性 +(16-19)%",
+          "engName": "of Expulsion",
+          "engText": "+(16-19)% to Chaos Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 56,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ChaosResistance",
+          "stats": [
+            {
+              "id": "base_chaos_damage_resistance_%",
+              "min": 16,
+              "max": 19
+            }
+          ],
+          "groups": [
+            "ChaosResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "chaos_resistance",
+            "chaos",
+            "resistance"
+          ]
+        },
+        {
+          "key": "ChaosResist5",
+          "name": "追放の",
+          "text": "混沌耐性 +(20-23)%",
+          "engName": "of Exile",
+          "engText": "+(20-23)% to Chaos Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 68,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ChaosResistance",
+          "stats": [
+            {
+              "id": "base_chaos_damage_resistance_%",
+              "min": 20,
+              "max": 23
+            }
+          ],
+          "groups": [
+            "ChaosResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "chaos_resistance",
+            "chaos",
+            "resistance"
+          ]
+        },
+        {
+          "key": "ChaosResist6",
+          "name": "バメスの",
+          "text": "混沌耐性 +(24-27)%",
+          "engName": "of Bameth",
+          "engText": "+(24-27)% to Chaos Resistance",
+          "tag": "armour",
+          "generation_type": "suffix",
+          "required_level": 81,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ChaosResistance",
+          "stats": [
+            {
+              "id": "base_chaos_damage_resistance_%",
+              "min": 24,
+              "max": 27
+            }
+          ],
+          "groups": [
+            "ChaosResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "chaos_resistance",
+            "chaos",
+            "resistance"
+          ]
+        }
+      ],
+      "LocalAttributeRequirements": [
+        {
+          "key": "ReducedLocalAttributeRequirements1",
+          "name": "相応しき者の",
+          "text": "要求能力値が15%減少する",
+          "engName": "of the Worthy",
+          "engText": "15% reduced Attribute Requirements",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 24,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LocalAttributeRequirements",
+          "stats": [
+            {
+              "id": "local_attribute_requirements_+%",
+              "min": -15,
+              "max": -15
+            }
+          ],
+          "groups": [
+            "LocalAttributeRequirements"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "ReducedLocalAttributeRequirements2",
+          "name": "秀才の",
+          "text": "要求能力値が20%減少する",
+          "engName": "of the Apt",
+          "engText": "20% reduced Attribute Requirements",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 32,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LocalAttributeRequirements",
+          "stats": [
+            {
+              "id": "local_attribute_requirements_+%",
+              "min": -20,
+              "max": -20
+            }
+          ],
+          "groups": [
+            "LocalAttributeRequirements"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "ReducedLocalAttributeRequirements3",
+          "name": "奇才の",
+          "text": "要求能力値が25%減少する",
+          "engName": "of the Talented",
+          "engText": "25% reduced Attribute Requirements",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 40,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LocalAttributeRequirements",
+          "stats": [
+            {
+              "id": "local_attribute_requirements_+%",
+              "min": -25,
+              "max": -25
+            }
+          ],
+          "groups": [
+            "LocalAttributeRequirements"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "ReducedLocalAttributeRequirements4",
+          "name": "熟練者の",
+          "text": "要求能力値が30%減少する",
+          "engName": "of the Skilled",
+          "engText": "30% reduced Attribute Requirements",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 52,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LocalAttributeRequirements",
+          "stats": [
+            {
+              "id": "local_attribute_requirements_+%",
+              "min": -30,
+              "max": -30
+            }
+          ],
+          "groups": [
+            "LocalAttributeRequirements"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        },
+        {
+          "key": "ReducedLocalAttributeRequirements5",
+          "name": "熟達者の",
+          "text": "要求能力値が35%減少する",
+          "engName": "of the Proficient",
+          "engText": "35% reduced Attribute Requirements",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LocalAttributeRequirements",
+          "stats": [
+            {
+              "id": "local_attribute_requirements_+%",
+              "min": -35,
+              "max": -35
+            }
+          ],
+          "groups": [
+            "LocalAttributeRequirements"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "IncreaseSocketedGemLevel": [
+        {
+          "key": "GlobalMeleeSkillGemLevel1",
+          "name": "戦闘の",
+          "text": "全ての近接スキルのレベル +1",
+          "engName": "of Combat",
+          "engText": "+1 to Level of all Melee Skills",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 5,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreaseSocketedGemLevel",
+          "stats": [
+            {
+              "id": "melee_skill_gem_level_+",
+              "min": 1,
+              "max": 1
+            }
+          ],
+          "groups": [
+            "IncreaseSocketedGemLevel"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack"
+          ]
+        },
+        {
+          "key": "GlobalMeleeSkillGemLevel2",
+          "name": "決闘の",
+          "text": "全ての近接スキルのレベル +2",
+          "engName": "of Dueling",
+          "engText": "+2 to Level of all Melee Skills",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 41,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreaseSocketedGemLevel",
+          "stats": [
+            {
+              "id": "melee_skill_gem_level_+",
+              "min": 2,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "IncreaseSocketedGemLevel"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack"
+          ]
+        }
+      ],
+      "LifeLeech": [
+        {
+          "key": "LifeLeech2",
+          "name": "イナゴの",
+          "text": "物理アタックダメージの(6-6.9)%をライフとしてリーチする",
+          "engName": "of the Locust",
+          "engText": "Leech (6-6.9)% of Physical Attack Damage as Life",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 21,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeLeech",
+          "stats": [
+            {
+              "id": "base_life_leech_from_physical_attack_damage_permyriad",
+              "min": 600,
+              "max": 690
+            }
+          ],
+          "groups": [
+            "LifeLeech"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life",
+            "physical",
+            "attack"
+          ]
+        },
+        {
+          "key": "LifeLeech3",
+          "name": "コバンザメの",
+          "text": "物理アタックダメージの(7-7.9)%をライフとしてリーチする",
+          "engName": "of the Remora",
+          "engText": "Leech (7-7.9)% of Physical Attack Damage as Life",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 38,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeLeech",
+          "stats": [
+            {
+              "id": "base_life_leech_from_physical_attack_damage_permyriad",
+              "min": 700,
+              "max": 790
+            }
+          ],
+          "groups": [
+            "LifeLeech"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life",
+            "physical",
+            "attack"
+          ]
+        },
+        {
+          "key": "LifeLeech4",
+          "name": "ヤツメウナギの",
+          "text": "物理アタックダメージの(8-8.9)%をライフとしてリーチする",
+          "engName": "of the Lamprey",
+          "engText": "Leech (8-8.9)% of Physical Attack Damage as Life",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 54,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeLeech",
+          "stats": [
+            {
+              "id": "base_life_leech_from_physical_attack_damage_permyriad",
+              "min": 800,
+              "max": 890
+            }
+          ],
+          "groups": [
+            "LifeLeech"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life",
+            "physical",
+            "attack"
+          ]
+        },
+        {
+          "key": "LifeLeech5",
+          "name": "吸血鬼の",
+          "text": "物理アタックダメージの(9-9.9)%をライフとしてリーチする",
+          "engName": "of the Vampire",
+          "engText": "Leech (9-9.9)% of Physical Attack Damage as Life",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 65,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeLeech",
+          "stats": [
+            {
+              "id": "base_life_leech_from_physical_attack_damage_permyriad",
+              "min": 900,
+              "max": 990
+            }
+          ],
+          "groups": [
+            "LifeLeech"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life",
+            "physical",
+            "attack"
+          ]
+        }
+      ],
+      "ManaLeech": [
+        {
+          "key": "ManaLeech2",
+          "name": "乾きの",
+          "text": "物理アタックダメージの(5-5.9)%をマナとしてリーチする",
+          "engName": "of the Parched",
+          "engText": "Leech (5-5.9)% of Physical Attack Damage as Mana",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 21,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaLeech",
+          "stats": [
+            {
+              "id": "base_mana_leech_from_physical_attack_damage_permyriad",
+              "min": 500,
+              "max": 590
+            }
+          ],
+          "groups": [
+            "ManaLeech"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana",
+            "physical",
+            "attack"
+          ]
+        },
+        {
+          "key": "ManaLeech3",
+          "name": "乾燥の",
+          "text": "物理アタックダメージの(6-6.9)%をマナとしてリーチする",
+          "engName": "of the Arid",
+          "engText": "Leech (6-6.9)% of Physical Attack Damage as Mana",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 38,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaLeech",
+          "stats": [
+            {
+              "id": "base_mana_leech_from_physical_attack_damage_permyriad",
+              "min": 600,
+              "max": 690
+            }
+          ],
+          "groups": [
+            "ManaLeech"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana",
+            "physical",
+            "attack"
+          ]
+        },
+        {
+          "key": "ManaLeech4",
+          "name": "干魃の",
+          "text": "物理アタックダメージの(7-7.9)%をマナとしてリーチする",
+          "engName": "of the Drought",
+          "engText": "Leech (7-7.9)% of Physical Attack Damage as Mana",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 54,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaLeech",
+          "stats": [
+            {
+              "id": "base_mana_leech_from_physical_attack_damage_permyriad",
+              "min": 700,
+              "max": 790
+            }
+          ],
+          "groups": [
+            "ManaLeech"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana",
+            "physical",
+            "attack"
+          ]
+        },
+        {
+          "key": "ManaLeech5",
+          "name": "脱水の",
+          "text": "物理アタックダメージの(8-8.9)%をマナとしてリーチする",
+          "engName": "of the Desperate",
+          "engText": "Leech (8-8.9)% of Physical Attack Damage as Mana",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 65,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaLeech",
+          "stats": [
+            {
+              "id": "base_mana_leech_from_physical_attack_damage_permyriad",
+              "min": 800,
+              "max": 890
+            }
+          ],
+          "groups": [
+            "ManaLeech"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana",
+            "physical",
+            "attack"
+          ]
+        }
+      ],
+      "LifeGainedFromEnemyDeath": [
+        {
+          "key": "LifeGainedFromEnemyDeath1",
+          "name": "成功の",
+          "text": "倒した敵1体ごとに(4-6)のライフを獲得する",
+          "engName": "of Success",
+          "engText": "Gain (4-6) Life per enemy killed",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeGainedFromEnemyDeath",
+          "stats": [
+            {
+              "id": "base_life_gained_on_enemy_death",
+              "min": 4,
+              "max": 6
+            }
+          ],
+          "groups": [
+            "LifeGainedFromEnemyDeath"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "LifeGainedFromEnemyDeath2",
+          "name": "戦勝の",
+          "text": "倒した敵1体ごとに(7-9)のライフを獲得する",
+          "engName": "of Victory",
+          "engText": "Gain (7-9) Life per enemy killed",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 11,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeGainedFromEnemyDeath",
+          "stats": [
+            {
+              "id": "base_life_gained_on_enemy_death",
+              "min": 7,
+              "max": 9
+            }
+          ],
+          "groups": [
+            "LifeGainedFromEnemyDeath"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "LifeGainedFromEnemyDeath3",
+          "name": "勝利の",
+          "text": "倒した敵1体ごとに(10-18)のライフを獲得する",
+          "engName": "of Triumph",
+          "engText": "Gain (10-18) Life per enemy killed",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 22,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeGainedFromEnemyDeath",
+          "stats": [
+            {
+              "id": "base_life_gained_on_enemy_death",
+              "min": 10,
+              "max": 18
+            }
+          ],
+          "groups": [
+            "LifeGainedFromEnemyDeath"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "LifeGainedFromEnemyDeath4",
+          "name": "征伐の",
+          "text": "倒した敵1体ごとに(19-28)のライフを獲得する",
+          "engName": "of Conquest",
+          "engText": "Gain (19-28) Life per enemy killed",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 33,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeGainedFromEnemyDeath",
+          "stats": [
+            {
+              "id": "base_life_gained_on_enemy_death",
+              "min": 19,
+              "max": 28
+            }
+          ],
+          "groups": [
+            "LifeGainedFromEnemyDeath"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "LifeGainedFromEnemyDeath5",
+          "name": "討伐の",
+          "text": "倒した敵1体ごとに(29-40)のライフを獲得する",
+          "engName": "of Vanquishing",
+          "engText": "Gain (29-40) Life per enemy killed",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 44,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeGainedFromEnemyDeath",
+          "stats": [
+            {
+              "id": "base_life_gained_on_enemy_death",
+              "min": 29,
+              "max": 40
+            }
+          ],
+          "groups": [
+            "LifeGainedFromEnemyDeath"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "LifeGainedFromEnemyDeath6",
+          "name": "武勇の",
+          "text": "倒した敵1体ごとに(41-53)のライフを獲得する",
+          "engName": "of Valour",
+          "engText": "Gain (41-53) Life per enemy killed",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 55,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeGainedFromEnemyDeath",
+          "stats": [
+            {
+              "id": "base_life_gained_on_enemy_death",
+              "min": 41,
+              "max": 53
+            }
+          ],
+          "groups": [
+            "LifeGainedFromEnemyDeath"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "LifeGainedFromEnemyDeath7",
+          "name": "栄光の",
+          "text": "倒した敵1体ごとに(54-68)のライフを獲得する",
+          "engName": "of Glory",
+          "engText": "Gain (54-68) Life per enemy killed",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 66,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeGainedFromEnemyDeath",
+          "stats": [
+            {
+              "id": "base_life_gained_on_enemy_death",
+              "min": 54,
+              "max": 68
+            }
+          ],
+          "groups": [
+            "LifeGainedFromEnemyDeath"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        },
+        {
+          "key": "LifeGainedFromEnemyDeath8",
+          "name": "伝説の",
+          "text": "倒した敵1体ごとに(69-84)のライフを獲得する",
+          "engName": "of Legend",
+          "engText": "Gain (69-84) Life per enemy killed",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 77,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeGainedFromEnemyDeath",
+          "stats": [
+            {
+              "id": "base_life_gained_on_enemy_death",
+              "min": 69,
+              "max": 84
+            }
+          ],
+          "groups": [
+            "LifeGainedFromEnemyDeath"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        }
+      ],
+      "ManaGainedFromEnemyDeath": [
+        {
+          "key": "ManaGainedFromEnemyDeath1",
+          "name": "吸収の",
+          "text": "倒した敵1体ごとに(2-3)のマナを獲得する",
+          "engName": "of Absorption",
+          "engText": "Gain (2-3) Mana per enemy killed",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaGainedFromEnemyDeath",
+          "stats": [
+            {
+              "id": "base_mana_gained_on_enemy_death",
+              "min": 2,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "ManaGainedFromEnemyDeath"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "ManaGainedFromEnemyDeath2",
+          "name": "浸透の",
+          "text": "倒した敵1体ごとに(4-5)のマナを獲得する",
+          "engName": "of Osmosis",
+          "engText": "Gain (4-5) Mana per enemy killed",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 12,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaGainedFromEnemyDeath",
+          "stats": [
+            {
+              "id": "base_mana_gained_on_enemy_death",
+              "min": 4,
+              "max": 5
+            }
+          ],
+          "groups": [
+            "ManaGainedFromEnemyDeath"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "ManaGainedFromEnemyDeath3",
+          "name": "注入の",
+          "text": "倒した敵1体ごとに(6-9)のマナを獲得する",
+          "engName": "of Infusion",
+          "engText": "Gain (6-9) Mana per enemy killed",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 23,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaGainedFromEnemyDeath",
+          "stats": [
+            {
+              "id": "base_mana_gained_on_enemy_death",
+              "min": 6,
+              "max": 9
+            }
+          ],
+          "groups": [
+            "ManaGainedFromEnemyDeath"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "ManaGainedFromEnemyDeath4",
+          "name": "包み込みの",
+          "text": "倒した敵1体ごとに(10-14)のマナを獲得する",
+          "engName": "of Enveloping",
+          "engText": "Gain (10-14) Mana per enemy killed",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 34,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaGainedFromEnemyDeath",
+          "stats": [
+            {
+              "id": "base_mana_gained_on_enemy_death",
+              "min": 10,
+              "max": 14
+            }
+          ],
+          "groups": [
+            "ManaGainedFromEnemyDeath"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "ManaGainedFromEnemyDeath5",
+          "name": "摂食の",
+          "text": "倒した敵1体ごとに(15-20)のマナを獲得する",
+          "engName": "of Consumption",
+          "engText": "Gain (15-20) Mana per enemy killed",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 45,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaGainedFromEnemyDeath",
+          "stats": [
+            {
+              "id": "base_mana_gained_on_enemy_death",
+              "min": 15,
+              "max": 20
+            }
+          ],
+          "groups": [
+            "ManaGainedFromEnemyDeath"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "ManaGainedFromEnemyDeath6",
+          "name": "抽出の",
+          "text": "倒した敵1体ごとに(21-27)のマナを獲得する",
+          "engName": "of Siphoning",
+          "engText": "Gain (21-27) Mana per enemy killed",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 56,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaGainedFromEnemyDeath",
+          "stats": [
+            {
+              "id": "base_mana_gained_on_enemy_death",
+              "min": 21,
+              "max": 27
+            }
+          ],
+          "groups": [
+            "ManaGainedFromEnemyDeath"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "ManaGainedFromEnemyDeath7",
+          "name": "捕食の",
+          "text": "倒した敵1体ごとに(28-35)のマナを獲得する",
+          "engName": "of Devouring",
+          "engText": "Gain (28-35) Mana per enemy killed",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 67,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaGainedFromEnemyDeath",
+          "stats": [
+            {
+              "id": "base_mana_gained_on_enemy_death",
+              "min": 28,
+              "max": 35
+            }
+          ],
+          "groups": [
+            "ManaGainedFromEnemyDeath"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        },
+        {
+          "key": "ManaGainedFromEnemyDeath8",
+          "name": "同化の",
+          "text": "倒した敵1体ごとに(36-45)のマナを獲得する",
+          "engName": "of Assimilation",
+          "engText": "Gain (36-45) Mana per enemy killed",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 78,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaGainedFromEnemyDeath",
+          "stats": [
+            {
+              "id": "base_mana_gained_on_enemy_death",
+              "min": 36,
+              "max": 45
+            }
+          ],
+          "groups": [
+            "ManaGainedFromEnemyDeath"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        }
+      ],
+      "LifeGainPerTarget": [
+        {
+          "key": "LifeGainPerTarget1",
+          "name": "活性化の",
+          "text": "アタックでヒットを与えた敵1体ごとに2のライフを獲得する",
+          "engName": "of Rejuvenation",
+          "engText": "Gain 2 Life per Enemy Hit with Attacks",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 8,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeGainPerTarget",
+          "stats": [
+            {
+              "id": "base_life_gain_per_target",
+              "min": 2,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "LifeGainPerTarget"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life",
+            "attack"
+          ]
+        },
+        {
+          "key": "LifeGainPerTarget2",
+          "name": "復元の",
+          "text": "アタックでヒットを与えた敵1体ごとに3のライフを獲得する",
+          "engName": "of Restoration",
+          "engText": "Gain 3 Life per Enemy Hit with Attacks",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 20,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeGainPerTarget",
+          "stats": [
+            {
+              "id": "base_life_gain_per_target",
+              "min": 3,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "LifeGainPerTarget"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life",
+            "attack"
+          ]
+        },
+        {
+          "key": "LifeGainPerTarget3",
+          "name": "再生の",
+          "text": "アタックでヒットを与えた敵1体ごとに4のライフを獲得する",
+          "engName": "of Regrowth",
+          "engText": "Gain 4 Life per Enemy Hit with Attacks",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 30,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeGainPerTarget",
+          "stats": [
+            {
+              "id": "base_life_gain_per_target",
+              "min": 4,
+              "max": 4
+            }
+          ],
+          "groups": [
+            "LifeGainPerTarget"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life",
+            "attack"
+          ]
+        },
+        {
+          "key": "LifeGainPerTarget4",
+          "name": "栄養の",
+          "text": "アタックでヒットを与えた敵1体ごとに5のライフを獲得する",
+          "engName": "of Nourishment",
+          "engText": "Gain 5 Life per Enemy Hit with Attacks",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 40,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeGainPerTarget",
+          "stats": [
+            {
+              "id": "base_life_gain_per_target",
+              "min": 5,
+              "max": 5
+            }
+          ],
+          "groups": [
+            "LifeGainPerTarget"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life",
+            "attack"
+          ]
+        }
+      ],
+      "IncreasedAttackSpeed": [
+        {
+          "key": "IncreasedAttackSpeed1",
+          "name": "技術の",
+          "text": "アタックスピードが(5-7)%増加する",
+          "engName": "of Skill",
+          "engText": "(5-7)% increased Attack Speed",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedAttackSpeed",
+          "stats": [
+            {
+              "id": "attack_speed_+%",
+              "min": 5,
+              "max": 7
+            }
+          ],
+          "groups": [
+            "IncreasedAttackSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack",
+            "speed"
+          ]
+        },
+        {
+          "key": "IncreasedAttackSpeed2",
+          "name": "容易さの",
+          "text": "アタックスピードが(8-10)%増加する",
+          "engName": "of Ease",
+          "engText": "(8-10)% increased Attack Speed",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 22,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedAttackSpeed",
+          "stats": [
+            {
+              "id": "attack_speed_+%",
+              "min": 8,
+              "max": 10
+            }
+          ],
+          "groups": [
+            "IncreasedAttackSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack",
+            "speed"
+          ]
+        },
+        {
+          "key": "IncreasedAttackSpeed3",
+          "name": "熟達の",
+          "text": "アタックスピードが(11-13)%増加する",
+          "engName": "of Mastery",
+          "engText": "(11-13)% increased Attack Speed",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 37,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedAttackSpeed",
+          "stats": [
+            {
+              "id": "attack_speed_+%",
+              "min": 11,
+              "max": 13
+            }
+          ],
+          "groups": [
+            "IncreasedAttackSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack",
+            "speed"
+          ]
+        },
+        {
+          "key": "IncreasedAttackSpeed4",
+          "name": "高名の",
+          "text": "アタックスピードが(14-16)%増加する",
+          "engName": "of Renown",
+          "engText": "(14-16)% increased Attack Speed",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 60,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedAttackSpeed",
+          "stats": [
+            {
+              "id": "attack_speed_+%",
+              "min": 14,
+              "max": 16
+            }
+          ],
+          "groups": [
+            "IncreasedAttackSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack",
+            "speed"
+          ]
+        }
+      ],
+      "CriticalStrikeChanceIncrease": [
+        {
+          "key": "CriticalStrikeChance1",
+          "name": "脅威の",
+          "text": "クリティカルヒット率が(10-14)%増加する",
+          "engName": "of Menace",
+          "engText": "(10-14)% increased Critical Hit Chance",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 5,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeChanceIncrease",
+          "stats": [
+            {
+              "id": "critical_strike_chance_+%",
+              "min": 10,
+              "max": 14
+            }
+          ],
+          "groups": [
+            "CriticalStrikeChanceIncrease"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "critical"
+          ]
+        },
+        {
+          "key": "CriticalStrikeChance2",
+          "name": "大破壊の",
+          "text": "クリティカルヒット率が(15-19)%増加する",
+          "engName": "of Havoc",
+          "engText": "(15-19)% increased Critical Hit Chance",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 20,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeChanceIncrease",
+          "stats": [
+            {
+              "id": "critical_strike_chance_+%",
+              "min": 15,
+              "max": 19
+            }
+          ],
+          "groups": [
+            "CriticalStrikeChanceIncrease"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "critical"
+          ]
+        },
+        {
+          "key": "CriticalStrikeChance3",
+          "name": "災害の",
+          "text": "クリティカルヒット率が(20-24)%増加する",
+          "engName": "of Disaster",
+          "engText": "(20-24)% increased Critical Hit Chance",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 30,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeChanceIncrease",
+          "stats": [
+            {
+              "id": "critical_strike_chance_+%",
+              "min": 20,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "CriticalStrikeChanceIncrease"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "critical"
+          ]
+        },
+        {
+          "key": "CriticalStrikeChance4",
+          "name": "厄災の",
+          "text": "クリティカルヒット率が(25-29)%増加する",
+          "engName": "of Calamity",
+          "engText": "(25-29)% increased Critical Hit Chance",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 44,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeChanceIncrease",
+          "stats": [
+            {
+              "id": "critical_strike_chance_+%",
+              "min": 25,
+              "max": 29
+            }
+          ],
+          "groups": [
+            "CriticalStrikeChanceIncrease"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "critical"
+          ]
+        },
+        {
+          "key": "CriticalStrikeChance5",
+          "name": "滅びの",
+          "text": "クリティカルヒット率が(30-34)%増加する",
+          "engName": "of Ruin",
+          "engText": "(30-34)% increased Critical Hit Chance",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 58,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeChanceIncrease",
+          "stats": [
+            {
+              "id": "critical_strike_chance_+%",
+              "min": 30,
+              "max": 34
+            }
+          ],
+          "groups": [
+            "CriticalStrikeChanceIncrease"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "critical"
+          ]
+        }
+      ],
+      "ItemFoundRarityIncrease": [
+        {
+          "key": "ItemFoundRarityIncrease1",
+          "name": "掠奪の",
+          "text": "見つかるアイテムのレアリティが(6-10)%増加する",
+          "engName": "of Plunder",
+          "engText": "(6-10)% increased Rarity of Items found",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 3,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ItemFoundRarityIncrease",
+          "stats": [
+            {
+              "id": "base_item_found_rarity_+%",
+              "min": 6,
+              "max": 10
+            }
+          ],
+          "groups": [
+            "ItemFoundRarityIncrease"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "drop"
+          ]
+        },
+        {
+          "key": "ItemFoundRarityIncrease2",
+          "name": "強奪の",
+          "text": "見つかるアイテムのレアリティが(11-14)%増加する",
+          "engName": "of Raiding",
+          "engText": "(11-14)% increased Rarity of Items found",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 24,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ItemFoundRarityIncrease",
+          "stats": [
+            {
+              "id": "base_item_found_rarity_+%",
+              "min": 11,
+              "max": 14
+            }
+          ],
+          "groups": [
+            "ItemFoundRarityIncrease"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "drop"
+          ]
+        },
+        {
+          "key": "ItemFoundRarityIncrease3",
+          "name": "考古学の",
+          "text": "見つかるアイテムのレアリティが(15-18)%増加する",
+          "engName": "of Archaeology",
+          "engText": "(15-18)% increased Rarity of Items found",
+          "tag": "gloves",
+          "generation_type": "suffix",
+          "required_level": 40,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ItemFoundRarityIncrease",
+          "stats": [
+            {
+              "id": "base_item_found_rarity_+%",
+              "min": 15,
+              "max": 18
+            }
+          ],
+          "groups": [
+            "ItemFoundRarityIncrease"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "drop"
+          ]
+        }
+      ],
+      "ArmourAppliesToElementalDamage": [
+        {
+          "key": "ArmourAppliesToElementalDamage1",
+          "name": "被膜の",
+          "text": "アーマーの+(14-19)%が元素ダメージにも適用される",
+          "engName": "of Covering",
+          "engText": "+(14-19)% of Armour also applies to Elemental Damage",
+          "tag": "str_armour",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ArmourAppliesToElementalDamage",
+          "stats": [
+            {
+              "id": "armour_%_applies_to_fire_cold_lightning_damage",
+              "min": 14,
+              "max": 19
+            }
+          ],
+          "groups": [
+            "ArmourAppliesToElementalDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "armour",
+            "elemental"
+          ]
+        },
+        {
+          "key": "ArmourAppliesToElementalDamage2",
+          "name": "覆いの",
+          "text": "アーマーの+(20-25)%が元素ダメージにも適用される",
+          "engName": "of Sheathing",
+          "engText": "+(20-25)% of Armour also applies to Elemental Damage",
+          "tag": "str_armour",
+          "generation_type": "suffix",
+          "required_level": 16,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ArmourAppliesToElementalDamage",
+          "stats": [
+            {
+              "id": "armour_%_applies_to_fire_cold_lightning_damage",
+              "min": 20,
+              "max": 25
+            }
+          ],
+          "groups": [
+            "ArmourAppliesToElementalDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "armour",
+            "elemental"
+          ]
+        },
+        {
+          "key": "ArmourAppliesToElementalDamage3",
+          "name": "裏地の",
+          "text": "アーマーの+(26-31)%が元素ダメージにも適用される",
+          "engName": "of Lining",
+          "engText": "+(26-31)% of Armour also applies to Elemental Damage",
+          "tag": "str_armour",
+          "generation_type": "suffix",
+          "required_level": 36,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ArmourAppliesToElementalDamage",
+          "stats": [
+            {
+              "id": "armour_%_applies_to_fire_cold_lightning_damage",
+              "min": 26,
+              "max": 31
+            }
+          ],
+          "groups": [
+            "ArmourAppliesToElementalDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "armour",
+            "elemental"
+          ]
+        },
+        {
+          "key": "ArmourAppliesToElementalDamage4",
+          "name": "詰め物の",
+          "text": "アーマーの+(32-37)%が元素ダメージにも適用される",
+          "engName": "of Padding",
+          "engText": "+(32-37)% of Armour also applies to Elemental Damage",
+          "tag": "str_armour",
+          "generation_type": "suffix",
+          "required_level": 48,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ArmourAppliesToElementalDamage",
+          "stats": [
+            {
+              "id": "armour_%_applies_to_fire_cold_lightning_damage",
+              "min": 32,
+              "max": 37
+            }
+          ],
+          "groups": [
+            "ArmourAppliesToElementalDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "armour",
+            "elemental"
+          ]
+        },
+        {
+          "key": "ArmourAppliesToElementalDamage5",
+          "name": "毛皮の",
+          "text": "アーマーの+(38-43)%が元素ダメージにも適用される",
+          "engName": "of Furring",
+          "engText": "+(38-43)% of Armour also applies to Elemental Damage",
+          "tag": "str_armour",
+          "generation_type": "suffix",
+          "required_level": 66,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ArmourAppliesToElementalDamage",
+          "stats": [
+            {
+              "id": "armour_%_applies_to_fire_cold_lightning_damage",
+              "min": 38,
+              "max": 43
+            }
+          ],
+          "groups": [
+            "ArmourAppliesToElementalDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "armour",
+            "elemental"
+          ]
+        }
+      ],
+      "IgniteChanceIncrease": [
+        {
+          "key": "IgniteChanceIncrease1",
+          "name": "発火の",
+          "text": "可燃性の強度が(51-60)%増加する",
+          "engName": "of Ignition",
+          "engText": "(51-60)% increased Flammability Magnitude",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 15,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IgniteChanceIncrease",
+          "stats": [
+            {
+              "id": "ignite_chance_+%",
+              "min": 51,
+              "max": 60
+            }
+          ],
+          "groups": [
+            "IgniteChanceIncrease"
+          ],
+          "adds_tags": [
+            "no_cold_spell_mods",
+            "no_lightning_spell_mods",
+            "no_chaos_spell_mods"
+          ],
+          "implicit_tags": [
+            "elemental",
+            "fire",
+            "ailment"
+          ]
+        },
+        {
+          "key": "IgniteChanceIncrease2",
+          "name": "焼き焦がす",
+          "text": "可燃性の強度が(61-70)%増加する",
+          "engName": "of Scorching",
+          "engText": "(61-70)% increased Flammability Magnitude",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 30,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IgniteChanceIncrease",
+          "stats": [
+            {
+              "id": "ignite_chance_+%",
+              "min": 61,
+              "max": 70
+            }
+          ],
+          "groups": [
+            "IgniteChanceIncrease"
+          ],
+          "adds_tags": [
+            "no_cold_spell_mods",
+            "no_lightning_spell_mods",
+            "no_chaos_spell_mods"
+          ],
+          "implicit_tags": [
+            "elemental",
+            "fire",
+            "ailment"
+          ]
+        },
+        {
+          "key": "IgniteChanceIncrease3",
+          "name": "焼却の",
+          "text": "可燃性の強度が(71-80)%増加する",
+          "engName": "of Incineration",
+          "engText": "(71-80)% increased Flammability Magnitude",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 45,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IgniteChanceIncrease",
+          "stats": [
+            {
+              "id": "ignite_chance_+%",
+              "min": 71,
+              "max": 80
+            }
+          ],
+          "groups": [
+            "IgniteChanceIncrease"
+          ],
+          "adds_tags": [
+            "no_cold_spell_mods",
+            "no_lightning_spell_mods",
+            "no_chaos_spell_mods"
+          ],
+          "implicit_tags": [
+            "elemental",
+            "fire",
+            "ailment"
+          ]
+        }
+      ],
+      "FreezeDamageIncrease": [
+        {
+          "key": "FreezeDamageIncrease1",
+          "name": "凍結の",
+          "text": "凍結蓄積が(31-40)%増加する",
+          "engName": "of Freezing",
+          "engText": "(31-40)% increased Freeze Buildup",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 15,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FreezeDamageIncrease",
+          "stats": [
+            {
+              "id": "hit_damage_freeze_multiplier_+%",
+              "min": 31,
+              "max": 40
+            }
+          ],
+          "groups": [
+            "FreezeDamageIncrease"
+          ],
+          "adds_tags": [
+            "no_fire_spell_mods",
+            "no_lightning_spell_mods",
+            "no_chaos_spell_mods"
+          ],
+          "implicit_tags": [
+            "elemental",
+            "cold",
+            "ailment"
+          ]
+        },
+        {
+          "key": "FreezeDamageIncrease2",
+          "name": "荒涼感の",
+          "text": "凍結蓄積が(41-50)%増加する",
+          "engName": "of Bleakness",
+          "engText": "(41-50)% increased Freeze Buildup",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 30,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FreezeDamageIncrease",
+          "stats": [
+            {
+              "id": "hit_damage_freeze_multiplier_+%",
+              "min": 41,
+              "max": 50
+            }
+          ],
+          "groups": [
+            "FreezeDamageIncrease"
+          ],
+          "adds_tags": [
+            "no_fire_spell_mods",
+            "no_lightning_spell_mods",
+            "no_chaos_spell_mods"
+          ],
+          "implicit_tags": [
+            "elemental",
+            "cold",
+            "ailment"
+          ]
+        },
+        {
+          "key": "FreezeDamageIncrease3",
+          "name": "氷山の",
+          "text": "凍結蓄積が(51-60)%増加する",
+          "engName": "of the Glacier",
+          "engText": "(51-60)% increased Freeze Buildup",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 45,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FreezeDamageIncrease",
+          "stats": [
+            {
+              "id": "hit_damage_freeze_multiplier_+%",
+              "min": 51,
+              "max": 60
+            }
+          ],
+          "groups": [
+            "FreezeDamageIncrease"
+          ],
+          "adds_tags": [
+            "no_fire_spell_mods",
+            "no_lightning_spell_mods",
+            "no_chaos_spell_mods"
+          ],
+          "implicit_tags": [
+            "elemental",
+            "cold",
+            "ailment"
+          ]
+        }
+      ],
+      "ShockChanceIncrease": [
+        {
+          "key": "ShockChanceIncrease1",
+          "name": "感電の",
+          "text": "感電付与確率が(51-60)%増加する",
+          "engName": "of Shocking",
+          "engText": "(51-60)% increased chance to Shock",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 15,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ShockChanceIncrease",
+          "stats": [
+            {
+              "id": "shock_chance_+%",
+              "min": 51,
+              "max": 60
+            }
+          ],
+          "groups": [
+            "ShockChanceIncrease"
+          ],
+          "adds_tags": [
+            "no_fire_spell_mods",
+            "no_cold_spell_mods",
+            "no_chaos_spell_mods"
+          ],
+          "implicit_tags": [
+            "elemental",
+            "lightning",
+            "ailment"
+          ]
+        },
+        {
+          "key": "ShockChanceIncrease2",
+          "name": "通電の",
+          "text": "感電付与確率が(61-70)%増加する",
+          "engName": "of Zapping",
+          "engText": "(61-70)% increased chance to Shock",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 30,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ShockChanceIncrease",
+          "stats": [
+            {
+              "id": "shock_chance_+%",
+              "min": 61,
+              "max": 70
+            }
+          ],
+          "groups": [
+            "ShockChanceIncrease"
+          ],
+          "adds_tags": [
+            "no_fire_spell_mods",
+            "no_cold_spell_mods",
+            "no_chaos_spell_mods"
+          ],
+          "implicit_tags": [
+            "elemental",
+            "lightning",
+            "ailment"
+          ]
+        },
+        {
+          "key": "ShockChanceIncrease3",
+          "name": "電殺の",
+          "text": "感電付与確率が(71-80)%増加する",
+          "engName": "of Electrocution",
+          "engText": "(71-80)% increased chance to Shock",
+          "tag": "default",
+          "generation_type": "suffix",
+          "required_level": 45,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ShockChanceIncrease",
+          "stats": [
+            {
+              "id": "shock_chance_+%",
+              "min": 71,
+              "max": 80
+            }
+          ],
+          "groups": [
+            "ShockChanceIncrease"
+          ],
+          "adds_tags": [
+            "no_fire_spell_mods",
+            "no_cold_spell_mods",
+            "no_chaos_spell_mods"
+          ],
+          "implicit_tags": [
+            "elemental",
+            "lightning",
+            "ailment"
+          ]
+        }
+      ]
+    }
+  }
+}

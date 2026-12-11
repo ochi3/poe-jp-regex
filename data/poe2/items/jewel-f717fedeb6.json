@@ -1,0 +1,1571 @@
+{
+  "bases": [
+    "Metadata/Items/Jewels/JewelStr"
+  ],
+  "mods": {
+    "prefix": {
+      "AreaOfEffect": [
+        {
+          "key": "JewelAreaofEffect",
+          "name": "爆破する",
+          "text": "効果範囲が(4-6)%増加する",
+          "engName": "Blasting",
+          "engText": "(4-6)% increased Area of Effect",
+          "tag": "strjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AreaOfEffect",
+          "stats": [
+            {
+              "id": "base_skill_area_of_effect_+%",
+              "min": 4,
+              "max": 6
+            }
+          ],
+          "groups": [
+            "AreaOfEffect"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "IncreasedPhysicalDamageReductionRatingPercent": [
+        {
+          "key": "JewelArmour",
+          "name": "装甲付き",
+          "text": "アーマーが(12-18)%増加する",
+          "engName": "Armoured",
+          "engText": "(12-18)% increased Armour",
+          "tag": "strjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedPhysicalDamageReductionRatingPercent",
+          "stats": [
+            {
+              "id": "physical_damage_reduction_rating_+%",
+              "min": 12,
+              "max": 18
+            }
+          ],
+          "groups": [
+            "IncreasedPhysicalDamageReductionRatingPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "armour"
+          ]
+        }
+      ],
+      "ArmourBreak": [
+        {
+          "key": "JewelArmourBreak",
+          "name": "粉砕する",
+          "text": "アーマー破壊するアーマー量が(8-12)%増加する",
+          "engName": "Shattering",
+          "engText": "Break (8-12)% increased Armour",
+          "tag": "strjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ArmourBreak",
+          "stats": [
+            {
+              "id": "armour_break_amount_+%",
+              "min": 8,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "ArmourBreak"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "AttackDamage": [
+        {
+          "key": "JewelAttackDamage",
+          "name": "戦闘する",
+          "text": "アタックダメージが(8-12)%増加する",
+          "engName": "Combat",
+          "engText": "(8-12)% increased Attack Damage",
+          "tag": "strjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AttackDamage",
+          "stats": [
+            {
+              "id": "attack_damage_+%",
+              "min": 8,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "AttackDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage",
+            "attack"
+          ]
+        }
+      ],
+      "IncreasedBlockChance": [
+        {
+          "key": "JewelBlock",
+          "name": "守護する",
+          "text": "ブロック率が(4-6)%増加する",
+          "engName": "Protecting",
+          "engText": "(4-6)% increased Block chance",
+          "tag": "strjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedBlockChance",
+          "stats": [
+            {
+              "id": "block_chance_+%",
+              "min": 4,
+              "max": 6
+            }
+          ],
+          "groups": [
+            "IncreasedBlockChance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "block"
+          ]
+        }
+      ],
+      "CriticalAilmentEffect": [
+        {
+          "key": "JewelCriticalAilmentEffect",
+          "name": "恨みのある",
+          "text": "プレイヤーがクリティカルヒットで付与したダメージ性状態異常の強度が(12-18)%増加する",
+          "engName": "Rancorous",
+          "engText": "(12-18)% increased Magnitude of Damaging Ailments you inflict with Critical Hits",
+          "tag": "strjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalAilmentEffect",
+          "stats": [
+            {
+              "id": "critical_hit_damaging_ailment_effect_+%",
+              "min": 12,
+              "max": 18
+            }
+          ],
+          "groups": [
+            "CriticalAilmentEffect"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage",
+            "critical",
+            "ailment"
+          ]
+        }
+      ],
+      "DamagevsArmourBrokenEnemies": [
+        {
+          "key": "JewelDamagevsArmourBrokenEnemies",
+          "name": "付け込む",
+          "text": "完全アーマー破壊状態の敵に対するダメージが(16-24)%増加する",
+          "engName": "Exploiting",
+          "engText": "(16-24)% increased Damage against Enemies with Fully Broken Armour",
+          "tag": "strjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DamagevsArmourBrokenEnemies",
+          "stats": [
+            {
+              "id": "damage_+%_against_enemies_with_fully_broken_armour",
+              "min": 16,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "DamagevsArmourBrokenEnemies"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage"
+          ]
+        }
+      ],
+      "ElementalDamagePercent": [
+        {
+          "key": "JewelElementalDamage",
+          "name": "多彩な",
+          "text": "元素ダメージが(8-12)%増加する",
+          "engName": "Prismatic",
+          "engText": "(8-12)% increased Elemental Damage",
+          "tag": "strjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ElementalDamagePercent",
+          "stats": [
+            {
+              "id": "elemental_damage_+%",
+              "min": 8,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "ElementalDamagePercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire",
+            "cold",
+            "lightning"
+          ]
+        }
+      ],
+      "ExertedAttackDamage": [
+        {
+          "key": "JewelEmpoweredAttackDamage",
+          "name": "力を与える",
+          "text": "強化されたアタックはダメージが(12-18)%増加する",
+          "engName": "Empowering",
+          "engText": "Empowered Attacks deal (12-18)% increased Damage",
+          "tag": "strjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ExertedAttackDamage",
+          "stats": [
+            {
+              "id": "empowered_attack_damage_+%",
+              "min": 12,
+              "max": 18
+            }
+          ],
+          "groups": [
+            "ExertedAttackDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage",
+            "attack"
+          ]
+        }
+      ],
+      "FireDamagePercentage": [
+        {
+          "key": "JewelFireDamage",
+          "name": "燃え立つ",
+          "text": "火ダメージが(8-12)%増加する",
+          "engName": "Flaming",
+          "engText": "(8-12)% increased Fire Damage",
+          "tag": "strjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireDamagePercentage",
+          "stats": [
+            {
+              "id": "fire_damage_+%",
+              "min": 8,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "FireDamagePercentage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire"
+          ]
+        }
+      ],
+      "FireResistancePenetration": [
+        {
+          "key": "JewelFirePenetration",
+          "name": "焦がす",
+          "text": "ダメージは(6-9)%の火耐性を貫通する",
+          "engName": "Searing",
+          "engText": "Damage Penetrates (6-9)% Fire Resistance",
+          "tag": "strjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FireResistancePenetration",
+          "stats": [
+            {
+              "id": "base_reduce_enemy_fire_resistance_%",
+              "min": 6,
+              "max": 9
+            }
+          ],
+          "groups": [
+            "FireResistancePenetration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire"
+          ]
+        }
+      ],
+      "IgniteEffect": [
+        {
+          "key": "JewelIgniteEffect",
+          "name": "燃える",
+          "text": "発火の強度が(8-12)%増加する",
+          "engName": "Burning",
+          "engText": "(8-12)% increased Ignite Magnitude",
+          "tag": "strjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IgniteEffect",
+          "stats": [
+            {
+              "id": "base_ignite_effect_+%",
+              "min": 8,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "IgniteEffect"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire",
+            "ailment"
+          ]
+        }
+      ],
+      "SpecificWeaponDamage": [
+        {
+          "key": "JewelMaceDamage",
+          "name": "連打の",
+          "text": "メイスのダメージが(9-12)%増加する",
+          "engName": "Beating",
+          "engText": "(9-12)% increased Damage with Maces",
+          "tag": "strjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SpecificWeaponDamage",
+          "stats": [
+            {
+              "id": "mace_damage_+%",
+              "min": 9,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "SpecificWeaponDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage",
+            "attack"
+          ]
+        },
+        {
+          "key": "JewelSwordDamage",
+          "name": "凶悪な",
+          "text": "剣によるダメージが(9-12)%増加する",
+          "engName": "Vicious",
+          "engText": "(9-12)% increased Damage with Swords",
+          "tag": "strjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SpecificWeaponDamage",
+          "stats": [
+            {
+              "id": "sword_damage_+%",
+              "min": 9,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "SpecificWeaponDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage",
+            "attack"
+          ]
+        }
+      ],
+      "MaximumRage": [
+        {
+          "key": "JewelMaximumRage",
+          "name": "怒った",
+          "text": "憤怒の最大数 +(1-2)",
+          "engName": "Angry",
+          "engText": "+(1-2) to Maximum Rage",
+          "tag": "strjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MaximumRage",
+          "stats": [
+            {
+              "id": "maximum_rage",
+              "min": 1,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "MaximumRage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "MeleeDamage": [
+        {
+          "key": "JewelMeleeDamage",
+          "name": "衝突する",
+          "text": "近接ダメージが(8-12)%増加する",
+          "engName": "Clashing",
+          "engText": "(8-12)% increased Melee Damage",
+          "tag": "strjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MeleeDamage",
+          "stats": [
+            {
+              "id": "melee_damage_+%",
+              "min": 8,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "MeleeDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage",
+            "attack"
+          ]
+        }
+      ],
+      "MinionAreaOfEffect": [
+        {
+          "key": "JewelMinionArea",
+          "name": "同伴する",
+          "text": "ミニオンの効果範囲が(5-8)%増加する",
+          "engName": "Companion",
+          "engText": "Minions have (5-8)% increased Area of Effect",
+          "tag": "strjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MinionAreaOfEffect",
+          "stats": [
+            {
+              "id": "minion_skill_area_of_effect_+%",
+              "min": 5,
+              "max": 8
+            }
+          ],
+          "groups": [
+            "MinionAreaOfEffect"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "minion"
+          ]
+        }
+      ],
+      "MinionLife": [
+        {
+          "key": "JewelMinionLife",
+          "name": "思いがけない",
+          "text": "ミニオンの最大ライフが(8-12)%増加する",
+          "engName": "Fortuitous",
+          "engText": "Minions have (8-12)% increased maximum Life",
+          "tag": "strjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MinionLife",
+          "stats": [
+            {
+              "id": "minion_maximum_life_+%",
+              "min": 8,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "MinionLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life",
+            "minion"
+          ]
+        }
+      ],
+      "PhysicalDamagePercent": [
+        {
+          "key": "JewelPhysicalDamage",
+          "name": "研がれた",
+          "text": "グローバル物理ダメージが(8-12)%増加する",
+          "engName": "Sharpened",
+          "engText": "(8-12)% increased Global Physical Damage",
+          "tag": "strjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "PhysicalDamagePercent",
+          "stats": [
+            {
+              "id": "physical_damage_+%",
+              "min": 8,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "PhysicalDamagePercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "physical_damage",
+            "damage",
+            "physical"
+          ]
+        }
+      ],
+      "ShieldArmourIncrease": [
+        {
+          "key": "JewelShieldDefences",
+          "name": "庇護する",
+          "text": "装備中の盾から得られるアーマー、回避力およびエナジーシールドが(20-30)%増加する",
+          "engName": "Shielding",
+          "engText": "(20-30)% increased Armour, Evasion and Energy Shield from Equipped Shield",
+          "tag": "strjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ShieldArmourIncrease",
+          "stats": [
+            {
+              "id": "shield_armour_evasion_energy_shield_+%",
+              "min": 20,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "ShieldArmourIncrease"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences"
+          ]
+        }
+      ],
+      "BleedingDamage": [
+        {
+          "key": "JewelBleedingEffect",
+          "name": "溢血する",
+          "text": "プレイヤーが付与した出血の強度が(8-12)%増加する",
+          "engName": "Haemorrhaging",
+          "engText": "(8-12)% increased Magnitude of Bleeding you inflict",
+          "tag": "strjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "BleedingDamage",
+          "stats": [
+            {
+              "id": "base_bleeding_effect_+%",
+              "min": 8,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "BleedingDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "bleed",
+            "physical_damage",
+            "damage",
+            "physical",
+            "attack",
+            "ailment"
+          ]
+        }
+      ],
+      "Thorns": [
+        {
+          "key": "JewelThorns",
+          "name": "報復する",
+          "text": "棘ダメージが(12-18)%増加する",
+          "engName": "Retaliating",
+          "engText": "(12-18)% increased Thorns damage",
+          "tag": "strjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Thorns",
+          "stats": [
+            {
+              "id": "thorns_damage_+%",
+              "min": 12,
+              "max": 18
+            }
+          ],
+          "groups": [
+            "Thorns"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage"
+          ]
+        }
+      ],
+      "TotemDamage": [
+        {
+          "key": "JewelTotemDamage",
+          "name": "シャーマンの",
+          "text": "トーテムダメージが(12-16)%増加する",
+          "engName": "Shaman's",
+          "engText": "(12-16)% increased Totem Damage",
+          "tag": "strjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "TotemDamage",
+          "stats": [
+            {
+              "id": "totem_damage_+%",
+              "min": 12,
+              "max": 16
+            }
+          ],
+          "groups": [
+            "TotemDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage"
+          ]
+        }
+      ],
+      "IncreasedTotemLife": [
+        {
+          "key": "JewelTotemLife",
+          "name": "刻まれた",
+          "text": "トーテムのライフが(12-18)%増加する",
+          "engName": "Carved",
+          "engText": "(12-18)% increased Totem Life",
+          "tag": "strjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedTotemLife",
+          "stats": [
+            {
+              "id": "totem_life_+%",
+              "min": 12,
+              "max": 18
+            }
+          ],
+          "groups": [
+            "IncreasedTotemLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        }
+      ],
+      "WarcryDamage": [
+        {
+          "key": "JewelWarcryDamage",
+          "name": "怒号の",
+          "text": "ウォークライのダメージが(12-18)%増加する",
+          "engName": "Yelling",
+          "engText": "(12-18)% increased Damage with Warcries",
+          "tag": "strjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "WarcryDamage",
+          "stats": [
+            {
+              "id": "warcry_damage_+%",
+              "min": 12,
+              "max": 18
+            }
+          ],
+          "groups": [
+            "WarcryDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage"
+          ]
+        }
+      ],
+      "BannerArea": [
+        {
+          "key": "JewelBannerArea",
+          "name": "立て直しの",
+          "text": "バナースキルの効果範囲が(9-12)%増加する",
+          "engName": "Rallying",
+          "engText": "Banner Skills have (9-12)% increased Area of Effect",
+          "tag": "strjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "BannerArea",
+          "stats": [
+            {
+              "id": "banner_area_of_effect_+%",
+              "min": 9,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "BannerArea"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "PresenceRadius": [
+        {
+          "key": "JewelPresenceRadius",
+          "name": "象徴的な",
+          "text": "存在下の効果範囲が(16-24)%増加する",
+          "engName": "Iconic",
+          "engText": "(16-24)% increased Presence Area of Effect",
+          "tag": "strjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "PresenceRadius",
+          "stats": [
+            {
+              "id": "presence_area_+%",
+              "min": 16,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "PresenceRadius"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "aura"
+          ]
+        }
+      ],
+      "DamageForm": [
+        {
+          "key": "JewelPlantDamage",
+          "name": "生い茂る",
+          "text": "プラントスキルのダメージが(5-15)%増加する",
+          "engName": "Overgrown",
+          "engText": "(5-15)% increased Damage with Plant Skills",
+          "tag": "strjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DamageForm",
+          "stats": [
+            {
+              "id": "plant_skill_damage_+%",
+              "min": 5,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "DamageForm"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage"
+          ]
+        },
+        {
+          "key": "JewelShapeshiftDamage",
+          "name": "獣的な",
+          "text": "シェープシフト状態の間ダメージが(5-15)%増加する",
+          "engName": "Bestial",
+          "engText": "(5-15)% increased Damage while Shapeshifted",
+          "tag": "strjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DamageForm",
+          "stats": [
+            {
+              "id": "damage_+%_while_shapeshifted",
+              "min": 5,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "DamageForm"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage"
+          ]
+        }
+      ]
+    },
+    "suffix": {
+      "ArmourBreakDuration": [
+        {
+          "key": "JewelArmourBreakDuration",
+          "name": "共鳴する",
+          "text": "アーマー破壊の持続時間が(12-18)%増加する",
+          "engName": "of Resonating",
+          "engText": "(12-18)% increased Armour Break Duration",
+          "tag": "strjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ArmourBreakDuration",
+          "stats": [
+            {
+              "id": "armour_break_and_sundered_armour_duration_+%",
+              "min": 12,
+              "max": 18
+            }
+          ],
+          "groups": [
+            "ArmourBreakDuration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "BleedDuration": [
+        {
+          "key": "JewelBleedingDuration",
+          "name": "血友病の",
+          "text": "出血持続時間が(6-9)%増加する",
+          "engName": "of Haemophilia",
+          "engText": "(6-9)% increased Bleeding Duration",
+          "tag": "strjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "BleedDuration",
+          "stats": [
+            {
+              "id": "base_bleed_duration_+%",
+              "min": 6,
+              "max": 9
+            }
+          ],
+          "groups": [
+            "BleedDuration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "bleed",
+            "physical",
+            "attack",
+            "ailment"
+          ]
+        }
+      ],
+      "CriticalStrikeMultiplier": [
+        {
+          "key": "JewelCriticalDamage",
+          "name": "有効性の",
+          "text": "クリティカルダメージボーナスが(12-18)%増加する",
+          "engName": "of Potency",
+          "engText": "(12-18)% increased Critical Damage Bonus",
+          "tag": "strjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeMultiplier",
+          "stats": [
+            {
+              "id": "base_critical_strike_multiplier_+",
+              "min": 12,
+              "max": 18
+            }
+          ],
+          "groups": [
+            "CriticalStrikeMultiplier"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage",
+            "critical"
+          ]
+        }
+      ],
+      "IgniteChanceIncrease": [
+        {
+          "key": "JewelIgniteChance",
+          "name": "発火の",
+          "text": "可燃性の強度が(12-18)%増加する",
+          "engName": "of Ignition",
+          "engText": "(12-18)% increased Flammability Magnitude",
+          "tag": "strjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IgniteChanceIncrease",
+          "stats": [
+            {
+              "id": "ignite_chance_+%",
+              "min": 12,
+              "max": 18
+            }
+          ],
+          "groups": [
+            "IgniteChanceIncrease"
+          ],
+          "adds_tags": [
+            "no_cold_spell_mods",
+            "no_lightning_spell_mods",
+            "no_chaos_spell_mods"
+          ],
+          "implicit_tags": [
+            "elemental",
+            "fire",
+            "ailment"
+          ]
+        }
+      ],
+      "SkillEffectDuration": [
+        {
+          "key": "JewelIncreasedDuration",
+          "name": "伸延の",
+          "text": "スキル効果持続時間が(6-9)%増加する",
+          "engName": "of Lengthening",
+          "engText": "(6-9)% increased Skill Effect Duration",
+          "tag": "strjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SkillEffectDuration",
+          "stats": [
+            {
+              "id": "skill_effect_duration_+%",
+              "min": 6,
+              "max": 9
+            }
+          ],
+          "groups": [
+            "SkillEffectDuration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "Knockback": [
+        {
+          "key": "JewelKnockback",
+          "name": "受け流しの",
+          "text": "ノックバック距離が(8-12)%増加する",
+          "engName": "of Fending",
+          "engText": "(8-12)% increased Knockback Distance",
+          "tag": "strjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Knockback",
+          "stats": [
+            {
+              "id": "knockback_distance_+%",
+              "min": 8,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "Knockback"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "LifeCost": [
+        {
+          "key": "JewelLifeCost",
+          "name": "生贄の",
+          "text": "スキルのマナコストの(4-6)%がライフコストに変換される",
+          "engName": "of Sacrifice",
+          "engText": "(4-6)% of Skill Mana Costs Converted to Life Costs",
+          "tag": "strjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeCost",
+          "stats": [
+            {
+              "id": "base_skill_cost_life_instead_of_mana_%",
+              "min": 4,
+              "max": 6
+            }
+          ],
+          "groups": [
+            "LifeCost"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        }
+      ],
+      "LifeLeech": [
+        {
+          "key": "JewelLifeLeech",
+          "name": "狂乱の",
+          "text": "ライフリーチ量が(8-12)%増加する",
+          "engName": "of Frenzy",
+          "engText": "(8-12)% increased amount of Life Leeched",
+          "tag": "strjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeLeech",
+          "stats": [
+            {
+              "id": "base_life_leech_amount_+%",
+              "min": 8,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "LifeLeech"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        }
+      ],
+      "LifeRegenerationRate": [
+        {
+          "key": "JewelLifeRegeneration",
+          "name": "回生の",
+          "text": "ライフ自動回復レートが(6-9)%増加する",
+          "engName": "of Regeneration",
+          "engText": "(6-9)% increased Life Regeneration rate",
+          "tag": "strjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "LifeRegenerationRate",
+          "stats": [
+            {
+              "id": "life_regeneration_rate_+%",
+              "min": 6,
+              "max": 9
+            }
+          ],
+          "groups": [
+            "LifeRegenerationRate"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        }
+      ],
+      "MaceStun": [
+        {
+          "key": "JewelMaceStun",
+          "name": "打擲の",
+          "text": "メイスによるスタン蓄積が(16-24)%増加する",
+          "engName": "of Thumping",
+          "engText": "(16-24)% increased Stun Buildup with Maces",
+          "tag": "strjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MaceStun",
+          "stats": [
+            {
+              "id": "mace_hit_damage_stun_multiplier_+%",
+              "min": 16,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "MaceStun"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack"
+          ]
+        }
+      ],
+      "MaximumFireResist": [
+        {
+          "key": "JewelMaximumFireResistance",
+          "name": "フェニックスの",
+          "text": "火耐性の最大値 +1%",
+          "engName": "of the Phoenix",
+          "engText": "+1% to Maximum Fire Resistance",
+          "tag": "strjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MaximumFireResist",
+          "stats": [
+            {
+              "id": "base_maximum_fire_damage_resistance_%",
+              "min": 1,
+              "max": 1
+            }
+          ],
+          "groups": [
+            "MaximumFireResist"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_resistance",
+            "fire_resistance",
+            "elemental",
+            "fire",
+            "resistance"
+          ]
+        }
+      ],
+      "MinionPhysicalDamageReduction": [
+        {
+          "key": "JewelMinionPhysicalDamageReduction",
+          "name": "信頼の",
+          "text": "ミニオンは(9-12)%の追加物理ダメージ軽減率を持つ",
+          "engName": "of Confidence",
+          "engText": "Minions have (9-12)% additional Physical Damage Reduction",
+          "tag": "strjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MinionPhysicalDamageReduction",
+          "stats": [
+            {
+              "id": "minion_additional_physical_damage_reduction_%",
+              "min": 9,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "MinionPhysicalDamageReduction"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "physical",
+            "minion"
+          ]
+        }
+      ],
+      "RageOnHit": [
+        {
+          "key": "JewelRageonHit",
+          "name": "憤怒の",
+          "text": "近接ヒット時に憤怒を1獲得する",
+          "engName": "of Raging",
+          "engText": "Gain 1 Rage on Melee Hit",
+          "tag": "strjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "RageOnHit",
+          "stats": [
+            {
+              "id": "gain_x_rage_on_melee_hit",
+              "min": 1,
+              "max": 1
+            }
+          ],
+          "groups": [
+            "RageOnHit"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "attack"
+          ]
+        }
+      ],
+      "GainRage": [
+        {
+          "key": "JewelRagewhenHit",
+          "name": "仕返しの",
+          "text": "敵によるヒットを受けた時に憤怒を(1-3)獲得する",
+          "engName": "of Retribution",
+          "engText": "Gain (1-3) Rage when Hit by an Enemy",
+          "tag": "strjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "GainRage",
+          "stats": [
+            {
+              "id": "gain_x_rage_when_hit",
+              "min": 1,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "GainRage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "StunDamageIncrease": [
+        {
+          "key": "JewelStunBuildup",
+          "name": "気絶の",
+          "text": "スタン蓄積が(12-18)%増加する",
+          "engName": "of Stunning",
+          "engText": "(12-18)% increased Stun Buildup",
+          "tag": "strjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "StunDamageIncrease",
+          "stats": [
+            {
+              "id": "hit_damage_stun_multiplier_+%",
+              "min": 12,
+              "max": 18
+            }
+          ],
+          "groups": [
+            "StunDamageIncrease"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "IncreasedStunThreshold": [
+        {
+          "key": "JewelStunThreshold",
+          "name": "耐久の",
+          "text": "スタン閾値が(9-12)%増加する",
+          "engName": "of Withstanding",
+          "engText": "(9-12)% increased Stun Threshold",
+          "tag": "strjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedStunThreshold",
+          "stats": [
+            {
+              "id": "stun_threshold_+%",
+              "min": 9,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "IncreasedStunThreshold"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SummonTotemCastSpeed": [
+        {
+          "key": "JewelTotemPlacementSpeed",
+          "name": "先人の",
+          "text": "トーテム設置スピードが(12-18)%増加する",
+          "engName": "of Ancestry",
+          "engText": "(12-18)% increased Totem Placement speed",
+          "tag": "strjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SummonTotemCastSpeed",
+          "stats": [
+            {
+              "id": "summon_totem_cast_speed_+%",
+              "min": 12,
+              "max": 18
+            }
+          ],
+          "groups": [
+            "SummonTotemCastSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "speed"
+          ]
+        }
+      ],
+      "WarcryCooldownSpeed": [
+        {
+          "key": "JewelWarcryCooldown",
+          "name": "立て直しの",
+          "text": "ウォークライクールダウン解消レートが(8-12)%増加する",
+          "engName": "of Rallying",
+          "engText": "(8-12)% increased Warcry Cooldown Recovery Rate",
+          "tag": "strjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "WarcryCooldownSpeed",
+          "stats": [
+            {
+              "id": "warcry_cooldown_speed_+%",
+              "min": 8,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "WarcryCooldownSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "WarcrySpeed": [
+        {
+          "key": "JewelWarcrySpeed",
+          "name": "肺の",
+          "text": "ウォークライスピードが(12-18)%増加する",
+          "engName": "of Lungs",
+          "engText": "(12-18)% increased Warcry Speed",
+          "tag": "strjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "WarcrySpeed",
+          "stats": [
+            {
+              "id": "warcry_speed_+%",
+              "min": 12,
+              "max": 18
+            }
+          ],
+          "groups": [
+            "WarcrySpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "speed"
+          ]
+        }
+      ],
+      "BannerValourGained": [
+        {
+          "key": "JewelBannerValourGained",
+          "name": "武勇の",
+          "text": "バナースキルのグローリー生成量が(14-21)%増加する",
+          "engName": "of Valour",
+          "engText": "(14-21)% increased Glory generation for Banner Skills",
+          "tag": "strjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "BannerValourGained",
+          "stats": [
+            {
+              "id": "glory_generation_+%_for_banners",
+              "min": 14,
+              "max": 21
+            }
+          ],
+          "groups": [
+            "BannerValourGained"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "BannerDuration": [
+        {
+          "key": "JewelBannerDuration",
+          "name": "鼓舞の",
+          "text": "バナースキルの持続時間が(16-24)%増加する",
+          "engName": "of Inspiring",
+          "engText": "Banner Skills have (16-24)% increased Duration",
+          "tag": "strjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "BannerDuration",
+          "stats": [
+            {
+              "id": "banner_duration_+%",
+              "min": 16,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "BannerDuration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "SanddiskArea": [
+        {
+          "key": "JewelSanddiskArea",
+          "name": "運動の",
+          "text": "サンドディスクの効果範囲が(4-6)%増加する",
+          "engName": "of Kinesis",
+          "engText": "Sand Disks have (4-6)% increased Area of Effect",
+          "tag": "strjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanddiskArea",
+          "stats": [
+            {
+              "id": "sand_disk_area_of_effect_+%",
+              "min": 4,
+              "max": 6
+            }
+          ],
+          "groups": [
+            "SanddiskArea"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "physical"
+          ]
+        }
+      ],
+      "SanddiskTravelDistance": [
+        {
+          "key": "JewelSanddiskTravelDistance",
+          "name": "遠投の",
+          "text": "サンドディスクの飛行距離が(4-6)%増加する",
+          "engName": "of Hurling",
+          "engText": "(4-6)% increased Sand Disk Travel Distance",
+          "tag": "strjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SanddiskTravelDistance",
+          "stats": [
+            {
+              "id": "sand_disk_movement_speed_+%",
+              "min": 4,
+              "max": 6
+            }
+          ],
+          "groups": [
+            "SanddiskTravelDistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "physical"
+          ]
+        }
+      ],
+      "SurpassingChanceFissure": [
+        {
+          "key": "JewelSurpassingFissure",
+          "name": "黙示録の",
+          "text": "(6-10)%の超過可能確率で亀裂を追加で1個引き起こす",
+          "engName": "of Apocalypse",
+          "engText": "(6-10)% Surpassing Chance to create an additional Fissure",
+          "tag": "strjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SurpassingChanceFissure",
+          "stats": [
+            {
+              "id": "surpassing_chance_%_to_create_an_additional_fissure",
+              "min": 6,
+              "max": 10
+            }
+          ],
+          "groups": [
+            "SurpassingChanceFissure"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "physical",
+            "elemental",
+            "fire"
+          ]
+        }
+      ]
+    }
+  }
+}

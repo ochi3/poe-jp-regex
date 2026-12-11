@@ -115,11 +115,11 @@
       }
     },
     "poe2": {
-      "gameVersion": "0.5",
+      "gameVersion": "1.0",
       "versionNote": "",
       "mods": {
-        "fingerprint": "ac7c187dc817121fb47e9ef95034f82296a54bc42243e4d366e7f7f4f6f2d9ed",
-        "updatedAt": "2026-12-01T04:10:50.209Z"
+        "fingerprint": "853ba78e1729202d5ef1b9b481dc0e1c846cb2982d1e0d1acd591fce44b10054",
+        "updatedAt": "2026-12-11T11:21:20.409Z"
       },
       "prices": null,
       "categories": {
@@ -132,22 +132,22 @@
         },
         "tablet": {
           "mods": {
-            "fingerprint": "4d666ee4059389b80b4e9f9952834eced3d02b65c46379610155c6e17f40d097",
-            "updatedAt": "2026-11-30T09:36:28.924Z"
+            "fingerprint": "4bbc800d0093534095a79cae65b82f5f952486a3d0f6920760cd9189f8d26d4c",
+            "updatedAt": "2026-12-11T11:21:20.409Z"
           },
           "prices": null
         },
         "item": {
           "mods": {
-            "fingerprint": "2bc4b958738a9066e2e035c8b44f2d1377cf9ce96b0bff5ed211f0d2ccca30d0",
-            "updatedAt": "2026-12-01T04:10:50.209Z"
+            "fingerprint": "0f19095b1e3c511b45961f9aecb01bf5653c9156da5df35b109506ff59563750",
+            "updatedAt": "2026-12-11T11:21:20.409Z"
           },
           "prices": null
         },
         "flask": {
           "mods": {
-            "fingerprint": "12149ea4aaab293cf485029bff05d9e2bb8ae4e8d4934e5fe8943c451e8f3b4b",
-            "updatedAt": "2026-11-30T16:29:48.648Z"
+            "fingerprint": "6d91b9a4cb6b8f27462c19a673df1e23087a21a679c532640f68cb9a9a5bcb96",
+            "updatedAt": "2026-12-11T11:21:20.409Z"
           },
           "prices": null
         },

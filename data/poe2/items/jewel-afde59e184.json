@@ -1,0 +1,1834 @@
+{
+  "bases": [
+    "Metadata/Items/Jewels/JewelInt"
+  ],
+  "mods": {
+    "prefix": {
+      "AilmentEffect": [
+        {
+          "key": "JewelAilmentEffect",
+          "name": "痛烈な",
+          "text": "プレイヤーが付与した状態異常の強度が(8-12)%増加する",
+          "engName": "Acrimonious",
+          "engText": "(8-12)% increased Magnitude of Ailments you inflict",
+          "tag": "intjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AilmentEffect",
+          "stats": [
+            {
+              "id": "ailment_effect_+%",
+              "min": 8,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "AilmentEffect"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage",
+            "ailment"
+          ]
+        }
+      ],
+      "AreaOfEffect": [
+        {
+          "key": "JewelAreaofEffect",
+          "name": "爆破する",
+          "text": "効果範囲が(4-6)%増加する",
+          "engName": "Blasting",
+          "engText": "(4-6)% increased Area of Effect",
+          "tag": "intjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AreaOfEffect",
+          "stats": [
+            {
+              "id": "base_skill_area_of_effect_+%",
+              "min": 4,
+              "max": 6
+            }
+          ],
+          "groups": [
+            "AreaOfEffect"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "IncreasedChaosDamage": [
+        {
+          "key": "JewelChaosDamage",
+          "name": "混沌とした",
+          "text": "混沌ダメージが(8-12)%増加する",
+          "engName": "Chaotic",
+          "engText": "(8-12)% increased Chaos Damage",
+          "tag": "intjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedChaosDamage",
+          "stats": [
+            {
+              "id": "chaos_damage_+%",
+              "min": 8,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "IncreasedChaosDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "chaos_damage",
+            "damage",
+            "chaos"
+          ]
+        }
+      ],
+      "ColdDamagePercentage": [
+        {
+          "key": "JewelColdDamage",
+          "name": "冷却する",
+          "text": "冷気ダメージが(8-12)%増加する",
+          "engName": "Chilling",
+          "engText": "(8-12)% increased Cold Damage",
+          "tag": "intjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdDamagePercentage",
+          "stats": [
+            {
+              "id": "cold_damage_+%",
+              "min": 8,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "ColdDamagePercentage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "cold"
+          ]
+        }
+      ],
+      "ColdResistancePenetration": [
+        {
+          "key": "JewelColdPenetration",
+          "name": "麻痺させる",
+          "text": "ダメージは(6-9)%の冷気耐性を貫通する",
+          "engName": "Numbing",
+          "engText": "Damage Penetrates (6-9)% Cold Resistance",
+          "tag": "intjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ColdResistancePenetration",
+          "stats": [
+            {
+              "id": "base_reduce_enemy_cold_resistance_%",
+              "min": 6,
+              "max": 9
+            }
+          ],
+          "groups": [
+            "ColdResistancePenetration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "cold"
+          ]
+        }
+      ],
+      "AllDamage": [
+        {
+          "key": "JewelCorpses",
+          "name": "降霊術の",
+          "text": "直近死体を消費していればダメージが(12-18)%増加する",
+          "engName": "Necromantic",
+          "engText": "(12-18)% increased Damage if you have Consumed a Corpse Recently",
+          "tag": "intjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AllDamage",
+          "stats": [
+            {
+              "id": "damage_+%_if_you_have_consumed_a_corpse_recently",
+              "min": 12,
+              "max": 18
+            }
+          ],
+          "groups": [
+            "AllDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage"
+          ]
+        }
+      ],
+      "CriticalAilmentEffect": [
+        {
+          "key": "JewelCriticalAilmentEffect",
+          "name": "恨みのある",
+          "text": "プレイヤーがクリティカルヒットで付与したダメージ性状態異常の強度が(12-18)%増加する",
+          "engName": "Rancorous",
+          "engText": "(12-18)% increased Magnitude of Damaging Ailments you inflict with Critical Hits",
+          "tag": "intjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalAilmentEffect",
+          "stats": [
+            {
+              "id": "critical_hit_damaging_ailment_effect_+%",
+              "min": 12,
+              "max": 18
+            }
+          ],
+          "groups": [
+            "CriticalAilmentEffect"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage",
+            "critical",
+            "ailment"
+          ]
+        }
+      ],
+      "CurseAreaOfEffect": [
+        {
+          "key": "JewelCurseArea",
+          "name": "拡大する",
+          "text": "呪いの効果範囲が(8-12)%増加する",
+          "engName": "Expanding",
+          "engText": "(8-12)% increased Area of Effect of Curses",
+          "tag": "intjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CurseAreaOfEffect",
+          "stats": [
+            {
+              "id": "curse_area_of_effect_+%",
+              "min": 8,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "CurseAreaOfEffect"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster",
+            "curse"
+          ]
+        }
+      ],
+      "CurseEffectiveness": [
+        {
+          "key": "JewelCurseEffect",
+          "name": "呪う",
+          "text": "呪いの強度が(2-4)%増加する",
+          "engName": "Hexing",
+          "engText": "(2-4)% increased Curse Magnitudes",
+          "tag": "intjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CurseEffectiveness",
+          "stats": [
+            {
+              "id": "curse_effect_+%",
+              "min": 2,
+              "max": 4
+            }
+          ],
+          "groups": [
+            "CurseEffectiveness"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster",
+            "curse"
+          ]
+        }
+      ],
+      "SpecificWeaponDamage": [
+        {
+          "key": "JewelDaggerDamage",
+          "name": "致命的な",
+          "text": "短剣によるダメージが(9-12)%増加する",
+          "engName": "Lethal",
+          "engText": "(9-12)% increased Damage with Daggers",
+          "tag": "intjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SpecificWeaponDamage",
+          "stats": [
+            {
+              "id": "dagger_damage_+%",
+              "min": 9,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "SpecificWeaponDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage",
+            "attack"
+          ]
+        }
+      ],
+      "ElementalDamagePercent": [
+        {
+          "key": "JewelElementalDamage",
+          "name": "多彩な",
+          "text": "元素ダメージが(8-12)%増加する",
+          "engName": "Prismatic",
+          "engText": "(8-12)% increased Elemental Damage",
+          "tag": "intjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ElementalDamagePercent",
+          "stats": [
+            {
+              "id": "elemental_damage_+%",
+              "min": 8,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "ElementalDamagePercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire",
+            "cold",
+            "lightning"
+          ]
+        }
+      ],
+      "EnergyShieldPercent": [
+        {
+          "key": "JewelEnergyShield",
+          "name": "揺らめく",
+          "text": "最大エナジーシールドが(12-18)%増加する",
+          "engName": "Shimmering",
+          "engText": "(12-18)% increased maximum Energy Shield",
+          "tag": "intjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "EnergyShieldPercent",
+          "stats": [
+            {
+              "id": "maximum_energy_shield_+%",
+              "min": 12,
+              "max": 18
+            }
+          ],
+          "groups": [
+            "EnergyShieldPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "energy_shield"
+          ]
+        }
+      ],
+      "EnergyShieldDelay": [
+        {
+          "key": "JewelEnergyShieldDelay",
+          "name": "穏やかな",
+          "text": "エナジーシールドのリチャージ開始が(10-15)%速くなる",
+          "engName": "Serene",
+          "engText": "(10-15)% faster start of Energy Shield Recharge",
+          "tag": "intjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "EnergyShieldDelay",
+          "stats": [
+            {
+              "id": "energy_shield_delay_-%",
+              "min": 10,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "EnergyShieldDelay"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "energy_shield"
+          ]
+        }
+      ],
+      "FocusEnergyShield": [
+        {
+          "key": "JewelFocusEnergyShield",
+          "name": "集束する",
+          "text": "装備中のフォーカスから得られるエナジーシールドが(32-48)%増加する",
+          "engName": "Focusing",
+          "engText": "(32-48)% increased Energy Shield from Equipped Focus",
+          "tag": "intjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FocusEnergyShield",
+          "stats": [
+            {
+              "id": "energy_shield_from_focus_+%",
+              "min": 32,
+              "max": 48
+            }
+          ],
+          "groups": [
+            "FocusEnergyShield"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "defences",
+            "energy_shield"
+          ]
+        }
+      ],
+      "IgniteEffect": [
+        {
+          "key": "JewelIgniteEffect",
+          "name": "燃える",
+          "text": "発火の強度が(8-12)%増加する",
+          "engName": "Burning",
+          "engText": "(8-12)% increased Ignite Magnitude",
+          "tag": "intjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IgniteEffect",
+          "stats": [
+            {
+              "id": "base_ignite_effect_+%",
+              "min": 8,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "IgniteEffect"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire",
+            "ailment"
+          ]
+        }
+      ],
+      "MinionDamage": [
+        {
+          "key": "JewelMinionDamage",
+          "name": "権威ある",
+          "text": "ミニオンのダメージが(8-12)%増加する",
+          "engName": "Authoritative",
+          "engText": "Minions deal (8-12)% increased Damage",
+          "tag": "intjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MinionDamage",
+          "stats": [
+            {
+              "id": "minion_damage_+%",
+              "min": 8,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "MinionDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "minion_damage",
+            "damage",
+            "minion"
+          ]
+        }
+      ],
+      "OfferingLife": [
+        {
+          "key": "JewelOfferingLife",
+          "name": "供犠の",
+          "text": "オファリングは最大ライフが(16-24)%増加する",
+          "engName": "Sacrificial",
+          "engText": "Offerings have (16-24)% increased Maximum Life",
+          "tag": "intjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "OfferingLife",
+          "stats": [
+            {
+              "id": "offering_life_+%",
+              "min": 16,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "OfferingLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life",
+            "minion"
+          ]
+        }
+      ],
+      "ShockEffect": [
+        {
+          "key": "JewelShockEffect",
+          "name": "動揺させる",
+          "text": "プレイヤーが付与した感電の強度が(10-15)%増加する",
+          "engName": "Jolting",
+          "engText": "(10-15)% increased Magnitude of Shock you inflict",
+          "tag": "intjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ShockEffect",
+          "stats": [
+            {
+              "id": "shock_effect_+%",
+              "min": 10,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "ShockEffect"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental",
+            "lightning",
+            "ailment"
+          ]
+        }
+      ],
+      "WeaponCasterDamagePrefix": [
+        {
+          "key": "JewelSpellDamage",
+          "name": "神秘の",
+          "text": "スペルダメージが(8-12)%増加する",
+          "engName": "Mystic",
+          "engText": "(8-12)% increased Spell Damage",
+          "tag": "intjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "WeaponCasterDamagePrefix",
+          "stats": [
+            {
+              "id": "spell_damage_+%",
+              "min": 8,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "WeaponCasterDamagePrefix"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_damage",
+            "damage",
+            "caster"
+          ]
+        }
+      ],
+      "TrapDamage": [
+        {
+          "key": "JewelTrapDamage",
+          "name": "罠の",
+          "text": "トラップダメージが(9-12)%増加する",
+          "engName": "Trapping",
+          "engText": "(9-12)% increased Trap Damage",
+          "tag": "intjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "TrapDamage",
+          "stats": [
+            {
+              "id": "trap_damage_+%",
+              "min": 9,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "TrapDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage"
+          ]
+        }
+      ],
+      "DamageWithTriggeredSpells": [
+        {
+          "key": "JewelTriggeredSpellDamage",
+          "name": "誘発された",
+          "text": "トリガーで発動したスペルのスペルダメージが(12-16)%増加する",
+          "engName": "Triggered",
+          "engText": "Triggered Spells deal (12-16)% increased Spell Damage",
+          "tag": "intjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DamageWithTriggeredSpells",
+          "stats": [
+            {
+              "id": "triggered_spell_spell_damage_+%",
+              "min": 12,
+              "max": 16
+            }
+          ],
+          "groups": [
+            "DamageWithTriggeredSpells"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_damage",
+            "damage",
+            "caster"
+          ]
+        }
+      ],
+      "WitheredEffect": [
+        {
+          "key": "JewelWitheredEffect",
+          "name": "萎れる",
+          "text": "衰弱の強度が(6-9)%増加する",
+          "engName": "Withering",
+          "engText": "(6-9)% increased Withered Magnitude",
+          "tag": "intjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "WitheredEffect",
+          "stats": [
+            {
+              "id": "withered_magnitude_+%",
+              "min": 6,
+              "max": 9
+            }
+          ],
+          "groups": [
+            "WitheredEffect"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "chaos"
+          ]
+        }
+      ],
+      "PresenceRadius": [
+        {
+          "key": "JewelPresenceRadius",
+          "name": "象徴的な",
+          "text": "存在下の効果範囲が(16-24)%増加する",
+          "engName": "Iconic",
+          "engText": "(16-24)% increased Presence Area of Effect",
+          "tag": "intjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "PresenceRadius",
+          "stats": [
+            {
+              "id": "presence_area_+%",
+              "min": 16,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "PresenceRadius"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "aura"
+          ]
+        }
+      ],
+      "HazardRearmChance": [
+        {
+          "key": "JewelFragmentDamage",
+          "name": "集団の",
+          "text": "フラグメントスキルのダメージが(10-15)%増加する",
+          "engName": "Clustered",
+          "engText": "Fragment Skills deal (10-15)% increased Damage",
+          "tag": "intjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "HazardRearmChance",
+          "stats": [
+            {
+              "id": "fragment_skill_damage_+%",
+              "min": 10,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "HazardRearmChance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage"
+          ]
+        }
+      ],
+      "DamageForm": [
+        {
+          "key": "JewelPlantDamage",
+          "name": "生い茂る",
+          "text": "プラントスキルのダメージが(5-15)%増加する",
+          "engName": "Overgrown",
+          "engText": "(5-15)% increased Damage with Plant Skills",
+          "tag": "intjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DamageForm",
+          "stats": [
+            {
+              "id": "plant_skill_damage_+%",
+              "min": 5,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "DamageForm"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage"
+          ]
+        },
+        {
+          "key": "JewelShapeshiftDamage",
+          "name": "獣的な",
+          "text": "シェープシフト状態の間ダメージが(5-15)%増加する",
+          "engName": "Bestial",
+          "engText": "(5-15)% increased Damage while Shapeshifted",
+          "tag": "intjewel",
+          "generation_type": "prefix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DamageForm",
+          "stats": [
+            {
+              "id": "damage_+%_while_shapeshifted",
+              "min": 5,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "DamageForm"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage"
+          ]
+        }
+      ]
+    },
+    "suffix": {
+      "AilmentChance": [
+        {
+          "key": "JewelAilmentChance",
+          "name": "病気の",
+          "text": "状態異常を付与する確率が(8-12)%増加する",
+          "engName": "of Ailing",
+          "engText": "(8-12)% increased chance to inflict Ailments",
+          "tag": "intjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AilmentChance",
+          "stats": [
+            {
+              "id": "ailment_chance_+%",
+              "min": 8,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "AilmentChance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "ailment"
+          ]
+        }
+      ],
+      "IncreasedCastSpeed": [
+        {
+          "key": "JewelCastSpeed",
+          "name": "魔法の",
+          "text": "キャストスピードが(2-4)%増加する",
+          "engName": "of Enchanting",
+          "engText": "(2-4)% increased Cast Speed",
+          "tag": "intjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedCastSpeed",
+          "stats": [
+            {
+              "id": "base_cast_speed_+%",
+              "min": 2,
+              "max": 4
+            }
+          ],
+          "groups": [
+            "IncreasedCastSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_speed",
+            "caster",
+            "speed"
+          ]
+        }
+      ],
+      "IncreasedChillDuration": [
+        {
+          "key": "JewelChillDuration",
+          "name": "霜の",
+          "text": "敵に対する冷却の持続時間が(16-24)%増加する",
+          "engName": "of Frost",
+          "engText": "(16-24)% increased Chill Duration on Enemies",
+          "tag": "intjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IncreasedChillDuration",
+          "stats": [
+            {
+              "id": "chill_duration_+%",
+              "min": 16,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "IncreasedChillDuration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental",
+            "cold",
+            "ailment"
+          ]
+        }
+      ],
+      "CriticalStrikeMultiplier": [
+        {
+          "key": "JewelCriticalDamage",
+          "name": "有効性の",
+          "text": "クリティカルダメージボーナスが(12-18)%増加する",
+          "engName": "of Potency",
+          "engText": "(12-18)% increased Critical Damage Bonus",
+          "tag": "intjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CriticalStrikeMultiplier",
+          "stats": [
+            {
+              "id": "base_critical_strike_multiplier_+",
+              "min": 12,
+              "max": 18
+            }
+          ],
+          "groups": [
+            "CriticalStrikeMultiplier"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage",
+            "critical"
+          ]
+        }
+      ],
+      "CurseDelay": [
+        {
+          "key": "JewelCurseDelay",
+          "name": "付呪の",
+          "text": "呪いのアクティベーションが8%速くなる",
+          "engName": "of Chanting",
+          "engText": "8% faster Curse Activation",
+          "tag": "intjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "CurseDelay",
+          "stats": [
+            {
+              "id": "curse_delay_+%",
+              "min": -8,
+              "max": -8
+            }
+          ],
+          "groups": [
+            "CurseDelay"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster",
+            "curse"
+          ]
+        }
+      ],
+      "BaseCurseDuration": [
+        {
+          "key": "JewelCurseDuration",
+          "name": "存続の",
+          "text": "呪いの持続時間が(16-24)%増加する",
+          "engName": "of Continuation",
+          "engText": "(16-24)% increased Curse Duration",
+          "tag": "intjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "BaseCurseDuration",
+          "stats": [
+            {
+              "id": "base_curse_duration_+%",
+              "min": 16,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "BaseCurseDuration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster",
+            "curse"
+          ]
+        }
+      ],
+      "DamageRemovedFromManaBeforeLife": [
+        {
+          "key": "JewelDamagefromMana",
+          "name": "精神の",
+          "text": "ダメージの6%をライフより先にマナで受ける",
+          "engName": "of Mind",
+          "engText": "6% of Damage is taken from Mana before Life",
+          "tag": "intjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DamageRemovedFromManaBeforeLife",
+          "stats": [
+            {
+              "id": "base_damage_removed_from_mana_before_life_%",
+              "min": 6,
+              "max": 6
+            }
+          ],
+          "groups": [
+            "DamageRemovedFromManaBeforeLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life",
+            "mana"
+          ]
+        }
+      ],
+      "DamagingAilmentDuration": [
+        {
+          "key": "JewelDamagingAilmentDuration",
+          "name": "漲りの",
+          "text": "敵に付与したダメージ性状態異常の持続時間が(6-9)%増加する",
+          "engName": "of Suffusion",
+          "engText": "(6-9)% increased Duration of Damaging Ailments on Enemies",
+          "tag": "intjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DamagingAilmentDuration",
+          "stats": [
+            {
+              "id": "damaging_ailment_duration_+%",
+              "min": 6,
+              "max": 9
+            }
+          ],
+          "groups": [
+            "DamagingAilmentDuration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "ailment"
+          ]
+        }
+      ],
+      "DebuffTime": [
+        {
+          "key": "JewelDebuffExpiry",
+          "name": "逓減の",
+          "text": "プレイヤーに対するデバフは(6-9)%速く消える",
+          "engName": "of Diminishing",
+          "engText": "Debuffs on you expire (6-9)% faster",
+          "tag": "intjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DebuffTime",
+          "stats": [
+            {
+              "id": "debuff_time_passed_+%",
+              "min": 6,
+              "max": 9
+            }
+          ],
+          "groups": [
+            "DebuffTime"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "Energy": [
+        {
+          "key": "JewelEnergy",
+          "name": "発生の",
+          "text": "メタスキルの獲得エネルギーが(4-8)%増加する",
+          "engName": "of Generation",
+          "engText": "Meta Skills gain (4-8)% increased Energy",
+          "tag": "intjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "Energy",
+          "stats": [
+            {
+              "id": "energy_generated_+%",
+              "min": 4,
+              "max": 8
+            }
+          ],
+          "groups": [
+            "Energy"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "FasterAilmentDamage": [
+        {
+          "key": "JewelFasterAilments",
+          "name": "劣化の",
+          "text": "ダメージ性状態異常がダメージを与える速度が(4-6)%速くなる",
+          "engName": "of Decrepifying",
+          "engText": "Damaging Ailments deal damage (4-6)% faster",
+          "tag": "intjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FasterAilmentDamage",
+          "stats": [
+            {
+              "id": "damaging_ailments_deal_damage_+%_faster",
+              "min": 4,
+              "max": 6
+            }
+          ],
+          "groups": [
+            "FasterAilmentDamage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "damage",
+            "ailment"
+          ]
+        }
+      ],
+      "FreezeDamageIncrease": [
+        {
+          "key": "JewelFreezeAmount",
+          "name": "凍結の",
+          "text": "凍結蓄積が(12-18)%増加する",
+          "engName": "of Freezing",
+          "engText": "(12-18)% increased Freeze Buildup",
+          "tag": "intjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FreezeDamageIncrease",
+          "stats": [
+            {
+              "id": "hit_damage_freeze_multiplier_+%",
+              "min": 12,
+              "max": 18
+            }
+          ],
+          "groups": [
+            "FreezeDamageIncrease"
+          ],
+          "adds_tags": [
+            "no_fire_spell_mods",
+            "no_lightning_spell_mods",
+            "no_chaos_spell_mods"
+          ],
+          "implicit_tags": [
+            "elemental",
+            "cold",
+            "ailment"
+          ]
+        }
+      ],
+      "FreezeThreshold": [
+        {
+          "key": "JewelFreezeThreshold",
+          "name": "雪吹雪の",
+          "text": "凍結閾値が(20-30)%増加する",
+          "engName": "of Snowbreathing",
+          "engText": "(20-30)% increased Freeze Threshold",
+          "tag": "intjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "FreezeThreshold",
+          "stats": [
+            {
+              "id": "freeze_threshold_+%",
+              "min": 20,
+              "max": 30
+            }
+          ],
+          "groups": [
+            "FreezeThreshold"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental",
+            "cold",
+            "ailment"
+          ]
+        }
+      ],
+      "IgniteChanceIncrease": [
+        {
+          "key": "JewelIgniteChance",
+          "name": "発火の",
+          "text": "可燃性の強度が(12-18)%増加する",
+          "engName": "of Ignition",
+          "engText": "(12-18)% increased Flammability Magnitude",
+          "tag": "intjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "IgniteChanceIncrease",
+          "stats": [
+            {
+              "id": "ignite_chance_+%",
+              "min": 12,
+              "max": 18
+            }
+          ],
+          "groups": [
+            "IgniteChanceIncrease"
+          ],
+          "adds_tags": [
+            "no_cold_spell_mods",
+            "no_lightning_spell_mods",
+            "no_chaos_spell_mods"
+          ],
+          "implicit_tags": [
+            "elemental",
+            "fire",
+            "ailment"
+          ]
+        }
+      ],
+      "SkillEffectDuration": [
+        {
+          "key": "JewelIncreasedDuration",
+          "name": "伸延の",
+          "text": "スキル効果持続時間が(6-9)%増加する",
+          "engName": "of Lengthening",
+          "engText": "(6-9)% increased Skill Effect Duration",
+          "tag": "intjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "SkillEffectDuration",
+          "stats": [
+            {
+              "id": "skill_effect_duration_+%",
+              "min": 6,
+              "max": 9
+            }
+          ],
+          "groups": [
+            "SkillEffectDuration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "MaximumLifeOnKillPercent": [
+        {
+          "key": "JewelLifeonKill",
+          "name": "成功の",
+          "text": "敵を倒した時にライフの(1-2)%を回復する",
+          "engName": "of Success",
+          "engText": "Recover (1-2)% of maximum Life on Kill",
+          "tag": "intjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MaximumLifeOnKillPercent",
+          "stats": [
+            {
+              "id": "recover_%_maximum_life_on_kill",
+              "min": 1,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "MaximumLifeOnKillPercent"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        }
+      ],
+      "DamageTakenGainedAsLife": [
+        {
+          "key": "JewelLifeRecoup",
+          "name": "注入の",
+          "text": "受けたダメージの(2-3)%をライフとして回収する",
+          "engName": "of Infusion",
+          "engText": "(2-3)% of Damage taken Recouped as Life",
+          "tag": "intjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "DamageTakenGainedAsLife",
+          "stats": [
+            {
+              "id": "damage_taken_goes_to_life_over_4_seconds_%",
+              "min": 2,
+              "max": 3
+            }
+          ],
+          "groups": [
+            "DamageTakenGainedAsLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        }
+      ],
+      "ManaGainedOnKillPercentage": [
+        {
+          "key": "JewelManaonKill",
+          "name": "浸透の",
+          "text": "敵を倒した時にマナの(1-2)%を回復する",
+          "engName": "of Osmosis",
+          "engText": "Recover (1-2)% of maximum Mana on Kill",
+          "tag": "intjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaGainedOnKillPercentage",
+          "stats": [
+            {
+              "id": "maximum_mana_%_gained_on_kill",
+              "min": 1,
+              "max": 2
+            }
+          ],
+          "groups": [
+            "ManaGainedOnKillPercentage"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        }
+      ],
+      "ManaRegeneration": [
+        {
+          "key": "JewelManaRegeneration",
+          "name": "エネルギーの",
+          "text": "マナ自動回復レートが(8-12)%増加する",
+          "engName": "of Energy",
+          "engText": "(8-12)% increased Mana Regeneration Rate",
+          "tag": "intjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ManaRegeneration",
+          "stats": [
+            {
+              "id": "mana_regeneration_rate_+%",
+              "min": 8,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "ManaRegeneration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "mana"
+          ]
+        }
+      ],
+      "MaximumColdResist": [
+        {
+          "key": "JewelMaximumColdResistance",
+          "name": "クラーケンの",
+          "text": "冷気耐性の最大値 +1%",
+          "engName": "of the Kraken",
+          "engText": "+1% to Maximum Cold Resistance",
+          "tag": "intjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MaximumColdResist",
+          "stats": [
+            {
+              "id": "base_maximum_cold_damage_resistance_%",
+              "min": 1,
+              "max": 1
+            }
+          ],
+          "groups": [
+            "MaximumColdResist"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "elemental",
+            "cold",
+            "resistance"
+          ]
+        }
+      ],
+      "MinionAttackSpeedAndCastSpeed": [
+        {
+          "key": "JewelMinionAttackandCastSpeed",
+          "name": "指揮の",
+          "text": "ミニオンのアタックスピードおよびキャストスピードが(2-4)%増加する",
+          "engName": "of Orchestration",
+          "engText": "Minions have (2-4)% increased Attack and Cast Speed",
+          "tag": "intjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MinionAttackSpeedAndCastSpeed",
+          "stats": [
+            {
+              "id": "minion_attack_and_cast_speed_+%",
+              "min": 2,
+              "max": 4
+            }
+          ],
+          "groups": [
+            "MinionAttackSpeedAndCastSpeed"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "caster_speed",
+            "minion_speed",
+            "attack",
+            "caster",
+            "speed",
+            "minion"
+          ]
+        }
+      ],
+      "MinionChaosResistance": [
+        {
+          "key": "JewelMinionChaosResistance",
+          "name": "正義感の",
+          "text": "ミニオンの混沌耐性 +(8-12)%",
+          "engName": "of Righteousness",
+          "engText": "Minions have +(8-12)% to Chaos Resistance",
+          "tag": "intjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MinionChaosResistance",
+          "stats": [
+            {
+              "id": "minion_chaos_resistance_%",
+              "min": 8,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "MinionChaosResistance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "chaos_resistance",
+            "minion_resistance",
+            "chaos",
+            "resistance",
+            "minion"
+          ]
+        }
+      ],
+      "MinionCriticalStrikeMultiplier": [
+        {
+          "key": "JewelMinionCriticalMultiplier",
+          "name": "握りの",
+          "text": "ミニオンのクリティカルダメージボーナスが(16-24)%増える",
+          "engName": "of Gripping",
+          "engText": "Minions have (16-24)% increased Critical Damage Bonus",
+          "tag": "intjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MinionCriticalStrikeMultiplier",
+          "stats": [
+            {
+              "id": "minion_critical_strike_multiplier_+",
+              "min": 16,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "MinionCriticalStrikeMultiplier"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "minion_damage",
+            "damage",
+            "minion",
+            "critical"
+          ]
+        }
+      ],
+      "MinionElementalResistances": [
+        {
+          "key": "JewelMinionResistances",
+          "name": "順応の",
+          "text": "ミニオンの全ての元素耐性 +(6-9)%",
+          "engName": "of Acclimatisation",
+          "engText": "Minions have +(6-9)% to all Elemental Resistances",
+          "tag": "intjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "MinionElementalResistances",
+          "stats": [
+            {
+              "id": "minion_elemental_resistance_%",
+              "min": 6,
+              "max": 9
+            }
+          ],
+          "groups": [
+            "MinionElementalResistances"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "cold_resistance",
+            "elemental_resistance",
+            "fire_resistance",
+            "lightning_resistance",
+            "minion_resistance",
+            "elemental",
+            "fire",
+            "cold",
+            "lightning",
+            "resistance",
+            "minion"
+          ]
+        }
+      ],
+      "OfferingDuration": [
+        {
+          "key": "JewelOfferingDuration",
+          "name": "供物の",
+          "text": "オファリングスキルの持続時間が(16-24)%増加する",
+          "engName": "of Offering",
+          "engText": "Offering Skills have (16-24)% increased Duration",
+          "tag": "intjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "OfferingDuration",
+          "stats": [
+            {
+              "id": "offering_duration_+%",
+              "min": 16,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "OfferingDuration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "minion"
+          ]
+        }
+      ],
+      "QuarterstaffFreezeBuildup": [
+        {
+          "key": "JewelQuarterstaffFreezeBuildup",
+          "name": "氷河の",
+          "text": "クォータースタッフによる凍結蓄積が(12-18)%増加する",
+          "engName": "of Glaciers",
+          "engText": "(12-18)% increased Freeze Buildup with Quarterstaves",
+          "tag": "intjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "QuarterstaffFreezeBuildup",
+          "stats": [
+            {
+              "id": "quarterstaff_hit_damage_freeze_multiplier_+%",
+              "min": 12,
+              "max": 18
+            }
+          ],
+          "groups": [
+            "QuarterstaffFreezeBuildup"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental",
+            "cold",
+            "ailment"
+          ]
+        }
+      ],
+      "ShockChanceIncrease": [
+        {
+          "key": "JewelShockChance",
+          "name": "感電の",
+          "text": "感電付与確率が(12-18)%増加する",
+          "engName": "of Shocking",
+          "engText": "(12-18)% increased chance to Shock",
+          "tag": "intjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ShockChanceIncrease",
+          "stats": [
+            {
+              "id": "shock_chance_+%",
+              "min": 12,
+              "max": 18
+            }
+          ],
+          "groups": [
+            "ShockChanceIncrease"
+          ],
+          "adds_tags": [
+            "no_fire_spell_mods",
+            "no_cold_spell_mods",
+            "no_chaos_spell_mods"
+          ],
+          "implicit_tags": [
+            "elemental",
+            "lightning",
+            "ailment"
+          ]
+        }
+      ],
+      "ShockDuration": [
+        {
+          "key": "JewelShockDuration",
+          "name": "麻痺の",
+          "text": "感電の持続時間が(16-24)%増加する",
+          "engName": "of Paralyzing",
+          "engText": "(16-24)% increased Shock Duration",
+          "tag": "intjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ShockDuration",
+          "stats": [
+            {
+              "id": "shock_duration_+%",
+              "min": 16,
+              "max": 24
+            }
+          ],
+          "groups": [
+            "ShockDuration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "elemental",
+            "lightning",
+            "ailment"
+          ]
+        }
+      ],
+      "StunThresholdfromEnergyShield": [
+        {
+          "key": "JewelStunThresholdfromEnergyShield",
+          "name": "隔壁の",
+          "text": "最大エナジーシールドの(8-12)%をスタン閾値に追加する",
+          "engName": "of Barriers",
+          "engText": "Add (8-12)% of maximum Energy Shield to your Stun Threshold",
+          "tag": "intjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "StunThresholdfromEnergyShield",
+          "stats": [
+            {
+              "id": "add_%_maximum_energy_shield_to_stun_threshold",
+              "min": 8,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "StunThresholdfromEnergyShield"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "AilmentThresholdfromEnergyShield": [
+        {
+          "key": "JewelAilmentThresholdfromEnergyShield",
+          "name": "慣れの",
+          "text": "最大エナジーシールドの(8-12)%を状態異常閾値に追加する",
+          "engName": "of Inuring",
+          "engText": "Add (8-12)% of maximum Energy Shield to your Ailment Threshold",
+          "tag": "intjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "AilmentThresholdfromEnergyShield",
+          "stats": [
+            {
+              "id": "add_%_maximum_energy_shield_to_ailment_threshold",
+              "min": 8,
+              "max": 12
+            }
+          ],
+          "groups": [
+            "AilmentThresholdfromEnergyShield"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "ailment"
+          ]
+        }
+      ],
+      "TrapCooldownRecovery": [
+        {
+          "key": "JewelTrapCooldownRecovery",
+          "name": "廃品漁りの",
+          "text": "トラップ投擲のクールダウン解消レートが(6-10)%増加する",
+          "engName": "of Scavenging",
+          "engText": "(6-10)% increased Cooldown Recovery Rate for throwing Traps",
+          "tag": "intjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "TrapCooldownRecovery",
+          "stats": [
+            {
+              "id": "placing_traps_cooldown_recovery_+%",
+              "min": 6,
+              "max": 10
+            }
+          ],
+          "groups": [
+            "TrapCooldownRecovery"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "ShadeLife": [
+        {
+          "key": "JewelShadeLife",
+          "name": "深まる",
+          "text": "シェードの最大ライフが(10-15)%増加する",
+          "engName": "Deepening",
+          "engText": "Shades have (10-15)% increased maximum Life",
+          "tag": "intjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ShadeLife",
+          "stats": [
+            {
+              "id": "shade_maximum_life_+%",
+              "min": 10,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "ShadeLife"
+          ],
+          "adds_tags": [],
+          "implicit_tags": [
+            "resource",
+            "life"
+          ]
+        }
+      ],
+      "ShadeDuration": [
+        {
+          "key": "JewelShadeDuration",
+          "name": "夜の",
+          "text": "シェードの持続時間が(10-15)%増加する",
+          "engName": "of Night",
+          "engText": "(10-15)% increased Shade duration",
+          "tag": "intjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "ShadeDuration",
+          "stats": [
+            {
+              "id": "shade_duration_+%",
+              "min": 10,
+              "max": 15
+            }
+          ],
+          "groups": [
+            "ShadeDuration"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ],
+      "HazardRearmChance": [
+        {
+          "key": "JewelHazardRearmChance",
+          "name": "再装填の",
+          "text": "ハザードは(4-6)%の超過可能確率で再武装する",
+          "engName": "of Rearming",
+          "engText": "Hazards have (4-6)% Surpassing Chance to Rearm",
+          "tag": "intjewel",
+          "generation_type": "suffix",
+          "required_level": 1,
+          "max_level": 100,
+          "weight": 1,
+          "family": "HazardRearmChance",
+          "stats": [
+            {
+              "id": "hazard_rearm_surpassing_%_chance",
+              "min": 4,
+              "max": 6
+            }
+          ],
+          "groups": [
+            "HazardRearmChance"
+          ],
+          "adds_tags": [],
+          "implicit_tags": []
+        }
+      ]
+    }
+  }
+}
