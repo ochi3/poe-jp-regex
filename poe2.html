@@ -291,6 +291,23 @@
                 </div>
                 <div class="output-area" id="tabletRegexOutput">
                 </div>
+                <div class="input-group" style="flex-wrap: wrap;">
+                    <label>石板タイプ
+                        <select id="tabletTypeSelect" onchange="changeTabletOptions()">
+                            <option value="all">すべて</option>
+                            <option value="Map">通常MODのみ</option>
+                            <option value="Breach">ブリーチ</option>
+                            <option value="Expedition">エクスペディション</option>
+                            <option value="Delirium">デリリウム</option>
+                            <option value="Ritual">リチュアル</option>
+                            <option value="Abyss">アビス</option>
+                            <option value="Incursion">インカージョン</option>
+                        </select>
+                    </label>
+                    <label>MOD一致最低数 <input id="tabletMinimumMatches" type="number" min="1" max="90" value="1" style="width: 72px;" onchange="changeTabletOptions()"></label>
+                </div>
+                <p style="font-size: 0.9em; color: var(--text-secondary);">選択したタイプと通常MODを表示・出力します。同じRegexは1条件として数えます。</p>
+                <p id="tabletMatchStatus" role="status" style="color: var(--text-secondary);"></p>
                 <div class="input-group">
                     <button onclick="copyTabletToClipboard()">コピー</button>
                     <button onclick="resetTabletAll()">リセット</button>

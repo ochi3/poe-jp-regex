@@ -4,6 +4,51 @@
 let tabletCheckedMods: Set<string> = new Set<string>(); // 選択されたModのキー（modテキスト）
 let tabletProfiles = {};
 
+interface TabletOptions { tabletType?: string; minimumMatches?: number; }
+let tabletType = 'all';
+let tabletMinimumMatches = 1;
+const tabletTypes = ['all', 'Map', 'Breach', 'Expedition', 'Delirium', 'Ritual', 'Abyss', 'Incursion'];
+function tabletMatchesType(mod: ModDefinition, type = tabletType): boolean {
+    return mod && mod.type !== 'Unique' && (type === 'all' || mod.subGroups?.includes('Map') || mod.subGroups?.includes(type));
+}
+function setTabletOptions(options: TabletOptions = {}) {
+    options = options || {};
+    tabletType = tabletTypes.includes(options.tabletType) ? options.tabletType : 'all';
+    tabletMinimumMatches = Math.max(1, Math.min(90, Math.floor(Number(options.minimumMatches) || 1)));
+    (document.getElementById('tabletTypeSelect') as HTMLSelectElement).value = tabletType;
+    (document.getElementById('tabletMinimumMatches') as HTMLInputElement).value = String(tabletMinimumMatches);
+}
+function changeTabletOptions() {
+    setTabletOptions({tabletType: (document.getElementById('tabletTypeSelect') as HTMLSelectElement).value,
+        minimumMatches: Number((document.getElementById('tabletMinimumMatches') as HTMLInputElement).value)});
+    updateTabletModList(); updateTabletCombinedRegex(); saveTabletState();
+}
+// n条件中k条件以上は、n-k+1条件ずつの全OR集合をANDで結ぶと表現できる。
+function buildTabletMinimumRegex(patterns: string[], minimum: number): string {
+    const unique = [...new Set(patterns.filter(Boolean))];
+    const n = unique.length;
+    if (!n) return '';
+    if (minimum > n) throw Error(`最低数${minimum}件に対し、対象のRegex条件は${n}件です。`);
+    const size = n - minimum + 1, clauses: string[] = [];
+    function visit(start: number, chosen: string[]) {
+        if (chosen.length === size) {
+            clauses.push('"' + chosen.join('|') + '"');
+            if (clauses.length > 200 || clauses.join(' ').length > 10000) throw Error('組み合わせが多すぎます。選択MODや最低数を減らしてください。');
+            return;
+        }
+        for (let i = start; i <= n - (size - chosen.length); i++) visit(i + 1, [...chosen, unique[i]]);
+    }
+    visit(0, []);
+    return clauses.join(' ');
+}
+function tabletPatterns(keys: string[], type: string): string[] {
+    return keys.filter(key => tabletMatchesType(tabletModList[key], type)).map(key => {
+        const mod = tabletModList[key];
+        return currentLanguage === 'en' ? (mod.engRegex || mod.Regex || (mod.engMod || mod.mod).split('|')[0].substring(0, 8))
+            : (mod.Regex || mod.mod.split('|')[0].substring(0, 8));
+    });
+}
+
 function formatTabletModText(text: string, value: string) {
     if (!text) return text || '';
     if (!value) return text;
@@ -76,10 +121,22 @@ function updateTabletModList() {
         return 3;
     };
 
-    // 選択中のものを上に、それ以外をタイプ別にソート
+    // カテゴリーをまとめ、選択した石板タイプを通常MODより先に表示する。
+    const categoryOrder = tabletTypes.filter(type => type !== 'all');
+    const preferredCategory = tabletType !== 'all' ? tabletType
+        : tabletSortMode.startsWith('cat_') ? tabletSortMode.slice(4) : '';
+    const categoryWeight = (key: string) => {
+        const groups = tabletModList[key].subGroups || ['Map'];
+        const category = groups.find(group => group !== 'Map') || 'Map';
+        if (category === preferredCategory) return -1;
+        const index = categoryOrder.indexOf(category);
+        return index < 0 ? categoryOrder.length : index;
+    };
     const sortedKeys = Object.keys(tabletModList)
-        .filter(key => tabletModList[key].type !== 'Unique')
+        .filter(key => tabletMatchesType(tabletModList[key]))
         .sort((a, b) => {
+        const categoryDifference = categoryWeight(a) - categoryWeight(b);
+        if (categoryDifference) return categoryDifference;
         const aChecked = tabletCheckedMods.has(a);
         const bChecked = tabletCheckedMods.has(b);
         if (aChecked && !bChecked) return -1;
@@ -188,17 +245,12 @@ function updateTabletModList() {
 }
 
 function updateTabletCombinedRegex() {
-    const results = [];
-    tabletCheckedMods.forEach(key => {
-        const modData = tabletModList[key];
-        const useEnglish = typeof currentLanguage !== 'undefined' && currentLanguage === 'en';
-        const reg = useEnglish
-            ? (modData.engRegex || modData.Regex || (modData.engMod || modData.mod).split('|')[0].substring(0, 8))
-            : (modData.Regex || modData.mod.split('|')[0].substring(0, 8));
-        results.push(reg);
-    });
-
-    const combined = results.length > 0 ? `"${results.join('|')}"` : '';
+    let combined = '';
+    const status = document.getElementById('tabletMatchStatus');
+    try {
+        combined = buildTabletMinimumRegex(tabletPatterns([...tabletCheckedMods], tabletType), tabletMinimumMatches);
+        if (status) status.textContent = '';
+    } catch (error) { if (status) status.textContent = error.message; }
     const outputElem = getElement('tabletRegexOutput');
     if (outputElem) outputElem.textContent = combined;
     
@@ -243,6 +295,7 @@ function copyTabletToClipboard() {
 
 function resetTabletAll() {
     tabletCheckedMods.clear();
+    setTabletOptions();
     const searchInput = getElement('tabletSearch');
     if (searchInput) searchInput.value = '';
     updateTabletModList();
@@ -252,9 +305,11 @@ function resetTabletAll() {
 
 function saveTabletState() {
     writeStoredJson('poe2_tablet_checked_v2', [...tabletCheckedMods]);
+    writeStoredJson('poe2_tablet_options', {tabletType, minimumMatches: tabletMinimumMatches});
 }
 
 function loadTabletState() {
+    setTabletOptions(readStoredJson('poe2_tablet_options'));
     const saved = readStoredText('poe2_tablet_checked_v2');
     if (saved) {
         const keys = readStoredJson('poe2_tablet_checked_v2');
@@ -288,6 +343,7 @@ function saveTabletProfile() {
 
     tabletProfiles[profileName] = {
         mods: Array.from(tabletCheckedMods),
+        tabletType, minimumMatches: tabletMinimumMatches,
         timestamp: Date.now()
     };
 
@@ -313,6 +369,7 @@ function loadTabletProfile() {
     }
 
     try {
+        setTabletOptions(tabletProfiles[profileName]);
         applyTabletMods(tabletProfiles[profileName].mods);
         getElement('tabletProfileName').value = profileName;
         showNotification(`"${profileName}" を読み込みました`);
@@ -362,6 +419,7 @@ function loadTabletProfileDirectly(profileName) {
         return;
     }
 
+    setTabletOptions(profile);
     applyTabletMods(profile.mods);
 
     const profileNameInput = getElement('tabletProfileName');
@@ -374,15 +432,9 @@ function loadTabletProfileDirectly(profileName) {
 
 function generateTabletRegexFromProfile(profile) {
     const mods = [...new Set<string>((profile?.mods || []).map(key => resolvePoe2ModKey(key, tabletModList)))];
-    const results = mods.map(key => {
-        const modData = tabletModList[key];
-        if (!modData) return null;
-        return currentLanguage === 'en'
-            ? (modData.engRegex || modData.Regex || (modData.engMod || modData.mod).split('|')[0].substring(0, 8))
-            : (modData.Regex || modData.mod.split('|')[0].substring(0, 8));
-    }).filter(Boolean);
+    try { return buildTabletMinimumRegex(tabletPatterns(mods, profile?.tabletType || 'all'), Math.max(1, Math.floor(Number(profile?.minimumMatches) || 1))) || '(空のRegex)'; }
+    catch (error) { return '(生成できません: ' + error.message + ')'; }
 
-    return results.length > 0 ? `"${results.join('|')}"` : '(空のRegex)';
 }
 
 function initializeTabletProfiles() {

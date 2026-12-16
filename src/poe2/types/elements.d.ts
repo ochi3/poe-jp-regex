@@ -41,6 +41,9 @@ interface PageElements {
   "tabletCharCount": HTMLElement;
   "tabletSearch": HTMLInputElement;
   "tabletSortSelect": HTMLSelectElement;
+  "tabletTypeSelect": HTMLSelectElement;
+  "tabletMinimumMatches": HTMLInputElement;
+  "tabletMatchStatus": HTMLElement;
   "TabletModList": HTMLElement;
   "transContent": HTMLElement;
   "engRegexInput": HTMLInputElement;
