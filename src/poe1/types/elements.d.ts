@@ -217,6 +217,7 @@ interface PageElements {
   "mapTierMinInput": HTMLInputElement;
   "mapTierMaxInput": HTMLInputElement;
   "memoryMapCheckbox": HTMLInputElement;
+  "threadMapCheckbox": HTMLInputElement;
   "nightmareMapCheckbox": HTMLInputElement;
   "minModCountInput": HTMLInputElement;
   "maxModCountInput": HTMLInputElement;

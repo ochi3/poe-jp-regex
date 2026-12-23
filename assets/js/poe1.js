@@ -1147,6 +1147,10 @@ function updateVendorProfileList() {
  * 選択されたマップMod用のPoEトレードサイトリンクを生成
  */
 function buildTradeUrl() {
+    const rarity = getMapTradeRarity();
+    if (rarity === null)
+        return null;
+    const thread = getElement('threadMapCheckbox').checked;
     // UIから設定を取得
     const league = (typeof getLeagueName === 'function' ? getLeagueName() : null)
         || getElement('leagueInput')?.value
@@ -1159,17 +1163,22 @@ function buildTradeUrl() {
     const contentMods = getMapContentTradeMods();
     const missingTradeMod = [...checkedMods.keys()].find(key => {
         const mod = ModList[key];
-        return mod && !mod.tradeStatIds?.some(id => id);
+        return !mod?.tradeStatIds?.length || mod.tradeStatIds.some(id => !id);
     });
-    if (missingTradeMod || contentMods.some(mod => !mod.tradeStatIds?.some(id => id)) || (getMapHighlights().length > 0 && contentMods.length === 0)) {
+    if (missingTradeMod || contentMods.some(mod => !mod.tradeStatIds?.length || mod.tradeStatIds.some(id => !id)) || (getMapHighlights().length > 0 && contentMods.length === 0)) {
         alert(currentLanguage === 'ja'
             ? '選択したModのトレード項目が未設定です。ゲーム内Regexをご利用ください。'
             : 'A selected modifier has no trade mapping. Please use the in-game regex.');
         return null;
     }
     // checkedModsから選択されたModを取得
-    if ((!checkedMods || checkedMods.size === 0) && contentMods.length === 0 && notStats.length === 0 && !getElement('memoryMapCheckbox').checked && !getElement('nightmareMapCheckbox').checked && !parseInt(getElement('minModCountInput').value) && !getElement('itemQuantityInput').value && !getElement('packSizeInput').value && !getElement('rarityInput').value && !getElement('scarabInput').value && !getElement('currencyInput').value && !getElement('mapInput').value) {
-        alert("検索条件を一つ以上指定してください。");
+    const hasTradeInputs = ['minModCountInput', 'maxModCountInput', 'itemQuantityInput', 'packSizeInput',
+        'rarityInput', 'scarabInput', 'currencyInput', 'mapInput', 'mapTierMinInput', 'mapTierMaxInput',
+        'buyoutPriceSelect', 'buyoutPriceMinInput', 'buyoutPriceMaxInput', 'corruptedStatusSelect',
+        'deliriumMinInput', 'deliriumMaxInput'].some(id => !!document.querySelector('#' + id)?.value);
+    if (!checkedMods.size && !contentMods.length && !thread && !Object.values(getMapRarities()).some(Boolean)
+        && !getElement('memoryMapCheckbox').checked && !getElement('nightmareMapCheckbox').checked && !hasTradeInputs) {
+        alert('検索条件を一つ以上指定してください。');
         return null;
     }
     // デフォルトで否定するステータスを追加 (T17/Guardian/Conqueror mods)
@@ -1351,8 +1360,8 @@ function buildTradeUrl() {
     const corruptedStatus = getElement('corruptedStatusSelect').value;
     filters.type_filters = {
         filters: {
-            category: { option: "map" },
-            rarity: { option: "nonunique" }
+            category: { option: thread ? "memoryline" : "map" },
+            rarity: { option: rarity }
         }
     };
     filters.misc_filters = {
@@ -1987,6 +1996,7 @@ function updateCombinedRegex() {
             combinedResult = `${ModListResult} ${combinedResult}`.trim();
         }
     }
+    combinedResult = [combinedResult, generateMapRarityRegex()].filter(Boolean).join(' ');
     getElement('combinedRegexOutput').textContent = combinedResult;
     updateCharCount();
 }
@@ -2964,6 +2974,7 @@ function saveTradeSettings() {
     const corruptedStatus = getElement('corruptedStatusSelect').value;
     const memoryMap = getElement('memoryMapCheckbox').checked;
     const nightmareMap = getElement('nightmareMapCheckbox').checked;
+    writeStoredText('poeTradeThreadMap', String(getElement('threadMapCheckbox').checked));
     const mapTierMin = getElement('mapTierMinInput').value;
     const mapTierMax = getElement('mapTierMaxInput').value;
     const buyoutPrice = getElement('buyoutPriceSelect').value;
@@ -3040,6 +3051,7 @@ function loadTradeSettings() {
     getElement('corruptedStatusSelect').value = corruptedStatus;
     getElement('memoryMapCheckbox').checked = memoryMap;
     getElement('nightmareMapCheckbox').checked = nightmareMap;
+    getElement('threadMapCheckbox').checked = readStoredText('poeTradeThreadMap') === 'true';
     getElement('mapTierMinInput').value = mapTierMin;
     getElement('mapTierMaxInput').value = mapTierMax;
     getElement('buyoutPriceSelect').value = buyoutPrice;
@@ -9777,6 +9789,38 @@ function getPageRegexSource(tab) {
         return { path: 'src/poe1/features/vendor.ts', code: true };
     if (tab === 'itemTransContent')
         return { path: 'assets/vendor/jp-poe-utils-translator.js', code: true };
+}
+function getMapRarities() {
+    return {
+        normal: !!document.querySelector('#normalCheckbox')?.checked,
+        magic: !!document.querySelector('#magicCheckbox')?.checked,
+        rare: !!document.querySelector('#rareCheckbox')?.checked
+    };
+}
+function setMapRarities(value = {}) {
+    for (const key of ['normal', 'magic', 'rare']) {
+        const input = document.getElementById(key + 'Checkbox');
+        if (input)
+            input.checked = !!value?.[key];
+    }
+}
+function generateMapRarityRegex() {
+    const selected = getMapRarities();
+    const values = ['normal', 'magic', 'rare'].filter(key => selected[key]);
+    if (!values.length)
+        return '';
+    const tokens = values.map(key => currentLanguage === 'ja' ? { normal: 'マル', magic: 'ック', rare: 'レア' }[key] : { normal: 'n', magic: 'm', rare: 'r' }[key]);
+    const body = tokens.length === 1 ? tokens[0] : '(' + tokens.join('|') + ')';
+    return '"' + (currentLanguage === 'ja' ? body + '$' : 'y: ' + body) + '"';
+}
+function getMapTradeRarity() {
+    const selected = getMapRarities();
+    const values = ['normal', 'magic', 'rare'].filter(key => selected[key]);
+    if (values.length === 2) {
+        alert('トレードAPIはレアリティ2種類の指定に対応していません。1種類、または3種類を選択してください。');
+        return null;
+    }
+    return values.length === 1 ? values[0] : 'nonunique';
 }
 function refreshRegexSourceLink() {
     const link = document.getElementById('regexSourceLink');

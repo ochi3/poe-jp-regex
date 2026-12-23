@@ -5,8 +5,8 @@
       "gameVersion": "3.30",
       "versionNote": "",
       "mods": {
-        "fingerprint": "f14dc5adaf447da8a487453542384dbfcaa750e195726922a26ac727effc0444",
-        "updatedAt": "2026-12-01T03:44:17.433Z"
+        "fingerprint": "726d5c55c68d5389205160df58851158bcb2975da11a34b1a898e91ba9162c44",
+        "updatedAt": "2026-12-23T00:32:44.878Z"
       },
       "prices": {
         "fingerprint": "2bc2341a0bf11065d67a84a60bf792cf8eb3d26e2cfcdb527ef7db19f6c4eaea",
@@ -15,8 +15,8 @@
       "categories": {
         "map": {
           "mods": {
-            "fingerprint": "30a99ca3e0bcb415dc06631c5489f08c93d5c7473e9c568bc0c183888f2f4a73",
-            "updatedAt": "2026-12-01T04:24:03.240Z"
+            "fingerprint": "7324077c18e60fb1ef7e7c0954274d0d147a57429efa10bbca06dcf2d5d84ecf",
+            "updatedAt": "2026-12-23T00:32:44.878Z"
           },
           "prices": null
         },
@@ -107,8 +107,8 @@
         },
         "trans": {
           "mods": {
-            "fingerprint": "30a99ca3e0bcb415dc06631c5489f08c93d5c7473e9c568bc0c183888f2f4a73",
-            "updatedAt": "2026-12-01T04:24:03.240Z"
+            "fingerprint": "7324077c18e60fb1ef7e7c0954274d0d147a57429efa10bbca06dcf2d5d84ecf",
+            "updatedAt": "2026-12-23T00:32:44.878Z"
           },
           "prices": null
         }
@@ -118,8 +118,8 @@
       "gameVersion": "1.0",
       "versionNote": "",
       "mods": {
-        "fingerprint": "853ba78e1729202d5ef1b9b481dc0e1c846cb2982d1e0d1acd591fce44b10054",
-        "updatedAt": "2026-12-11T11:21:20.409Z"
+        "fingerprint": "d9b36aeeb0624e20e5bfbcaa290a2dc0e5d71016de795fe26aa670a95fb9f1bd",
+        "updatedAt": "2026-12-23T00:24:32.503Z"
       },
       "prices": null,
       "categories": {
@@ -132,8 +132,8 @@
         },
         "tablet": {
           "mods": {
-            "fingerprint": "4bbc800d0093534095a79cae65b82f5f952486a3d0f6920760cd9189f8d26d4c",
-            "updatedAt": "2026-12-11T11:21:20.409Z"
+            "fingerprint": "fc803226a3620558ffd8322302010e8a9502effa45f0052cb0e2ed049bde703a",
+            "updatedAt": "2026-12-23T00:24:32.503Z"
           },
           "prices": null
         },

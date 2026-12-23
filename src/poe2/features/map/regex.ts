@@ -183,44 +183,6 @@ function addEffectItem(key, value) {
     ModListDiv.appendChild(effectItem);
 }
 
-function generateRarityRegex() {
-    const normalChecked = getElement('normalCheckbox')?.checked || false;
-    const magicChecked = getElement('magicCheckbox')?.checked || false;
-    const rareChecked = getElement('rareCheckbox')?.checked || false;
-
-    const rarities = {
-        ja: [],
-        en: []
-    };
-
-    if (normalChecked) {
-        rarities.ja.push('ル');
-        rarities.en.push('n');
-    }
-    if (magicChecked) {
-        rarities.ja.push('ク');
-        rarities.en.push('m');
-    }
-    if (rareChecked) {
-        rarities.ja.push('ア');
-        rarities.en.push('r');
-    }
-
-    const currentRarities = rarities[currentLanguage];
-
-    if (currentRarities.length === 0 || currentRarities.length === 3) {
-        return '';
-    } else if (currentRarities.length === 1) {
-        return currentLanguage === 'ja'
-            ? `${currentRarities[0]}\$`
-            : `"y: ${currentRarities[0]}"`;
-    } else {
-        return currentLanguage === 'ja'
-            ? `(${currentRarities.join('|')})\$`
-            : `"y: (${currentRarities.join('|')})"`;
-    }
-}
-
 function updateCombinedRegex() {
     const itemQuantityValue = getElement('itemQuantityInput').value;
     const packSizeValue = getElement('packSizeInput').value;
@@ -328,23 +290,13 @@ function updateCombinedRegex() {
         combinedResult += ` ${extraRegex}`;
     }
 
-    const rarityRegex = generateRarityRegex();
-
     if (currentLanguage === 'ja') {
-        if (rarityRegex && ModListResult) {
-            combinedResult = `${ModListResult}|${rarityRegex}${combinedResult}`.trim();
-        } else if (rarityRegex) {
-            combinedResult = `${rarityRegex}${combinedResult}`.trim();
-        } else if (ModListResult) {
-            combinedResult = `${ModListResult}${combinedResult}`.trim();
-        }
+        if (ModListResult) combinedResult = `${ModListResult}${combinedResult}`.trim();
     } else {
-        if (ModListResult) {
-            combinedResult = `${ModListResult} ${rarityRegex} ${combinedResult}`.trim();
-        } else {
-            combinedResult = `${rarityRegex} ${combinedResult}`.trim();
-        }
+        // 既存の英語出力の区切りを維持し、レアリティは末尾の独立条件として追加する。
+        combinedResult = `${ModListResult || ''}  ${combinedResult}`.trim();
     }
+    combinedResult = [combinedResult, generateMapRarityRegex()].filter(Boolean).join(' ');
 
     getElement('combinedRegexOutput').textContent = combinedResult;
 

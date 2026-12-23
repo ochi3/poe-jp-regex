@@ -97,7 +97,13 @@
                     <span id="charCount" class="char-count"></span>
                 </div>
 
-                <div class="input-group">
+                <div class="input-group" style="flex-wrap: wrap; gap: 16px;">
+                        <span>レアリティ:</span>
+                        <label><input id="normalCheckbox" type="checkbox" onchange="updateCombinedRegex(); saveSearchModeState()"> ノーマル</label>
+                        <label><input id="magicCheckbox" type="checkbox" onchange="updateCombinedRegex(); saveSearchModeState()"> マジック</label>
+                        <label><input id="rareCheckbox" type="checkbox" onchange="updateCombinedRegex(); saveSearchModeState()"> レア</label>
+                    </div>
+                    <div class="input-group">
                     <label class="input-label">
                         アトラスドロップ:
                         <input type="number" id="itemQuantityInput" oninput="updateCombinedRegex(); saveInputState()">
@@ -1240,12 +1246,16 @@ Monsters have #% chance to Avoid Elemental Ailments
             <div class="settings-group" style="display: flex; gap: 16px; align-items: center; margin-top: 10px;">
                 <label class="input-label" style="display: flex; align-items: center; gap: 8px; margin: 0; cursor: pointer; white-space: nowrap;">
                     <input type="checkbox" id="memoryMapCheckbox" style="margin: 0;"
-                        onchange="if(this.checked) document.getElementById('nightmareMapCheckbox').checked = false; saveTradeSettings();">
+                        onchange="if(this.checked){document.getElementById('nightmareMapCheckbox').checked=false;document.getElementById('threadMapCheckbox').checked=false;} saveTradeSettings();">
                     <span>メモリーマップ</span>
                 </label>
                 <label class="input-label" style="display: flex; align-items: center; gap: 8px; margin: 0; cursor: pointer; white-space: nowrap;">
+                    <input type="checkbox" id="threadMapCheckbox" onchange="if(this.checked){document.getElementById('memoryMapCheckbox').checked=false;document.getElementById('nightmareMapCheckbox').checked=false;} saveTradeSettings();">
+                    <span>スレッド</span>
+                </label>
+                <label class="input-label" style="display: flex; align-items: center; gap: 8px; margin: 0; cursor: pointer; white-space: nowrap;">
                     <input type="checkbox" id="nightmareMapCheckbox" style="margin: 0;"
-                        onchange="if(this.checked) document.getElementById('memoryMapCheckbox').checked = false; saveTradeSettings();">
+                        onchange="if(this.checked){document.getElementById('memoryMapCheckbox').checked=false;document.getElementById('threadMapCheckbox').checked=false;} saveTradeSettings();">
                     <span>ナイトメアマップ</span>
                 </label>
             </div>

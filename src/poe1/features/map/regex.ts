@@ -283,6 +283,7 @@ function updateCombinedRegex() {
         }
     }
 
+    combinedResult = [combinedResult, generateMapRarityRegex()].filter(Boolean).join(' ');
     getElement('combinedRegexOutput').textContent = combinedResult;
 
     updateCharCount();

@@ -1302,8 +1302,7 @@
     "engRegex": "cal Th",
     "Regex": "理の棘",
     "tradeStatIds": [
-      "explicit.stat_3278889477",
-      ""
+      "explicit.stat_3278889477"
     ],
     "sourceIds": [
       "MapMonsterPhysicalReflection3MapWorlds"
@@ -1350,8 +1349,7 @@
     "engRegex": "tal Th",
     "Regex": "素の棘",
     "tradeStatIds": [
-      "explicit.stat_3938822425",
-      ""
+      "explicit.stat_3938822425"
     ],
     "sourceIds": [
       "MapMonsterElementalReflection3MapWorlds"
@@ -3987,9 +3985,7 @@
     "Regex": "の棘を持",
     "tradeStatIds": [
       "explicit.stat_3278889477",
-      "explicit.stat_3938822425",
-      "",
-      ""
+      "explicit.stat_3938822425"
     ],
     "sourceIds": [
       "MapUberModReflect"

@@ -256,6 +256,7 @@ getElement('mapTierCheckbox')?.addEventListener('change', saveCheckboxState);
 
 function saveSearchModeState() {
     const state = {
+        ...(Object.values(getMapRarities()).some(Boolean) ? {rarityChecked: getMapRarities()} : {}),
         searchMode: document.querySelector<HTMLInputElement>('input[name="searchMode"]:checked')?.value || 'any'
     };
     writeStoredJson('poe2_searchModeState', state);
@@ -263,6 +264,7 @@ function saveSearchModeState() {
 
 function loadSearchModeState() {
     const state = readStoredJson('poe2_searchModeState');
+    setMapRarities(state.rarityChecked);
     
     const searchMode = state.searchMode || 'any';
     const searchModeRadio = document.querySelector<HTMLInputElement>(`input[name="searchMode"][value="${searchMode}"]`);

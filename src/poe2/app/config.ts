@@ -2,6 +2,7 @@ const POE2_REGEX_CHAR_LIMIT = 250;
 
 function getPoe2MapProfileSettings() {
   return {
+    ...(Object.values(getMapRarities()).some(Boolean) ? {rarities: getMapRarities()} : {}),
     itemQuantity: getElement('itemQuantityInput')?.value || '',
     packSize: getElement('packSizeInput')?.value || '',
     rarity: getElement('rarityInput')?.value || '',
@@ -30,6 +31,7 @@ function applyPoe2MapProfileSettings(settings: Partial<ReturnType<typeof getPoe2
     if (el && el.type === 'checkbox') el.checked = !!value;
   };
 
+  setMapRarities(settings.rarities);
   setInput('itemQuantityInput', settings.itemQuantity);
   setInput('packSizeInput', settings.packSize);
   setInput('rarityInput', settings.rarity || settings.mapItemRarity);

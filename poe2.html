@@ -141,6 +141,12 @@
                     <!-- スペーサー -->
                     <span class="char-count" id="charCount"></span>
                     </div>
+                    <div class="input-group" style="flex-wrap: wrap; gap: 16px;">
+                        <span>レアリティ:</span>
+                        <label><input id="normalCheckbox" type="checkbox" onchange="updateCombinedRegex(); saveSearchModeState()"> ノーマル</label>
+                        <label><input id="magicCheckbox" type="checkbox" onchange="updateCombinedRegex(); saveSearchModeState()"> マジック</label>
+                        <label><input id="rareCheckbox" type="checkbox" onchange="updateCombinedRegex(); saveSearchModeState()"> レア</label>
+                    </div>
                     <div class="input-group">
                         <label class="input-label">
                             数量:
@@ -310,6 +316,8 @@
                 <p id="tabletMatchStatus" role="status" style="color: var(--text-secondary);"></p>
                 <div class="input-group">
                     <button onclick="copyTabletToClipboard()">コピー</button>
+                    <button class="btn-primary-highlight" onclick="generateTabletTradeLink()">トレードリンク</button>
+                    <button class="btn-secondary-highlight" onclick="toggleTradeSettings()" title="リーグ・トレード方法・コラプト・価格はウェイストーンと共通です">設定</button>
                     <button onclick="resetTabletAll()">リセット</button>
                     <span class="char-count" id="tabletCharCount"></span>
                 </div>

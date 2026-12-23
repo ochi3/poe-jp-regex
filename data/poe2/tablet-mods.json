@@ -15,6 +15,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerMonsterEffectiveness1"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_2065500219"
     ]
   },
   "マップで見つかるアイテムのレアリティが(##)%増加する": {
@@ -33,6 +36,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerDroppedItemRarityIncrease1"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_2306002879"
     ]
   },
   "マップのパックサイズが(##)%増加する": {
@@ -51,6 +57,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerPackSizeIncrease1"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_2017682521"
     ]
   },
   "マップのマジックモンスターが(##)%増加する": {
@@ -69,6 +78,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerMagicPackIncrease1"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_3873704640"
     ]
   },
   "マップのレアモンスターの数が(##)%増加する": {
@@ -87,6 +99,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerRarePackIncrease1"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_3793155082"
     ]
   },
   "マップのモンスターレアリティが(##)%増加する": {
@@ -105,6 +120,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerMonsterRarityIncrease1"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_4142653832"
     ]
   },
   "マップで見つかるゴールドが(##)%増加する": {
@@ -123,6 +141,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerDroppedGoldIncrease1"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_1276056105"
     ]
   },
   "マップでの獲得経験値が(##)%増加する": {
@@ -141,6 +162,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerExperienceGainIncrease1"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_57434274"
     ]
   },
   "マップにレアのチェストが追加で(##)個出現する": {
@@ -159,6 +183,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerRareChestCount1"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_231864447"
     ]
   },
   "マップで見つかるウェイストーンの数量が(##)%増加する": {
@@ -177,6 +204,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerMapDroppedMapsIncrease"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_2777224821"
     ]
   },
   "マップのレアモンスターは(##)%の超過可能確率でモッドを追加で#個持つ": {
@@ -195,6 +225,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerRareAdditionalModChance"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_3732878551"
     ]
   },
   "マップにシュラインが出現する確率が(##)%増加する": {
@@ -213,6 +246,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerAdditionalShrineChance"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_689816330"
     ]
   },
   "マップにシュラインが追加で#個出現する": {
@@ -231,6 +267,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerAdditionalShrine1"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_1468737867"
     ]
   },
   "マップにストロングボックスが出現する確率が(##)%増加する": {
@@ -249,6 +288,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerAdditionalStrongboxChance"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_4279535856"
     ]
   },
   "マップにストロングボックスが追加で#個出現する": {
@@ -267,6 +309,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerAdditionalStrongbox1"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_3040603554"
     ]
   },
   "マップにエッセンスが出現する確率が(##)%増加する": {
@@ -285,6 +330,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerAdditionalEssenceChance"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_1825943485"
     ]
   },
   "マップにエッセンスが追加で#個出現する": {
@@ -303,6 +351,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerAdditionalEssence1"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_395808938"
     ]
   },
   "マップにアズメリの精霊が出現する確率が(##)%増加する": {
@@ -321,6 +372,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerAdditionalSpiritChance"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_3815617979"
     ]
   },
   "マップにアズメリの精霊が追加で#体出現する": {
@@ -339,6 +393,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerAdditionalAzmeriWisp1"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_358129101"
     ]
   },
   "マップにローグエグザイルが出現する確率が(##)%増加する": {
@@ -357,6 +414,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerAdditionalExileChance"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_1352729973"
     ]
   },
   "マップにローグエグザイルが追加で#体生息している": {
@@ -375,6 +435,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerAdditionalExile1"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_3550168289"
     ]
   },
   "マップにサモ二ングサークルが追加で#個出現する": {
@@ -393,6 +456,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerAdditionalStoneCircle"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_2839545956"
     ]
   },
   "マップにサモニングサークルが出現する確率が(##)%増加する": {
@@ -411,6 +477,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerStoneCircleChance"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_267210597"
     ]
   },
   "マップはランダムなモッドを追加で#個持つ": {
@@ -432,6 +501,9 @@
     ],
     "legacyKeys": [
       "マップはランダムなモッドを追加で(##)個持つ"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_588512487"
     ]
   },
   "ユニークモンスターはレアモッドを追加で#個持つ": {
@@ -450,6 +522,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerMapAdditionalUniqueMonsterModifier"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_3371085671"
     ]
   },
   "マップで見つかるハイヴブラッドの数量が(##)%増加する": {
@@ -468,6 +543,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerBreachHivebloodQuantity"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_2778285247"
     ]
   },
   "マップで見つかる母胎ギフトの数量が(##)%増加する": {
@@ -486,6 +564,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerBreachWombgiftQuantity"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_472809816"
     ]
   },
   "マップの母胎ギフトは(##)%の確率で1レベル高いものがドロップする": {
@@ -504,6 +585,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerBreachWombgiftLevelChance"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_2889272422"
     ]
   },
   "マップの不安定なブリーチにゼシュトの元帥、ヴルーンが出現する確率が(##)%増加する": {
@@ -522,6 +606,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerBreachBossChance"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_2433436306"
     ]
   },
   "マップの不安定なブリーチは安定化した後レアモンスターが追加で(##)体スポーンする": {
@@ -540,6 +627,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerBreachAdditionalRares"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_3762913035"
     ]
   },
   "マップに出現するレアブリーチモンスターのエフェクティブが(##)%増加する": {
@@ -558,6 +648,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerBreachRareMonsterPotency"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_2895378479"
     ]
   },
   "マップのブリーチのパックサイズが(##)%増加する": {
@@ -576,6 +669,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerBreachMonsterQuantity"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_1210760818"
     ]
   },
   "マップのエクスペディションの爆発物の効果範囲が(##)%増加する": {
@@ -594,6 +690,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerExpeditionExplosionRadius"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_3039133122"
     ]
   },
   "マップでエクスペディションの爆発物の設置範囲が(##)%増加する": {
@@ -612,6 +711,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerExpeditionExplosionPlacement"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_1539368271"
     ]
   },
   "マップでルーニックモンスターのドロップするエクスペディションログブックの数量が(##)%増加する": {
@@ -633,6 +735,9 @@
     ],
     "legacyKeys": [
       "マップでルーニックモンスターがドロップするエクスペディションログブックの数量が(##)%増加する"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_1083387327"
     ]
   },
   "マップのレア エクスペディションモンスターの数が(##)%増加する": {
@@ -651,6 +756,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerExpeditionRareMonsters"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_2694800111"
     ]
   },
   "マップに出現するルーニックモンスターマーカーの数が(##)%増加する": {
@@ -669,6 +777,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerExpeditionRunicMonsters"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_1640965354"
     ]
   },
   "ヴェリシウムレムナントのモンスターがドロップするヴェリシウムが(##)%増加する": {
@@ -687,6 +798,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerExpeditionIncreasedVerisium"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_3520418269"
     ]
   },
   "マップで最初に発掘される(##)体のルーニックモンスターはレアモンスターになる": {
@@ -705,6 +819,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerExpeditionUnearthedRares"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_3963944561"
     ]
   },
   "マップのエクスペディションにヴェリシウムセントリーが追加で(##)体出現する": {
@@ -723,6 +840,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerExpeditionAdditionalSentinels"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_1109460697"
     ]
   },
   "マップでエクスペディションのモンスターレアリティが(##)%増加する": {
@@ -741,6 +861,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerExpeditionIncreasedMonsterRarity"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_2905096233"
     ]
   },
   "マップのエクスペディションに氷に包まれたボスが追加で(##)体出現する": {
@@ -759,6 +882,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerExpeditionFrozenBosses"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_1183698646"
     ]
   },
   "マップのエクスペディションに埋められたストロングボックスが(##)個出現する": {
@@ -777,6 +903,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerExpeditionBuriedStrongboxes"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_181823691"
     ]
   },
   "マップのエクスペディションにヴァールレリックが追加で(##)個出現する": {
@@ -795,6 +924,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerExpeditionVaalRemnants"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_2852112245"
     ]
   },
   "エクスペディションに+(##)%の超過可能確率でヴェリシウムレムナントが追加で#個出現する": {
@@ -813,6 +945,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerExpeditionChanceForVerisiumRemnant"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_3653794255"
     ]
   },
   "マップのエクスペディションは+(##)%の超過可能確率でルーニックモンスターを複製する": {
@@ -831,6 +966,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerExpeditionChanceForTwinnedElites"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_779964546"
     ]
   },
   "マップのヴェリシウムレムナントは+(##)%の確率でルーンモッドを追加で#個持つ": {
@@ -849,6 +987,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerExpedition2RunicModPassoverChance"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_3871299443"
     ]
   },
   "マップで見つかるシミュラクラムスプリンターのスタックサイズが(##)%増加する": {
@@ -867,6 +1008,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerDeliriumMonsterSplinterIncrease"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_3836551197"
     ]
   },
   "マップでデリリウムの霧は消失する前に追加で(##)秒持続する": {
@@ -885,6 +1029,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerDeliriumFogDissipationDelayNew"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_3226351972"
     ]
   },
   "マップでデリリウムの霧は(##)%遅く消失する": {
@@ -903,6 +1050,12 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerDeliriumFogPersistence"
+    ],
+    "tradeStatValue": {
+      "max": -1
+    },
+    "tradeStatIds": [
+      "explicit.stat_3350944114"
     ]
   },
   "マップのデリリウムの霧はプレイヤーにせん妄度(##)%増加を適用する": {
@@ -921,6 +1074,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerDeliriumDifficultyIncrease"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_1769611692"
     ]
   },
   "マップのデリリウムモンスターはパックサイズが(##)%増加する": {
@@ -939,6 +1095,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerDeliriumPackSizeIncrease"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_3465791711"
     ]
   },
   "マップのデリリウムの霧がスポーンさせる割れた鏡の数が(##)%増加する": {
@@ -957,6 +1116,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerDeliriumDoodadsIncrease"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_551040294"
     ]
   },
   "マップでレアモンスターを倒すとデリリウムの鏡のタイマーが(##)秒停止する": {
@@ -975,6 +1137,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerDeliriumRareMonsterPause"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_2323782229"
     ]
   },
   "マップのデリリウムエンカウンターでユニークボスがスポーンする確率が(##)%高くなる": {
@@ -993,6 +1158,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerDeliriumBossChance"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_3962960008"
     ]
   },
   "マップのデリリウムの霧がスポーンさせる割れた鏡の破片の数が(##)%増加する": {
@@ -1011,6 +1179,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerDeliriumAdditionalShardsChance"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_900933517"
     ]
   },
   "マップのリチュアルの祭壇で捧げられたモンスターが付与するトリビュートが(##)%増加する": {
@@ -1029,6 +1200,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerRitualTributeIncrease"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_159726667"
     ]
   },
   "マップのリチュアルの祭壇で恩寵のリロールでコストとして消費するトリビュートが(##)%減少する": {
@@ -1047,6 +1221,12 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerRitualRerollCostIncrease"
+    ],
+    "tradeStatValue": {
+      "max": -1
+    },
+    "tradeStatIds": [
+      "explicit.stat_2282052746"
     ]
   },
   "マップのリチュアルの祭壇での恩寵の繰り越しにコストとしてかかるトリビュートが(##)%減少する": {
@@ -1065,6 +1245,12 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerRitualDeferCostIncrease"
+    ],
+    "tradeStatValue": {
+      "max": -1
+    },
+    "tradeStatIds": [
+      "explicit.stat_1345835998"
     ]
   },
   "マップのリチュアルの祭壇で繰り越しした恩寵は(##)%速く再出現する": {
@@ -1083,6 +1269,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerRitualDeferSpeed"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_28208665"
     ]
   },
   "マップのリチュアルの祭壇は恩寵を追加で(##)回リロールできる": {
@@ -1101,6 +1290,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerRitualAdditionalReroll"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_120737942"
     ]
   },
   "マップのリチュアルの祭壇で恩寵のリロールは(##)%の確率でトリビュートをコストとして消費しない": {
@@ -1119,6 +1311,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerRitualChanceForNoCost"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_937291386"
     ]
   },
   "マップのリチュアルの祭壇で復活するモンスターがマジックになる確率が(##)%増加する": {
@@ -1137,6 +1332,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerRitualRareMonsters"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_1031644647"
     ]
   },
   "マップのリチュアルの祭壇で復活するモンスターがレアになる確率が(##)%増加する": {
@@ -1155,6 +1353,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerRitualMagicMonsters"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_3979184174"
     ]
   },
   "マップのリチュアルの恩寵がお告げとなる確率が(##)%増加する": {
@@ -1173,6 +1374,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerRitualOmenChance"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_4219853180"
     ]
   },
   "マップにストロングボックスが追加で(##)個出現する": {
@@ -1191,6 +1395,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerMapBossAdditionalStrongbox"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_3240183538"
     ]
   },
   "マップにシュラインが追加で(##)個出現する": {
@@ -1209,6 +1416,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerMapBossAdditionalShrine"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_1468737867"
     ]
   },
   "マップにエッセンスが追加で(##)個出現する": {
@@ -1227,6 +1437,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerMapBossAdditionalEssence"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_395808938"
     ]
   },
   "マップにアズメリの精霊が追加で(##)体出現する": {
@@ -1245,6 +1458,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerMapBossAdditionalSpirit"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_358129101"
     ]
   },
   "マップボスがドロップするウェイストーンの数量が(##)%増加する": {
@@ -1263,6 +1479,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerMapBossWaystoneChance"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_1457896329"
     ]
   },
   "マップボスが付与する経験値が(##)%上昇する": {
@@ -1281,6 +1500,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerMapBossExperience"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_3860150265"
     ]
   },
   "マップボスのドロップするアイテムのレアリティが(##)%増加する": {
@@ -1299,6 +1521,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerMapBossRarity"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_4255069232"
     ]
   },
   "マップボスのドロップするアイテムの数量が(##)%増加する": {
@@ -1317,6 +1542,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerMapBossQuantity"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_3119172063"
     ]
   },
   "マップのアビスがスポーンするモンスターの数が(##)%増加する": {
@@ -1335,6 +1563,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerAbyssMonsterIncrease"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_944630113"
     ]
   },
   "マップのアビスの穴からレアモンスターが追加で(##)体スポーンする": {
@@ -1353,6 +1584,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerAbyssRareMonsterIncrease"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_243380454"
     ]
   },
   "マップのアビサルモンスターの難易度および報酬が閉じた穴の数ごとに増加する": {
@@ -1371,6 +1605,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerAbyssEnhancedMonstersPerChasm"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_360553763"
     ]
   },
   "アビサルモンスターは閉じた穴の数ごとにエフェクティブが(##)%増加する、最大#%": {
@@ -1389,6 +1626,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerAbyssEffectivenessPerChasm"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_664606484"
     ]
   },
   "マップのアビスがアビスの深淵に繋がる確率が(##)%増加する": {
@@ -1407,6 +1647,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerAbyssDepthsChance"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_2722831300"
     ]
   },
   "マップにアビスが追加で#個出現する": {
@@ -1425,6 +1668,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerAbyssAdditionalChance"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_1070816711"
     ]
   },
   "マップのアビスの穴が報酬を持つ確率が#倍になる": {
@@ -1443,6 +1689,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerAbyssIncreasedRewards"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_4256531808"
     ]
   },
   "マップに(##)%の確率でアビスが追加で#個出現する": {
@@ -1461,6 +1710,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerAbyss4AdditionalChance"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_2890355696"
     ]
   },
   "マップのアビサルモンスターがアビサルモッドを持つ確率が(##)%増加する": {
@@ -1479,6 +1731,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerAbyssExtraModifiers"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_2789248444"
     ]
   },
   "マップのアビスから冒涜カレンシーを獲得する確率が(##)%増加する": {
@@ -1497,6 +1752,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerAbyssExtraTickets"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_1710200734"
     ]
   },
   "マップのヴァールビーコンの周りのモンスターのパックサイズが(##)%増加する": {
@@ -1515,6 +1773,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerIncursionPackSize"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_890040946"
     ]
   },
   "マップのヴァールビーコンの周りに追加で#パックのモンスターが出現する": {
@@ -1533,6 +1794,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerIncursionExtraPacks"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_3294218801"
     ]
   },
   "(##)%の確率でマップのヴァールビーコンの周りに追加で#パックのモンスターが出現する": {
@@ -1551,6 +1815,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerIncursionExtraPacksChance"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_1359775981"
     ]
   },
   "マップでヴァールビーコンが追加のモンスターを召喚する確率が(##)%増加する": {
@@ -1569,6 +1836,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerIncursionSecondaryEncounters"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_632698321"
     ]
   },
   "(##)%の確率でマップのヴァールビーコンからクリスタルを追加で#個獲得する": {
@@ -1587,6 +1857,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerIncursionTokenChance"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_1940774881"
     ]
   },
   "(##)%の確率でヴァールビーコンユニークモンスターをマップに追加する": {
@@ -1605,6 +1878,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerIncursionBossChance"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_3937291366"
     ]
   },
   "マップのヴァールビーコンチェストがレアになる確率が(##)%増加する": {
@@ -1623,6 +1899,9 @@
     "domain": "tablet",
     "sourceIds": [
       "TowerIncursionRareChestChance"
+    ],
+    "tradeStatIds": [
+      "explicit.stat_2514439422"
     ]
   }
 }

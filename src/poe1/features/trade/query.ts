@@ -2,6 +2,9 @@
  * 選択されたマップMod用のPoEトレードサイトリンクを生成
  */
 function buildTradeUrl() {
+    const rarity = getMapTradeRarity();
+    if (rarity === null) return null;
+    const thread = getElement('threadMapCheckbox').checked;
     // UIから設定を取得
     const league = (typeof getLeagueName === 'function' ? getLeagueName() : null)
         || getElement('leagueInput')?.value
@@ -16,9 +19,9 @@ function buildTradeUrl() {
     const contentMods = getMapContentTradeMods();
     const missingTradeMod = [...checkedMods.keys()].find(key => {
         const mod = ModList[key];
-        return mod && !mod.tradeStatIds?.some(id => id);
+        return !mod?.tradeStatIds?.length || mod.tradeStatIds.some(id => !id);
     });
-    if (missingTradeMod || contentMods.some(mod => !mod.tradeStatIds?.some(id => id)) || (getMapHighlights().length > 0 && contentMods.length === 0)) {
+    if (missingTradeMod || contentMods.some(mod => !mod.tradeStatIds?.length || mod.tradeStatIds.some(id => !id)) || (getMapHighlights().length > 0 && contentMods.length === 0)) {
         alert(currentLanguage === 'ja'
             ? '選択したModのトレード項目が未設定です。ゲーム内Regexをご利用ください。'
             : 'A selected modifier has no trade mapping. Please use the in-game regex.');
@@ -26,8 +29,13 @@ function buildTradeUrl() {
     }
 
     // checkedModsから選択されたModを取得
-    if ((!checkedMods || checkedMods.size === 0) && contentMods.length === 0 && notStats.length === 0 && !getElement('memoryMapCheckbox').checked && !getElement('nightmareMapCheckbox').checked && !parseInt(getElement('minModCountInput').value) && !getElement('itemQuantityInput').value && !getElement('packSizeInput').value && !getElement('rarityInput').value && !getElement('scarabInput').value && !getElement('currencyInput').value && !getElement('mapInput').value) {
-        alert("検索条件を一つ以上指定してください。");
+    const hasTradeInputs = ['minModCountInput', 'maxModCountInput', 'itemQuantityInput', 'packSizeInput',
+        'rarityInput', 'scarabInput', 'currencyInput', 'mapInput', 'mapTierMinInput', 'mapTierMaxInput',
+        'buyoutPriceSelect', 'buyoutPriceMinInput', 'buyoutPriceMaxInput', 'corruptedStatusSelect',
+        'deliriumMinInput', 'deliriumMaxInput'].some(id => !!document.querySelector<HTMLInputElement>('#' + id)?.value);
+    if (!checkedMods.size && !contentMods.length && !thread && !Object.values(getMapRarities()).some(Boolean)
+        && !getElement('memoryMapCheckbox').checked && !getElement('nightmareMapCheckbox').checked && !hasTradeInputs) {
+        alert('検索条件を一つ以上指定してください。');
         return null;
     }
 
@@ -214,8 +222,8 @@ function buildTradeUrl() {
 
     filters.type_filters = {
         filters: {
-            category: { option: "map" },
-            rarity: { option: "nonunique" }
+            category: { option: thread ? "memoryline" : "map" },
+            rarity: { option: rarity }
         }
     };
     

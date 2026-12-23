@@ -16,6 +16,7 @@ function saveTradeSettings() {
     const corruptedStatus = getElement('corruptedStatusSelect').value;
     const memoryMap = getElement('memoryMapCheckbox').checked;
     const nightmareMap = getElement('nightmareMapCheckbox').checked;
+    writeStoredText('poeTradeThreadMap', String(getElement('threadMapCheckbox').checked));
     const mapTierMin = getElement('mapTierMinInput').value;
     const mapTierMax = getElement('mapTierMaxInput').value;
     const buyoutPrice = getElement('buyoutPriceSelect').value;
@@ -92,6 +93,7 @@ function loadTradeSettings() {
     getElement('corruptedStatusSelect').value = corruptedStatus;
     getElement('memoryMapCheckbox').checked = memoryMap;
     getElement('nightmareMapCheckbox').checked = nightmareMap;
+    getElement('threadMapCheckbox').checked = readStoredText('poeTradeThreadMap') === 'true';
     getElement('mapTierMinInput').value = mapTierMin;
     getElement('mapTierMaxInput').value = mapTierMax;
     getElement('buyoutPriceSelect').value = buyoutPrice;

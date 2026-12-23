@@ -2,6 +2,8 @@
  * 選択されたマップMod用のPoEトレードサイトリンクを生成
  */
 function buildTradeUrl() {
+    const rarity = getMapTradeRarity();
+    if (rarity === null) return null;
     // UIから設定を取得
     const league = (typeof getLeagueName === 'function' ? getLeagueName() : null)
         || getElement('leagueInput')?.value
@@ -14,6 +16,7 @@ function buildTradeUrl() {
 
     // 入力値を取得
     const iiq = parseInt(getElement('itemQuantityInput').value);
+    if (iiq > 0) {alert('現在のPoE2トレードAPIは数量フィルターに対応していません。数量を空欄にしてください。'); return null;}
     const packsize = parseInt(getElement('packSizeInput').value);
     const iir = parseInt(getElement('rarityInput').value);
     const mapMonsterRarity = parseInt(getElement('mapMonsterRarityInput').value);
@@ -27,11 +30,16 @@ function buildTradeUrl() {
     const mapTierMax = getElement('mapTierMaxInput').value;
 
     // checkedModsから選択されたModを取得
+    const missing = [...checkedMods.keys()].find(key => !mapModList[key]?.tradeStatIds?.length || mapModList[key].tradeStatIds.some(id => !id));
+    if (missing) {alert('選択したModのトレード項目が未設定です: ' + missing); return null;}
     const hasCheckedMods = checkedMods && checkedMods.size > 0;
     const hasInputs = !!(
-        minModCount || iiq || packsize || iir || mapMonsterRarity
+        Object.values(getMapRarities()).some(Boolean) || minModCount || iiq || packsize || iir || mapMonsterRarity
         || !isNaN(revive) || waystoneDrop || delirium || rareMonster || magicMonster
-        || mapTierMin || mapTierMax
+        || mapTierMin || mapTierMax || getElement('maxModCountInput').value
+        || getElement('buyoutPriceMinInput').value || getElement('buyoutPriceMaxInput').value
+        || getElement('deliriumMinInput').value || getElement('deliriumMaxInput').value
+        || getElement('corruptedStatusSelect').value || getElement('buyoutPriceSelect').value
     );
 
     if (!hasCheckedMods && !hasInputs) {
@@ -157,7 +165,7 @@ function buildTradeUrl() {
     // 詳細フィルタ（価格）
     if (buyoutPrice || buyoutPriceMin > 0 || buyoutPriceMax > 0) {
         const priceObj: TradeValue = {};
-        if (buyoutPrice) priceObj.currency = buyoutPrice;
+        if (buyoutPrice) priceObj.option = buyoutPrice;
         if (buyoutPriceMin > 0) priceObj.min = buyoutPriceMin;
         if (buyoutPriceMax > 0) priceObj.max = buyoutPriceMax;
 
@@ -174,7 +182,7 @@ function buildTradeUrl() {
     filters.type_filters = {
         filters: {
             category: { option: "map.waystone" },
-            rarity: { option: "nonunique" }
+            rarity: { option: rarity }
         }
     };
     
@@ -205,7 +213,6 @@ function buildTradeUrl() {
             filters.map_filters.filters.map_tier = tierFilter;
         }
 
-        if (iiq > 0) filters.map_filters.filters.map_iiq = { min: iiq };
         if (packsize > 0) filters.map_filters.filters.map_packsize = { min: packsize };
         if (waystoneIir > 0) filters.map_filters.filters.map_iir = { min: waystoneIir };
         if (waystoneDrop > 0) filters.map_filters.filters.map_bonus = { min: waystoneDrop };
@@ -222,4 +229,69 @@ function buildTradeUrl() {
     
     const baseUrlHost = currentLanguage === 'en' ? 'www.pathofexile.com' : 'jp.pathofexile.com';
     return `https://${baseUrlHost}/trade2/search/poe2/${encodeURIComponent(league)}?q=${encodedQuery}`;
+}
+
+const tabletTradeTypes = {
+    Breach: {ja: 'ブリーチの石板', en: 'Breach Tablet'},
+    Expedition: {ja: 'エクスペディションの石板', en: 'Expedition Tablet'},
+    Delirium: {ja: 'デリリウムの石板', en: 'Delirium Tablet'},
+    Ritual: {ja: 'リチュアルの石板', en: 'Ritual Tablet'},
+    Abyss: {ja: 'アビスの石板', en: 'Abyss Tablet'},
+    Incursion: {ja: '神殿の石板', en: 'Temple Tablet'}
+};
+
+function buildTabletTradeUrl(): string | null {
+    const status = document.getElementById('tabletMatchStatus');
+    try {
+        const filters: TradeStat[] = [];
+        const signatures = new Set<string>();
+        let selectedCount = 0;
+        for (const key of tabletCheckedMods) {
+            const mod = tabletModList[key];
+            if (!tabletMatchesType(mod)) continue;
+            selectedCount++;
+            // 複数スタッツで一つのMODを表す場合は、単純なcount検索に変換しない。
+            if (mod.tradeStatIds?.length !== 1 || !mod.tradeStatIds[0]) throw Error(`トレード未対応のMODです: ${mod.mod}`);
+            const filter: TradeStat = {id: mod.tradeStatIds[0], disabled: false};
+            if (mod.tradeStatValue) filter.value = {...mod.tradeStatValue};
+            const signature = JSON.stringify(filter);
+            if (!signatures.has(signature)) { signatures.add(signature); filters.push(filter); }
+        }
+        if ((filters.length || tabletMinimumMatches > 1) && tabletMinimumMatches > filters.length) {
+            throw Error(`トレードで区別できる条件は${filters.length}件です。最低一致数を調整してください。`);
+        }
+        const query: any = {
+            status: {option: getElement('tradeMethodSelect').value || 'any'},
+            stats: filters.length ? [{type: 'count', value: {min: tabletMinimumMatches}, filters}] : [],
+            filters: {
+                type_filters: {filters: {category: {option: 'map.tablet'}, rarity: {option: 'nonunique'}}},
+                misc_filters: {filters: {foil_variation: {option: 'none'}}}
+            }
+        };
+        const type = tabletTradeTypes[tabletType];
+        if (type) query.type = {option: type[currentLanguage]};
+        const corrupted = getElement('corruptedStatusSelect').value;
+        if (corrupted !== '') query.filters.misc_filters.filters.corrupted = {option: corrupted};
+        const price = getElement('buyoutPriceSelect').value;
+        const min = Number(getElement('buyoutPriceMinInput').value);
+        const max = Number(getElement('buyoutPriceMaxInput').value);
+        if (price || min > 0 || max > 0) {
+            const value: any = {};
+            if (price) value.option = price;
+            if (min > 0) value.min = min;
+            if (max > 0) value.max = max;
+            query.filters.trade_filters = {filters: {price: value}};
+        }
+        if (status) status.textContent = selectedCount > filters.length ? '同じトレード条件に対応するMODは、1件として数えています。' : '';
+        const host = currentLanguage === 'en' ? 'www' : 'jp';
+        return `https://${host}.pathofexile.com/trade2/search/poe2/${encodeURIComponent(getLeagueName())}?q=${encodeURIComponent(JSON.stringify({query,sort:{price:'asc'}}))}`;
+    } catch (error) {
+        if (status) status.textContent = error.message;
+        return null;
+    }
+}
+
+function generateTabletTradeLink(): void {
+    const url = buildTabletTradeUrl();
+    if (url) window.open(url, '_blank', 'noopener,noreferrer');
 }
