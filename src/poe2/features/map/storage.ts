@@ -212,7 +212,7 @@ function saveInputState() {
     const ids = [
         'itemQuantityInput', 'packSizeInput', 'rarityInput', 'rareMonsterInput', 'magicMonsterInput',
         'waystoneInput', 'effectivenessInput', 'mapMonsterRarityInput', 'reviveInput',
-        'deliriumInput', 'packAdditionCheckbox'
+        'deliriumInput', 'packAdditionCheckbox', 'waystoneTierMinInput', 'waystoneTierMaxInput'
     ];
     ids.forEach(id => {
         const el = getElement<HTMLInputElement>(id);
@@ -229,6 +229,8 @@ function loadInputState() {
     const mapping = {
         'itemQuantityInput': state.itemQuantity || '',
         'packSizeInput': state.packSize || '',
+        'waystoneTierMinInput': state.waystoneTierMin || '',
+        'waystoneTierMaxInput': state.waystoneTierMax || '',
         'rarityInput': state.rarity || state.mapItemRarity || '',
         'rareMonsterInput': state.rareMonster || '',
         'magicMonsterInput': state.magicMonster || '',

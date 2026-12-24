@@ -260,6 +260,7 @@ function buildTradeUrl() {
     }
 
     // フィルタをクエリオブジェクトに割り当て
+    enableTradeFilterGroups(filters);
     Object.assign(query, { filters: filters });
 
     const queryJson = JSON.stringify({ query: query, sort: { price: "asc" } });

@@ -21,6 +21,9 @@ interface PageElements {
   "rarityInput": HTMLInputElement;
   "reviveInput": HTMLInputElement;
   "waystoneInput": HTMLInputElement;
+  "waystoneTierMinInput": HTMLInputElement;
+  "waystoneTierMaxInput": HTMLInputElement;
+  "waystoneTierStatus": HTMLElement;
   "effectivenessInput": HTMLInputElement;
   "mapMonsterRarityInput": HTMLInputElement;
   "deliriumInput": HTMLSelectElement;

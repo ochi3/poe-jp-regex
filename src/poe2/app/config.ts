@@ -2,6 +2,8 @@ const POE2_REGEX_CHAR_LIMIT = 250;
 
 function getPoe2MapProfileSettings() {
   return {
+    ...(getElement('waystoneTierMinInput')?.value ? {waystoneTierMin: getElement('waystoneTierMinInput').value} : {}),
+    ...(getElement('waystoneTierMaxInput')?.value ? {waystoneTierMax: getElement('waystoneTierMaxInput').value} : {}),
     ...(Object.values(getMapRarities()).some(Boolean) ? {rarities: getMapRarities()} : {}),
     itemQuantity: getElement('itemQuantityInput')?.value || '',
     packSize: getElement('packSizeInput')?.value || '',
@@ -32,6 +34,8 @@ function applyPoe2MapProfileSettings(settings: Partial<ReturnType<typeof getPoe2
   };
 
   setMapRarities(settings.rarities);
+  setInput('waystoneTierMinInput', settings.waystoneTierMin);
+  setInput('waystoneTierMaxInput', settings.waystoneTierMax);
   setInput('itemQuantityInput', settings.itemQuantity);
   setInput('packSizeInput', settings.packSize);
   setInput('rarityInput', settings.rarity || settings.mapItemRarity);

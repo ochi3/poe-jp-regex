@@ -283,6 +283,10 @@ function copyTextToClipboard(text) {
         }
     });
 }
+// 値だけでなくグループの有効状態も明示し、トレード画面のチェック状態を一致させる。
+function enableTradeFilterGroups(filters) {
+    Object.values(filters).forEach(group => { group.disabled = false; });
+}
 function generateTradeLink() {
     const url = buildTradeUrl();
     if (url) {
@@ -1396,6 +1400,7 @@ function buildTradeUrl() {
             filters.map_filters.filters.map_iir = { min: iir };
     }
     // フィルタをクエリオブジェクトに割り当て
+    enableTradeFilterGroups(filters);
     Object.assign(query, { filters: filters });
     const queryJson = JSON.stringify({ query: query, sort: { price: "asc" } });
     const encodedQuery = encodeURIComponent(queryJson);

@@ -94,6 +94,7 @@ function deleteProfile() {
 
 // 入力バリデーション
 function validateInputs() {
+  if (generateWaystoneTierRegex() === null) return false;
   const inputs = [
     'itemQuantityInput',
     'packSizeInput',

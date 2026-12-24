@@ -142,11 +142,17 @@
                     <span class="char-count" id="charCount"></span>
                     </div>
                     <div class="input-group" style="flex-wrap: wrap; gap: 16px;">
+                        <label>ティア:
+                            <input id="waystoneTierMinInput" type="number" min="1" max="99" placeholder="下限" style="width: 72px;" oninput="updateCombinedRegex(); saveInputState()">
+                            ～
+                            <input id="waystoneTierMaxInput" type="number" min="1" max="99" placeholder="上限" style="width: 72px;" oninput="updateCombinedRegex(); saveInputState()">
+                        </label>
                         <span>レアリティ:</span>
                         <label><input id="normalCheckbox" type="checkbox" onchange="updateCombinedRegex(); saveSearchModeState()"> ノーマル</label>
                         <label><input id="magicCheckbox" type="checkbox" onchange="updateCombinedRegex(); saveSearchModeState()"> マジック</label>
                         <label><input id="rareCheckbox" type="checkbox" onchange="updateCombinedRegex(); saveSearchModeState()"> レア</label>
                     </div>
+                    <p id="waystoneTierStatus" role="status" style="color: var(--accent-red);"></p>
                     <div class="input-group">
                         <label class="input-label">
                             数量:

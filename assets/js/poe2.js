@@ -283,6 +283,10 @@ function copyTextToClipboard(text) {
         }
     });
 }
+// 値だけでなくグループの有効状態も明示し、トレード画面のチェック状態を一致させる。
+function enableTradeFilterGroups(filters) {
+    Object.values(filters).forEach(group => { group.disabled = false; });
+}
 function generateTradeLink() {
     const url = buildTradeUrl();
     if (url) {
@@ -1146,6 +1150,8 @@ function updateVendorProfileList() {
 const POE2_REGEX_CHAR_LIMIT = 250;
 function getPoe2MapProfileSettings() {
     return {
+        ...(getElement('waystoneTierMinInput')?.value ? { waystoneTierMin: getElement('waystoneTierMinInput').value } : {}),
+        ...(getElement('waystoneTierMaxInput')?.value ? { waystoneTierMax: getElement('waystoneTierMaxInput').value } : {}),
         ...(Object.values(getMapRarities()).some(Boolean) ? { rarities: getMapRarities() } : {}),
         itemQuantity: getElement('itemQuantityInput')?.value || '',
         packSize: getElement('packSizeInput')?.value || '',
@@ -1176,6 +1182,8 @@ function applyPoe2MapProfileSettings(settings = {}) {
             el.checked = !!value;
     };
     setMapRarities(settings.rarities);
+    setInput('waystoneTierMinInput', settings.waystoneTierMin);
+    setInput('waystoneTierMaxInput', settings.waystoneTierMax);
     setInput('itemQuantityInput', settings.itemQuantity);
     setInput('packSizeInput', settings.packSize);
     setInput('rarityInput', settings.rarity || settings.mapItemRarity);
@@ -1452,6 +1460,7 @@ function buildTradeUrl() {
             filters.map_filters.filters.map_revives = { min: revive };
     }
     // フィルタをクエリオブジェクトに割り当て
+    enableTradeFilterGroups(filters);
     Object.assign(query, { filters: filters });
     const queryJson = JSON.stringify({ query: query, sort: { price: "asc" } });
     const encodedQuery = encodeURIComponent(queryJson);
@@ -1521,6 +1530,7 @@ function buildTabletTradeUrl() {
         }
         if (status)
             status.textContent = selectedCount > filters.length ? '同じトレード条件に対応するMODは、1件として数えています。' : '';
+        enableTradeFilterGroups(query.filters);
         const host = currentLanguage === 'en' ? 'www' : 'jp';
         return `https://${host}.pathofexile.com/trade2/search/poe2/${encodeURIComponent(getLeagueName())}?q=${encodeURIComponent(JSON.stringify({ query, sort: { price: 'asc' } }))}`;
     }
@@ -1777,7 +1787,38 @@ function addEffectItem(key, value) {
     effectItem.appendChild(badgeContainer);
     ModListDiv.appendChild(effectItem);
 }
+// 下限・上限を十の位ごとにまとめ、ティアの行末まで一致させる。
+function generateWaystoneTierRegex() {
+    const low = getElement('waystoneTierMinInput').value;
+    const high = getElement('waystoneTierMaxInput').value;
+    const status = getElement('waystoneTierStatus');
+    status.textContent = '';
+    if (!low && !high)
+        return '';
+    const min = low ? Number(low) : 1, max = high ? Number(high) : 99;
+    if (![min, max].every(n => Number.isInteger(n) && n >= 1 && n <= 99) || min > max) {
+        status.textContent = 'ティアは1～99の整数で、下限が上限以下になるよう指定してください。';
+        return null;
+    }
+    const parts = [];
+    for (let tens = 0; tens <= 9; tens++) {
+        const start = Math.max(min, tens * 10), end = Math.min(max, tens * 10 + 9);
+        if (start > end)
+            continue;
+        const a = start % 10, b = end % 10;
+        const tail = a === b ? String(a) : b - a === 1 ? `[${a}${b}]` : a === 0 && b === 9 ? '\\d' : `[${a}-${b}]`;
+        parts.push((tens ? String(tens) : '') + tail);
+    }
+    const range = parts.length === 1 ? parts[0] : '(' + parts.join('|') + ')';
+    return '"' + (currentLanguage === 'ja' ? 'ティア' : 'er ') + range + '\\)"';
+}
 function updateCombinedRegex() {
+    const tierRegex = generateWaystoneTierRegex();
+    if (tierRegex === null) {
+        getElement('combinedRegexOutput').textContent = '';
+        updateCharCount();
+        return;
+    }
     const itemQuantityValue = getElement('itemQuantityInput').value;
     const packSizeValue = getElement('packSizeInput').value;
     const rarityValue = getElement('rarityInput').value;
@@ -1866,7 +1907,7 @@ function updateCombinedRegex() {
         // 既存の英語出力の区切りを維持し、レアリティは末尾の独立条件として追加する。
         combinedResult = `${ModListResult || ''}  ${combinedResult}`.trim();
     }
-    combinedResult = [combinedResult, generateMapRarityRegex()].filter(Boolean).join(' ');
+    combinedResult = [combinedResult, tierRegex, generateMapRarityRegex()].filter(Boolean).join(' ');
     getElement('combinedRegexOutput').textContent = combinedResult;
     updateCharCount();
 }
@@ -1925,6 +1966,8 @@ function updateCharCount() {
     }
 }
 function resetAll() {
+    getElement('waystoneTierMinInput').value = '';
+    getElement('waystoneTierMaxInput').value = '';
     getElement('itemQuantityInput').value = '';
     getElement('packSizeInput').value = '';
     getElement('rarityInput').value = '';
@@ -2203,7 +2246,7 @@ function saveInputState() {
     const ids = [
         'itemQuantityInput', 'packSizeInput', 'rarityInput', 'rareMonsterInput', 'magicMonsterInput',
         'waystoneInput', 'effectivenessInput', 'mapMonsterRarityInput', 'reviveInput',
-        'deliriumInput', 'packAdditionCheckbox'
+        'deliriumInput', 'packAdditionCheckbox', 'waystoneTierMinInput', 'waystoneTierMaxInput'
     ];
     ids.forEach(id => {
         const el = getElement(id);
@@ -2219,6 +2262,8 @@ function loadInputState() {
     const mapping = {
         'itemQuantityInput': state.itemQuantity || '',
         'packSizeInput': state.packSize || '',
+        'waystoneTierMinInput': state.waystoneTierMin || '',
+        'waystoneTierMaxInput': state.waystoneTierMax || '',
         'rarityInput': state.rarity || state.mapItemRarity || '',
         'rareMonsterInput': state.rareMonster || '',
         'magicMonsterInput': state.magicMonster || '',
@@ -2344,6 +2389,8 @@ function deleteProfile() {
 }
 // 入力バリデーション
 function validateInputs() {
+    if (generateWaystoneTierRegex() === null)
+        return false;
     const inputs = [
         'itemQuantityInput',
         'packSizeInput',

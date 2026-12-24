@@ -222,6 +222,7 @@ function buildTradeUrl() {
     }
 
     // フィルタをクエリオブジェクトに割り当て
+    enableTradeFilterGroups(filters);
     Object.assign(query, { filters: filters });
 
     const queryJson = JSON.stringify({ query: query, sort: { price: "asc" } });
@@ -283,6 +284,7 @@ function buildTabletTradeUrl(): string | null {
             query.filters.trade_filters = {filters: {price: value}};
         }
         if (status) status.textContent = selectedCount > filters.length ? '同じトレード条件に対応するMODは、1件として数えています。' : '';
+        enableTradeFilterGroups(query.filters);
         const host = currentLanguage === 'en' ? 'www' : 'jp';
         return `https://${host}.pathofexile.com/trade2/search/poe2/${encodeURIComponent(getLeagueName())}?q=${encodeURIComponent(JSON.stringify({query,sort:{price:'asc'}}))}`;
     } catch (error) {

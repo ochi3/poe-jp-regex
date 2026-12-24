@@ -1,3 +1,8 @@
+// 値だけでなくグループの有効状態も明示し、トレード画面のチェック状態を一致させる。
+function enableTradeFilterGroups(filters: TradeFilters): void {
+    Object.values(filters).forEach(group => { group.disabled = false; });
+}
+
 function generateTradeLink() {
     const url = buildTradeUrl();
     if (url) {

@@ -183,7 +183,33 @@ function addEffectItem(key, value) {
     ModListDiv.appendChild(effectItem);
 }
 
+// 下限・上限を十の位ごとにまとめ、ティアの行末まで一致させる。
+function generateWaystoneTierRegex(): string | null {
+    const low = getElement('waystoneTierMinInput').value;
+    const high = getElement('waystoneTierMaxInput').value;
+    const status = getElement('waystoneTierStatus');
+    status.textContent = '';
+    if (!low && !high) return '';
+    const min = low ? Number(low) : 1, max = high ? Number(high) : 99;
+    if (![min, max].every(n => Number.isInteger(n) && n >= 1 && n <= 99) || min > max) {
+        status.textContent = 'ティアは1～99の整数で、下限が上限以下になるよう指定してください。';
+        return null;
+    }
+    const parts: string[] = [];
+    for (let tens = 0; tens <= 9; tens++) {
+        const start = Math.max(min, tens * 10), end = Math.min(max, tens * 10 + 9);
+        if (start > end) continue;
+        const a = start % 10, b = end % 10;
+        const tail = a === b ? String(a) : b - a === 1 ? `[${a}${b}]` : a === 0 && b === 9 ? '\\d' : `[${a}-${b}]`;
+        parts.push((tens ? String(tens) : '') + tail);
+    }
+    const range = parts.length === 1 ? parts[0] : '(' + parts.join('|') + ')';
+    return '"' + (currentLanguage === 'ja' ? 'ティア' : 'er ') + range + '\\)"';
+}
+
 function updateCombinedRegex() {
+    const tierRegex = generateWaystoneTierRegex();
+    if (tierRegex === null) { getElement('combinedRegexOutput').textContent = ''; updateCharCount(); return; }
     const itemQuantityValue = getElement('itemQuantityInput').value;
     const packSizeValue = getElement('packSizeInput').value;
     const rarityValue = getElement('rarityInput').value;
@@ -296,7 +322,7 @@ function updateCombinedRegex() {
         // 既存の英語出力の区切りを維持し、レアリティは末尾の独立条件として追加する。
         combinedResult = `${ModListResult || ''}  ${combinedResult}`.trim();
     }
-    combinedResult = [combinedResult, generateMapRarityRegex()].filter(Boolean).join(' ');
+    combinedResult = [combinedResult, tierRegex, generateMapRarityRegex()].filter(Boolean).join(' ');
 
     getElement('combinedRegexOutput').textContent = combinedResult;
 
@@ -364,6 +390,8 @@ function updateCharCount() {
 }
 
 function resetAll() {
+    getElement('waystoneTierMinInput').value = '';
+    getElement('waystoneTierMaxInput').value = '';
     getElement('itemQuantityInput').value = '';
     getElement('packSizeInput').value = '';
     getElement('rarityInput').value = '';

@@ -84,7 +84,7 @@ interface TradeQuery {
   stats: { type: string; filters: TradeStat[]; value?: TradeValue }[];
   filters?: TradeFilters;
 }
-type TradeFilters = Record<string, { filters: Record<string, TradeValue> }>;
+type TradeFilters = Record<string, { filters: Record<string, TradeValue>; disabled?: boolean }>;
 interface VendorSettings {
   customRegex?: string;
   accessory?: Record<string, boolean>;
