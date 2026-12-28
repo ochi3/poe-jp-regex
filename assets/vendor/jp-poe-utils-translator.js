@@ -196800,7 +196800,7 @@ var JpPoeUtils = (() => {
   // テキスト骨格ユーティリティ (src/translator/ja2en/util/text.ts)
   var LINE_SEPARATOR = "\n";
   function getTextSkeleton(text) {
-    return text.replace(/[{}\d.+-]/gu, "");
+    return text.replace(/([+-]?\d+(?:\.\d+)?)\([+-]?\d+(?:\.\d+)?-[+-]?\d+(?:\.\d+)?\)/gu, "$1").replace(/[{}\d.+-]/gu, "");
   }
 
   // プロパティの翻訳 (src/translator/ja2en/provider/property.ts)
@@ -198301,6 +198301,7 @@ var JpPoeUtils = (() => {
      * モッドを翻訳する。
      */
     transMod(jaMod) {
+      jaMod = jaMod.replace(/^敵に対するスタン持続時間が/u, "敵に対するスタンの持続時間が");
       let parseResult = this.influenceStat1Translator.parseJa(jaMod);
       if (parseResult !== void 0) {
         const subMod = parseResult.get(0);
@@ -198753,7 +198754,12 @@ var JpPoeUtils = (() => {
     }
     /** 日本クライアント固有の表記ゆれなどを補正 */
     preHandle(content) {
-      return stripVendorFooters2(content);
+      const lines = content.replace(/\r\n?/g, "\n").split(LINE_SEPARATOR3);
+      return stripVendorFooters2(lines.filter((line) => {
+        if (/^\s*\{[^{}]*モッド[^{}]*\}\s*$/u.test(line)) return false;
+        if (/^\([A-Za-z][A-Za-z '’\-]*: .*\p{Script=Han}.*\)$/u.test(line)) return false;
+        return true;
+      }).join(LINE_SEPARATOR3));
     }
   };
   function stripVendorFooters2(content) {
