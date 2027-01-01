@@ -2012,13 +2012,13 @@ function resetAll() {
     updateModList();
     updateCombinedRegex();
 }
-/** 0〜9 の1桁数値用（復活回数など、% なし） */
+/** 0は完全一致、1〜9は指定値以上の1桁数値用（復活回数、%なし） */
 function getSingleDigitRangeRegex(num, basePattern, maxDigit = 9) {
     num = parseInt(num, 10);
     if (isNaN(num) || num < 0 || num > maxDigit)
         return '';
     if (num === 0) {
-        return `"${basePattern}[0-${maxDigit}]"`;
+        return `"${basePattern}[0]"`;
     }
     return `"${basePattern}[${num}-${maxDigit}]"`;
 }
